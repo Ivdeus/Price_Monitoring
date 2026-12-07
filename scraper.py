@@ -305,4 +305,41 @@ def main():
         res = fn()
         print(f"{nombre}: {len(res)} neveras extraídas")
         if res:
-            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['litros']}L
+            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['litros']}L | ${res[0]['precio_oferta']:,}")
+        datos_hoy.extend(res)
+        time.sleep(1.5)
+
+    if not datos_hoy:
+        print("No se extrajeron registros hoy.")
+        return
+
+    df_hoy = pd.DataFrame(datos_hoy).drop_duplicates(subset=['fecha', 'retailer', 'sku'])
+
+    # Guardar / actualizar histórico acumulado en CSV
+    archivo_csv = 'historico_neveras.csv'
+    if os.path.exists(archivo_csv):
+        df_hist = pd.read_csv(archivo_csv)
+        df_hist = df_hist[df_hist['fecha'] != FECHA_HOY]
+        df_total = pd.concat([df_hist, df_hoy], ignore_index=True)
+    else:
+        df_total = df_hoy
+
+    df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
+    print(f"\nCSV histórico guardado: {len(df_total)} registros totales ({len(df_hoy)} hoy).")
+
+    # Reemplazar NaN por None para generar JSON 100% válido en JavaScript
+    df_hoy_clean = df_hoy.where(pd.notnull(df_hoy), None)
+    df_total_clean = df_total.tail(6000).where(pd.notnull(df_total.tail(6000)), None)
+
+    export_json = {
+        'ultima_actualizacion': datetime.now(TZ_CO).strftime('%Y-%m-%d %H:%M:%S COT'),
+        'fecha_corte': FECHA_HOY,
+        'precios_hoy': df_hoy_clean.to_dict(orient='records'),
+        'historico': df_total_clean.to_dict(orient='records')
+    }
+    with open('data_dashboard.json', 'w', encoding='utf-8') as f:
+        json.dump(export_json, f, ensure_ascii=False, indent=2, allow_nan=False)
+    print("JSON generado: data_dashboard.json listo para el dashboard.")
+
+if __name__ == '__main__':
+    main()
