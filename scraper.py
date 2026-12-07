@@ -96,17 +96,27 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (VTEX Intelligent Search API)
+# 2. ÉXITO (Doble intento: Intelligent Search + Catalog API con Referer)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
+    exito_headers = {
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "es-CO,es;q=0.9",
+        "Origin": "https://www.exito.com",
+        "Referer": "https://www.exito.com/s?q=nevera"
+    }
+
+    # Intento 1: Intelligent Search
     for page in range(1, 5):
-        url = f"https://www.exito.com/api/io/_v/api/intelligent-search/product_search/?query=nevera&page={page}&count=40"
+        url = f"https://www.exito.com/api/io/_v/api/intelligent-search/product_search/?query=nevera&page={page}&count=40&locale=es-CO"
         try:
-            r = requests.get(url, headers=HEADERS, impersonate="chrome124", verify=False, timeout=20)
+            r = requests.get(url, headers=exito_headers, impersonate="chrome124", verify=False, timeout=20)
             if r.status_code not in [200, 206, 406]:
+                print(f"[Exito IS] Status {r.status_code}")
                 break
-            products = r.json().get('products', [])
+            data = r.json()
+            products = data.get('products', [])
             if not products:
                 break
             for p in products:
@@ -132,11 +142,48 @@ def scrape_exito():
                         'precio_oferta': p_of
                     })
         except Exception as e:
-            print(f"[Exito] Error: {e}")
+            print(f"[Exito IS] Error: {e}")
+            break
+
+    # Intento 2 (Respaldo si Intelligent Search fue bloqueado): Catalog Search
+    if not items_out:
+        for start in range(0, 100, 50):
+            url = f"https://www.exito.com/api/catalog_system/pub/products/search/nevera?_from={start}&_to={start+49}"
+            try:
+                r = requests.get(url, headers=exito_headers, impersonate="chrome124", verify=False, timeout=20)
+                if r.status_code not in [200, 206]:
+                    print(f"[Exito Cat] Status {r.status_code}")
+                    break
+                for p in r.json():
+                    titulo = p.get('productName', '')
+                    if not es_nevera_valida(titulo):
+                        continue
+                    litros = extraer_litros(titulo)
+                    if not litros:
+                        continue
+                    offer = p['items'][0]['sellers'][0]['commertialOffer']
+                    p_of = int(offer.get('Price', 0))
+                    p_li = int(offer.get('ListPrice', p_of))
+                    if p_of > 450000 and offer.get('AvailableQuantity', 0) > 0:
+                        items_out.append({
+                            'fecha': FECHA_HOY,
+                            'retailer': 'Exito',
+                            'marca': normalizar_marca(p.get('brand', ''), titulo),
+                            'sku': str(p.get('productReference') or p.get('productId')),
+                            'nombre': titulo.strip(),
+                            'litros': litros,
+                            'tecnologia': clasificar_tech(titulo),
+                            'precio_lista': p_li,
+                            'precio_oferta': p_of
+                        })
+            except Exception as e:
+                print(f"[Exito Cat] Error: {e}")
+                break
+
     return items_out
 
 # ---------------------------------------------------------
-# 3. ALKOSTO (Algolia Direct Index)
+# 3. ALKOSTO (Algolia sin filtro restrictivo + Referer oficial)
 # ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
@@ -146,20 +193,26 @@ def scrape_alkosto():
     algolia_headers = {
         "X-Algolia-Application-Id": app_id,
         "X-Algolia-API-Key": api_key,
-        "Content-Type": "application/json"
+        "Content-Type": "application/json",
+        "Origin": "https://www.alkosto.com",
+        "Referer": "https://www.alkosto.com/"
     }
     payload = {
         "requests": [
             {
                 "indexName": "alkostoIndexAlgoliaPRD",
-                "params": "query=nevera&hitsPerPage=120&filters=inStockFlag:true"
+                "params": "query=nevera&hitsPerPage=120"
             }
         ]
     }
     try:
         r = requests.post(algolia_url, headers=algolia_headers, json=payload, verify=False, timeout=20)
+        if r.status_code != 200:
+            print(f"[Alkosto] Status {r.status_code}: {r.text[:200]}")
+            return items_out
         results = r.json().get('results', [])
         hits = results[0].get('hits', []) if results else []
+        print(f"[Alkosto] Hits crudos de Algolia: {len(hits)}")
         for h in hits:
             titulo = h.get('name_text_es') or h.get('name') or ''
             if not es_nevera_valida(titulo):
