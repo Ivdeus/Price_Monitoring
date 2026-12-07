@@ -160,7 +160,7 @@
     <!-- VISTA 2: COMPARADOR INTRA-CAPACIDAD -->
     <section id="view-capacidad" class="hidden space-y-4">
       <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-xs text-blue-800">
-        <strong>Comparador Intra-Capacidad:</strong> Agrupa neveras con exactamente el mismo volumen en litros (o rango equivalente ±5L) para comparar qué ofrece cada marca y retailer por el mismo tamaño.
+        <strong>Comparador Intra-Capacidad:</strong> Agrupa neveras con exactamente el mismo volumen en litros para comparar qué ofrece cada marca y retailer por el mismo tamaño.
       </div>
       <div id="contenedor-capacidad" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
@@ -183,4 +183,375 @@
   </main>
 
   <!-- Modal Evolución SKU Individual -->
-  <div id="modal-historico" class="hidden fixed inset-0 bg-slate
+  <div id="modal-historico" class="hidden fixed inset-0 bg-slate-900/60 flex items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 shadow-xl">
+      <div class="flex justify-between items-start mb-4">
+        <div>
+          <span id="modal-retailer" class="text-xs font-bold uppercase px-2 py-0.5 rounded bg-blue-100 text-blue-800"></span>
+          <h3 id="modal-titulo" class="text-lg font-bold text-slate-900 mt-1"></h3>
+          <p id="modal-sub" class="text-xs text-slate-500"></p>
+        </div>
+        <button onclick="cerrarModal()" class="text-slate-400 hover:text-slate-700 text-xl font-bold">&times;</button>
+      </div>
+      <div class="h-64"><canvas id="chart-sku-history"></canvas></div>
+    </div>
+  </div>
+
+  <script>
+    let DATA_HOY = [];
+    let DATA_HISTORICO = [];
+    let DATA_FILTRADA = [];
+    let scatterChart = null;
+    let historyChart = null;
+    let skuHistoryChart = null;
+
+    const fmtCOP = (v) => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(v || 0);
+
+    async function cargarDatos(force = false) {
+      const badge = document.getElementById('status-badge');
+      const tbody = document.getElementById('tabla-catalogo');
+      try {
+        const res = await fetch(`data_dashboard.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status} al leer data_dashboard.json`);
+
+        const rawText = await res.text();
+        const cleanText = rawText.replace(/:\s*NaN\b/g, ': null');
+        const json = JSON.parse(cleanText);
+
+        DATA_HOY = (Array.isArray(json.precios_hoy) ? json.precios_hoy : [])
+          .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
+        DATA_HISTORICO = (Array.isArray(json.historico) ? json.historico : DATA_HOY)
+          .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
+
+        badge.className = "text-xs px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-medium";
+        badge.textContent = `Datos en Vivo · ${json.ultima_actualizacion || json.fecha_corte}`;
+
+        poblarFiltroMarcas();
+        aplicarFiltros();
+      } catch (err) {
+        console.error("Error cargando data_dashboard.json:", err);
+        badge.className = "text-xs px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40 font-medium";
+        badge.textContent = "Error leyendo JSON";
+        tbody.innerHTML = `
+          <tr><td colspan="9" class="py-8 text-center text-rose-600 text-xs">
+            <b>Detalle técnico:</b> ${err.message}
+          </td></tr>`;
+      }
+    }
+
+    function poblarFiltroMarcas() {
+      const select = document.getElementById('filtro-marca');
+      const actual = select.value;
+      const marcas = [...new Set(DATA_HOY.map(d => d.marca).filter(Boolean))].sort();
+      select.innerHTML = '<option value="TODAS">Todas las marcas</option>' +
+        marcas.map(m => `<option value="${m}">${m}</option>`).join('');
+      if (marcas.includes(actual)) select.value = actual;
+    }
+
+    function setRango(minL, maxL) {
+      document.getElementById('filtro-min-l').value = minL;
+      document.getElementById('filtro-max-l').value = maxL;
+      aplicarFiltros();
+    }
+
+    function aplicarFiltros() {
+      const marca = document.getElementById('filtro-marca').value;
+      const retailer = document.getElementById('filtro-retailer').value;
+      const tech = document.getElementById('filtro-tech').value;
+      const minL = parseInt(document.getElementById('filtro-min-l').value) || 0;
+      const maxL = parseInt(document.getElementById('filtro-max-l').value) || 9999;
+      const q = document.getElementById('filtro-texto').value.toLowerCase().trim();
+
+      DATA_FILTRADA = DATA_HOY.filter(item => {
+        if (marca !== 'TODAS' && item.marca !== marca) return false;
+        if (retailer !== 'TODOS' && item.retailer !== retailer) return false;
+        if (tech !== 'TODAS' && item.tecnologia !== tech) return false;
+        if (item.litros < minL || item.litros > maxL) return false;
+        if (q && !(`${item.nombre} ${item.marca} ${item.sku}`.toLowerCase().includes(q))) return false;
+        return true;
+      }).sort((a, b) => a.precio_oferta - b.precio_oferta);
+
+      actualizarKPIs();
+      renderTablaCatalogo();
+      renderComparadorCapacidad();
+      renderGraficos();
+    }
+
+    function actualizarKPIs() {
+      const n = DATA_FILTRADA.length;
+      document.getElementById('kpi-count').textContent = n;
+      const canales = new Set(DATA_FILTRADA.map(d => d.retailer)).size;
+      document.getElementById('kpi-stores').textContent = `En ${canales} tienda(s) activa(s)`;
+
+      if (n === 0) {
+        document.getElementById('kpi-avg').textContent = '$0';
+        document.getElementById('kpi-min').textContent = '$0';
+        document.getElementById('kpi-per-liter').textContent = '$0/L';
+        document.getElementById('kpi-leader').textContent = '—';
+        return;
+      }
+
+      const avg = DATA_FILTRADA.reduce((s, d) => s + Number(d.precio_oferta), 0) / n;
+      const descuentos = DATA_FILTRADA.map(d => Number(d.precio_lista) > Number(d.precio_oferta) ? ((Number(d.precio_lista) - Number(d.precio_oferta)) / Number(d.precio_lista)) * 100 : 0);
+      const avgDesc = descuentos.reduce((s, x) => s + x, 0) / n;
+
+      const minItem = DATA_FILTRADA[0];
+      const avgPerLiter = DATA_FILTRADA.reduce((s, d) => s + (Number(d.precio_oferta) / Number(d.litros)), 0) / n;
+
+      const byStore = {};
+      DATA_FILTRADA.forEach(d => {
+        if (!byStore[d.retailer]) byStore[d.retailer] = [];
+        byStore[d.retailer].push(Number(d.precio_oferta) / Number(d.litros));
+      });
+      let bestStore = '—', bestVal = Infinity;
+      Object.entries(byStore).forEach(([st, arr]) => {
+        const m = arr.reduce((a, b) => a + b, 0) / arr.length;
+        if (m < bestVal) { bestVal = m; bestStore = st; }
+      });
+
+      document.getElementById('kpi-avg').textContent = fmtCOP(avg);
+      document.getElementById('kpi-discount').textContent = `Descuento prom: ${avgDesc.toFixed(1)}%`;
+      document.getElementById('kpi-min').textContent = fmtCOP(minItem.precio_oferta);
+      document.getElementById('kpi-min-detail').textContent = `${minItem.marca} ${minItem.litros}L · ${minItem.retailer}`;
+      document.getElementById('kpi-per-liter').textContent = `${fmtCOP(avgPerLiter)}/L`;
+      document.getElementById('kpi-leader').textContent = bestStore;
+      document.getElementById('kpi-leader-sub').textContent = bestVal < Infinity ? `${fmtCOP(bestVal)}/L promedio` : '—';
+    }
+
+    function renderTablaCatalogo() {
+      const tbody = document.getElementById('tabla-catalogo');
+      if (DATA_FILTRADA.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">No hay productos que coincidan con los filtros seleccionados.</td></tr>`;
+        return;
+      }
+
+      const storeColors = {
+        'Exito': 'bg-yellow-100 text-yellow-800',
+        'Jumbo': 'bg-emerald-100 text-emerald-800',
+        'Alkosto': 'bg-orange-100 text-orange-800',
+        'Falabella': 'bg-lime-100 text-lime-800'
+      };
+
+      tbody.innerHTML = DATA_FILTRADA.map(item => {
+        const pLista = Number(item.precio_lista) || Number(item.precio_oferta);
+        const pOferta = Number(item.precio_oferta);
+        const dcto = pLista > pOferta ? Math.round(((pLista - pOferta) / pLista) * 100) : 0;
+        const ppl = Math.round(pOferta / Number(item.litros));
+
+        return `
+          <tr class="hover:bg-slate-50 transition">
+            <td class="py-3 px-4">
+              <span class="text-xs font-bold px-2.5 py-1 rounded-md ${storeColors[item.retailer] || 'bg-slate-100 text-slate-700'}">
+                ${item.retailer}
+              </span>
+            </td>
+            <td class="py-3 px-4 font-semibold text-slate-800">${item.marca}</td>
+            <td class="py-3 px-4">
+              <div class="font-medium text-slate-900">${item.nombre}</div>
+              <div class="text-xs text-slate-400">SKU: ${item.sku}</div>
+            </td>
+            <td class="py-3 px-4 text-center">
+              <span class="px-2 py-0.5 bg-slate-100 rounded font-semibold text-slate-700">${item.litros} L</span>
+            </td>
+            <td class="py-3 px-4 text-xs text-slate-600">${item.tecnologia || '—'}</td>
+            <td class="py-3 px-4 text-right text-slate-400 line-through text-xs">
+              ${dcto > 0 ? fmtCOP(pLista) : '—'}
+            </td>
+            <td class="py-3 px-4 text-right">
+              <span class="font-bold text-slate-900">${fmtCOP(pOferta)}</span>
+              ${dcto > 0 ? `<span class="ml-1 text-xs font-semibold text-emerald-600">-${dcto}%</span>` : ''}
+            </td>
+            <td class="py-3 px-4 text-right text-xs font-medium text-blue-700">${fmtCOP(ppl)}/L</td>
+            <td class="py-3 px-4 text-center">
+              <button onclick="verHistoricoSKU('${item.retailer}', '${item.sku}')" class="px-2.5 py-1 text-xs rounded bg-slate-100 hover:bg-blue-100 text-slate-700 hover:text-blue-700 transition">
+                Ver curva
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderComparadorCapacidad() {
+      const cont = document.getElementById('contenedor-capacidad');
+      const grupos = {};
+      DATA_FILTRADA.forEach(item => {
+        if (!grupos[item.litros]) grupos[item.litros] = [];
+        grupos[item.litros].push(item);
+      });
+
+      const litrosOrdenados = Object.keys(grupos)
+        .map(Number)
+        .filter(l => grupos[l].length >= 2)
+        .sort((a, b) => a - b);
+
+      if (litrosOrdenados.length === 0) {
+        cont.innerHTML = `<div class="col-span-2 bg-white p-6 rounded-xl border border-slate-200 text-center text-sm text-slate-500">
+          Amplía el rango de filtros para visualizar grupos con múltiples referencias de la misma capacidad en litros.
+        </div>`;
+        return;
+      }
+
+      cont.innerHTML = litrosOrdenados.map(litros => {
+        const items = grupos[litros].sort((a, b) => a.precio_oferta - b.precio_oferta);
+        const minP = items[0].precio_oferta;
+        return `
+          <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+            <div class="flex justify-between items-center border-b border-slate-100 pb-2 mb-3">
+              <h4 class="font-bold text-slate-900">Capacidad: ${litros} Litros</h4>
+              <span class="text-xs text-slate-500">${items.length} opciones comparables</span>
+            </div>
+            <div class="space-y-2">
+              ${items.map((it, idx) => {
+                const diff = idx === 0 ? 'MEJOR PRECIO' : `+${(((it.precio_oferta - minP) / minP) * 100).toFixed(1)}%`;
+                return `
+                  <div class="flex items-center justify-between text-xs p-2 rounded-lg ${idx === 0 ? 'bg-emerald-50 border border-emerald-200' : 'bg-slate-50'}">
+                    <div class="pr-2">
+                      <span class="font-bold text-slate-800">${it.marca}</span> · <span class="text-slate-600">${it.retailer}</span>
+                      <div class="text-slate-500 truncate max-w-xs">${it.nombre}</div>
+                    </div>
+                    <div class="text-right shrink-0">
+                      <div class="font-bold text-slate-900">${fmtCOP(it.precio_oferta)}</div>
+                      <span class="text-[10px] font-bold ${idx === 0 ? 'text-emerald-700' : 'text-slate-500'}">${diff}</span>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderGraficos() {
+      const ctxScatter = document.getElementById('chart-scatter').getContext('2d');
+      if (scatterChart) scatterChart.destroy();
+
+      const palette = { 'Exito': '#eab308', 'Jumbo': '#10b981', 'Alkosto': '#f97316', 'Falabella': '#84cc16' };
+      const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella'];
+      const datasets = stores.map(st => ({
+        label: st,
+        data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({ x: d.litros, y: d.precio_oferta, label: `${d.marca} - ${d.nombre}` })),
+        backgroundColor: palette[st] || '#64748b',
+        pointRadius: 5
+      }));
+
+      scatterChart = new Chart(ctxScatter, {
+        type: 'scatter',
+        data: { datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            tooltip: {
+              callbacks: {
+                label: (ctx) => `${ctx.dataset.label}: ${ctx.raw.x}L · ${fmtCOP(ctx.raw.y)} (${ctx.raw.label})`
+              }
+            }
+          },
+          scales: {
+            x: { title: { display: true, text: 'Capacidad (Litros)' } },
+            y: { title: { display: true, text: 'Precio Oferta (COP)' } }
+          }
+        }
+      });
+
+      const ctxHist = document.getElementById('chart-history').getContext('2d');
+      if (historyChart) historyChart.destroy();
+
+      const fechas = [...new Set(DATA_HISTORICO.map(d => d.fecha))].sort();
+      const histDatasets = stores.map(st => {
+        const puntos = fechas.map(f => {
+          const sub = DATA_HISTORICO.filter(d => d.fecha === f && d.retailer === st);
+          if (!sub.length) return null;
+          return Math.round(sub.reduce((s, x) => s + Number(x.precio_oferta), 0) / sub.length);
+        });
+        return {
+          label: st,
+          data: puntos,
+          borderColor: palette[st],
+          backgroundColor: palette[st],
+          tension: 0.25,
+          spanGaps: true
+        };
+      });
+
+      historyChart = new Chart(ctxHist, {
+        type: 'line',
+        data: { labels: fechas, datasets: histDatasets },
+        options: { responsive: true, maintainAspectRatio: false }
+      });
+    }
+
+    function verHistoricoSKU(retailer, sku) {
+      const serie = DATA_HISTORICO
+        .filter(d => d.retailer === retailer && String(d.sku) === String(sku))
+        .sort((a, b) => a.fecha.localeCompare(b.fecha));
+
+      const ref = serie[serie.length - 1] || DATA_HOY.find(d => d.retailer === retailer && String(d.sku) === String(sku));
+      if (!ref) return;
+
+      document.getElementById('modal-retailer').textContent = retailer;
+      document.getElementById('modal-titulo').textContent = ref.nombre;
+      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.litros} L · SKU ${sku}`;
+      document.getElementById('modal-historico').classList.remove('hidden');
+
+      const ctx = document.getElementById('chart-sku-history').getContext('2d');
+      if (skuHistoryChart) skuHistoryChart.destroy();
+
+      skuHistoryChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: serie.map(s => s.fecha),
+          datasets: [
+            {
+              label: 'Precio Oferta',
+              data: serie.map(s => s.precio_oferta),
+              borderColor: '#2563eb',
+              backgroundColor: 'rgba(37,99,235,0.1)',
+              fill: true,
+              tension: 0.2
+            },
+            {
+              label: 'Precio Lista',
+              data: serie.map(s => s.precio_lista || s.precio_oferta),
+              borderColor: '#94a3b8',
+              borderDash: [5, 5],
+              tension: 0.2
+            }
+          ]
+        },
+        options: { responsive: true, maintainAspectRatio: false }
+      });
+    }
+
+    function cerrarModal() {
+      document.getElementById('modal-historico').classList.add('hidden');
+    }
+
+    function cambiarTab(tab) {
+      ['catalogo', 'capacidad', 'analytics'].forEach(t => {
+        document.getElementById(`view-${t}`).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById(`tab-btn-${t}`);
+        btn.className = t === tab ? 'pb-3 tab-active' : 'pb-3 text-slate-500 hover:text-slate-800';
+      });
+    }
+
+    function exportCSV() {
+      if (!DATA_FILTRADA.length) return;
+      const cols = ['fecha', 'retailer', 'marca', 'sku', 'nombre', 'litros', 'tecnologia', 'precio_lista', 'precio_oferta'];
+      const rows = [cols.join(',')].concat(
+        DATA_FILTRADA.map(r => cols.map(c => `"${String(r[c] ?? '').replace(/"/g, '""')}"`).join(','))
+      );
+      const blob = new Blob([rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `precios_neveras_${new Date().toISOString().slice(0, 10)}.csv`;
+      a.click();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => cargarDatos());
+  </script>
+</body>
+</html>
