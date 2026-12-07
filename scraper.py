@@ -17,7 +17,7 @@ FECHA_HOY = datetime.now(TZ_CO).strftime('%Y-%m-%d')
 HEADERS = {
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "es-CO,es;q=0.9",
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
 MARCAS = [
@@ -114,7 +114,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (VTEX Catalog API con sesión y cookies previas)
+# 2. ÉXITO (VTEX Catalog API por ruta de categoría)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -124,25 +124,12 @@ def scrape_exito():
         "electrodomesticos/refrigeracion/nevecones",
     ]
     exito_headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-        "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
-        "Referer": "https://www.exito.com/electrodomesticos/refrigeracion/neveras",
-        "Origin": "https://www.exito.com",
-        "Sec-Fetch-Dest": "empty",
-        "Sec-Fetch-Mode": "cors",
-        "Sec-Fetch-Site": "same-origin",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept": "application/json",
     }
-
-    session = std_requests.Session()
-    session.headers.update(exito_headers)
-    try:
-        session.get("https://www.exito.com/electrodomesticos/refrigeracion/neveras", timeout=15)
-        time.sleep(1.5)
-    except Exception:
-        pass
-
     page_size = 50
+
     for cat_path in categorias:
         for pagina in range(8):
             desde = pagina * page_size
@@ -150,7 +137,7 @@ def scrape_exito():
             url = f"{base_url}/{cat_path}"
             params = {"_from": desde, "_to": hasta}
             try:
-                r = session.get(url, params=params, timeout=20)
+                r = std_requests.get(url, headers=exito_headers, params=params, timeout=20)
                 if r.status_code in (200, 206):
                     data = r.json()
                 elif r.status_code == 416:
@@ -199,7 +186,7 @@ def scrape_exito():
 
                 if len(data) < page_size:
                     break
-                time.sleep(2.0)
+                time.sleep(1.5)
             except Exception as e:
                 print(f"[Exito] Error en {cat_path}: {e}")
                 break
