@@ -1,4 +1,5 @@
 from curl_cffi import requests
+import requests as std_requests
 import urllib3
 import re
 import json
@@ -96,7 +97,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (VTEX Catalog API por ruta de categoría)
+# 2. ÉXITO (VTEX Catalog API por ruta de categoría - Requests estándar)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -105,15 +106,20 @@ def scrape_exito():
         "electrodomesticos/refrigeracion/neveras",
         "electrodomesticos/refrigeracion/nevecones",
     ]
+    exito_headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept": "application/json",
+    }
     page_size = 50
 
     for cat_path in categorias:
         for pagina in range(6):
             desde = pagina * page_size
             hasta = desde + page_size - 1
-            url = f"{base_url}/{cat_path}?_from={desde}&_to={hasta}"
+            url = f"{base_url}/{cat_path}"
+            params = {"_from": desde, "_to": hasta}
             try:
-                r = requests.get(url, headers=HEADERS, impersonate="chrome124", verify=False, timeout=20)
+                r = std_requests.get(url, headers=exito_headers, params=params, timeout=20)
                 if r.status_code in (200, 206):
                     data = r.json()
                 elif r.status_code == 416:
@@ -158,11 +164,11 @@ def scrape_exito():
                                 "precio_lista": p_li if p_li > 0 else p_of,
                                 "precio_oferta": p_of
                             })
-                            break  # Tomar el SKU principal disponible del producto
+                            break
 
                 if len(data) < page_size:
                     break
-                time.sleep(1.2)
+                time.sleep(1.5)
             except Exception as e:
                 print(f"[Exito] Error en {cat_path}: {e}")
                 break
@@ -301,15 +307,19 @@ def main():
     archivo_csv = 'historico_neveras.csv'
     if os.path.exists(archivo_csv):
         df_hist = pd.read_csv(archivo_csv)
-        df_hist = df_hist[df_hist['fecha'] != FECHA_HOY]
+        retailers_activos = df_hoy['retailer'].unique().tolist()
+        # Conservar los registros de hoy de retailers que no respondieron en esta ejecución (ej. Éxito desde nube)
+        df_hist = df_hist[~((df_hist['fecha'] == FECHA_HOY) & (df_hist['retailer'].isin(retailers_activos)))]
         df_total = pd.concat([df_hist, df_hoy], ignore_index=True)
     else:
         df_total = df_hoy
 
     df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
-    print(f"\nCSV histórico guardado: {len(df_total)} registros totales ({len(df_hoy)} hoy).")
 
-    df_hoy_clean = df_hoy.where(pd.notnull(df_hoy), None)
+    df_hoy_dashboard = df_total[df_total['fecha'] == FECHA_HOY].drop_duplicates(subset=['retailer', 'sku'])
+    print(f"\nCSV histórico guardado: {len(df_total)} registros totales ({len(df_hoy_dashboard)} hoy).")
+
+    df_hoy_clean = df_hoy_dashboard.where(pd.notnull(df_hoy_dashboard), None)
     df_total_clean = df_total.tail(6000).where(pd.notnull(df_total.tail(6000)), None)
 
     export_json = {
