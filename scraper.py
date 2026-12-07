@@ -1,4 +1,5 @@
 from curl_cffi import requests
+from playwright.sync_api import sync_playwright
 import urllib3
 import re
 import json
@@ -96,95 +97,129 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Extracción __NEXT_DATA__ desde FastStore HTML)
+# 2. ÉXITO (Playwright Headless + Intercepción JSON / GraphQL)
 # ---------------------------------------------------------
-def _buscar_productos_recursivo(obj, encontrados):
-    """Recorre el árbol JSON de Next.js de Éxito buscando nodos de producto."""
+def _extraer_nodos_exito(obj, items_out):
+    """Extrae productos desde respuestas GraphQL, Intelligent Search o Schema.org de Éxito."""
     if isinstance(obj, dict):
-        # Estructura típica de producto en FastStore / VTEX Next.js
-        if 'productName' in obj and 'items' in obj:
-            encontrados.append(obj)
-        elif 'name' in obj and 'offers' in obj and ('sku' in obj or 'gtin' in obj):
-            encontrados.append(obj)
+        # Caso A: Formato VTEX / Intelligent Search
+        if 'productName' in obj and 'items' in obj and isinstance(obj['items'], list) and obj['items']:
+            titulo = obj.get('productName', '')
+            if es_nevera_valida(titulo):
+                litros = extraer_litros(titulo)
+                if litros:
+                    sellers = obj['items'][0].get('sellers', [])
+                    if sellers:
+                        offer = sellers[0].get('commertialOffer', {})
+                        p_of = int(offer.get('Price', 0))
+                        p_li = int(offer.get('ListPrice', p_of))
+                        if p_of > 450000:
+                            items_out.append({
+                                'fecha': FECHA_HOY,
+                                'retailer': 'Exito',
+                                'marca': normalizar_marca(obj.get('brand', ''), titulo),
+                                'sku': str(obj.get('productReference') or obj.get('productId') or ''),
+                                'nombre': titulo.strip(),
+                                'litros': litros,
+                                'tecnologia': clasificar_tech(titulo),
+                                'precio_lista': p_li if p_li > 0 else p_of,
+                                'precio_oferta': p_of
+                            })
+
+        # Caso B: Formato FastStore GraphQL (node con name y offers)
+        elif 'name' in obj and 'offers' in obj and isinstance(obj['offers'], dict):
+            titulo = obj.get('name', '')
+            if es_nevera_valida(titulo):
+                litros = extraer_litros(titulo)
+                if litros:
+                    offers = obj['offers']
+                    p_of = int(float(offers.get('lowPrice') or offers.get('price') or 0))
+                    p_li = int(float(offers.get('highPrice') or p_of))
+                    marca_raw = obj.get('brand', {}).get('name', '') if isinstance(obj.get('brand'), dict) else str(obj.get('brand', ''))
+                    sku_ref = str(obj.get('sku') or obj.get('gtin') or obj.get('id') or titulo[:20])
+                    if p_of > 450000:
+                        items_out.append({
+                            'fecha': FECHA_HOY,
+                            'retailer': 'Exito',
+                            'marca': normalizar_marca(marca_raw, titulo),
+                            'sku': sku_ref,
+                            'nombre': titulo.strip(),
+                            'litros': litros,
+                            'tecnologia': clasificar_tech(titulo),
+                            'precio_lista': p_li if p_li > 0 else p_of,
+                            'precio_oferta': p_of
+                        })
+
         for v in obj.values():
-            _buscar_productos_recursivo(v, encontrados)
+            _extraer_nodos_exito(v, items_out)
     elif isinstance(obj, list):
-        for item in obj:
-            _buscar_productos_recursivo(item, encontrados)
+        for el in obj:
+            _extraer_nodos_exito(el, items_out)
 
 def scrape_exito():
     items_out = []
-    html_headers = {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "es-CO,es;q=0.9",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-    }
-    urls_exito = [
-        "https://www.exito.com/electrodomesticos/refrigeracion/neveras?page=1",
+    urls = [
+        "https://www.exito.com/electrodomesticos/refrigeracion/neveras",
         "https://www.exito.com/electrodomesticos/refrigeracion/neveras?page=2",
-        "https://www.exito.com/electrodomesticos/refrigeracion/nevecones?page=1",
-        "https://www.exito.com/s?q=nevera&page=1"
+        "https://www.exito.com/electrodomesticos/refrigeracion/nevecones"
     ]
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch(
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"]
+            )
+            context = browser.new_context(
+                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+                locale="es-CO",
+                viewport={"width": 1366, "height": 768}
+            )
+            page = context.new_page()
 
-    for url in urls_exito:
-        try:
-            r = requests.get(url, headers=html_headers, impersonate="chrome124", verify=False, timeout=25)
-            if r.status_code != 200:
-                print(f"[Exito HTML] {url} -> Status {r.status_code}")
-                continue
+            # Interceptar todas las respuestas JSON de red mientras navega
+            def handle_response(response):
+                try:
+                    ct = response.headers.get("content-type", "")
+                    if "application/json" in ct and response.status in [200, 206, 406]:
+                        if any(k in response.url for k in ["graphql", "intelligent-search", "product", "search"]):
+                            data = response.json()
+                            _extraer_nodos_exito(data, items_out)
+                except Exception:
+                    pass
 
-            m_next = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', r.text)
-            if not m_next:
-                print(f"[Exito HTML] Sin __NEXT_DATA__ en {url}")
-                continue
+            page.on("response", handle_response)
 
-            data_next = json.loads(m_next.group(1))
-            nodos = []
-            _buscar_productos_recursivo(data_next, nodos)
+            for url in urls:
+                try:
+                    page.goto(url, wait_until="domcontentloaded", timeout=35000)
+                    page.wait_for_timeout(4500)
+                    # Hacer scroll para disparar carga perezosa
+                    page.mouse.wheel(0, 2500)
+                    page.wait_for_timeout(2000)
 
-            for p in nodos:
-                titulo = p.get('productName') or p.get('name') or ''
-                if not es_nevera_valida(titulo):
-                    continue
-                litros = extraer_litros(titulo)
-                if not litros:
-                    continue
+                    # También extraer scripts JSON-LD embebidos en el DOM
+                    ld_scripts = page.locator('script[type="application/ld+json"]').all_inner_texts()
+                    for raw_ld in ld_scripts:
+                        try:
+                            _extraer_nodos_exito(json.loads(raw_ld), items_out)
+                        except Exception:
+                            pass
+                except Exception as e:
+                    print(f"[Exito PW] Error navegando {url}: {e}")
 
-                p_of, p_li = 0, 0
-                sku_ref = str(p.get('productReference') or p.get('sku') or p.get('productId') or '')
-                marca_raw = p.get('brand', '')
-                if isinstance(marca_raw, dict):
-                    marca_raw = marca_raw.get('name', '')
+            browser.close()
+    except Exception as e:
+        print(f"[Exito PW] Error general: {e}")
 
-                # Formato VTEX clásico dentro de Next
-                if 'items' in p and p['items']:
-                    offer = p['items'][0].get('sellers', [{}])[0].get('commertialOffer', {})
-                    p_of = int(offer.get('Price', 0))
-                    p_li = int(offer.get('ListPrice', p_of))
-                # Formato FastStore Schema.org (offers)
-                elif 'offers' in p:
-                    offers = p['offers']
-                    if isinstance(offers, dict):
-                        p_of = int(float(offers.get('lowPrice') or offers.get('price') or 0))
-                        p_li = int(float(offers.get('highPrice') or p_of))
-
-                if p_of > 450000:
-                    items_out.append({
-                        'fecha': FECHA_HOY,
-                        'retailer': 'Exito',
-                        'marca': normalizar_marca(marca_raw, titulo),
-                        'sku': sku_ref,
-                        'nombre': titulo.strip(),
-                        'litros': litros,
-                        'tecnologia': clasificar_tech(titulo),
-                        'precio_lista': p_li if p_li > 0 else p_of,
-                        'precio_oferta': p_of
-                    })
-            time.sleep(1)
-        except Exception as e:
-            print(f"[Exito HTML] Error en {url}: {e}")
-
-    return items_out
+    # Deduplicar resultados de Éxito por SKU/nombre
+    vistos = set()
+    unicos = []
+    for it in items_out:
+        clave = (it['sku'], it['precio_oferta'])
+        if clave not in vistos:
+            vistos.add(clave)
+            unicos.append(it)
+    return unicos
 
 # ---------------------------------------------------------
 # 3. ALKOSTO (Algolia Direct Index)
@@ -315,7 +350,6 @@ def main():
 
     df_hoy = pd.DataFrame(datos_hoy).drop_duplicates(subset=['fecha', 'retailer', 'sku'])
 
-    # Guardar / actualizar histórico acumulado en CSV
     archivo_csv = 'historico_neveras.csv'
     if os.path.exists(archivo_csv):
         df_hist = pd.read_csv(archivo_csv)
@@ -327,7 +361,6 @@ def main():
     df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
     print(f"\nCSV histórico guardado: {len(df_total)} registros totales ({len(df_hoy)} hoy).")
 
-    # Reemplazar NaN por None para generar JSON 100% válido en JavaScript
     df_hoy_clean = df_hoy.where(pd.notnull(df_hoy), None)
     df_total_clean = df_total.tail(6000).where(pd.notnull(df_total.tail(6000)), None)
 
