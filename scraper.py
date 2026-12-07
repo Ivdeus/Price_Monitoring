@@ -1,5 +1,4 @@
 from curl_cffi import requests
-from playwright.sync_api import sync_playwright
 import urllib3
 import re
 import json
@@ -17,7 +16,7 @@ FECHA_HOY = datetime.now(TZ_CO).strftime('%Y-%m-%d')
 HEADERS = {
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "es-CO,es;q=0.9",
-    "Referer": "https://www.google.com/"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
 MARCAS = [
@@ -97,121 +96,78 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Playwright Headless + Lectura DOM renderizado)
+# 2. ÉXITO (VTEX Catalog API por ruta de categoría)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
-    urls = [
-        "https://www.exito.com/electrodomesticos/refrigeracion/neveras",
-        "https://www.exito.com/electrodomesticos/refrigeracion/neveras?page=2",
-        "https://www.exito.com/electrodomesticos/refrigeracion/nevecones"
+    base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
+    categorias = [
+        "electrodomesticos/refrigeracion/neveras",
+        "electrodomesticos/refrigeracion/nevecones",
     ]
-    try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(
-                headless=True,
-                args=[
-                    "--disable-blink-features=AutomationControlled",
-                    "--no-sandbox",
-                    "--disable-dev-shm-usage"
-                ]
-            )
-            context = browser.new_context(
-                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-                locale="es-CO",
-                timezone_id="America/Bogota",
-                viewport={"width": 1366, "height": 900}
-            )
-            context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-            page = context.new_page()
+    page_size = 50
 
-            for url in urls:
-                try:
-                    page.goto(url, wait_until="networkidle", timeout=40000)
-                    page.wait_for_timeout(3000)
-                    print(f"[Exito PW] Título cargado ({url}): {page.title()}")
+    for cat_path in categorias:
+        for pagina in range(6):
+            desde = pagina * page_size
+            hasta = desde + page_size - 1
+            url = f"{base_url}/{cat_path}?_from={desde}&_to={hasta}"
+            try:
+                r = requests.get(url, headers=HEADERS, impersonate="chrome124", verify=False, timeout=20)
+                if r.status_code in (200, 206):
+                    data = r.json()
+                elif r.status_code == 416:
+                    break
+                else:
+                    print(f"[Exito] {cat_path} [{desde}-{hasta}] -> Status {r.status_code}")
+                    break
 
-                    for y in range(600, 3600, 600):
-                        page.mouse.wheel(0, 600)
-                        page.wait_for_timeout(600)
+                if not data:
+                    break
 
-                    tarjetas = page.evaluate("""() => {
-                        const results = [];
-                        const links = Array.from(document.querySelectorAll('a[href*="/p"]'));
-                        const contenedoresVistos = new Set();
+                for p in data:
+                    titulo = p.get("productName", "")
+                    if not es_nevera_valida(titulo):
+                        continue
+                    litros = extraer_litros(titulo)
+                    if not litros:
+                        continue
 
-                        for (const a of links) {
-                            let card = a.closest('article, li, div[class*="product"], div[class*="card"]');
-                            if (!card) card = a.parentElement?.parentElement;
-                            if (!card || contenedoresVistos.has(card)) continue;
-                            contenedoresVistos.add(card);
+                    marca = normalizar_marca(p.get("brand", ""), titulo)
+                    product_id = p.get("productId", "")
 
-                            const texto = card.innerText || '';
-                            if (!/nevera|nevec[oó]n/i.test(texto)) continue;
-
-                            const preciosMatch = texto.match(/\\$\\s*[\\d\\.]{6,10}/g) || [];
-                            const precios = preciosMatch
-                                .map(p => parseInt(p.replace(/[^\\d]/g, ''), 10))
-                                .filter(n => n > 450000 && n < 25000000);
-
-                            if (precios.length > 0) {
-                                results.push({
-                                    href: a.getAttribute('href') || '',
-                                    texto: texto,
-                                    precio_min: Math.min(...precios),
-                                    precio_max: Math.max(...precios)
-                                });
-                            }
-                        }
-                        return results;
-                    }""")
-
-                    print(f"[Exito PW] Tarjetas detectadas en {url}: {len(tarjetas)}")
-
-                    for t in tarjetas:
-                        lineas = [l.strip() for l in t['texto'].split('\n') if len(l.strip()) > 8]
-                        candidatos_titulo = [
-                            l for l in lineas
-                            if any(k in l.lower() for k in ['nevera', 'nevecon', 'nevecón']) and '$' not in l
-                        ]
-                        titulo = max(candidatos_titulo, key=len) if candidatos_titulo else (lineas[0] if lineas else '')
-
-                        if not es_nevera_valida(titulo):
+                    for item in p.get("items", []):
+                        sellers = item.get("sellers", [])
+                        if not sellers:
                             continue
+                        oferta = sellers[0].get("commertialOffer", {})
+                        p_of = int(oferta.get("Price") or 0)
+                        p_li = int(oferta.get("ListPrice") or p_of)
+                        disponible = oferta.get("AvailableQuantity", 0)
 
-                        litros = extraer_litros(t['texto'])
-                        if not litros:
-                            continue
+                        if p_of > 450000 and disponible > 0:
+                            sku_val = str(item.get("itemId") or p.get("productReference") or product_id)
+                            items_out.append({
+                                "fecha": FECHA_HOY,
+                                "retailer": "Exito",
+                                "marca": marca,
+                                "sku": sku_val,
+                                "nombre": titulo.strip(),
+                                "litros": litros,
+                                "tecnologia": clasificar_tech(titulo),
+                                "precio_lista": p_li if p_li > 0 else p_of,
+                                "precio_oferta": p_of
+                            })
+                            break  # Tomar el SKU principal disponible del producto
 
-                        sku_m = re.search(r'-(\d{5,9})/p', t['href'])
-                        sku_ref = sku_m.group(1) if sku_m else str(abs(hash(titulo)))[:8]
+                if len(data) < page_size:
+                    break
+                time.sleep(1.2)
+            except Exception as e:
+                print(f"[Exito] Error en {cat_path}: {e}")
+                break
 
-                        items_out.append({
-                            'fecha': FECHA_HOY,
-                            'retailer': 'Exito',
-                            'marca': normalizar_marca('', t['texto']),
-                            'sku': sku_ref,
-                            'nombre': titulo,
-                            'litros': litros,
-                            'tecnologia': clasificar_tech(t['texto']),
-                            'precio_lista': t['precio_max'],
-                            'precio_oferta': t['precio_min']
-                        })
-
-                except Exception as e:
-                    print(f"[Exito PW] Error en {url}: {e}")
-
-            browser.close()
-    except Exception as e:
-        print(f"[Exito PW] Error general: {e}")
-
-    vistos = set()
-    unicos = []
-    for it in items_out:
-        if it['sku'] not in vistos:
-            vistos.add(it['sku'])
-            unicos.append(it)
-    return unicos
+    return items_out
 
 # ---------------------------------------------------------
 # 3. ALKOSTO (Algolia Direct Index)
