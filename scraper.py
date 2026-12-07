@@ -28,7 +28,6 @@ def extraer_litros(texto):
     """Extrae capacidad en litros desde el nombre o especificaciones."""
     if not texto:
         return None
-    # Busca patrones como 404 Lt, 300L, 320 L, 350 Litros, 250 lts
     match = re.search(r'(\d{2,3})\s*(?:l\b|lt\b|lts\b|litros\b)', texto.lower())
     if match:
         val = int(match.group(1))
@@ -272,15 +271,18 @@ def main():
     df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
     print(f"\nCSV histórico guardado: {len(df_total)} registros totales ({len(df_hoy)} hoy).")
 
-    # Exportar JSON para la aplicación web
+    # Reemplazar NaN por None para generar JSON 100% válido en JavaScript
+    df_hoy_clean = df_hoy.where(pd.notnull(df_hoy), None)
+    df_total_clean = df_total.tail(6000).where(pd.notnull(df_total.tail(6000)), None)
+
     export_json = {
         'ultima_actualizacion': datetime.now(TZ_CO).strftime('%Y-%m-%d %H:%M:%S COT'),
         'fecha_corte': FECHA_HOY,
-        'precios_hoy': df_hoy.to_dict(orient='records'),
-        'historico': df_total.tail(6000).to_dict(orient='records')
+        'precios_hoy': df_hoy_clean.to_dict(orient='records'),
+        'historico': df_total_clean.to_dict(orient='records')
     }
     with open('data_dashboard.json', 'w', encoding='utf-8') as f:
-        json.dump(export_json, f, ensure_ascii=False, indent=2)
+        json.dump(export_json, f, ensure_ascii=False, indent=2, allow_nan=False)
     print("JSON generado: data_dashboard.json listo para el dashboard.")
 
 if __name__ == '__main__':
