@@ -118,11 +118,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-<<<<<<< HEAD
-# 2. ÉXITO (VTEX Catalog API por ruta de categoría)
-=======
 # 2. ÉXITO (VTEX Catalog API con curl_cffi TLS Chrome 124)
->>>>>>> 8ceff9b1500deed73330bb5d051967dff682cb83
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -131,16 +127,7 @@ def scrape_exito():
         "electrodomesticos/refrigeracion/neveras",
         "electrodomesticos/refrigeracion/nevecones",
     ]
-<<<<<<< HEAD
-    exito_headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-        "Accept": "application/json",
-    }
-    page_size = 50
-=======
     page_size = 25
->>>>>>> 8ceff9b1500deed73330bb5d051967dff682cb83
 
     for cat_path in categorias:
         for pagina in range(8):
@@ -148,11 +135,7 @@ def scrape_exito():
             hasta = desde + page_size - 1
             url = f"{base_url}/{cat_path}?_from={desde}&_to={hasta}"
             try:
-<<<<<<< HEAD
-                r = std_requests.get(url, headers=exito_headers, params=params, timeout=20)
-=======
                 r = requests.get(url, impersonate="chrome124", verify=False, timeout=20)
->>>>>>> 8ceff9b1500deed73330bb5d051967dff682cb83
                 if r.status_code in (200, 206):
                     data = r.json()
                 elif r.status_code == 416:
