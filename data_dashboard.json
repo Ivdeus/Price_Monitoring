@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-07 14:43:25 COT",
+  "ultima_actualizacion": "2026-12-07 15:28:49 COT",
   "fecha_corte": "2026-12-07",
   "precios_hoy": [
     {
@@ -401,28 +401,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3596501",
-      "nombre": "Nevera Haceb 586 Litros Cross Door Moscu H9164NT58 Negro",
-      "litros": 586,
-      "tecnologia": "Convencional",
-      "precio_lista": 5762900,
-      "precio_oferta": 4199900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3572160",
-      "nombre": "Nevera Mabe No Frost RMA267PYCU 267 Litros Brutos Inox",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2564900,
-      "precio_oferta": 1749900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
       "marca": "Mabe",
       "sku": "3702685",
       "nombre": "Nevera No Frost 313L Brutos Inox Mabe - RMA313FXCU",
@@ -534,144 +512,133 @@
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "LG",
-      "sku": "3698909",
-      "nombre": "Nevera LG Top Freezer 217 Litros Multi Air Flow VT22BPY Plata Mate",
-      "litros": 217,
-      "tecnologia": "Convencional",
-      "precio_lista": 2999900,
-      "precio_oferta": 1439900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "LG",
-      "sku": "3675415",
-      "nombre": "Nevera - 394 lts - VT40SPM - Negro Mate - Door Cooling",
-      "litros": 394,
-      "tecnologia": "Convencional",
-      "precio_lista": 4899900,
-      "precio_oferta": 2449900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Electrolux",
-      "sku": "7909569530627",
-      "nombre": "Nevera Electrolux Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
-      "litros": 239,
+      "sku": "3669304",
+      "nombre": "Nevera LG Tipo Europeo 343 Lts DoorCooling No Frost Negro GB37SPV",
+      "litros": 343,
       "tecnologia": "No Frost",
-      "precio_lista": 2699900,
-      "precio_oferta": 1499900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3679204",
-      "nombre": "Nevera No Frost 415 L  Brutos Black Steel Mabe RMP415YCC",
-      "litros": 415,
-      "tecnologia": "No Frost",
-      "precio_lista": 2897900,
-      "precio_oferta": 1949900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Electrolux",
-      "sku": "7909569530825",
-      "nombre": "Nevera Electrolux Congelador Superior No Frost 323L Inverter Dispensador de agua Negro ERT34A3C6DC",
-      "litros": 323,
-      "tecnologia": "No Frost",
-      "precio_lista": 2949900,
-      "precio_oferta": 1569900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3749203",
-      "nombre": "Nevera No Frost 267 L Brutos Platinum RMA267FXCG - Mabe",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2320900,
-      "precio_oferta": 1599900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3615786",
-      "nombre": "Nevera Samsung No Frost 301 Litros RT31DG5220B1CO Negro",
-      "litros": 301,
-      "tecnologia": "No Frost",
-      "precio_lista": 2941900,
-      "precio_oferta": 2118170
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3615781",
-      "nombre": "Nevera Samsung No Frost 389 Litros RT38DG6220S9CO Gris",
-      "litros": 389,
-      "tecnologia": "No Frost",
-      "precio_lista": 3374900,
-      "precio_oferta": 2699900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Electrolux",
-      "sku": "7909569450000",
-      "nombre": "Nevera Electrolux Congelador Inferior No Frost 485L Inverter, AutoSense Negra IB7B",
-      "litros": 485,
-      "tecnologia": "No Frost",
-      "precio_lista": 4789900,
-      "precio_oferta": 2999900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3753449",
-      "nombre": "Nevera No Frost 247 L Brutos Grafito RMA247PBCG - Mabe",
-      "litros": 247,
-      "tecnologia": "No Frost",
-      "precio_lista": 2195900,
-      "precio_oferta": 1639900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3679210",
-      "nombre": "Nevera No Frost 415 L Brutos Black Steel Mabe RMP415ZCC",
-      "litros": 415,
-      "tecnologia": "No Frost",
-      "precio_lista": 3212900,
-      "precio_oferta": 2299900
+      "precio_lista": 5799900,
+      "precio_oferta": 3247900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Haceb",
-      "sku": "3635986",
-      "nombre": "Nevera Haceb Alc 448 Litros Sin Escarcha Dispensador De Agua Manija Integrada Titanio",
+      "sku": "3635968",
+      "nombre": "Nevera Haceb Alc 448 Litros Sin Escarcha Panel Digital Dispensador De Agua Manija Integrada Negro Cósmico Inverter",
       "litros": 448,
       "tecnologia": "Convencional",
-      "precio_lista": 3274900,
-      "precio_oferta": 2265900
+      "precio_lista": 3626900,
+      "precio_oferta": 2299900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "LG",
+      "sku": "3677897",
+      "nombre": "Nevera Tipo Europeo 332 lts GB34WPM Negro Mate-Door Cooling",
+      "litros": 332,
+      "tecnologia": "Convencional",
+      "precio_lista": 5499900,
+      "precio_oferta": 3079900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Haceb",
+      "sku": "3635957",
+      "nombre": "Nevera Haceb Alc 404 Litros Dispensador De Agua Manija Externa Titanio Inverter",
+      "litros": 404,
+      "tecnologia": "Convencional",
+      "precio_lista": 3063900,
+      "precio_oferta": 2049900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Samsung",
+      "sku": "3344797",
+      "nombre": "Nevera Samsung congelador inferior 307 Litros RB30N4160B1/CO Gris Oscuro",
+      "litros": 307,
+      "tecnologia": "Convencional",
+      "precio_lista": 4168900,
+      "precio_oferta": 2899900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Samsung",
+      "sku": "3714621",
+      "nombre": "Nevera Samsung Congelador Inferior 427 Lts RB43DG6005S9CO Gris con IA",
+      "litros": 427,
+      "tecnologia": "Convencional",
+      "precio_lista": 4049900,
+      "precio_oferta": 3239920
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Electrolux",
+      "sku": "7909569531556",
+      "nombre": "Nevera Electrolux Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
+      "litros": 291,
+      "tecnologia": "No Frost",
+      "precio_lista": 2749900,
+      "precio_oferta": 1539900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Mabe",
+      "sku": "3776532",
+      "nombre": "Nevera No Frost 415 L Brutos Blanco Polar Mabe - RMP415ZCB",
+      "litros": 415,
+      "tecnologia": "No Frost",
+      "precio_lista": 2974900,
+      "precio_oferta": 2099900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Mabe",
+      "sku": "3766563",
+      "nombre": "Nevera No Frost 470 L Brutos Grafito RMP470YCG - Mabe",
+      "litros": 470,
+      "tecnologia": "No Frost",
+      "precio_lista": 2933900,
+      "precio_oferta": 2149900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Haceb",
+      "sku": "3635989",
+      "nombre": "Nevera Haceb Alc 404 Litros Sin Escarcha Dispensador De Agua Manija Integrada Negro Inverter",
+      "litros": 404,
+      "tecnologia": "Convencional",
+      "precio_lista": 3063900,
+      "precio_oferta": 2111900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Samsung",
+      "sku": "3452943",
+      "nombre": "Nevera Samsung No Frost Congelador Superior 256 Litros Brutos RT25FARADS8/CO Gris",
+      "litros": 256,
+      "tecnologia": "No Frost",
+      "precio_lista": 2839900,
+      "precio_oferta": 1902730
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Whirlpool",
-      "sku": "3495636",
-      "nombre": "Nevera Whirlpool No Frost Congelador Superior 323 Litros Brutos WRW32CKTWW Xpert Flow Gris",
-      "litros": 323,
+      "sku": "3415333",
+      "nombre": "Nevera Whirlpool No Frost Congelador Superior 439 Litros Brutos WRW45AKTWW Xpert Flow Gris",
+      "litros": 439,
       "tecnologia": "No Frost",
-      "precio_lista": 3042900,
-      "precio_oferta": 2099900
+      "precio_lista": 4099900,
+      "precio_oferta": 2699900
     },
     {
       "fecha": "2026-12-07",
@@ -897,133 +864,67 @@
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "LG",
-      "sku": "3669304",
-      "nombre": "Nevera LG Tipo Europeo 343 Lts DoorCooling No Frost Negro GB37SPV",
-      "litros": 343,
-      "tecnologia": "No Frost",
-      "precio_lista": 5799900,
-      "precio_oferta": 3247900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3635968",
-      "nombre": "Nevera Haceb Alc 448 Litros Sin Escarcha Panel Digital Dispensador De Agua Manija Integrada Negro Cósmico Inverter",
-      "litros": 448,
+      "sku": "3698909",
+      "nombre": "Nevera LG Top Freezer 217 Litros Multi Air Flow VT22BPY Plata Mate",
+      "litros": 217,
       "tecnologia": "Convencional",
-      "precio_lista": 3626900,
-      "precio_oferta": 2299900
+      "precio_lista": 2999900,
+      "precio_oferta": 1439900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "LG",
-      "sku": "3677897",
-      "nombre": "Nevera Tipo Europeo 332 lts GB34WPM Negro Mate-Door Cooling",
-      "litros": 332,
+      "sku": "3675415",
+      "nombre": "Nevera - 394 lts - VT40SPM - Negro Mate - Door Cooling",
+      "litros": 394,
       "tecnologia": "Convencional",
-      "precio_lista": 5499900,
-      "precio_oferta": 3079900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3635957",
-      "nombre": "Nevera Haceb Alc 404 Litros Dispensador De Agua Manija Externa Titanio Inverter",
-      "litros": 404,
-      "tecnologia": "Convencional",
-      "precio_lista": 3063900,
-      "precio_oferta": 2049900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3344797",
-      "nombre": "Nevera Samsung congelador inferior 307 Litros RB30N4160B1/CO Gris Oscuro",
-      "litros": 307,
-      "tecnologia": "Convencional",
-      "precio_lista": 4168900,
-      "precio_oferta": 2899900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3714621",
-      "nombre": "Nevera Samsung Congelador Inferior 427 Lts RB43DG6005S9CO Gris con IA",
-      "litros": 427,
-      "tecnologia": "Convencional",
-      "precio_lista": 4049900,
-      "precio_oferta": 3239920
+      "precio_lista": 4899900,
+      "precio_oferta": 2449900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Electrolux",
-      "sku": "7909569531556",
-      "nombre": "Nevera Electrolux Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
-      "litros": 291,
+      "sku": "7909569530627",
+      "nombre": "Nevera Electrolux Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
+      "litros": 239,
       "tecnologia": "No Frost",
-      "precio_lista": 2749900,
-      "precio_oferta": 1539900
+      "precio_lista": 2699900,
+      "precio_oferta": 1499900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Mabe",
-      "sku": "3776532",
-      "nombre": "Nevera No Frost 415 L Brutos Blanco Polar Mabe - RMP415ZCB",
+      "sku": "3679204",
+      "nombre": "Nevera No Frost 415 L  Brutos Black Steel Mabe RMP415YCC",
       "litros": 415,
       "tecnologia": "No Frost",
-      "precio_lista": 2974900,
-      "precio_oferta": 2099900
+      "precio_lista": 2897900,
+      "precio_oferta": 1949900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Electrolux",
+      "sku": "7909569530825",
+      "nombre": "Nevera Electrolux Congelador Superior No Frost 323L Inverter Dispensador de agua Negro ERT34A3C6DC",
+      "litros": 323,
+      "tecnologia": "No Frost",
+      "precio_lista": 2949900,
+      "precio_oferta": 1569900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Mabe",
-      "sku": "3766563",
-      "nombre": "Nevera No Frost 470 L Brutos Grafito RMP470YCG - Mabe",
-      "litros": 470,
+      "sku": "3749203",
+      "nombre": "Nevera No Frost 267 L Brutos Platinum RMA267FXCG - Mabe",
+      "litros": 267,
       "tecnologia": "No Frost",
-      "precio_lista": 2933900,
-      "precio_oferta": 2149900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3635989",
-      "nombre": "Nevera Haceb Alc 404 Litros Sin Escarcha Dispensador De Agua Manija Integrada Negro Inverter",
-      "litros": 404,
-      "tecnologia": "Convencional",
-      "precio_lista": 3063900,
-      "precio_oferta": 2111900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3452943",
-      "nombre": "Nevera Samsung No Frost Congelador Superior 256 Litros Brutos RT25FARADS8/CO Gris",
-      "litros": 256,
-      "tecnologia": "No Frost",
-      "precio_lista": 2839900,
-      "precio_oferta": 1902730
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Whirlpool",
-      "sku": "3415333",
-      "nombre": "Nevera Whirlpool No Frost Congelador Superior 439 Litros Brutos WRW45AKTWW Xpert Flow Gris",
-      "litros": 439,
-      "tecnologia": "No Frost",
-      "precio_lista": 4099900,
-      "precio_oferta": 2699900
+      "precio_lista": 2320900,
+      "precio_oferta": 1599900
     },
     {
       "fecha": "2026-12-07",
@@ -1358,6 +1259,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Alkosto",
+      "marca": "Challenger",
+      "sku": "7705191047126",
+      "nombre": "Nevera CHALLENGER No Frost Congelador Superior 403.4 Litros CRA420 Negro Mate Titanium",
+      "litros": 403,
+      "tecnologia": "No Frost",
+      "precio_lista": 2259900,
+      "precio_oferta": 2259900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
       "marca": "LG",
       "sku": "8806096038994",
       "nombre": "Nevera LG No Frost Congelador Inferior 343 Litros GB37SPV negro",
@@ -1497,6 +1409,17 @@
       "tecnologia": "Convencional",
       "precio_lista": 999900,
       "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
+      "marca": "Kalley",
+      "sku": "7705946479066",
+      "nombre": "Nevera KALLEY No Frost Congelador Superior 332 Litros Inverter K-NT332L Gris",
+      "litros": 332,
+      "tecnologia": "No Frost",
+      "precio_lista": 1549900,
+      "precio_oferta": 1549900
     },
     {
       "fecha": "2026-12-07",
@@ -1765,6 +1688,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Alkosto",
+      "marca": "Challenger",
+      "sku": "7705191047119",
+      "nombre": "Nevera CHALLENGER No Frost Congelador Superior 403.4 Litros CRA 415 Negro Mate Titanium",
+      "litros": 403,
+      "tecnologia": "No Frost",
+      "precio_lista": 1999900,
+      "precio_oferta": 1999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
       "marca": "Mabe",
       "sku": "757638403184",
       "nombre": "Nevera  Vtrina MABE No Frost Una Puerta 416 Litros ALASKAVIT416CEG Blanca",
@@ -1963,6 +1897,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Alkosto",
+      "marca": "Challenger",
+      "sku": "7705191047096",
+      "nombre": "Nevera CHALLENGER No Frost Congelador Superior 379.9 Litros CRA 385 Negro Mate Titanium",
+      "litros": 379,
+      "tecnologia": "No Frost",
+      "precio_lista": 1929900,
+      "precio_oferta": 1929900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
       "marca": "Haceb",
       "sku": "7704353449877",
       "nombre": "Nevera HACEB Frost Una Puerta 242 Litros N250 Dispensador de agua  Titanio",
@@ -2036,6 +1981,17 @@
       "tecnologia": "No Frost",
       "precio_lista": 1899900,
       "precio_oferta": 1899900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
+      "marca": "Whirlpool",
+      "sku": "7704353383652",
+      "nombre": "Nevera WHIRLPOOL No Frost Congelador Superior 264,9 Litros WRW25CKTWW Xpert Flow Gris",
+      "litros": 264,
+      "tecnologia": "No Frost",
+      "precio_lista": 1879900,
+      "precio_oferta": 1879900
     },
     {
       "fecha": "2026-12-07",
@@ -2292,17 +2248,6 @@
     },
     {
       "fecha": "2026-12-07",
-      "retailer": "Alkosto",
-      "marca": "Mabe",
-      "sku": "757638401272",
-      "nombre": "Nevera MABE No Frost Congelador Inferior 325 Litros RMB432PXBQS0 Inox",
-      "litros": 325,
-      "tecnologia": "No Frost",
-      "precio_lista": 3092900,
-      "precio_oferta": 3092900
-    },
-    {
-      "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "142886030",
@@ -2316,12 +2261,12 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
-      "sku": "73317722",
-      "nombre": "Nevecón No frost 565 L Brutos Black Steel - MSL565QMLSP0",
-      "litros": 565,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5945900,
-      "precio_oferta": 2399900
+      "sku": "154038376",
+      "nombre": "Nevera No Frost 313 L Brutos Grafito RMA313PYCG",
+      "litros": 313,
+      "tecnologia": "No Frost",
+      "precio_lista": 2498900,
+      "precio_oferta": 1649900
     },
     {
       "fecha": "2026-12-07",
@@ -2348,6 +2293,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "141003878",
+      "nombre": "Nevecón Inverter Side by Side 480L Bruto MSL480LPLSS0",
+      "litros": 480,
+      "tecnologia": "Nevecón",
+      "precio_lista": 4402900,
+      "precio_oferta": 2119900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Haceb",
       "sku": "73000485",
       "nombre": "Nevera Congelador superior 391 lt Netos NEV404DAMIPL",
@@ -2359,13 +2315,35 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Challenger",
-      "sku": "148039317",
-      "nombre": "Nevera No Frost con panel digital 317 Litros + Lavadora Automatica Carga Superior 13 KG",
-      "litros": 317,
+      "marca": "Electrolux",
+      "sku": "154835356",
+      "nombre": "Nevera Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
+      "litros": 291,
       "tecnologia": "No Frost",
-      "precio_lista": 3259800,
-      "precio_oferta": 2739900
+      "precio_lista": 2749900,
+      "precio_oferta": 1539900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Electrolux",
+      "sku": "154835053",
+      "nombre": "Nevera Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
+      "litros": 239,
+      "tecnologia": "No Frost",
+      "precio_lista": 2699900,
+      "precio_oferta": 1499900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "73317722",
+      "nombre": "Nevecón No frost 565 L Brutos Black Steel - MSL565QMLSP0",
+      "litros": 565,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5945900,
+      "precio_oferta": 2399900
     },
     {
       "fecha": "2026-12-07",
@@ -2376,7 +2354,7 @@
       "litros": 173,
       "tecnologia": "Convencional",
       "precio_lista": 1829900,
-      "precio_oferta": 899900
+      "precio_oferta": 1029900
     },
     {
       "fecha": "2026-12-07",
@@ -2447,6 +2425,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Challenger",
+      "sku": "148039317",
+      "nombre": "Nevera No Frost con panel digital 317 Litros + Lavadora Automatica Carga Superior 13 KG",
+      "litros": 317,
+      "tecnologia": "No Frost",
+      "precio_lista": 3259800,
+      "precio_oferta": 2739900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Hisense",
       "sku": "73650493",
       "nombre": "Nevera | Congelador Superior 248 Litros | BCD-251W",
@@ -2476,17 +2465,6 @@
       "tecnologia": "Nevecón",
       "precio_lista": 3821900,
       "precio_oferta": 2599900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "154038376",
-      "nombre": "Nevera No Frost 313 L Brutos Grafito RMA313PYCG",
-      "litros": 313,
-      "tecnologia": "No Frost",
-      "precio_lista": 2498900,
-      "precio_oferta": 1649900
     },
     {
       "fecha": "2026-12-07",
@@ -2524,17 +2502,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Electrolux",
-      "sku": "154835053",
-      "nombre": "Nevera Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
-      "litros": 239,
-      "tecnologia": "No Frost",
-      "precio_lista": 2699900,
-      "precio_oferta": 1499900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "Samsung",
       "sku": "18545123",
       "nombre": "Nevecón French door 625 lt Netos RF22A4220S9/CO",
@@ -2564,17 +2531,6 @@
       "tecnologia": "Nevecón",
       "precio_lista": 12179900,
       "precio_oferta": 8438900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Electrolux",
-      "sku": "154835356",
-      "nombre": "Nevera Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
-      "litros": 291,
-      "tecnologia": "No Frost",
-      "precio_lista": 2749900,
-      "precio_oferta": 1539900
     },
     {
       "fecha": "2026-12-07",
@@ -2667,17 +2623,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Electrolux",
-      "sku": "132183533",
-      "nombre": "Nevecón No Frost 421L 4 Puertas Inverter AutoSense Gris ERQU40E3HWS",
-      "litros": 421,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5979900,
-      "precio_oferta": 3189900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "LG",
       "sku": "73133827",
       "nombre": "Nevera Congelador superior 459 lts Netos VT45APYC",
@@ -2711,6 +2656,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73319520",
+      "nombre": "Nevecón Side by Side 847 lt Netos GM95SXV",
+      "litros": 847,
+      "tecnologia": "Nevecón",
+      "precio_lista": 24999900,
+      "precio_oferta": 12499900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "133409154",
       "nombre": "Nevera No Frost 267 Litros Rma267pycc Negro",
@@ -2718,17 +2674,6 @@
       "tecnologia": "No Frost",
       "precio_lista": 1849900,
       "precio_oferta": 1699900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "122352806",
-      "nombre": "Refrigerador No Frost 267 L Brutos Black Steel RMA267FYCC",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2345900,
-      "precio_oferta": 1599900
     },
     {
       "fecha": "2026-12-07",
@@ -2778,17 +2723,6 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
-      "sku": "146749939",
-      "nombre": "Nevera No Frost 389 Litros Negro Rmp389jcg",
-      "litros": 389,
-      "tecnologia": "No Frost",
-      "precio_lista": 2782900,
-      "precio_oferta": 1999900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
       "sku": "142871494",
       "nombre": "Nevera No Frost 470L Brutos Platinum RMP470GCT",
       "litros": 470,
@@ -2806,6 +2740,17 @@
       "tecnologia": "No Frost",
       "precio_lista": 3141900,
       "precio_oferta": 2149900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "146749939",
+      "nombre": "Nevera No Frost 389 Litros Negro Rmp389jcg",
+      "litros": 389,
+      "tecnologia": "No Frost",
+      "precio_lista": 2782900,
+      "precio_oferta": 1999900
     },
     {
       "fecha": "2026-12-07",
@@ -2855,6 +2800,17 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
+      "sku": "150379075",
+      "nombre": "Nevera No Frost 389 Litros Plateado Rmp389gct",
+      "litros": 389,
+      "tecnologia": "No Frost",
+      "precio_lista": 2909900,
+      "precio_oferta": 2049900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
       "sku": "146749952",
       "nombre": "Nevera No Frost 470 Litros Negro Rmp470bcg",
       "litros": 470,
@@ -2872,17 +2828,6 @@
       "tecnologia": "No Frost",
       "precio_lista": 2939900,
       "precio_oferta": 2299900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "150379075",
-      "nombre": "Nevera No Frost 389 Litros Plateado Rmp389gct",
-      "litros": 389,
-      "tecnologia": "No Frost",
-      "precio_lista": 2909900,
-      "precio_oferta": 2049900
     },
     {
       "fecha": "2026-12-07",
@@ -2920,24 +2865,13 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "158031301",
-      "nombre": "Nevera No Frost 415 Litros Acero Inoxidable Rmp415gcu",
-      "litros": 415,
+      "marca": "LG",
+      "sku": "118646846",
+      "nombre": "Nevera No Frost Tipo Europeo 420 Litros GB41WPP Gris",
+      "litros": 420,
       "tecnologia": "No Frost",
-      "precio_lista": 2099900,
-      "precio_oferta": 1999900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "73645760",
-      "nombre": "Nevera No Frost 267 L Brutos Platinum - RMA267FXCT",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2379900,
-      "precio_oferta": 1629900
+      "precio_lista": 6599900,
+      "precio_oferta": 3497900
     },
     {
       "fecha": "2026-12-07",
@@ -2960,6 +2894,28 @@
       "tecnologia": "Nevecón",
       "precio_lista": 5999900,
       "precio_oferta": 2999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "158031301",
+      "nombre": "Nevera No Frost 415 Litros Acero Inoxidable Rmp415gcu",
+      "litros": 415,
+      "tecnologia": "No Frost",
+      "precio_lista": 2099900,
+      "precio_oferta": 1999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "73645760",
+      "nombre": "Nevera No Frost 267 L Brutos Platinum - RMA267FXCT",
+      "litros": 267,
+      "tecnologia": "No Frost",
+      "precio_lista": 2379900,
+      "precio_oferta": 1629900
     },
     {
       "fecha": "2026-12-07",
@@ -3030,6 +2986,28 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "122352806",
+      "nombre": "Refrigerador No Frost 267 L Brutos Black Steel RMA267FYCC",
+      "litros": 267,
+      "tecnologia": "No Frost",
+      "precio_lista": 2345900,
+      "precio_oferta": 1599900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Midea",
+      "sku": "73638614",
+      "nombre": "Nevecon Side By Side 460lt MDRS619FGM28CO",
+      "litros": 460,
+      "tecnologia": "Nevecón",
+      "precio_lista": 3999900,
+      "precio_oferta": 2199900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "LG",
       "sku": "70324628",
       "nombre": "Nevecón Side by Side 519 lt Netos GS51BPP",
@@ -3048,17 +3026,6 @@
       "tecnologia": "Nevecón",
       "precio_lista": 4859900,
       "precio_oferta": 2579900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "73159589",
-      "nombre": "Nevecón Side by Side 635 lt Netos GS66SXSC",
-      "litros": 635,
-      "tecnologia": "Nevecón",
-      "precio_lista": 14799900,
-      "precio_oferta": 7991900
     },
     {
       "fecha": "2026-12-07",
@@ -3085,24 +3052,13 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Midea",
-      "sku": "73638614",
-      "nombre": "Nevecon Side By Side 460lt MDRS619FGM28CO",
-      "litros": 460,
+      "marca": "Electrolux",
+      "sku": "132183533",
+      "nombre": "Nevecón No Frost 421L 4 Puertas Inverter AutoSense Gris ERQU40E3HWS",
+      "litros": 421,
       "tecnologia": "Nevecón",
-      "precio_lista": 3999900,
-      "precio_oferta": 2199900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Midea",
-      "sku": "73638615",
-      "nombre": "Nevecon Side By Side 555lt MDRS710FGM28COW",
-      "litros": 555,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5299900,
-      "precio_oferta": 2566900
+      "precio_lista": 5979900,
+      "precio_oferta": 3189900
     },
     {
       "fecha": "2026-12-07",
@@ -3217,6 +3173,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73159589",
+      "nombre": "Nevecón Side by Side 635 lt Netos GS66SXSC",
+      "litros": 635,
+      "tecnologia": "Nevecón",
+      "precio_lista": 14799900,
+      "precio_oferta": 7991900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Samsung",
       "sku": "131928839",
       "nombre": "Nevera Congelador Superior 389 Litros RT38DG6220S9CO Gris con Inteligencia Artificial",
@@ -3283,6 +3250,28 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73000486",
+      "nombre": "Nevera Congelador superior 391 lt Netos HAV7164NT40",
+      "litros": 391,
+      "tecnologia": "Convencional",
+      "precio_lista": 2974900,
+      "precio_oferta": 2049900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73455644",
+      "nombre": "Nevecón 577 lt Netos H9164NT62",
+      "litros": 577,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5239900,
+      "precio_oferta": 4499900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "73270281",
       "nombre": "Nevera Congelador superior 442 lt Netos RMP470GCT",
@@ -3306,23 +3295,12 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Haceb",
-      "sku": "73455645",
-      "nombre": "Nevecón 532 lt Netos H9164NT56A",
-      "litros": 532,
-      "tecnologia": "Nevecón",
-      "precio_lista": 3862900,
-      "precio_oferta": 2764900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "73455644",
-      "nombre": "Nevecón 577 lt Netos H9164NT62",
-      "litros": 577,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5239900,
-      "precio_oferta": 4499900
+      "sku": "73367216",
+      "nombre": "Nevera 294 lts Netos H6164NT31A",
+      "litros": 294,
+      "tecnologia": "Convencional",
+      "precio_lista": 2494900,
+      "precio_oferta": 1609900
     },
     {
       "fecha": "2026-12-07",
@@ -3334,17 +3312,6 @@
       "tecnologia": "No Frost",
       "precio_lista": 1779900,
       "precio_oferta": 1689900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "73367216",
-      "nombre": "Nevera 294 lts Netos H6164NT31A",
-      "litros": 294,
-      "tecnologia": "Convencional",
-      "precio_lista": 2494900,
-      "precio_oferta": 1609900
     },
     {
       "fecha": "2026-12-07",
@@ -3393,6 +3360,28 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73454979",
+      "nombre": "Nevera 226 lt Netos H6164NT24A",
+      "litros": 226,
+      "tecnologia": "Convencional",
+      "precio_lista": 2180900,
+      "precio_oferta": 1549900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73455645",
+      "nombre": "Nevecón 532 lt Netos H9164NT56A",
+      "litros": 532,
+      "tecnologia": "Nevecón",
+      "precio_lista": 3862900,
+      "precio_oferta": 2764900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "73270274",
       "nombre": "Nevera Congelador superior 394 lt Netos RMP415BCG",
@@ -3400,17 +3389,6 @@
       "tecnologia": "Convencional",
       "precio_lista": 2819900,
       "precio_oferta": 1719900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "73000486",
-      "nombre": "Nevera Congelador superior 391 lt Netos HAV7164NT40",
-      "litros": 391,
-      "tecnologia": "Convencional",
-      "precio_lista": 2974900,
-      "precio_oferta": 2049900
     },
     {
       "fecha": "2026-12-07",
@@ -3437,17 +3415,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "73229714",
-      "nombre": "Nevecón French door 618 lt Netos GM22SGT",
-      "litros": 618,
-      "tecnologia": "Nevecón",
-      "precio_lista": 9999900,
-      "precio_oferta": 5299900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "Challenger",
       "sku": "118649817",
       "nombre": "Nevera No Frost 266 Litros Lumina CR 266",
@@ -3466,6 +3433,17 @@
       "tecnologia": "No Frost",
       "precio_lista": 2729900,
       "precio_oferta": 1879900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73229714",
+      "nombre": "Nevecón French door 618 lt Netos GM22SGT",
+      "litros": 618,
+      "tecnologia": "Nevecón",
+      "precio_lista": 9999900,
+      "precio_oferta": 5299900
     },
     {
       "fecha": "2026-12-07",
@@ -3526,17 +3504,6 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Challenger",
-      "sku": "118282893",
-      "nombre": "Nevera No Frost 249 Litros Brutos Titanium CR249_.",
-      "litros": 249,
-      "tecnologia": "No Frost",
-      "precio_lista": 2524000,
-      "precio_oferta": 1642900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Challenger",
       "sku": "141460342",
       "nombre": "Nevera No Frost Lúmina 266 Lts Color Gris",
       "litros": 266,
@@ -3547,13 +3514,13 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "73319520",
-      "nombre": "Nevecón Side by Side 847 lt Netos GM95SXV",
-      "litros": 847,
-      "tecnologia": "Nevecón",
-      "precio_lista": 24999900,
-      "precio_oferta": 12499900
+      "marca": "Challenger",
+      "sku": "118282893",
+      "nombre": "Nevera No Frost 249 Litros Brutos Titanium CR249_.",
+      "litros": 249,
+      "tecnologia": "No Frost",
+      "precio_lista": 2524000,
+      "precio_oferta": 1642900
     },
     {
       "fecha": "2026-12-07",
@@ -3580,17 +3547,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "72990997",
-      "nombre": "Nevecón No frost 631 L Brutos Black Glass - MSL631LKLNG0",
-      "litros": 631,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5354900,
-      "precio_oferta": 3329900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "Samsung",
       "sku": "73290233",
       "nombre": "Nevecón Bespoke AI Home 658 Lts RM90F66C1WCO",
@@ -3609,6 +3565,50 @@
       "tecnologia": "Nevecón",
       "precio_lista": 8529900,
       "precio_oferta": 5722900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73159587",
+      "nombre": "Nevecón Side by Side 664 lt Netos GS66BPM",
+      "litros": 664,
+      "tecnologia": "Nevecón",
+      "precio_lista": 7999900,
+      "precio_oferta": 4399900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "72990997",
+      "nombre": "Nevecón No frost 631 L Brutos Black Glass - MSL631LKLNG0",
+      "litros": 631,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5354900,
+      "precio_oferta": 3329900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "137094394",
+      "nombre": "Nevera No Frost 404 litros Manija Integrada Dispensador de Agua Gris",
+      "litros": 404,
+      "tecnologia": "No Frost",
+      "precio_lista": 3177900,
+      "precio_oferta": 2069900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Midea",
+      "sku": "73638615",
+      "nombre": "Nevecon Side By Side 555lt MDRS710FGM28COW",
+      "litros": 555,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5299900,
+      "precio_oferta": 2566900
     },
     {
       "fecha": "2026-12-07",
@@ -3642,17 +3642,6 @@
       "tecnologia": "Convencional",
       "precio_lista": 1701900,
       "precio_oferta": 1239900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "137094394",
-      "nombre": "Nevera No Frost 404 litros Manija Integrada Dispensador de Agua Gris",
-      "litros": 404,
-      "tecnologia": "No Frost",
-      "precio_lista": 3177900,
-      "precio_oferta": 2069900
     },
     {
       "fecha": "2026-12-07",
@@ -3697,39 +3686,6 @@
       "tecnologia": "Convencional",
       "precio_lista": 4079900,
       "precio_oferta": 2199900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "73230899",
-      "nombre": "Nevera Monopuerta 229 lt Netos RMU235NACU",
-      "litros": 229,
-      "tecnologia": "Convencional",
-      "precio_lista": 1701900,
-      "precio_oferta": 1239900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "119789330",
-      "nombre": "Nevera Convencional 235 Lts Brutos Grafito RMU235NACG1",
-      "litros": 235,
-      "tecnologia": "Convencional",
-      "precio_lista": 1642900,
-      "precio_oferta": 1239900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "150429561",
-      "nombre": "Nevera Bottom Freezer 454 L No Frost Plateada GB45WPTAMCCCLM",
-      "litros": 454,
-      "tecnologia": "No Frost",
-      "precio_lista": 7199900,
-      "precio_oferta": 3669901
     },
     {
       "fecha": "2026-12-07",
@@ -4143,28 +4099,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3596501",
-      "nombre": "Nevera Haceb 586 Litros Cross Door Moscu H9164NT58 Negro",
-      "litros": 586,
-      "tecnologia": "Convencional",
-      "precio_lista": 5762900,
-      "precio_oferta": 4199900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3572160",
-      "nombre": "Nevera Mabe No Frost RMA267PYCU 267 Litros Brutos Inox",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2564900,
-      "precio_oferta": 1749900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
       "marca": "Mabe",
       "sku": "3702685",
       "nombre": "Nevera No Frost 313L Brutos Inox Mabe - RMA313FXCU",
@@ -4276,144 +4210,133 @@
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "LG",
-      "sku": "3698909",
-      "nombre": "Nevera LG Top Freezer 217 Litros Multi Air Flow VT22BPY Plata Mate",
-      "litros": 217,
-      "tecnologia": "Convencional",
-      "precio_lista": 2999900,
-      "precio_oferta": 1439900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "LG",
-      "sku": "3675415",
-      "nombre": "Nevera - 394 lts - VT40SPM - Negro Mate - Door Cooling",
-      "litros": 394,
-      "tecnologia": "Convencional",
-      "precio_lista": 4899900,
-      "precio_oferta": 2449900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Electrolux",
-      "sku": "7909569530627",
-      "nombre": "Nevera Electrolux Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
-      "litros": 239,
+      "sku": "3669304",
+      "nombre": "Nevera LG Tipo Europeo 343 Lts DoorCooling No Frost Negro GB37SPV",
+      "litros": 343,
       "tecnologia": "No Frost",
-      "precio_lista": 2699900,
-      "precio_oferta": 1499900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3679204",
-      "nombre": "Nevera No Frost 415 L  Brutos Black Steel Mabe RMP415YCC",
-      "litros": 415,
-      "tecnologia": "No Frost",
-      "precio_lista": 2897900,
-      "precio_oferta": 1949900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Electrolux",
-      "sku": "7909569530825",
-      "nombre": "Nevera Electrolux Congelador Superior No Frost 323L Inverter Dispensador de agua Negro ERT34A3C6DC",
-      "litros": 323,
-      "tecnologia": "No Frost",
-      "precio_lista": 2949900,
-      "precio_oferta": 1569900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3749203",
-      "nombre": "Nevera No Frost 267 L Brutos Platinum RMA267FXCG - Mabe",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2320900,
-      "precio_oferta": 1599900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3615786",
-      "nombre": "Nevera Samsung No Frost 301 Litros RT31DG5220B1CO Negro",
-      "litros": 301,
-      "tecnologia": "No Frost",
-      "precio_lista": 2941900,
-      "precio_oferta": 2118170
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3615781",
-      "nombre": "Nevera Samsung No Frost 389 Litros RT38DG6220S9CO Gris",
-      "litros": 389,
-      "tecnologia": "No Frost",
-      "precio_lista": 3374900,
-      "precio_oferta": 2699900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Electrolux",
-      "sku": "7909569450000",
-      "nombre": "Nevera Electrolux Congelador Inferior No Frost 485L Inverter, AutoSense Negra IB7B",
-      "litros": 485,
-      "tecnologia": "No Frost",
-      "precio_lista": 4789900,
-      "precio_oferta": 2999900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3753449",
-      "nombre": "Nevera No Frost 247 L Brutos Grafito RMA247PBCG - Mabe",
-      "litros": 247,
-      "tecnologia": "No Frost",
-      "precio_lista": 2195900,
-      "precio_oferta": 1639900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Mabe",
-      "sku": "3679210",
-      "nombre": "Nevera No Frost 415 L Brutos Black Steel Mabe RMP415ZCC",
-      "litros": 415,
-      "tecnologia": "No Frost",
-      "precio_lista": 3212900,
-      "precio_oferta": 2299900
+      "precio_lista": 5799900,
+      "precio_oferta": 3247900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Haceb",
-      "sku": "3635986",
-      "nombre": "Nevera Haceb Alc 448 Litros Sin Escarcha Dispensador De Agua Manija Integrada Titanio",
+      "sku": "3635968",
+      "nombre": "Nevera Haceb Alc 448 Litros Sin Escarcha Panel Digital Dispensador De Agua Manija Integrada Negro Cósmico Inverter",
       "litros": 448,
       "tecnologia": "Convencional",
-      "precio_lista": 3274900,
-      "precio_oferta": 2265900
+      "precio_lista": 3626900,
+      "precio_oferta": 2299900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "LG",
+      "sku": "3677897",
+      "nombre": "Nevera Tipo Europeo 332 lts GB34WPM Negro Mate-Door Cooling",
+      "litros": 332,
+      "tecnologia": "Convencional",
+      "precio_lista": 5499900,
+      "precio_oferta": 3079900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Haceb",
+      "sku": "3635957",
+      "nombre": "Nevera Haceb Alc 404 Litros Dispensador De Agua Manija Externa Titanio Inverter",
+      "litros": 404,
+      "tecnologia": "Convencional",
+      "precio_lista": 3063900,
+      "precio_oferta": 2049900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Samsung",
+      "sku": "3344797",
+      "nombre": "Nevera Samsung congelador inferior 307 Litros RB30N4160B1/CO Gris Oscuro",
+      "litros": 307,
+      "tecnologia": "Convencional",
+      "precio_lista": 4168900,
+      "precio_oferta": 2899900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Samsung",
+      "sku": "3714621",
+      "nombre": "Nevera Samsung Congelador Inferior 427 Lts RB43DG6005S9CO Gris con IA",
+      "litros": 427,
+      "tecnologia": "Convencional",
+      "precio_lista": 4049900,
+      "precio_oferta": 3239920
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Electrolux",
+      "sku": "7909569531556",
+      "nombre": "Nevera Electrolux Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
+      "litros": 291,
+      "tecnologia": "No Frost",
+      "precio_lista": 2749900,
+      "precio_oferta": 1539900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Mabe",
+      "sku": "3776532",
+      "nombre": "Nevera No Frost 415 L Brutos Blanco Polar Mabe - RMP415ZCB",
+      "litros": 415,
+      "tecnologia": "No Frost",
+      "precio_lista": 2974900,
+      "precio_oferta": 2099900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Mabe",
+      "sku": "3766563",
+      "nombre": "Nevera No Frost 470 L Brutos Grafito RMP470YCG - Mabe",
+      "litros": 470,
+      "tecnologia": "No Frost",
+      "precio_lista": 2933900,
+      "precio_oferta": 2149900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Haceb",
+      "sku": "3635989",
+      "nombre": "Nevera Haceb Alc 404 Litros Sin Escarcha Dispensador De Agua Manija Integrada Negro Inverter",
+      "litros": 404,
+      "tecnologia": "Convencional",
+      "precio_lista": 3063900,
+      "precio_oferta": 2111900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Samsung",
+      "sku": "3452943",
+      "nombre": "Nevera Samsung No Frost Congelador Superior 256 Litros Brutos RT25FARADS8/CO Gris",
+      "litros": 256,
+      "tecnologia": "No Frost",
+      "precio_lista": 2839900,
+      "precio_oferta": 1902730
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Whirlpool",
-      "sku": "3495636",
-      "nombre": "Nevera Whirlpool No Frost Congelador Superior 323 Litros Brutos WRW32CKTWW Xpert Flow Gris",
-      "litros": 323,
+      "sku": "3415333",
+      "nombre": "Nevera Whirlpool No Frost Congelador Superior 439 Litros Brutos WRW45AKTWW Xpert Flow Gris",
+      "litros": 439,
       "tecnologia": "No Frost",
-      "precio_lista": 3042900,
-      "precio_oferta": 2099900
+      "precio_lista": 4099900,
+      "precio_oferta": 2699900
     },
     {
       "fecha": "2026-12-07",
@@ -4639,133 +4562,67 @@
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "LG",
-      "sku": "3669304",
-      "nombre": "Nevera LG Tipo Europeo 343 Lts DoorCooling No Frost Negro GB37SPV",
-      "litros": 343,
-      "tecnologia": "No Frost",
-      "precio_lista": 5799900,
-      "precio_oferta": 3247900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3635968",
-      "nombre": "Nevera Haceb Alc 448 Litros Sin Escarcha Panel Digital Dispensador De Agua Manija Integrada Negro Cósmico Inverter",
-      "litros": 448,
+      "sku": "3698909",
+      "nombre": "Nevera LG Top Freezer 217 Litros Multi Air Flow VT22BPY Plata Mate",
+      "litros": 217,
       "tecnologia": "Convencional",
-      "precio_lista": 3626900,
-      "precio_oferta": 2299900
+      "precio_lista": 2999900,
+      "precio_oferta": 1439900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "LG",
-      "sku": "3677897",
-      "nombre": "Nevera Tipo Europeo 332 lts GB34WPM Negro Mate-Door Cooling",
-      "litros": 332,
+      "sku": "3675415",
+      "nombre": "Nevera - 394 lts - VT40SPM - Negro Mate - Door Cooling",
+      "litros": 394,
       "tecnologia": "Convencional",
-      "precio_lista": 5499900,
-      "precio_oferta": 3079900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3635957",
-      "nombre": "Nevera Haceb Alc 404 Litros Dispensador De Agua Manija Externa Titanio Inverter",
-      "litros": 404,
-      "tecnologia": "Convencional",
-      "precio_lista": 3063900,
-      "precio_oferta": 2049900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3344797",
-      "nombre": "Nevera Samsung congelador inferior 307 Litros RB30N4160B1/CO Gris Oscuro",
-      "litros": 307,
-      "tecnologia": "Convencional",
-      "precio_lista": 4168900,
-      "precio_oferta": 2899900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3714621",
-      "nombre": "Nevera Samsung Congelador Inferior 427 Lts RB43DG6005S9CO Gris con IA",
-      "litros": 427,
-      "tecnologia": "Convencional",
-      "precio_lista": 4049900,
-      "precio_oferta": 3239920
+      "precio_lista": 4899900,
+      "precio_oferta": 2449900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Electrolux",
-      "sku": "7909569531556",
-      "nombre": "Nevera Electrolux Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
-      "litros": 291,
+      "sku": "7909569530627",
+      "nombre": "Nevera Electrolux Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
+      "litros": 239,
       "tecnologia": "No Frost",
-      "precio_lista": 2749900,
-      "precio_oferta": 1539900
+      "precio_lista": 2699900,
+      "precio_oferta": 1499900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Mabe",
-      "sku": "3776532",
-      "nombre": "Nevera No Frost 415 L Brutos Blanco Polar Mabe - RMP415ZCB",
+      "sku": "3679204",
+      "nombre": "Nevera No Frost 415 L  Brutos Black Steel Mabe RMP415YCC",
       "litros": 415,
       "tecnologia": "No Frost",
-      "precio_lista": 2974900,
-      "precio_oferta": 2099900
+      "precio_lista": 2897900,
+      "precio_oferta": 1949900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Jumbo",
+      "marca": "Electrolux",
+      "sku": "7909569530825",
+      "nombre": "Nevera Electrolux Congelador Superior No Frost 323L Inverter Dispensador de agua Negro ERT34A3C6DC",
+      "litros": 323,
+      "tecnologia": "No Frost",
+      "precio_lista": 2949900,
+      "precio_oferta": 1569900
     },
     {
       "fecha": "2026-12-07",
       "retailer": "Jumbo",
       "marca": "Mabe",
-      "sku": "3766563",
-      "nombre": "Nevera No Frost 470 L Brutos Grafito RMP470YCG - Mabe",
-      "litros": 470,
+      "sku": "3749203",
+      "nombre": "Nevera No Frost 267 L Brutos Platinum RMA267FXCG - Mabe",
+      "litros": 267,
       "tecnologia": "No Frost",
-      "precio_lista": 2933900,
-      "precio_oferta": 2149900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Haceb",
-      "sku": "3635989",
-      "nombre": "Nevera Haceb Alc 404 Litros Sin Escarcha Dispensador De Agua Manija Integrada Negro Inverter",
-      "litros": 404,
-      "tecnologia": "Convencional",
-      "precio_lista": 3063900,
-      "precio_oferta": 2111900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Samsung",
-      "sku": "3452943",
-      "nombre": "Nevera Samsung No Frost Congelador Superior 256 Litros Brutos RT25FARADS8/CO Gris",
-      "litros": 256,
-      "tecnologia": "No Frost",
-      "precio_lista": 2839900,
-      "precio_oferta": 1902730
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Jumbo",
-      "marca": "Whirlpool",
-      "sku": "3415333",
-      "nombre": "Nevera Whirlpool No Frost Congelador Superior 439 Litros Brutos WRW45AKTWW Xpert Flow Gris",
-      "litros": 439,
-      "tecnologia": "No Frost",
-      "precio_lista": 4099900,
-      "precio_oferta": 2699900
+      "precio_lista": 2320900,
+      "precio_oferta": 1599900
     },
     {
       "fecha": "2026-12-07",
@@ -5100,6 +4957,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Alkosto",
+      "marca": "Challenger",
+      "sku": "7705191047126",
+      "nombre": "Nevera CHALLENGER No Frost Congelador Superior 403.4 Litros CRA420 Negro Mate Titanium",
+      "litros": 403,
+      "tecnologia": "No Frost",
+      "precio_lista": 2259900,
+      "precio_oferta": 2259900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
       "marca": "LG",
       "sku": "8806096038994",
       "nombre": "Nevera LG No Frost Congelador Inferior 343 Litros GB37SPV negro",
@@ -5239,6 +5107,17 @@
       "tecnologia": "Convencional",
       "precio_lista": 999900,
       "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
+      "marca": "Kalley",
+      "sku": "7705946479066",
+      "nombre": "Nevera KALLEY No Frost Congelador Superior 332 Litros Inverter K-NT332L Gris",
+      "litros": 332,
+      "tecnologia": "No Frost",
+      "precio_lista": 1549900,
+      "precio_oferta": 1549900
     },
     {
       "fecha": "2026-12-07",
@@ -5507,6 +5386,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Alkosto",
+      "marca": "Challenger",
+      "sku": "7705191047119",
+      "nombre": "Nevera CHALLENGER No Frost Congelador Superior 403.4 Litros CRA 415 Negro Mate Titanium",
+      "litros": 403,
+      "tecnologia": "No Frost",
+      "precio_lista": 1999900,
+      "precio_oferta": 1999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
       "marca": "Mabe",
       "sku": "757638403184",
       "nombre": "Nevera  Vtrina MABE No Frost Una Puerta 416 Litros ALASKAVIT416CEG Blanca",
@@ -5705,6 +5595,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Alkosto",
+      "marca": "Challenger",
+      "sku": "7705191047096",
+      "nombre": "Nevera CHALLENGER No Frost Congelador Superior 379.9 Litros CRA 385 Negro Mate Titanium",
+      "litros": 379,
+      "tecnologia": "No Frost",
+      "precio_lista": 1929900,
+      "precio_oferta": 1929900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
       "marca": "Haceb",
       "sku": "7704353449877",
       "nombre": "Nevera HACEB Frost Una Puerta 242 Litros N250 Dispensador de agua  Titanio",
@@ -5778,6 +5679,17 @@
       "tecnologia": "No Frost",
       "precio_lista": 1899900,
       "precio_oferta": 1899900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Alkosto",
+      "marca": "Whirlpool",
+      "sku": "7704353383652",
+      "nombre": "Nevera WHIRLPOOL No Frost Congelador Superior 264,9 Litros WRW25CKTWW Xpert Flow Gris",
+      "litros": 264,
+      "tecnologia": "No Frost",
+      "precio_lista": 1879900,
+      "precio_oferta": 1879900
     },
     {
       "fecha": "2026-12-07",
@@ -6034,17 +5946,6 @@
     },
     {
       "fecha": "2026-12-07",
-      "retailer": "Alkosto",
-      "marca": "Mabe",
-      "sku": "757638401272",
-      "nombre": "Nevera MABE No Frost Congelador Inferior 325 Litros RMB432PXBQS0 Inox",
-      "litros": 325,
-      "tecnologia": "No Frost",
-      "precio_lista": 3092900,
-      "precio_oferta": 3092900
-    },
-    {
-      "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "142886030",
@@ -6058,12 +5959,12 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
-      "sku": "73317722",
-      "nombre": "Nevecón No frost 565 L Brutos Black Steel - MSL565QMLSP0",
-      "litros": 565,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5945900,
-      "precio_oferta": 2399900
+      "sku": "154038376",
+      "nombre": "Nevera No Frost 313 L Brutos Grafito RMA313PYCG",
+      "litros": 313,
+      "tecnologia": "No Frost",
+      "precio_lista": 2498900,
+      "precio_oferta": 1649900
     },
     {
       "fecha": "2026-12-07",
@@ -6090,6 +5991,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "141003878",
+      "nombre": "Nevecón Inverter Side by Side 480L Bruto MSL480LPLSS0",
+      "litros": 480,
+      "tecnologia": "Nevecón",
+      "precio_lista": 4402900,
+      "precio_oferta": 2119900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Haceb",
       "sku": "73000485",
       "nombre": "Nevera Congelador superior 391 lt Netos NEV404DAMIPL",
@@ -6101,13 +6013,35 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Challenger",
-      "sku": "148039317",
-      "nombre": "Nevera No Frost con panel digital 317 Litros + Lavadora Automatica Carga Superior 13 KG",
-      "litros": 317,
+      "marca": "Electrolux",
+      "sku": "154835356",
+      "nombre": "Nevera Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
+      "litros": 291,
       "tecnologia": "No Frost",
-      "precio_lista": 3259800,
-      "precio_oferta": 2739900
+      "precio_lista": 2749900,
+      "precio_oferta": 1539900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Electrolux",
+      "sku": "154835053",
+      "nombre": "Nevera Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
+      "litros": 239,
+      "tecnologia": "No Frost",
+      "precio_lista": 2699900,
+      "precio_oferta": 1499900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "73317722",
+      "nombre": "Nevecón No frost 565 L Brutos Black Steel - MSL565QMLSP0",
+      "litros": 565,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5945900,
+      "precio_oferta": 2399900
     },
     {
       "fecha": "2026-12-07",
@@ -6118,7 +6052,7 @@
       "litros": 173,
       "tecnologia": "Convencional",
       "precio_lista": 1829900,
-      "precio_oferta": 899900
+      "precio_oferta": 1029900
     },
     {
       "fecha": "2026-12-07",
@@ -6189,6 +6123,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Challenger",
+      "sku": "148039317",
+      "nombre": "Nevera No Frost con panel digital 317 Litros + Lavadora Automatica Carga Superior 13 KG",
+      "litros": 317,
+      "tecnologia": "No Frost",
+      "precio_lista": 3259800,
+      "precio_oferta": 2739900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Hisense",
       "sku": "73650493",
       "nombre": "Nevera | Congelador Superior 248 Litros | BCD-251W",
@@ -6218,17 +6163,6 @@
       "tecnologia": "Nevecón",
       "precio_lista": 3821900,
       "precio_oferta": 2599900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "154038376",
-      "nombre": "Nevera No Frost 313 L Brutos Grafito RMA313PYCG",
-      "litros": 313,
-      "tecnologia": "No Frost",
-      "precio_lista": 2498900,
-      "precio_oferta": 1649900
     },
     {
       "fecha": "2026-12-07",
@@ -6266,17 +6200,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Electrolux",
-      "sku": "154835053",
-      "nombre": "Nevera Congelador Superior No Frost 239L Inverter Dispensador de agua Negro ERT25A3C6DC",
-      "litros": 239,
-      "tecnologia": "No Frost",
-      "precio_lista": 2699900,
-      "precio_oferta": 1499900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "Samsung",
       "sku": "18545123",
       "nombre": "Nevecón French door 625 lt Netos RF22A4220S9/CO",
@@ -6306,17 +6229,6 @@
       "tecnologia": "Nevecón",
       "precio_lista": 12179900,
       "precio_oferta": 8438900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Electrolux",
-      "sku": "154835356",
-      "nombre": "Nevera Congelador Superior No Frost 291L Inverter Dispensador de agua Gris ERT30A3C6DS",
-      "litros": 291,
-      "tecnologia": "No Frost",
-      "precio_lista": 2749900,
-      "precio_oferta": 1539900
     },
     {
       "fecha": "2026-12-07",
@@ -6409,17 +6321,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Electrolux",
-      "sku": "132183533",
-      "nombre": "Nevecón No Frost 421L 4 Puertas Inverter AutoSense Gris ERQU40E3HWS",
-      "litros": 421,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5979900,
-      "precio_oferta": 3189900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "LG",
       "sku": "73133827",
       "nombre": "Nevera Congelador superior 459 lts Netos VT45APYC",
@@ -6453,6 +6354,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73319520",
+      "nombre": "Nevecón Side by Side 847 lt Netos GM95SXV",
+      "litros": 847,
+      "tecnologia": "Nevecón",
+      "precio_lista": 24999900,
+      "precio_oferta": 12499900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "133409154",
       "nombre": "Nevera No Frost 267 Litros Rma267pycc Negro",
@@ -6460,17 +6372,6 @@
       "tecnologia": "No Frost",
       "precio_lista": 1849900,
       "precio_oferta": 1699900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "122352806",
-      "nombre": "Refrigerador No Frost 267 L Brutos Black Steel RMA267FYCC",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2345900,
-      "precio_oferta": 1599900
     },
     {
       "fecha": "2026-12-07",
@@ -6520,17 +6421,6 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
-      "sku": "146749939",
-      "nombre": "Nevera No Frost 389 Litros Negro Rmp389jcg",
-      "litros": 389,
-      "tecnologia": "No Frost",
-      "precio_lista": 2782900,
-      "precio_oferta": 1999900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
       "sku": "142871494",
       "nombre": "Nevera No Frost 470L Brutos Platinum RMP470GCT",
       "litros": 470,
@@ -6548,6 +6438,17 @@
       "tecnologia": "No Frost",
       "precio_lista": 3141900,
       "precio_oferta": 2149900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "146749939",
+      "nombre": "Nevera No Frost 389 Litros Negro Rmp389jcg",
+      "litros": 389,
+      "tecnologia": "No Frost",
+      "precio_lista": 2782900,
+      "precio_oferta": 1999900
     },
     {
       "fecha": "2026-12-07",
@@ -6597,6 +6498,17 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Mabe",
+      "sku": "150379075",
+      "nombre": "Nevera No Frost 389 Litros Plateado Rmp389gct",
+      "litros": 389,
+      "tecnologia": "No Frost",
+      "precio_lista": 2909900,
+      "precio_oferta": 2049900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
       "sku": "146749952",
       "nombre": "Nevera No Frost 470 Litros Negro Rmp470bcg",
       "litros": 470,
@@ -6614,17 +6526,6 @@
       "tecnologia": "No Frost",
       "precio_lista": 2939900,
       "precio_oferta": 2299900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "150379075",
-      "nombre": "Nevera No Frost 389 Litros Plateado Rmp389gct",
-      "litros": 389,
-      "tecnologia": "No Frost",
-      "precio_lista": 2909900,
-      "precio_oferta": 2049900
     },
     {
       "fecha": "2026-12-07",
@@ -6662,24 +6563,13 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "158031301",
-      "nombre": "Nevera No Frost 415 Litros Acero Inoxidable Rmp415gcu",
-      "litros": 415,
+      "marca": "LG",
+      "sku": "118646846",
+      "nombre": "Nevera No Frost Tipo Europeo 420 Litros GB41WPP Gris",
+      "litros": 420,
       "tecnologia": "No Frost",
-      "precio_lista": 2099900,
-      "precio_oferta": 1999900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "73645760",
-      "nombre": "Nevera No Frost 267 L Brutos Platinum - RMA267FXCT",
-      "litros": 267,
-      "tecnologia": "No Frost",
-      "precio_lista": 2379900,
-      "precio_oferta": 1629900
+      "precio_lista": 6599900,
+      "precio_oferta": 3497900
     },
     {
       "fecha": "2026-12-07",
@@ -6702,6 +6592,28 @@
       "tecnologia": "Nevecón",
       "precio_lista": 5999900,
       "precio_oferta": 2999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "158031301",
+      "nombre": "Nevera No Frost 415 Litros Acero Inoxidable Rmp415gcu",
+      "litros": 415,
+      "tecnologia": "No Frost",
+      "precio_lista": 2099900,
+      "precio_oferta": 1999900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "73645760",
+      "nombre": "Nevera No Frost 267 L Brutos Platinum - RMA267FXCT",
+      "litros": 267,
+      "tecnologia": "No Frost",
+      "precio_lista": 2379900,
+      "precio_oferta": 1629900
     },
     {
       "fecha": "2026-12-07",
@@ -6772,6 +6684,28 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "122352806",
+      "nombre": "Refrigerador No Frost 267 L Brutos Black Steel RMA267FYCC",
+      "litros": 267,
+      "tecnologia": "No Frost",
+      "precio_lista": 2345900,
+      "precio_oferta": 1599900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Midea",
+      "sku": "73638614",
+      "nombre": "Nevecon Side By Side 460lt MDRS619FGM28CO",
+      "litros": 460,
+      "tecnologia": "Nevecón",
+      "precio_lista": 3999900,
+      "precio_oferta": 2199900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "LG",
       "sku": "70324628",
       "nombre": "Nevecón Side by Side 519 lt Netos GS51BPP",
@@ -6790,17 +6724,6 @@
       "tecnologia": "Nevecón",
       "precio_lista": 4859900,
       "precio_oferta": 2579900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "73159589",
-      "nombre": "Nevecón Side by Side 635 lt Netos GS66SXSC",
-      "litros": 635,
-      "tecnologia": "Nevecón",
-      "precio_lista": 14799900,
-      "precio_oferta": 7991900
     },
     {
       "fecha": "2026-12-07",
@@ -6827,24 +6750,13 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Midea",
-      "sku": "73638614",
-      "nombre": "Nevecon Side By Side 460lt MDRS619FGM28CO",
-      "litros": 460,
+      "marca": "Electrolux",
+      "sku": "132183533",
+      "nombre": "Nevecón No Frost 421L 4 Puertas Inverter AutoSense Gris ERQU40E3HWS",
+      "litros": 421,
       "tecnologia": "Nevecón",
-      "precio_lista": 3999900,
-      "precio_oferta": 2199900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Midea",
-      "sku": "73638615",
-      "nombre": "Nevecon Side By Side 555lt MDRS710FGM28COW",
-      "litros": 555,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5299900,
-      "precio_oferta": 2566900
+      "precio_lista": 5979900,
+      "precio_oferta": 3189900
     },
     {
       "fecha": "2026-12-07",
@@ -6959,6 +6871,17 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73159589",
+      "nombre": "Nevecón Side by Side 635 lt Netos GS66SXSC",
+      "litros": 635,
+      "tecnologia": "Nevecón",
+      "precio_lista": 14799900,
+      "precio_oferta": 7991900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Samsung",
       "sku": "131928839",
       "nombre": "Nevera Congelador Superior 389 Litros RT38DG6220S9CO Gris con Inteligencia Artificial",
@@ -7025,6 +6948,28 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73000486",
+      "nombre": "Nevera Congelador superior 391 lt Netos HAV7164NT40",
+      "litros": 391,
+      "tecnologia": "Convencional",
+      "precio_lista": 2974900,
+      "precio_oferta": 2049900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73455644",
+      "nombre": "Nevecón 577 lt Netos H9164NT62",
+      "litros": 577,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5239900,
+      "precio_oferta": 4499900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "73270281",
       "nombre": "Nevera Congelador superior 442 lt Netos RMP470GCT",
@@ -7048,23 +6993,12 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Haceb",
-      "sku": "73455645",
-      "nombre": "Nevecón 532 lt Netos H9164NT56A",
-      "litros": 532,
-      "tecnologia": "Nevecón",
-      "precio_lista": 3862900,
-      "precio_oferta": 2764900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "73455644",
-      "nombre": "Nevecón 577 lt Netos H9164NT62",
-      "litros": 577,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5239900,
-      "precio_oferta": 4499900
+      "sku": "73367216",
+      "nombre": "Nevera 294 lts Netos H6164NT31A",
+      "litros": 294,
+      "tecnologia": "Convencional",
+      "precio_lista": 2494900,
+      "precio_oferta": 1609900
     },
     {
       "fecha": "2026-12-07",
@@ -7076,17 +7010,6 @@
       "tecnologia": "No Frost",
       "precio_lista": 1779900,
       "precio_oferta": 1689900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "73367216",
-      "nombre": "Nevera 294 lts Netos H6164NT31A",
-      "litros": 294,
-      "tecnologia": "Convencional",
-      "precio_lista": 2494900,
-      "precio_oferta": 1609900
     },
     {
       "fecha": "2026-12-07",
@@ -7135,6 +7058,28 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73454979",
+      "nombre": "Nevera 226 lt Netos H6164NT24A",
+      "litros": 226,
+      "tecnologia": "Convencional",
+      "precio_lista": 2180900,
+      "precio_oferta": 1549900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "73455645",
+      "nombre": "Nevecón 532 lt Netos H9164NT56A",
+      "litros": 532,
+      "tecnologia": "Nevecón",
+      "precio_lista": 3862900,
+      "precio_oferta": 2764900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
       "marca": "Mabe",
       "sku": "73270274",
       "nombre": "Nevera Congelador superior 394 lt Netos RMP415BCG",
@@ -7142,17 +7087,6 @@
       "tecnologia": "Convencional",
       "precio_lista": 2819900,
       "precio_oferta": 1719900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "73000486",
-      "nombre": "Nevera Congelador superior 391 lt Netos HAV7164NT40",
-      "litros": 391,
-      "tecnologia": "Convencional",
-      "precio_lista": 2974900,
-      "precio_oferta": 2049900
     },
     {
       "fecha": "2026-12-07",
@@ -7179,17 +7113,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "73229714",
-      "nombre": "Nevecón French door 618 lt Netos GM22SGT",
-      "litros": 618,
-      "tecnologia": "Nevecón",
-      "precio_lista": 9999900,
-      "precio_oferta": 5299900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "Challenger",
       "sku": "118649817",
       "nombre": "Nevera No Frost 266 Litros Lumina CR 266",
@@ -7208,6 +7131,17 @@
       "tecnologia": "No Frost",
       "precio_lista": 2729900,
       "precio_oferta": 1879900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73229714",
+      "nombre": "Nevecón French door 618 lt Netos GM22SGT",
+      "litros": 618,
+      "tecnologia": "Nevecón",
+      "precio_lista": 9999900,
+      "precio_oferta": 5299900
     },
     {
       "fecha": "2026-12-07",
@@ -7268,17 +7202,6 @@
       "fecha": "2026-12-07",
       "retailer": "Falabella",
       "marca": "Challenger",
-      "sku": "118282893",
-      "nombre": "Nevera No Frost 249 Litros Brutos Titanium CR249_.",
-      "litros": 249,
-      "tecnologia": "No Frost",
-      "precio_lista": 2524000,
-      "precio_oferta": 1642900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Challenger",
       "sku": "141460342",
       "nombre": "Nevera No Frost Lúmina 266 Lts Color Gris",
       "litros": 266,
@@ -7289,13 +7212,13 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "73319520",
-      "nombre": "Nevecón Side by Side 847 lt Netos GM95SXV",
-      "litros": 847,
-      "tecnologia": "Nevecón",
-      "precio_lista": 24999900,
-      "precio_oferta": 12499900
+      "marca": "Challenger",
+      "sku": "118282893",
+      "nombre": "Nevera No Frost 249 Litros Brutos Titanium CR249_.",
+      "litros": 249,
+      "tecnologia": "No Frost",
+      "precio_lista": 2524000,
+      "precio_oferta": 1642900
     },
     {
       "fecha": "2026-12-07",
@@ -7322,17 +7245,6 @@
     {
       "fecha": "2026-12-07",
       "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "72990997",
-      "nombre": "Nevecón No frost 631 L Brutos Black Glass - MSL631LKLNG0",
-      "litros": 631,
-      "tecnologia": "Nevecón",
-      "precio_lista": 5354900,
-      "precio_oferta": 3329900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
       "marca": "Samsung",
       "sku": "73290233",
       "nombre": "Nevecón Bespoke AI Home 658 Lts RM90F66C1WCO",
@@ -7351,6 +7263,50 @@
       "tecnologia": "Nevecón",
       "precio_lista": 8529900,
       "precio_oferta": 5722900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "LG",
+      "sku": "73159587",
+      "nombre": "Nevecón Side by Side 664 lt Netos GS66BPM",
+      "litros": 664,
+      "tecnologia": "Nevecón",
+      "precio_lista": 7999900,
+      "precio_oferta": 4399900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Mabe",
+      "sku": "72990997",
+      "nombre": "Nevecón No frost 631 L Brutos Black Glass - MSL631LKLNG0",
+      "litros": 631,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5354900,
+      "precio_oferta": 3329900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Haceb",
+      "sku": "137094394",
+      "nombre": "Nevera No Frost 404 litros Manija Integrada Dispensador de Agua Gris",
+      "litros": 404,
+      "tecnologia": "No Frost",
+      "precio_lista": 3177900,
+      "precio_oferta": 2069900
+    },
+    {
+      "fecha": "2026-12-07",
+      "retailer": "Falabella",
+      "marca": "Midea",
+      "sku": "73638615",
+      "nombre": "Nevecon Side By Side 555lt MDRS710FGM28COW",
+      "litros": 555,
+      "tecnologia": "Nevecón",
+      "precio_lista": 5299900,
+      "precio_oferta": 2566900
     },
     {
       "fecha": "2026-12-07",
@@ -7384,17 +7340,6 @@
       "tecnologia": "Convencional",
       "precio_lista": 1701900,
       "precio_oferta": 1239900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Haceb",
-      "sku": "137094394",
-      "nombre": "Nevera No Frost 404 litros Manija Integrada Dispensador de Agua Gris",
-      "litros": 404,
-      "tecnologia": "No Frost",
-      "precio_lista": 3177900,
-      "precio_oferta": 2069900
     },
     {
       "fecha": "2026-12-07",
@@ -7439,39 +7384,6 @@
       "tecnologia": "Convencional",
       "precio_lista": 4079900,
       "precio_oferta": 2199900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "73230899",
-      "nombre": "Nevera Monopuerta 229 lt Netos RMU235NACU",
-      "litros": 229,
-      "tecnologia": "Convencional",
-      "precio_lista": 1701900,
-      "precio_oferta": 1239900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "Mabe",
-      "sku": "119789330",
-      "nombre": "Nevera Convencional 235 Lts Brutos Grafito RMU235NACG1",
-      "litros": 235,
-      "tecnologia": "Convencional",
-      "precio_lista": 1642900,
-      "precio_oferta": 1239900
-    },
-    {
-      "fecha": "2026-12-07",
-      "retailer": "Falabella",
-      "marca": "LG",
-      "sku": "150429561",
-      "nombre": "Nevera Bottom Freezer 454 L No Frost Plateada GB45WPTAMCCCLM",
-      "litros": 454,
-      "tecnologia": "No Frost",
-      "precio_lista": 7199900,
-      "precio_oferta": 3669901
     },
     {
       "fecha": "2026-12-07",
