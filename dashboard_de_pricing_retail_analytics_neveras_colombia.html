@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailPrice IQ | Monitoreo de Precios de Neveras Colombia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Font Awesome para Iconografía -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        exito: { bg: '#FFE800', text: '#111827', border: '#EAB308' },
+                        jumbo: { bg: '#009A44', text: '#FFFFFF', light: '#DCFCE7' },
+                        alkosto: { bg: '#F37021', text: '#FFFFFF', blue: '#004B93', light: '#FFEDD5' },
+                        falabella: { bg: '#ADD500', text: '#111827', light: '#ECFCCB' },
+                        slateDark: '#0F172A'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos personalizados para barras de desplazamiento y sliders */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        /* Dual range slider styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 16px;
+            border-radius: 50%;
+            background: #2563eb;
+            cursor: pointer;
+            margin-top: -6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #cbd5e1;
+            border-radius: 2px;
+        }
+        .tab-active {
+            border-bottom: 3px solid #2563eb;
+            color: #1d4ed8;
+            font-weight: 600;
+            background-color: #eff6ff;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Notificación Toast Flotante -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl flex items-center gap-3 text-sm font-medium">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span id="toast-msg">Operación realizada con éxito</span>
+    </div>
+
+    <!-- Header Corporativo -->
+    <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-30 shadow-md">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-600 p-2.5 rounded-xl shadow-inner flex items-center justify-center">
+                    <i class="fa-solid fa-chart-line text-white text-xl"></i>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-lg sm:text-xl font-bold tracking-tight">RetailPrice <span class="text-blue-400">IQ</span></h1>
+                        <span class="text-[10px] uppercase tracking-wider bg-blue-500/20 text-blue-300 border border-blue-500/30 px-2 py-0.5 rounded-full font-semibold">Colombia Edition</span>
+                    </div>
+                    <p class="text-xs text-slate-400">Inteligencia Competitiva & Monitoreo de Precios • Categoría: Refrigeración</p>
+                </div>
+            </div>
+
+            <!-- Badges de Retailers Monitoreados & Acciones -->
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+                <div class="hidden xl:flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700 text-xs">
+                    <span class="text-slate-400 mr-1">Canales activos:</span>
+                    <span class="px-2 py-0.5 rounded font-bold bg-[#FFE800] text-black">Éxito</span>
+                    <span class="px-2 py-0.5 rounded font-bold bg-[#009A44] text-white">Jumbo</span>
+                    <span class="px-2 py-0.5 rounded font-bold bg-[#F37021] text-white">Alkosto</span>
+                    <span class="px-2 py-0.5 rounded font-bold bg-[#ADD500] text-black">Falabella</span>
+                </div>
+
+                <div class="text-right hidden md:block mr-2">
+                    <div class="text-[11px] text-slate-400">Último Scraping</div>
+                    <div id="last-update-time" class="text-xs font-semibold text-emerald-400 flex items-center gap-1">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Hoy, 12:45 PM
+                    </div>
+                </div>
+
+                <button onclick="openScraperModal()" class="bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg shadow transition flex items-center gap-2">
+                    <i class="fa-solid fa-rotate"></i>
+                    <span>Actualizar / Simular Precio</span>
+                </button>
+
+                <button onclick="exportToCSV()" class="bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-file-csv text-emerald-400"></i>
+                    <span class="hidden sm:inline">Exportar CSV</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Layout Principal: Sidebar de Filtros + Área Analítica -->
+    <div class="max-w-[1600px] mx-auto flex flex-col lg:flex-row min-h-[calc(100vh-68px)]">
+        
+        <!-- SIDEBAR DE FILTROS -->
+        <aside class="w-full lg:w-80 bg-white border-b lg:border-b-0 lg:border-r border-slate-200 p-5 flex-shrink-0">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-sm font-bold uppercase tracking-wider text-slate-700 flex items-center gap-2">
+                    <i class="fa-solid fa-sliders text-blue-600"></i> Filtros de Mercado
+                </h2>
+                <button onclick="resetFilters()" class="text-xs text-blue-600 hover:text-blue-800 font-medium hover:underline">
+                    Limpiar filtros
+                </button>
+            </div>
+
+            <!-- Buscador por Referencia o Modelo -->
+            <div class="mb-5">
+                <label class="block text-xs font-semibold text-slate-600 mb-1.5">Buscar SKU / Referencia</label>
+                <div class="relative">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-xs"></i>
+                    <input type="text" id="filter-search" oninput="applyFilters()" placeholder="Ej: RT32, Bespoke, Himalaya..." 
+                        class="w-full pl-8 pr-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                </div>
+            </div>
+
+            <!-- Toggle Tipo de Precio -->
+            <div class="mb-5 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                <label class="block text-xs font-semibold text-slate-700 mb-2">Modalidad de Precio</label>
+                <div class="grid grid-cols-2 gap-1.5 bg-slate-200/70 p-1 rounded-lg">
+                    <button id="btn-price-promo" onclick="setPriceMode('promo')" class="py-1.5 px-2 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition">
+                        Mejor Oferta / Card
+                    </button>
+                    <button id="btn-price-list" onclick="setPriceMode('list')" class="py-1.5 px-2 rounded-md text-xs font-medium text-slate-600 hover:text-slate-900 transition">
+                        Precio Lista Regular
+                    </button>
+                </div>
+                <p class="text-[11px] text-slate-500 mt-1.5 leading-tight">
+                    Incluye descuentos web, Tarjeta Éxito, CMR Falabella y Cencosud.
+                </p>
+            </div>
+
+            <!-- Filtro por Capacidad en Litros -->
+            <div class="mb-5 border-t border-slate-100 pt-4">
+                <div class="flex items-center justify-between mb-1.5">
+                    <label class="text-xs font-semibold text-slate-700">Capacidad (Litros Brutos)</label>
+                    <span id="capacity-range-label" class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-0.5 rounded">200L - 650L</span>
+                </div>
+                
+                <!-- Sliders Min y Max -->
+                <div class="space-y-3 mt-3">
+                    <div>
+                        <div class="flex justify-between text-[11px] text-slate-500">
+                            <span>Mínimo: <strong id="min-cap-val">200 L</strong></span>
+                        </div>
+                        <input type="range" id="filter-min-cap" min="200" max="650" step="10" value="200" oninput="syncCapacitySliders()" class="w-full">
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-[11px] text-slate-500">
+                            <span>Máximo: <strong id="max-cap-val">650 L</strong></span>
+                        </div>
+                        <input type="range" id="filter-max-cap" min="200" max="650" step="10" value="650" oninput="syncCapacitySliders()" class="w-full">
+                    </div>
+                </div>
+
+                <!-- Segmentos Rápidos de Capacidad -->
+                <div class="grid grid-cols-3 gap-1.5 mt-3">
+                    <button onclick="setCapacityPreset(200, 265)" class="text-[11px] py-1.5 px-2 bg-slate-100 hover:bg-blue-50 hover:text-blue-700 border border-slate-200 rounded-md font-medium transition text-center">
+                        Compactas<br><span class="text-[10px] text-slate-500">&lt;265L</span>
+                    </button>
+                    <button onclick="setCapacityPreset(266, 390)" class="text-[11px] py-1.5 px-2 bg-slate-100 hover:bg-blue-50 hover:text-blue-700 border border-slate-200 rounded-md font-medium transition text-center">
+                        Medianas<br><span class="text-[10px] text-slate-500">266-390L</span>
+                    </button>
+                    <button onclick="setCapacityPreset(391, 650)" class="text-[11px] py-1.5 px-2 bg-slate-100 hover:bg-blue-50 hover:text-blue-700 border border-slate-200 rounded-md font-medium transition text-center">
+                        Nevecón<br><span class="text-[10px] text-slate-500">&gt;390L</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filtro por Marca -->
+            <div class="mb-5 border-t border-slate-100 pt-4">
+                <div class="flex items-center justify-between mb-2">
+                    <label class="text-xs font-semibold text-slate-700">Marcas</label>
+                    <button onclick="toggleAllBrands()" class="text-[11px] text-blue-600 hover:underline">Todas / Ninguna</button>
+                </div>
+                <div id="brand-checkboxes" class="grid grid-cols-2 gap-2">
+                    <!-- Se llena dinámicamente -->
+                </div>
+            </div>
+
+            <!-- Filtro por Tipo de Refrigeración -->
+            <div class="mb-5 border-t border-slate-100 pt-4">
+                <label class="block text-xs font-semibold text-slate-700 mb-2">Tecnología / Tipo</label>
+                <div class="space-y-1.5" id="type-checkboxes">
+                    <label class="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
+                        <input type="checkbox" value="No Frost" checked onchange="applyFilters()" class="rounded text-blue-600 focus:ring-blue-500">
+                        <span>No Frost (Top / Bottom Mount)</span>
+                    </label>
+                    <label class="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
+                        <input type="checkbox" value="Nevecón" checked onchange="applyFilters()" class="rounded text-blue-600 focus:ring-blue-500">
+                        <span>Nevecón (Side by Side / French)</span>
+                    </label>
+                    <label class="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
+                        <input type="checkbox" value="Convencional" checked onchange="applyFilters()" class="rounded text-blue-600 focus:ring-blue-500">
+                        <span>Convencional / Frost</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Filtro por Retailers Activos -->
+            <div class="border-t border-slate-100 pt-4">
+                <label class="block text-xs font-semibold text-slate-700 mb-2">Retailers a Comparar</label>
+                <div class="space-y-2" id="retailer-checkboxes">
+                    <label class="flex items-center justify-between text-xs p-2 rounded-lg border border-slate-200 bg-slate-50 cursor-pointer">
+                        <span class="flex items-center gap-2 font-semibold">
+                            <input type="checkbox" value="exito" checked onchange="applyFilters()" class="rounded text-blue-600">
+                            <span class="w-3 h-3 rounded-sm bg-[#FFE800] border border-yellow-500 inline-block"></span> Éxito
+                        </span>
+                        <span class="text-[10px] text-slate-500">Grupo Éxito</span>
+                    </label>
+                    <label class="flex items-center justify-between text-xs p-2 rounded-lg border border-slate-200 bg-slate-50 cursor-pointer">
+                        <span class="flex items-center gap-2 font-semibold">
+                            <input type="checkbox" value="jumbo" checked onchange="applyFilters()" class="rounded text-blue-600">
+                            <span class="w-3 h-3 rounded-sm bg-[#009A44] inline-block"></span> Jumbo
+                        </span>
+                        <span class="text-[10px] text-slate-500">Cencosud</span>
+                    </label>
+                    <label class="flex items-center justify-between text-xs p-2 rounded-lg border border-slate-200 bg-slate-50 cursor-pointer">
+                        <span class="flex items-center gap-2 font-semibold">
+                            <input type="checkbox" value="alkosto" checked onchange="applyFilters()" class="rounded text-blue-600">
+                            <span class="w-3 h-3 rounded-sm bg-[#F37021] inline-block"></span> Alkosto
+                        </span>
+                        <span class="text-[10px] text-slate-500">Corbeta</span>
+                    </label>
+                    <label class="flex items-center justify-between text-xs p-2 rounded-lg border border-slate-200 bg-slate-50 cursor-pointer">
+                        <span class="flex items-center gap-2 font-semibold">
+                            <input type="checkbox" value="falabella" checked onchange="applyFilters()" class="rounded text-blue-600">
+                            <span class="w-3 h-3 rounded-sm bg-[#ADD500] border border-lime-600 inline-block"></span> Falabella
+                        </span>
+                        <span class="text-[10px] text-slate-500">Falabella Co</span>
+                    </label>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ÁREA PRINCIPAL DE ANALÍTICA -->
+        <main class="flex-1 p-4 sm:p-6 overflow-x-hidden">
+            
+            <!-- TARJETAS DE KPIs EJECUTIVOS -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mb-6">
+                <!-- KPI 1: Precio Promedio -->
+                <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Precio Promedio Mercado</span>
+                        <div class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
+                            <i class="fa-solid fa-tag"></i>
+                        </div>
+                    </div>
+                    <div id="kpi-avg-price" class="text-2xl font-extrabold text-slate-900 mt-2">$ 0</div>
+                    <div class="flex items-center justify-between mt-2 text-xs">
+                        <span id="kpi-sku-count" class="text-slate-500 font-medium">0 referencias activas</span>
+                        <span id="kpi-avg-per-liter" class="text-blue-700 bg-blue-50 px-2 py-0.5 rounded font-semibold">$ 0 / Litro</span>
+                    </div>
+                </div>
+
+                <!-- KPI 2: Precio Mínimo Encontrado -->
+                <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Precio Mínimo Detectado</span>
+                        <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                            <i class="fa-solid fa-arrow-trend-down"></i>
+                        </div>
+                    </div>
+                    <div id="kpi-min-price" class="text-2xl font-extrabold text-emerald-600 mt-2">$ 0</div>
+                    <div class="flex items-center justify-between mt-2 text-xs gap-2">
+                        <span id="kpi-min-model" class="text-slate-600 truncate font-medium">-</span>
+                        <span id="kpi-min-retailer" class="px-2 py-0.5 rounded font-bold text-[11px] flex-shrink-0">-</span>
+                    </div>
+                </div>
+
+                <!-- KPI 3: Brecha / Dispersión de Precios -->
+                <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Dispersión Promedio SKU</span>
+                        <div class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
+                            <i class="fa-solid fa-arrows-left-right-to-line"></i>
+                        </div>
+                    </div>
+                    <div id="kpi-spread-pct" class="text-2xl font-extrabold text-slate-900 mt-2">0.0%</div>
+                    <div class="mt-2 text-xs text-slate-500 flex items-center justify-between">
+                        <span>Brecha Máx vs Mín:</span>
+                        <strong id="kpi-spread-cop" class="text-amber-700">$ 0</strong>
+                    </div>
+                </div>
+
+                <!-- KPI 4: Retailer Líder en Competitividad -->
+                <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Retailer Más Competitivo</span>
+                        <div class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span id="kpi-leader-name" class="text-2xl font-extrabold text-slate-900">-</span>
+                        <span id="kpi-leader-badge" class="px-2 py-0.5 rounded text-xs font-bold">Líder</span>
+                    </div>
+                    <div class="mt-2 text-xs text-slate-500 flex items-center justify-between">
+                        <span>Menor precio en:</span>
+                        <strong id="kpi-leader-wins" class="text-slate-800">0 de 0 SKUs (0%)</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NAVEGACIÓN DE VISTAS / PESTAÑAS -->
+            <div class="bg-white rounded-t-xl border border-slate-200 border-b-0 px-2 pt-2 flex flex-wrap gap-1">
+                <button onclick="switchTab('matrix')" id="tab-matrix" class="tab-active px-4 py-2.5 text-xs sm:text-sm rounded-t-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-table-list"></i>
+                    <span>1. Matriz Comparativa SKU & Retailers</span>
+                </button>
+                <button onclick="switchTab('capacity')" id="tab-capacity" class="px-4 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-t-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <span>2. Comparador Intra-Capacidad (Entre Marcas)</span>
+                </button>
+                <button onclick="switchTab('analytics')" id="tab-analytics" class="px-4 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-t-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-chart-scatter"></i>
+                    <span>3. Posicionamiento & Índice Competitivo</span>
+                </button>
+            </div>
+
+            <!-- CONTENEDOR DE VISTAS -->
+            <div class="bg-white rounded-b-xl border border-slate-200 shadow-sm p-4 sm:p-6">
+                
+                <!-- ===================================================================== -->
+                <!-- VISTA 1: MATRIZ COMPARATIVA POR SKU & RETAILERS -->
+                <!-- ===================================================================== -->
+                <div id="view-matrix" class="space-y-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-800">Matriz Maestra de Precios por Referencia</h3>
+                            <p class="text-xs text-slate-500">El celda resaltada en <span class="text-emerald-700 font-semibold bg-emerald-100 px-1.5 py-0.5 rounded">verde</span> indica el precio más bajo del mercado para ese SKU.</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <label class="text-xs text-slate-500 font-medium">Ordenar por:</label>
+                            <select id="sort-matrix" onchange="renderMatrix()" class="text-xs bg-slate-50 border border-slate-300 rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="capacity-asc">Capacidad (Menor a Mayor)</option>
+                                <option value="capacity-desc">Capacidad (Mayor a Menor)</option>
+                                <option value="minprice-asc">Mejor Precio (Menor a Mayor)</option>
+                                <option value="minprice-desc">Mejor Precio (Mayor a Menor)</option>
+                                <option value="spread-desc">Mayor Brecha de Precio (%)</option>
+                                <option value="ppl-asc">Mejor Costo por Litro ($/L)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Tabla Responsiva -->
+                    <div class="overflow-x-auto rounded-lg border border-slate-200">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-100 text-slate-700 text-[11px] uppercase tracking-wider border-b border-slate-200">
+                                    <th class="py-3 px-3 font-bold">Marca / Referencia</th>
+                                    <th class="py-3 px-3 font-bold text-center">Capacidad</th>
+                                    <th class="py-3 px-3 font-bold text-right">Mejor $/Litro</th>
+                                    <th class="py-3 px-3 font-bold text-right bg-[#FFE800]/20 border-l border-slate-200">
+                                        <span class="inline-block w-2 h-2 rounded-full bg-[#FFE800] border border-yellow-600 mr-1"></span>Éxito
+                                    </th>
+                                    <th class="py-3 px-3 font-bold text-right bg-[#009A44]/10 border-l border-slate-200">
+                                        <span class="inline-block w-2 h-2 rounded-full bg-[#009A44] mr-1"></span>Jumbo
+                                    </th>
+                                    <th class="py-3 px-3 font-bold text-right bg-[#F37021]/10 border-l border-slate-200">
+                                        <span class="inline-block w-2 h-2 rounded-full bg-[#F37021] mr-1"></span>Alkosto
+                                    </th>
+                                    <th class="py-3 px-3 font-bold text-right bg-[#ADD500]/20 border-l border-slate-200">
+                                        <span class="inline-block w-2 h-2 rounded-full bg-[#ADD500] border border-lime-700 mr-1"></span>Falabella
+                                    </th>
+                                    <th class="py-3 px-3 font-bold text-center border-l border-slate-200">Brecha</th>
+                                    <th class="py-3 px-3 font-bold text-center">Histórico</th>
+                                </tr>
+                            </thead>
+                            <tbody id="matrix-table-body" class="divide-y divide-slate-200 text-xs">
+                                <!-- Filas generadas dinámicamente -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- VISTA 2: COMPARADOR INTRA-CAPACIDAD ENTRE MARCAS -->
+                <!-- ===================================================================== -->
+                <div id="view-capacity" class="hidden space-y-6">
+                    <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+                                <i class="fa-solid fa-layer-group text-blue-600"></i>
+                                Benchmarking de Marcas por Segmento de Capacidad
+                            </h3>
+                            <p class="text-xs text-slate-600 mt-0.5">Selecciona una capacidad objetivo para comparar equivalentes directos entre Samsung, LG, Haceb, Mabe, Whirlpool y Challenger.</p>
+                        </div>
+
+                        <!-- Selector de Bucket de Capacidad -->
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-xs font-semibold text-slate-700">Capacidad Objetivo:</span>
+                            <select id="capacity-bucket-select" onchange="renderCapacityComparison()" class="bg-white border border-blue-300 text-slate-900 font-bold text-xs sm:text-sm rounded-lg px-3 py-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="220-260">Compactas (~230L - 255L)</option>
+                                <option value="290-330" selected>Familiares Estándar (~300L - 325L)</option>
+                                <option value="350-385">Medianas Plus (~360L - 380L)</option>
+                                <option value="395-440">Gran Capacidad (~400L - 435L)</option>
+                                <option value="500-650">Nevecones Side-by-Side (510L - 620L)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Tarjetas de Comparación Directa por Marca -->
+                    <div id="capacity-cards-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+                        <!-- Generado dinámicamente -->
+                    </div>
+
+                    <!-- Gráfico Comparativo de Barras Agrupadas -->
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                        <h4 class="text-sm font-bold text-slate-800 mb-3">Comparativa Visual de Precios por Marca y Retailer en el Segmento Seleccionado</h4>
+                        <div class="h-80 w-full">
+                            <canvas id="capacityBarChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- VISTA 3: ANALÍTICA DE POSICIONAMIENTO & DISPERSIÓN -->
+                <!-- ===================================================================== -->
+                <div id="view-analytics" class="hidden space-y-6">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <!-- Scatter Plot: Litros vs Precio -->
+                        <div class="lg:col-span-2 bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+                            <div class="flex items-center justify-between mb-2">
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-800">Mapa de Posicionamiento: Capacidad (L) vs. Mejor Precio (COP)</h4>
+                                    <p class="text-xs text-slate-500">Identifica modelos subvalorados (debajo de la tendencia) o sobrepreciados por marca.</p>
+                                </div>
+                            </div>
+                            <div class="h-80 w-full mt-2">
+                                <canvas id="scatterPositionChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Índice de Competitividad por Retailer -->
+                        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Índice de Competitividad por Retailer</h4>
+                                <p class="text-xs text-slate-500 mb-4">Base 100 = Promedio del mercado. Valores &lt;100 indican precios más agresivos.</p>
+                                
+                                <div id="retailer-index-bars" class="space-y-4">
+                                    <!-- Generado dinámicamente -->
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-4 border-t border-slate-100 bg-slate-50 p-3 rounded-lg text-xs text-slate-600">
+                                <strong class="text-slate-800 block mb-1"><i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i> Insight de Pricing:</strong>
+                                <span id="pricing-insight-text">Analizando elasticidad y agresividad promocional entre canales...</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gráfico de Promedio $/Litro por Marca -->
+                    <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+                        <h4 class="text-sm font-bold text-slate-800 mb-1">Eficiencia de Valor: Costo Promedio por Litro ($ COP / L) por Marca</h4>
+                        <p class="text-xs text-slate-500 mb-3">Métrica estándar de retail para evaluar el posicionamiento de precio normalizado por volumen.</p>
+                        <div class="h-64 w-full">
+                            <canvas id="brandPplChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 1: HISTÓRICO DE PRECIOS 30 DÍAS -->
+    <!-- ===================================================================== -->
+    <div id="history-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-3xl w-full shadow-2xl border border-slate-200 overflow-hidden animate-fade-in">
+            <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
+                <div>
+                    <span id="modal-hist-brand" class="text-xs font-bold uppercase tracking-wider text-blue-400">MARCA</span>
+                    <h3 id="modal-hist-title" class="text-lg font-bold">Modelo de Nevera</h3>
+                </div>
+                <button onclick="closeHistoryModal()" class="text-slate-400 hover:text-white p-1.5 rounded-lg transition">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+            <div class="p-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4 bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs">
+                    <div>
+                        <span class="text-slate-500">Capacidad:</span> <strong id="modal-hist-cap" class="text-slate-800">-</strong>
+                    </div>
+                    <div>
+                        <span class="text-slate-500">Mínimo 30d:</span> <strong id="modal-hist-min30" class="text-emerald-600">-</strong>
+                    </div>
+                    <div>
+                        <span class="text-slate-500">Máximo 30d:</span> <strong id="modal-hist-max30" class="text-rose-600">-</strong>
+                    </div>
+                    <div>
+                        <span class="text-slate-500">Volatilidad:</span> <strong id="modal-hist-vol" class="text-blue-600">-</strong>
+                    </div>
+                </div>
+                <div class="h-72 w-full">
+                    <canvas id="historyLineChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-slate-50 px-6 py-3 border-t border-slate-200 flex justify-end">
+                <button onclick="closeHistoryModal()" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold rounded-lg transition">
+                    Cerrar Histórico
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 2: SIMULADOR DE SCRAPING / ACTUALIZACIÓN DE PRECIO -->
+    <!-- ===================================================================== -->
+    <div id="scraper-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-blue-600 text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-robot text-lg"></i>
+                    <h3 class="text-base font-bold">Simulador de Actualización / Scraping en Vivo</h3>
+                </div>
+                <button onclick="closeScraperModal()" class="text-blue-100 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+            <form onsubmit="handlePriceUpdate(event)" class="p-6 space-y-4">
+                <p class="text-xs text-slate-600">Modifica el precio de una referencia en un retailer específico o ejecuta una simulación de cambio de mercado para recalcular los KPIs en tiempo real.</p>
+                
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Seleccionar Referencia (SKU)</label>
+                    <select id="sim-sku-select" onchange="populateCurrentSimPrice()" class="w-full text-xs sm:text-sm border border-slate-300 rounded-lg p-2.5 bg-slate-50 focus:ring-2 focus:ring-blue-500">
+                        <!-- Opciones dinámicas -->
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Retailer</label>
+                        <select id="sim-retailer-select" onchange="populateCurrentSimPrice()" class="w-full text-xs sm:text-sm border border-slate-300 rounded-lg p-2.5 bg-slate-50 focus:ring-2 focus:ring-blue-500">
+                            <option value="exito">Éxito</option>
+                            <option value="jumbo">Jumbo</option>
+                            <option value="alkosto">Alkosto</option>
+                            <option value="falabella">Falabella</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Disponibilidad</label>
+                        <select id="sim-stock-select" class="w-full text-xs sm:text-sm border border-slate-300 rounded-lg p-2.5 bg-slate-50 focus:ring-2 focus:ring-blue-500">
+                            <option value="true">En Stock</option>
+                            <option value="false">Agotado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nuevo Precio Oferta (COP)</label>
+                        <input type="number" id="sim-promo-price" required step="1000" min="500000" class="w-full text-sm font-bold text-emerald-700 border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nuevo Precio Lista (COP)</label>
+                        <input type="number" id="sim-list-price" required step="1000" min="500000" class="w-full text-sm text-slate-700 border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500">
+                    </div>
+                </div>
+
+                <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                    <button type="button" onclick="simulateMarketFlashSale()" class="text-xs bg-amber-100 hover:bg-amber-200 text-amber-900 font-semibold px-3 py-2 rounded-lg transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-bolt text-amber-600"></i> Simular Día sin IVA / Flash Sale
+                    </button>
+
+                    <div class="flex gap-2">
+                        <button type="button" onclick="closeScraperModal()" class="px-3.5 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-100 rounded-lg">Cancelar</button>
+                        <button type="submit" class="px-4 py-2 text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow">Guardar Cambio</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- LÓGICA DE DATOS, ANALÍTICA Y VISUALIZACIÓN (JAVASCRIPT) -->
+    <!-- ===================================================================== -->
+    <script>
+        // 1. DATASET REALISTA DE NEVERAS EN COLOMBIA (22 Modelos representativos del mercado)
+        // Precios en Pesos Colombianos (COP) reflejando posicionamiento real de Éxito, Jumbo, Alkosto y Falabella
+        const refrigeratorsData = [
+            // --- SEGMENTO COMPACTAS (220L - 260L) ---
+            {
+                id: "HACEB-228-CON",
+                brand: "Haceb",
+                model: "Nevera Convencional 228L Himalaya",
+                sku: "N228 SE 1P",
+                type: "Convencional",
+                capacity: 228,
+                prices: {
+                    exito: { list: 1599900, promo: 1349900, stock: true },
+                    jumbo: { list: 1629900, promo: 1399900, stock: true },
+                    alkosto: { list: 1579900, promo: 1329900, stock: true },
+                    falabella: { list: 1649900, promo: 1389900, stock: true }
+                }
+            },
+            {
+                id: "MABE-230-NF",
+                brand: "Mabe",
+                model: "Nevera No Frost 230L Grafito",
+                sku: "RMA230FJCG",
+                type: "No Frost",
+                capacity: 230,
+                prices: {
+                    exito: { list: 1899900, promo: 1549900, stock: true },
+                    jumbo: { list: 1929900, promo: 1599900, stock: true },
+                    alkosto: { list: 1879900, promo: 1569900, stock: true },
+                    falabella: { list: 1949900, promo: 1529900, stock: true }
+                }
+            },
+            {
+                id: "CHALL-242-NF",
+                brand: "Challenger",
+                model: "Nevera No Frost 242L Titanium",
+                sku: "CR 242",
+                type: "No Frost",
+                capacity: 242,
+                prices: {
+                    exito: { list: 1799900, promo: 1479900, stock: true },
+                    jumbo: { list: 1849900, promo: 1529900, stock: true },
+                    alkosto: { list: 1789900, promo: 1449900, stock: true },
+                    falabella: { list: 1829900, promo: 1499900, stock: false }
+                }
+            },
+            {
+                id: "SAMS-255-NF",
+                brand: "Samsung",
+                model: "Nevera No Frost 255L Digital Inverter",
+                sku: "RT25FARADS8",
+                type: "No Frost",
+                capacity: 255,
+                prices: {
+                    exito: { list: 2399900, promo: 1949900, stock: true },
+                    jumbo: { list: 2449900, promo: 1999900, stock: true },
+                    alkosto: { list: 2379900, promo: 1899900, stock: true },
+                    falabella: { list: 2429900, promo: 1929900, stock: true }
+                }
+            },
+            {
+                id: "LG-254-NF",
+                brand: "LG",
+                model: "Nevera No Frost 254L Linear Cooling",
+                sku: "GT29BPP",
+                type: "No Frost",
+                capacity: 254,
+                prices: {
+                    exito: { list: 2499900, promo: 2049900, stock: true },
+                    jumbo: { list: 2479900, promo: 1989900, stock: true },
+                    alkosto: { list: 2459900, promo: 1969900, stock: true },
+                    falabella: { list: 2519900, promo: 1999900, stock: true }
+                }
+            },
+
+            // --- SEGMENTO FAMILIARES ESTÁNDAR (290L - 330L) ---
+            {
+                id: "HACEB-303-NF",
+                brand: "Haceb",
+                model: "Nevera No Frost 303L Siberia",
+                sku: "N303 SE 2P",
+                type: "No Frost",
+                capacity: 303,
+                prices: {
+                    exito: { list: 2349900, promo: 1879900, stock: true },
+                    jumbo: { list: 2399900, promo: 1949900, stock: true },
+                    alkosto: { list: 2329900, promo: 1899900, stock: true },
+                    falabella: { list: 2389900, promo: 1919900, stock: true }
+                }
+            },
+            {
+                id: "MABE-300-NF",
+                brand: "Mabe",
+                model: "Nevera No Frost 300L Black Matte",
+                sku: "RMA300FBNG",
+                type: "No Frost",
+                capacity: 300,
+                prices: {
+                    exito: { list: 2449900, promo: 1969900, stock: true },
+                    jumbo: { list: 2429900, promo: 1929900, stock: true },
+                    alkosto: { list: 2399900, promo: 1949900, stock: true },
+                    falabella: { list: 2499900, promo: 1899900, stock: true }
+                }
+            },
+            {
+                id: "SAMS-315-NF",
+                brand: "Samsung",
+                model: "Nevera No Frost 315L All-Around Cooling",
+                sku: "RT32K5730S8",
+                type: "No Frost",
+                capacity: 315,
+                prices: {
+                    exito: { list: 2899900, promo: 2349900, stock: true },
+                    jumbo: { list: 2949900, promo: 2399900, stock: true },
+                    alkosto: { list: 2859900, promo: 2279900, stock: true },
+                    falabella: { list: 2929900, promo: 2319900, stock: true }
+                }
+            },
+            {
+                id: "LG-312-NF",
+                brand: "LG",
+                model: "Nevera No Frost 312L Smart Inverter",
+                sku: "GT32WPP",
+                type: "No Frost",
+                capacity: 312,
+                prices: {
+                    exito: { list: 2999900, promo: 2429900, stock: true },
+                    jumbo: { list: 2959900, promo: 2359900, stock: true },
+                    alkosto: { list: 2929900, promo: 2379900, stock: true },
+                    falabella: { list: 3049900, promo: 2329900, stock: true }
+                }
+            },
+            {
+                id: "WHIRL-320-NF",
+                brand: "Whirlpool",
+                model: "Nevera No Frost 320L Xpert Inverter",
+                sku: "WRW32BKTWW",
+                type: "No Frost",
+                capacity: 320,
+                prices: {
+                    exito: { list: 2849900, promo: 2299900, stock: true },
+                    jumbo: { list: 2899900, promo: 2349900, stock: false },
+                    alkosto: { list: 2799900, promo: 2249900, stock: true },
+                    falabella: { list: 2879900, promo: 2289900, stock: true }
+                }
+            },
+
+            // --- SEGMENTO MEDIANAS PLUS (350L - 385L) ---
+            {
+                id: "SAMS-360-NF",
+                brand: "Samsung",
+                model: "Nevera No Frost 360L Twin Cooling Plus",
+                sku: "RT35K5930S8",
+                type: "No Frost",
+                capacity: 360,
+                prices: {
+                    exito: { list: 3399900, promo: 2749900, stock: true },
+                    jumbo: { list: 3449900, promo: 2799900, stock: true },
+                    alkosto: { list: 3349900, promo: 2679900, stock: true },
+                    falabella: { list: 3429900, promo: 2699900, stock: true }
+                }
+            },
+            {
+                id: "LG-363-NF",
+                brand: "LG",
+                model: "Nevera No Frost 363L Door Cooling+",
+                sku: "GT40BPP",
+                type: "No Frost",
+                capacity: 363,
+                prices: {
+                    exito: { list: 3499900, promo: 2829900, stock: true },
+                    jumbo: { list: 3459900, promo: 2749900, stock: true },
+                    alkosto: { list: 3429900, promo: 2769900, stock: true },
+                    falabella: { list: 3529900, promo: 2719900, stock: true }
+                }
+            },
+            {
+                id: "HACEB-368-NF",
+                brand: "Haceb",
+                model: "Nevera No Frost 368L Vitalis",
+                sku: "N368 SE 2P",
+                type: "No Frost",
+                capacity: 368,
+                prices: {
+                    exito: { list: 2899900, promo: 2299900, stock: true },
+                    jumbo: { list: 2949900, promo: 2379900, stock: true },
+                    alkosto: { list: 2879900, promo: 2329900, stock: true },
+                    falabella: { list: 2959900, promo: 2359900, stock: true }
+                }
+            },
+            {
+                id: "MABE-360-NF",
+                brand: "Mabe",
+                model: "Nevera No Frost 360L Inox",
+                sku: "RMS360IBMRX0",
+                type: "No Frost",
+                capacity: 360,
+                prices: {
+                    exito: { list: 2999900, promo: 2389900, stock: true },
+                    jumbo: { list: 2979900, promo: 2349900, stock: true },
+                    alkosto: { list: 2949900, promo: 2369900, stock: true },
+                    falabella: { list: 3029900, promo: 2399900, stock: true }
+                }
+            },
+
+            // --- SEGMENTO GRAN CAPACIDAD (395L - 440L) ---
+            {
+                id: "SAMS-405-BESPOKE",
+                brand: "Samsung",
+                model: "Nevera Bottom Mount 405L Bespoke",
+                sku: "RB38A7B6AS9",
+                type: "No Frost",
+                capacity: 405,
+                prices: {
+                    exito: { list: 4699900, promo: 3799900, stock: true },
+                    jumbo: { list: 4749900, promo: 3849900, stock: true },
+                    alkosto: { list: 4599900, promo: 3699900, stock: true },
+                    falabella: { list: 4699900, promo: 3729900, stock: true }
+                }
+            },
+            {
+                id: "LG-412-NF",
+                brand: "LG",
+                model: "Nevera No Frost 412L Craft Ice",
+                sku: "LT44SGP",
+                type: "No Frost",
+                capacity: 412,
+                prices: {
+                    exito: { list: 4499900, promo: 3649900, stock: true },
+                    jumbo: { list: 4449900, promo: 3579900, stock: true },
+                    alkosto: { list: 4399900, promo: 3599900, stock: true },
+                    falabella: { list: 4529900, promo: 3549900, stock: true }
+                }
+            },
+            {
+                id: "WHIRL-425-NF",
+                brand: "Whirlpool",
+                model: "Nevera No Frost 425L Evox",
+                sku: "WRW42BKTWW",
+                type: "No Frost",
+                capacity: 425,
+                prices: {
+                    exito: { list: 3899900, promo: 3149900, stock: true },
+                    jumbo: { list: 3949900, promo: 3229900, stock: true },
+                    alkosto: { list: 3849900, promo: 3099900, stock: true },
+                    falabella: { list: 3929900, promo: 3179900, stock: true }
+                }
+            },
+            {
+                id: "CHALL-410-NF",
+                brand: "Challenger",
+                model: "Nevera No Frost 410L Black Glass",
+                sku: "CR 410 BG",
+                type: "No Frost",
+                capacity: 410,
+                prices: {
+                    exito: { list: 3399900, promo: 2699900, stock: true },
+                    jumbo: { list: 3449900, promo: 2779900, stock: true },
+                    alkosto: { list: 3349900, promo: 2649900, stock: true },
+                    falabella: { list: 3429900, promo: 2729900, stock: true }
+                }
+            },
+
+            // --- SEGMENTO NEVECONES SIDE-BY-SIDE (500L - 620L) ---
+            {
+                id: "HACEB-514-NEV",
+                brand: "Haceb",
+                model: "Nevecón Side by Side 514L Inox",
+                sku: "N514 SBS",
+                type: "Nevecón",
+                capacity: 514,
+                prices: {
+                    exito: { list: 4599900, promo: 3599900, stock: true },
+                    jumbo: { list: 4699900, promo: 3749900, stock: true },
+                    alkosto: { list: 4549900, promo: 3649900, stock: true },
+                    falabella: { list: 4649900, promo: 3689900, stock: true }
+                }
+            },
+            {
+                id: "MABE-518-NEV",
+                brand: "Mabe",
+                model: "Nevecón Side by Side 518L Dispensador",
+                sku: "MSL518LKLNG0",
+                type: "Nevecón",
+                capacity: 518,
+                prices: {
+                    exito: { list: 4799900, promo: 3799900, stock: true },
+                    jumbo: { list: 4749900, promo: 3729900, stock: true },
+                    alkosto: { list: 4699900, promo: 3749900, stock: true },
+                    falabella: { list: 4849900, promo: 3699900, stock: true }
+                }
+            },
+            {
+                id: "SAMS-602-NEV",
+                brand: "Samsung",
+                model: "Nevecón Side by Side 602L SpaceMax",
+                sku: "RS60T5200S9",
+                type: "Nevecón",
+                capacity: 602,
+                prices: {
+                    exito: { list: 6499900, promo: 5199900, stock: true },
+                    jumbo: { list: 6599900, promo: 5299900, stock: true },
+                    alkosto: { list: 6399900, promo: 4999900, stock: true },
+                    falabella: { list: 6549900, promo: 5099900, stock: true }
+                }
+            },
+            {
+                id: "LG-616-NEV",
+                brand: "LG",
+                model: "Nevecón InstaView Door-in-Door 616L",
+                sku: "LS66SXSC",
+                type: "Nevecón",
+                capacity: 616,
+                prices: {
+                    exito: { list: 7899900, promo: 6399900, stock: true },
+                    jumbo: { list: 7799900, promo: 6249900, stock: true },
+                    alkosto: { list: 7699900, promo: 6199900, stock: true },
+                    falabella: { list: 7949900, promo: 6149900, stock: true }
+                }
+            }
+        ];
+
+        // Generar historial simulado coherente de 30 días para cada producto y retailer
+        function generate30DayHistory() {
+            refrigeratorsData.forEach((item, idx) => {
+                item.history = { labels: [], exito: [], jumbo: [], alkosto: [], falabella: [] };
+                const today = new Date();
+                for (let d = 29; d >= 0; d--) {
+                    const date = new Date(today);
+                    date.setDate(today.getDate() - d);
+                    item.history.labels.push(date.toLocaleDateString('es-CO', { day: '2-digit', month: 'short' }));
+
+                    ['exito', 'jumbo', 'alkosto', 'falabella'].forEach((ret, rIdx) => {
+                        const base = item.prices[ret].promo;
+                        if (d === 0) {
+                            item.history[ret].push(base);
+                        } else {
+                            // Variación determinística realista (picos de precio lista y caídas promocionales)
+                            const wave = Math.sin((d + idx * 3 + rIdx * 2) * 0.45);
+                            const factor = wave > 0.55 ? 1.12 : (wave < -0.65 ? 0.97 : 1.03);
+                            const histPrice = Math.round((base * factor) / 1000) * 1000;
+                            item.history[ret].push(histPrice);
+                        }
+                    });
+                }
+            });
+        }
+
+        // Estado Global de la Aplicación
+        let state = {
+            priceMode: 'promo', // 'promo' o 'list'
+            minCap: 200,
+            maxCap: 650,
+            selectedBrands: ['Samsung', 'LG', 'Haceb', 'Mabe', 'Challenger', 'Whirlpool'],
+            selectedTypes: ['No Frost', 'Nevecón', 'Convencional'],
+            selectedRetailers: ['exito', 'jumbo', 'alkosto', 'falabella'],
+            searchQuery: '',
+            filteredData: [],
+            activeTab: 'matrix'
+        };
+
+        // Metadatos visuales de Retailers
+        const retailerMeta = {
+            exito: { name: 'Éxito', badgeBg: 'bg-[#FFE800]', badgeText: 'text-black', hex: '#EAB308' },
+            jumbo: { name: 'Jumbo', badgeBg: 'bg-[#009A44]', badgeText: 'text-white', hex: '#009A44' },
+            alkosto: { name: 'Alkosto', badgeBg: 'bg-[#F37021]', badgeText: 'text-white', hex: '#F37021' },
+            falabella: { name: 'Falabella', badgeBg: 'bg-[#ADD500]', badgeText: 'text-black', hex: '#84CC16' }
+        };
+
+        // Metadatos visuales de Marcas
+        const brandColors = {
+            'Samsung': '#2563EB',
+            'LG': '#DC2626',
+            'Haceb': '#059669',
+            'Mabe': '#D97706',
+            'Challenger': '#7C3AED',
+            'Whirlpool': '#0891B2'
+        };
+
+        // Instancias de Gráficos Chart.js
+        let capacityBarChartInstance = null;
+        let scatterChartInstance = null;
+        let brandPplChartInstance = null;
+        let historyLineChartInstance = null;
+
+        // Formateador de Moneda COP
+        const formatCOP = (val) => {
+            if (val === null || val === undefined || isNaN(val)) return 'N/D';
+            return '$ ' + Math.round(val).toLocaleString('es-CO');
+        };
+
+        // Mostrar Notificación Toast
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3200);
+        }
+
+        // Inicializar Checkboxes de Marcas
+        function initBrandCheckboxes() {
+            const container = document.getElementById('brand-checkboxes');
+            const brands = ['Samsung', 'LG', 'Haceb', 'Mabe', 'Challenger', 'Whirlpool'];
+            container.innerHTML = brands.map(brand => `
+                <label class="flex items-center gap-2 text-xs text-slate-700 bg-slate-50 hover:bg-slate-100 px-2.5 py-1.5 rounded-lg border border-slate-200 cursor-pointer transition">
+                    <input type="checkbox" value="${brand}" checked onchange="applyFilters()" class="brand-cb rounded text-blue-600 focus:ring-blue-500">
+                    <span class="w-2 h-2 rounded-full" style="background-color: ${brandColors[brand]}"></span>
+                    <span class="font-medium">${brand}</span>
+                </label>
+            `).join('');
+        }
+
+        function toggleAllBrands() {
+            const cbs = document.querySelectorAll('.brand-cb');
+            const allChecked = Array.from(cbs).every(cb => cb.checked);
+            cbs.forEach(cb => cb.checked = !allChecked);
+            applyFilters();
+        }
+
+        // Cambiar Modalidad de Precio (Promo vs Lista)
+        function setPriceMode(mode) {
+            state.priceMode = mode;
+            const btnPromo = document.getElementById('btn-price-promo');
+            const btnList = document.getElementById('btn-price-list');
+            
+            if (mode === 'promo') {
+                btnPromo.className = "py-1.5 px-2 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition";
+                btnList.className = "py-1.5 px-2 rounded-md text-xs font-medium text-slate-600 hover:text-slate-900 transition";
+            } else {
+                btnList.className = "py-1.5 px-2 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition";
+                btnPromo.className = "py-1.5 px-2 rounded-md text-xs font-medium text-slate-600 hover:text-slate-900 transition";
+            }
+            applyFilters();
+        }
+
+        // Sincronizar Sliders de Capacidad
+        function syncCapacitySliders() {
+            let minVal = parseInt(document.getElementById('filter-min-cap').value);
+            let maxVal = parseInt(document.getElementById('filter-max-cap').value);
+            if (minVal > maxVal) {
+                [minVal, maxVal] = [maxVal, minVal];
+            }
+            document.getElementById('min-cap-val').textContent = minVal + ' L';
+            document.getElementById('max-cap-val').textContent = maxVal + ' L';
+            document.getElementById('capacity-range-label').textContent = `${minVal}L - ${maxVal}L`;
+            state.minCap = minVal;
+            state.maxCap = maxVal;
+            applyFilters();
+        }
+
+        function setCapacityPreset(min, max) {
+            document.getElementById('filter-min-cap').value = min;
+            document.getElementById('filter-max-cap').value = max;
+            syncCapacitySliders();
+        }
+
+        function resetFilters() {
+            document.getElementById('filter-search').value = '';
+            setCapacityPreset(200, 650);
+            document.querySelectorAll('.brand-cb').forEach(cb => cb.checked = true);
+            document.querySelectorAll('#type-checkboxes input').forEach(cb => cb.checked = true);
+            document.querySelectorAll('#retailer-checkboxes input').forEach(cb => cb.checked = true);
+            setPriceMode('promo');
+            showToast('Filtros restablecidos al catálogo completo');
+        }
+
+        // Aplicar Filtros y Recalcular Métricas
+        function applyFilters() {
+            state.searchQuery = document.getElementById('filter-search').value.toLowerCase().trim();
+            state.selectedBrands = Array.from(document.querySelectorAll('.brand-cb:checked')).map(cb => cb.value);
+            state.selectedTypes = Array.from(document.querySelectorAll('#type-checkboxes input:checked')).map(cb => cb.value);
+            state.selectedRetailers = Array.from(document.querySelectorAll('#retailer-checkboxes input:checked')).map(cb => cb.value);
+
+            if (state.selectedRetailers.length === 0) {
+                // Evitar dejar 0 retailers activos
+                document.querySelector('#retailer-checkboxes input[value="exito"]').checked = true;
+                state.selectedRetailers = ['exito'];
+            }
+
+            // Filtrar y enriquecer cada SKU con métricas calculadas según retailers activos y modo de precio
+            state.filteredData = refrigeratorsData.filter(item => {
+                const matchBrand = state.selectedBrands.includes(item.brand);
+                const matchType = state.selectedTypes.includes(item.type);
+                const matchCap = item.capacity >= state.minCap && item.capacity <= state.maxCap;
+                const matchSearch = !state.searchQuery || 
+                    item.model.toLowerCase().includes(state.searchQuery) ||
+                    item.sku.toLowerCase().includes(state.searchQuery) ||
+                    item.brand.toLowerCase().includes(state.searchQuery);
+                return matchBrand && matchType && matchCap && matchSearch;
+            }).map(item => {
+                let activePrices = [];
+                state.selectedRetailers.forEach(ret => {
+                    const pObj = item.prices[ret];
+                    if (pObj && pObj.stock) {
+                        activePrices.push({
+                            retailer: ret,
+                            price: pObj[state.priceMode]
+                        });
+                    }
+                });
+
+                activePrices.sort((a, b) => a.price - b.price);
+                const minObj = activePrices[0] || null;
+                const maxObj = activePrices[activePrices.length - 1] || null;
+                const avgPrice = activePrices.length > 0 
+                    ? activePrices.reduce((acc, cur) => acc + cur.price, 0) / activePrices.length 
+                    : 0;
+                
+                const spreadCop = (minObj && maxObj) ? (maxObj.price - minObj.price) : 0;
+                const spreadPct = (minObj && maxObj && minObj.price > 0) 
+                    ? ((maxObj.price - minObj.price) / minObj.price) * 100 
+                    : 0;
+                const pricePerLiter = minObj ? (minObj.price / item.capacity) : 0;
+
+                return {
+                    ...item,
+                    metrics: {
+                        activePrices,
+                        minPrice: minObj ? minObj.price : null,
+                        minRetailer: minObj ? minObj.retailer : null,
+                        maxPrice: maxObj ? maxObj.price : null,
+                        avgPrice,
+                        spreadCop,
+                        spreadPct,
+                        pricePerLiter
+                    }
+                };
+            });
+
+            updateKPIs();
+            renderMatrix();
+            renderCapacityComparison();
+            renderAnalyticsView();
+        }
+
+        // Actualizar Tarjetas de KPIs Ejecutivos
+        function updateKPIs() {
+            const validItems = state.filteredData.filter(d => d.metrics.minPrice !== null);
+            
+            if (validItems.length === 0) {
+                document.getElementById('kpi-avg-price').textContent = '$ 0';
+                document.getElementById('kpi-sku-count').textContent = '0 referencias con stock';
+                document.getElementById('kpi-avg-per-liter').textContent = '$ 0 / Litro';
+                document.getElementById('kpi-min-price').textContent = '$ 0';
+                document.getElementById('kpi-min-model').textContent = 'Sin resultados';
+                document.getElementById('kpi-spread-pct').textContent = '0.0%';
+                document.getElementById('kpi-spread-cop').textContent = '$ 0';
+                document.getElementById('kpi-leader-name').textContent = '-';
+                document.getElementById('kpi-leader-wins').textContent = '0 SKUs';
+                return;
+            }
+
+            // 1. Precio Promedio Mercado y $/Litro promedio
+            const totalAvg = validItems.reduce((sum, item) => sum + item.metrics.avgPrice, 0) / validItems.length;
+            const totalPpl = validItems.reduce((sum, item) => sum + item.metrics.pricePerLiter, 0) / validItems.length;
+            document.getElementById('kpi-avg-price').textContent = formatCOP(totalAvg);
+            document.getElementById('kpi-sku-count').textContent = `${validItems.length} referencias analizadas`;
+            document.getElementById('kpi-avg-per-liter').textContent = `${formatCOP(totalPpl)} / L`;
+
+            // 2. Precio Mínimo Global Encontrado
+            let globalMin = validItems[0];
+            validItems.forEach(item => {
+                if (item.metrics.minPrice < globalMin.metrics.minPrice) globalMin = item;
+            });
+            document.getElementById('kpi-min-price').textContent = formatCOP(globalMin.metrics.minPrice);
+            document.getElementById('kpi-min-model').textContent = `${globalMin.brand} ${globalMin.capacity}L (${globalMin.sku})`;
+            const minRetMeta = retailerMeta[globalMin.metrics.minRetailer];
+            const minBadge = document.getElementById('kpi-min-retailer');
+            minBadge.textContent = minRetMeta.name;
+            minBadge.className = `px-2 py-0.5 rounded font-bold text-[11px] flex-shrink-0 ${minRetMeta.badgeBg} ${minRetMeta.badgeText}`;
+
+            // 3. Dispersión / Brecha Promedio
+            const avgSpreadPct = validItems.reduce((sum, item) => sum + item.metrics.spreadPct, 0) / validItems.length;
+            const avgSpreadCop = validItems.reduce((sum, item) => sum + item.metrics.spreadCop, 0) / validItems.length;
+            document.getElementById('kpi-spread-pct').textContent = avgSpreadPct.toFixed(1) + '%';
+            document.getElementById('kpi-spread-cop').textContent = formatCOP(avgSpreadCop);
+
+            // 4. Retailer Líder en Competitividad (más veces con el menor precio)
+            const winCounts = { exito: 0, jumbo: 0, alkosto: 0, falabella: 0 };
+            validItems.forEach(item => {
+                if (item.metrics.minRetailer) {
+                    winCounts[item.metrics.minRetailer]++;
+                }
+            });
+            let leaderKey = state.selectedRetailers[0];
+            state.selectedRetailers.forEach(r => {
+                if (winCounts[r] > winCounts[leaderKey]) leaderKey = r;
+            });
+            const leaderMeta = retailerMeta[leaderKey];
+            const leaderPct = Math.round((winCounts[leaderKey] / validItems.length) * 100);
+            document.getElementById('kpi-leader-name').textContent = leaderMeta.name;
+            const leaderBadge = document.getElementById('kpi-leader-badge');
+            leaderBadge.textContent = `${leaderPct}% Share Mín.`;
+            leaderBadge.className = `px-2 py-0.5 rounded text-xs font-bold ${leaderMeta.badgeBg} ${leaderMeta.badgeText}`;
+            document.getElementById('kpi-leader-wins').textContent = `${winCounts[leaderKey]} de ${validItems.length} SKUs`;
+        }
+
+        // Cambiar Pestañas
+        function switchTab(tabId) {
+            state.activeTab = tabId;
+            ['matrix', 'capacity', 'analytics'].forEach(t => {
+                const btn = document.getElementById(`tab-${t}`);
+                const view = document.getElementById(`view-${t}`);
+                if (t === tabId) {
+                    btn.className = "tab-active px-4 py-2.5 text-xs sm:text-sm rounded-t-lg transition flex items-center gap-2";
+                    view.classList.remove('hidden');
+                } else {
+                    btn.className = "px-4 py-2.5 text-xs sm:text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-t-lg transition flex items-center gap-2";
+                    view.classList.add('hidden');
+                }
+            });
+
+            if (tabId === 'capacity') renderCapacityComparison();
+            if (tabId === 'analytics') renderAnalyticsView();
+        }
+
+        // =====================================================================
+        // VISTA 1: RENDERIZAR MATRIZ COMPARATIVA POR SKU
+        // =====================================================================
+        function renderMatrix() {
+            const tbody = document.getElementById('matrix-table-body');
+            const sortBy = document.getElementById('sort-matrix').value;
+
+            let sorted = [...state.filteredData];
+            sorted.sort((a, b) => {
+                if (sortBy === 'capacity-asc') return a.capacity - b.capacity;
+                if (sortBy === 'capacity-desc') return b.capacity - a.capacity;
+                if (sortBy === 'minprice-asc') return (a.metrics.minPrice || 9e9) - (b.metrics.minPrice || 9e9);
+                if (sortBy === 'minprice-desc') return (b.metrics.minPrice || 0) - (a.metrics.minPrice || 0);
+                if (sortBy === 'spread-desc') return b.metrics.spreadPct - a.metrics.spreadPct;
+                if (sortBy === 'ppl-asc') return (a.metrics.pricePerLiter || 9e9) - (b.metrics.pricePerLiter || 9e9);
+                return 0;
+            });
+
+            if (sorted.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-500">No se encontraron neveras con los filtros seleccionados.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = sorted.map(item => {
+                const renderRetailerCell = (retKey) => {
+                    if (!state.selectedRetailers.includes(retKey)) {
+                        return `<td class="py-3 px-3 text-right text-slate-300 border-l border-slate-100 bg-slate-50/50">—</td>`;
+                    }
+                    const pObj = item.prices[retKey];
+                    if (!pObj.stock) {
+                        return `<td class="py-3 px-3 text-right border-l border-slate-100">
+                            <span class="text-[10px] font-semibold bg-rose-50 text-rose-600 border border-rose-200 px-2 py-0.5 rounded">Agotado</span>
+                        </td>`;
+                    }
+                    const currentVal = pObj[state.priceMode];
+                    const isBest = currentVal === item.metrics.minPrice;
+                    const diffVsMin = item.metrics.minPrice ? (((currentVal - item.metrics.minPrice) / item.metrics.minPrice) * 100) : 0;
+                    const discountPct = Math.round(((pObj.list - pObj.promo) / pObj.list) * 100);
+
+                    return `
+                        <td class="py-2.5 px-3 text-right border-l border-slate-100 transition ${isBest ? 'bg-emerald-50/90' : ''}">
+                            <div class="font-bold ${isBest ? 'text-emerald-700 text-[13px]' : 'text-slate-800'}">
+                                ${formatCOP(currentVal)}
+                            </div>
+                            <div class="flex items-center justify-end gap-1 mt-0.5">
+                                ${isBest 
+                                    ? `<span class="text-[10px] font-bold bg-emerald-600 text-white px-1.5 py-0.2 rounded">MEJOR</span>` 
+                                    : `<span class="text-[10px] text-slate-400">+${diffVsMin.toFixed(1)}%</span>`
+                                }
+                                ${state.priceMode === 'promo' && discountPct > 0 
+                                    ? `<span class="text-[10px] text-blue-600 font-medium">(-${discountPct}%)</span>` 
+                                    : ''
+                                }
+                            </div>
+                        </td>
+                    `;
+                };
+
+                return `
+                    <tr class="hover:bg-blue-50/30 transition">
+                        <td class="py-2.5 px-3">
+                            <div class="flex items-center gap-2">
+                                <span class="text-[11px] font-bold px-2 py-0.5 rounded text-white" style="background-color: ${brandColors[item.brand]}">${item.brand}</span>
+                                <span class="text-[11px] font-mono text-slate-500">${item.sku}</span>
+                            </div>
+                            <div class="font-semibold text-slate-800 mt-0.5">${item.model}</div>
+                            <span class="text-[10px] text-slate-400">${item.type}</span>
+                        </td>
+                        <td class="py-2.5 px-3 text-center">
+                            <span class="font-bold text-slate-800 bg-slate-100 px-2.5 py-1 rounded-md border border-slate-200">${item.capacity} L</span>
+                        </td>
+                        <td class="py-2.5 px-3 text-right font-semibold text-slate-700">
+                            ${formatCOP(item.metrics.pricePerLiter)}<span class="text-[10px] text-slate-400">/L</span>
+                        </td>
+                        ${renderRetailerCell('exito')}
+                        ${renderRetailerCell('jumbo')}
+                        ${renderRetailerCell('alkosto')}
+                        ${renderRetailerCell('falabella')}
+                        <td class="py-2.5 px-3 text-center border-l border-slate-100">
+                            <div class="font-bold text-amber-700">${item.metrics.spreadPct.toFixed(1)}%</div>
+                            <div class="text-[10px] text-slate-400">${formatCOP(item.metrics.spreadCop)}</div>
+                        </td>
+                        <td class="py-2.5 px-3 text-center">
+                            <button onclick="openHistoryModal('${item.id}')" title="Ver evolución de precios 30 días" class="p-2 rounded-lg bg-slate-100 hover:bg-blue-600 text-slate-600 hover:text-white transition">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // =====================================================================
+        // VISTA 2: COMPARADOR INTRA-CAPACIDAD ENTRE MARCAS
+        // =====================================================================
+        function renderCapacityComparison() {
+            const rangeStr = document.getElementById('capacity-bucket-select').value;
+            const [minB, maxB] = rangeStr.split('-').map(Number);
+
+            // Filtramos desde el catálogo completo para garantizar comparación directa entre marcas en esa capacidad
+            const bucketItems = refrigeratorsData.filter(item => item.capacity >= minB && item.capacity <= maxB)
+                .map(item => {
+                    let activePrices = [];
+                    state.selectedRetailers.forEach(ret => {
+                        if (item.prices[ret].stock) {
+                            activePrices.push({ retailer: ret, price: item.prices[ret][state.priceMode] });
+                        }
+                    });
+                    activePrices.sort((a, b) => a.price - b.price);
+                    const minObj = activePrices[0] || { price: 0, retailer: 'exito' };
+                    return {
+                        ...item,
+                        bestPrice: minObj.price,
+                        bestRetailer: minObj.retailer,
+                        ppl: minObj.price / item.capacity
+                    };
+                })
+                .sort((a, b) => a.bestPrice - b.bestPrice);
+
+            const grid = document.getElementById('capacity-cards-grid');
+            if (bucketItems.length === 0) {
+                grid.innerHTML = `<div class="col-span-3 text-center py-6 text-slate-500 text-sm">No hay referencias en este rango de capacidad.</div>`;
+                return;
+            }
+
+            const lowestInBucket = bucketItems[0].bestPrice;
+
+            grid.innerHTML = bucketItems.map((item, idx) => {
+                const isWinner = idx === 0;
+                const diffPct = lowestInBucket > 0 ? (((item.bestPrice - lowestInBucket) / lowestInBucket) * 100) : 0;
+                const retMeta = retailerMeta[item.bestRetailer];
+
+                return `
+                    <div class="rounded-xl border ${isWinner ? 'border-emerald-400 bg-emerald-50/30 ring-2 ring-emerald-500/20' : 'border-slate-200 bg-white'} p-4 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded text-white" style="background-color: ${brandColors[item.brand]}">${item.brand}</span>
+                                ${isWinner 
+                                    ? `<span class="text-[11px] font-bold bg-emerald-600 text-white px-2 py-0.5 rounded-full"><i class="fa-solid fa-crown mr-1"></i>Más Económica</span>`
+                                    : `<span class="text-[11px] font-semibold text-slate-500">+${diffPct.toFixed(1)}% vs líder</span>`
+                                }
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-sm">${item.model}</h4>
+                            <div class="flex items-center gap-3 mt-1 text-xs text-slate-500">
+                                <span><i class="fa-solid fa-cube text-slate-400 mr-1"></i><strong>${item.capacity} Litros</strong></span>
+                                <span>•</span>
+                                <span>SKU: ${item.sku}</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 pt-3 border-t border-slate-100">
+                            <div class="flex items-end justify-between">
+                                <div>
+                                    <span class="text-[11px] text-slate-500 block">Mejor Precio Encontrado:</span>
+                                    <span class="text-xl font-extrabold text-slate-900">${formatCOP(item.bestPrice)}</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="px-2 py-0.5 rounded text-[11px] font-bold ${retMeta.badgeBg} ${retMeta.badgeText}">${retMeta.name}</span>
+                                    <span class="block text-[11px] text-slate-500 mt-1">${formatCOP(item.ppl)} / L</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // Actualizar Gráfico de Barras Agrupadas
+            const ctx = document.getElementById('capacityBarChart').getContext('2d');
+            if (capacityBarChartInstance) capacityBarChartInstance.destroy();
+
+            const labels = bucketItems.map(i => `${i.brand} (${i.capacity}L)`);
+            const datasets = state.selectedRetailers.map(ret => ({
+                label: retailerMeta[ret].name,
+                data: bucketItems.map(i => i.prices[ret].stock ? i.prices[ret][state.priceMode] : null),
+                backgroundColor: retailerMeta[ret].hex,
+                borderRadius: 4
+            }));
+
+            capacityBarChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: { labels, datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'top' },
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `${ctx.dataset.label}: ${formatCOP(ctx.raw)}`
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            ticks: {
+                                callback: (val) => '$ ' + (val / 1000000).toFixed(1) + 'M'
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // =====================================================================
+        // VISTA 3: ANALÍTICA DE POSICIONAMIENTO & ÍNDICE COMPETITIVO
+        // =====================================================================
+        function renderAnalyticsView() {
+            const validItems = state.filteredData.filter(d => d.metrics.minPrice !== null);
+
+            // 1. Scatter Plot: Capacidad vs Precio por Marca
+            const scatterCtx = document.getElementById('scatterPositionChart').getContext('2d');
+            if (scatterChartInstance) scatterChartInstance.destroy();
+
+            const brandsInView = [...new Set(validItems.map(i => i.brand))];
+            const scatterDatasets = brandsInView.map(brand => ({
+                label: brand,
+                data: validItems.filter(i => i.brand === brand).map(i => ({
+                    x: i.capacity,
+                    y: i.metrics.minPrice,
+                    model: i.model,
+                    retailer: retailerMeta[i.metrics.minRetailer].name
+                })),
+                backgroundColor: brandColors[brand],
+                pointRadius: 7,
+                pointHoverRadius: 9
+            }));
+
+            scatterChartInstance = new Chart(scatterCtx, {
+                type: 'scatter',
+                data: { datasets: scatterDatasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => {
+                                    const pt = ctx.raw;
+                                    return `${ctx.dataset.label} (${pt.x}L): ${formatCOP(pt.y)} en ${pt.retailer}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: { display: true, text: 'Capacidad Bruta (Litros)', font: { weight: 'bold' } }
+                        },
+                        y: {
+                            title: { display: true, text: 'Mejor Precio Mercado (COP)', font: { weight: 'bold' } },
+                            ticks: {
+                                callback: (val) => '$ ' + (val / 1000000).toFixed(1) + 'M'
+                            }
+                        }
+                    }
+                }
+            });
+
+            // 2. Índice de Competitividad por Retailer (Base 100 = Promedio)
+            const indexContainer = document.getElementById('retailer-index-bars');
+            let indexStats = [];
+
+            state.selectedRetailers.forEach(ret => {
+                let ratios = [];
+                validItems.forEach(item => {
+                    if (item.prices[ret].stock && item.metrics.avgPrice > 0) {
+                        ratios.push((item.prices[ret][state.priceMode] / item.metrics.avgPrice) * 100);
+                    }
+                });
+                const avgIndex = ratios.length > 0 ? (ratios.reduce((a, b) => a + b, 0) / ratios.length) : 100;
+                indexStats.push({ ret, index: avgIndex });
+            });
+
+            indexStats.sort((a, b) => a.index - b.index);
+
+            indexContainer.innerHTML = indexStats.map(st => {
+                const meta = retailerMeta[st.ret];
+                const diff = (st.index - 100).toFixed(1);
+                const isCheaper = st.index <= 100;
+                // Ancho visual escalado entre 90 y 110
+                const barWidth = Math.min(100, Math.max(20, (st.index - 85) * 3.5));
+
+                return `
+                    <div>
+                        <div class="flex items-center justify-between text-xs mb-1">
+                            <span class="font-bold flex items-center gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-sm inline-block" style="background-color: ${meta.hex}"></span>
+                                ${meta.name}
+                            </span>
+                            <span class="font-extrabold ${isCheaper ? 'text-emerald-600' : 'text-rose-600'}">
+                                ${st.index.toFixed(1)} pts <span class="text-[11px] font-normal text-slate-500">(${diff > 0 ? '+' + diff : diff}%)</span>
+                            </span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                            <div class="h-2.5 rounded-full transition-all duration-500" style="width: ${barWidth}%; background-color: ${meta.hex}"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            if (indexStats.length > 0) {
+                const bestRet = retailerMeta[indexStats[0].ret].name;
+                const worstRet = retailerMeta[indexStats[indexStats.length - 1].ret].name;
+                const gap = (indexStats[indexStats.length - 1].index - indexStats[0].index).toFixed(1);
+                document.getElementById('pricing-insight-text').textContent = 
+                    `${bestRet} lidera el posicionamiento de precio en los filtros actuales, ubicándose ${gap} puntos porcentuales por debajo de ${worstRet}.`;
+            }
+
+            // 3. Gráfico de Costo por Litro Promedio por Marca
+            const pplCtx = document.getElementById('brandPplChart').getContext('2d');
+            if (brandPplChartInstance) brandPplChartInstance.destroy();
+
+            const brandPplData = brandsInView.map(brand => {
+                const items = validItems.filter(i => i.brand === brand);
+                const avgPpl = items.reduce((s, i) => s + i.metrics.pricePerLiter, 0) / items.length;
+                return { brand, avgPpl };
+            }).sort((a, b) => a.avgPpl - b.avgPpl);
+
+            brandPplChartInstance = new Chart(pplCtx, {
+                type: 'bar',
+                data: {
+                    labels: brandPplData.map(b => b.brand),
+                    datasets: [{
+                        label: 'Costo Promedio por Litro ($ COP / L)',
+                        data: brandPplData.map(b => Math.round(b.avgPpl)),
+                        backgroundColor: brandPplData.map(b => brandColors[b.brand]),
+                        borderRadius: 6,
+                        barThickness: 42
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `${formatCOP(ctx.raw)} por Litro`
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                callback: (val) => '$ ' + val.toLocaleString('es-CO')
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // =====================================================================
+        // MODAL DE HISTÓRICO 30 DÍAS
+        // =====================================================================
+        function openHistoryModal(skuId) {
+            const item = refrigeratorsData.find(d => d.id === skuId);
+            if (!item) return;
+
+            document.getElementById('modal-hist-brand').textContent = `${item.brand} • ${item.sku}`;
+            document.getElementById('modal-hist-title').textContent = item.model;
+            document.getElementById('modal-hist-cap').textContent = `${item.capacity} Litros (${item.type})`;
+
+            const allHistPrices = [
+                ...item.history.exito,
+                ...item.history.jumbo,
+                ...item.history.alkosto,
+                ...item.history.falabella
+            ];
+            const min30 = Math.min(...allHistPrices);
+            const max30 = Math.max(...allHistPrices);
+            const vol = (((max30 - min30) / min30) * 100).toFixed(1);
+
+            document.getElementById('modal-hist-min30').textContent = formatCOP(min30);
+            document.getElementById('modal-hist-max30').textContent = formatCOP(max30);
+            document.getElementById('modal-hist-vol').textContent = `${vol}% amplitud`;
+
+            document.getElementById('history-modal').classList.remove('hidden');
+
+            const ctx = document.getElementById('historyLineChart').getContext('2d');
+            if (historyLineChartInstance) historyLineChartInstance.destroy();
+
+            historyLineChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: item.history.labels,
+                    datasets: ['exito', 'jumbo', 'alkosto', 'falabella'].map(ret => ({
+                        label: retailerMeta[ret].name,
+                        data: item.history[ret],
+                        borderColor: retailerMeta[ret].hex,
+                        backgroundColor: retailerMeta[ret].hex,
+                        tension: 0.25,
+                        borderWidth: 2.5,
+                        pointRadius: 2
+                    }))
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `${ctx.dataset.label}: ${formatCOP(ctx.raw)}`
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            ticks: {
+                                callback: (val) => '$ ' + (val / 1000000).toFixed(2) + 'M'
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function closeHistoryModal() {
+            document.getElementById('history-modal').classList.add('hidden');
+        }
+
+        // =====================================================================
+        // SIMULADOR DE SCRAPING / ACTUALIZACIÓN MANUAL
+        // =====================================================================
+        function openScraperModal() {
+            const select = document.getElementById('sim-sku-select');
+            select.innerHTML = refrigeratorsData.map(item => 
+                `<option value="${item.id}">${item.brand} - ${item.model} (${item.capacity}L)</option>`
+            ).join('');
+            populateCurrentSimPrice();
+            document.getElementById('scraper-modal').classList.remove('hidden');
+        }
+
+        function closeScraperModal() {
+            document.getElementById('scraper-modal').classList.add('hidden');
+        }
+
+        function populateCurrentSimPrice() {
+            const skuId = document.getElementById('sim-sku-select').value;
+            const ret = document.getElementById('sim-retailer-select').value;
+            const item = refrigeratorsData.find(d => d.id === skuId);
+            if (item) {
+                document.getElementById('sim-promo-price').value = item.prices[ret].promo;
+                document.getElementById('sim-list-price').value = item.prices[ret].list;
+                document.getElementById('sim-stock-select').value = item.prices[ret].stock.toString();
+            }
+        }
+
+        function handlePriceUpdate(e) {
+            e.preventDefault();
+            const skuId = document.getElementById('sim-sku-select').value;
+            const ret = document.getElementById('sim-retailer-select').value;
+            const newPromo = parseInt(document.getElementById('sim-promo-price').value);
+            const newList = parseInt(document.getElementById('sim-list-price').value);
+            const newStock = document.getElementById('sim-stock-select').value === 'true';
+
+            const item = refrigeratorsData.find(d => d.id === skuId);
+            if (item) {
+                item.prices[ret].promo = newPromo;
+                item.prices[ret].list = Math.max(newList, newPromo);
+                item.prices[ret].stock = newStock;
+                item.history[ret][item.history[ret].length - 1] = newPromo;
+            }
+
+            const now = new Date();
+            document.getElementById('last-update-time').innerHTML = 
+                `<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Hoy, ${now.toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })}`;
+
+            closeScraperModal();
+            applyFilters();
+            showToast(`Precio actualizado en ${retailerMeta[ret].name} para ${item.sku}`);
+        }
+
+        function simulateMarketFlashSale() {
+            const retailers = ['exito', 'jumbo', 'alkosto', 'falabella'];
+            const chosenRet = retailers[Math.floor(Math.random() * retailers.length)];
+            
+            refrigeratorsData.forEach(item => {
+                if (Math.random() > 0.45) {
+                    const discount = 0.90 + (Math.random() * 0.05); // 5% a 10% descuento adicional
+                    const updated = Math.round((item.prices[chosenRet].promo * discount) / 1000) * 1000;
+                    item.prices[chosenRet].promo = updated;
+                    item.history[chosenRet][item.history[chosenRet].length - 1] = updated;
+                }
+            });
+
+            closeScraperModal();
+            applyFilters();
+            showToast(`¡Simulación Flash Sale ejecutada en ${retailerMeta[chosenRet].name}! KPIs recalculados.`);
+        }
+
+        // =====================================================================
+        // EXPORTAR DATOS FILTRADOS A CSV
+        // =====================================================================
+        function exportToCSV() {
+            const headers = [
+                'SKU', 'Marca', 'Modelo', 'Tipo', 'Capacidad_Litros',
+                'Exito_COP', 'Jumbo_COP', 'Alkosto_COP', 'Falabella_COP',
+                'Mejor_Precio_COP', 'Retailer_Mas_Barato', 'Costo_Por_Litro_COP', 'Dispersion_Pct'
+            ];
+
+            const rows = state.filteredData.map(item => [
+                item.sku,
+                item.brand,
+                `"${item.model}"`,
+                item.type,
+                item.capacity,
+                item.prices.exito.stock ? item.prices.exito[state.priceMode] : 'Agotado',
+                item.prices.jumbo.stock ? item.prices.jumbo[state.priceMode] : 'Agotado',
+                item.prices.alkosto.stock ? item.prices.alkosto[state.priceMode] : 'Agotado',
+                item.prices.falabella.stock ? item.prices.falabella[state.priceMode] : 'Agotado',
+                item.metrics.minPrice || 'N/A',
+                item.metrics.minRetailer ? retailerMeta[item.metrics.minRetailer].name : 'N/A',
+                Math.round(item.metrics.pricePerLiter),
+                item.metrics.spreadPct.toFixed(2) + '%'
+            ]);
+
+            const csvContent = "\uFEFF" + [headers.join(','), ...rows.map(r => r.join(','))].join('\n');
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.setAttribute('href', url);
+            link.setAttribute('download', `Monitoreo_Precios_Neveras_Colombia_${new Date().toISOString().slice(0,10)}.csv`);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast('Reporte CSV descargado correctamente');
+        }
+
+        // Inicialización al cargar el DOM
+        window.addEventListener('DOMContentLoaded', () => {
+            generate30DayHistory();
+            initBrandCheckboxes();
+            applyFilters();
+        });
+    </script>
+</body>
+</html>
