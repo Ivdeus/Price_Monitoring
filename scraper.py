@@ -96,94 +96,98 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Doble intento: Intelligent Search + Catalog API con Referer)
+# 2. ÉXITO (Extracción __NEXT_DATA__ desde FastStore HTML)
 # ---------------------------------------------------------
+def _buscar_productos_recursivo(obj, encontrados):
+    """Recorre el árbol JSON de Next.js de Éxito buscando nodos de producto."""
+    if isinstance(obj, dict):
+        # Estructura típica de producto en FastStore / VTEX Next.js
+        if 'productName' in obj and 'items' in obj:
+            encontrados.append(obj)
+        elif 'name' in obj and 'offers' in obj and ('sku' in obj or 'gtin' in obj):
+            encontrados.append(obj)
+        for v in obj.values():
+            _buscar_productos_recursivo(v, encontrados)
+    elif isinstance(obj, list):
+        for item in obj:
+            _buscar_productos_recursivo(item, encontrados)
+
 def scrape_exito():
     items_out = []
-    exito_headers = {
-        "Accept": "application/json, text/plain, */*",
+    html_headers = {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "es-CO,es;q=0.9",
-        "Origin": "https://www.exito.com",
-        "Referer": "https://www.exito.com/s?q=nevera"
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
     }
+    urls_exito = [
+        "https://www.exito.com/electrodomesticos/refrigeracion/neveras?page=1",
+        "https://www.exito.com/electrodomesticos/refrigeracion/neveras?page=2",
+        "https://www.exito.com/electrodomesticos/refrigeracion/nevecones?page=1",
+        "https://www.exito.com/s?q=nevera&page=1"
+    ]
 
-    # Intento 1: Intelligent Search
-    for page in range(1, 5):
-        url = f"https://www.exito.com/api/io/_v/api/intelligent-search/product_search/?query=nevera&page={page}&count=40&locale=es-CO"
+    for url in urls_exito:
         try:
-            r = requests.get(url, headers=exito_headers, impersonate="chrome124", verify=False, timeout=20)
-            if r.status_code not in [200, 206, 406]:
-                print(f"[Exito IS] Status {r.status_code}")
-                break
-            data = r.json()
-            products = data.get('products', [])
-            if not products:
-                break
-            for p in products:
-                titulo = p.get('productName', '')
+            r = requests.get(url, headers=html_headers, impersonate="chrome124", verify=False, timeout=25)
+            if r.status_code != 200:
+                print(f"[Exito HTML] {url} -> Status {r.status_code}")
+                continue
+
+            m_next = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', r.text)
+            if not m_next:
+                print(f"[Exito HTML] Sin __NEXT_DATA__ en {url}")
+                continue
+
+            data_next = json.loads(m_next.group(1))
+            nodos = []
+            _buscar_productos_recursivo(data_next, nodos)
+
+            for p in nodos:
+                titulo = p.get('productName') or p.get('name') or ''
                 if not es_nevera_valida(titulo):
                     continue
                 litros = extraer_litros(titulo)
                 if not litros:
                     continue
-                offer = p['items'][0]['sellers'][0]['commertialOffer']
-                p_of = int(offer.get('Price', 0))
-                p_li = int(offer.get('ListPrice', p_of))
-                if p_of > 450000 and offer.get('AvailableQuantity', 0) > 0:
+
+                p_of, p_li = 0, 0
+                sku_ref = str(p.get('productReference') or p.get('sku') or p.get('productId') or '')
+                marca_raw = p.get('brand', '')
+                if isinstance(marca_raw, dict):
+                    marca_raw = marca_raw.get('name', '')
+
+                # Formato VTEX clásico dentro de Next
+                if 'items' in p and p['items']:
+                    offer = p['items'][0].get('sellers', [{}])[0].get('commertialOffer', {})
+                    p_of = int(offer.get('Price', 0))
+                    p_li = int(offer.get('ListPrice', p_of))
+                # Formato FastStore Schema.org (offers)
+                elif 'offers' in p:
+                    offers = p['offers']
+                    if isinstance(offers, dict):
+                        p_of = int(float(offers.get('lowPrice') or offers.get('price') or 0))
+                        p_li = int(float(offers.get('highPrice') or p_of))
+
+                if p_of > 450000:
                     items_out.append({
                         'fecha': FECHA_HOY,
                         'retailer': 'Exito',
-                        'marca': normalizar_marca(p.get('brand', ''), titulo),
-                        'sku': str(p.get('productReference') or p.get('productId')),
+                        'marca': normalizar_marca(marca_raw, titulo),
+                        'sku': sku_ref,
                         'nombre': titulo.strip(),
                         'litros': litros,
                         'tecnologia': clasificar_tech(titulo),
-                        'precio_lista': p_li,
+                        'precio_lista': p_li if p_li > 0 else p_of,
                         'precio_oferta': p_of
                     })
+            time.sleep(1)
         except Exception as e:
-            print(f"[Exito IS] Error: {e}")
-            break
-
-    # Intento 2 (Respaldo si Intelligent Search fue bloqueado): Catalog Search
-    if not items_out:
-        for start in range(0, 100, 50):
-            url = f"https://www.exito.com/api/catalog_system/pub/products/search/nevera?_from={start}&_to={start+49}"
-            try:
-                r = requests.get(url, headers=exito_headers, impersonate="chrome124", verify=False, timeout=20)
-                if r.status_code not in [200, 206]:
-                    print(f"[Exito Cat] Status {r.status_code}")
-                    break
-                for p in r.json():
-                    titulo = p.get('productName', '')
-                    if not es_nevera_valida(titulo):
-                        continue
-                    litros = extraer_litros(titulo)
-                    if not litros:
-                        continue
-                    offer = p['items'][0]['sellers'][0]['commertialOffer']
-                    p_of = int(offer.get('Price', 0))
-                    p_li = int(offer.get('ListPrice', p_of))
-                    if p_of > 450000 and offer.get('AvailableQuantity', 0) > 0:
-                        items_out.append({
-                            'fecha': FECHA_HOY,
-                            'retailer': 'Exito',
-                            'marca': normalizar_marca(p.get('brand', ''), titulo),
-                            'sku': str(p.get('productReference') or p.get('productId')),
-                            'nombre': titulo.strip(),
-                            'litros': litros,
-                            'tecnologia': clasificar_tech(titulo),
-                            'precio_lista': p_li,
-                            'precio_oferta': p_of
-                        })
-            except Exception as e:
-                print(f"[Exito Cat] Error: {e}")
-                break
+            print(f"[Exito HTML] Error en {url}: {e}")
 
     return items_out
 
 # ---------------------------------------------------------
-# 3. ALKOSTO (Algolia sin filtro restrictivo + Referer oficial)
+# 3. ALKOSTO (Algolia Direct Index)
 # ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
@@ -208,11 +212,10 @@ def scrape_alkosto():
     try:
         r = requests.post(algolia_url, headers=algolia_headers, json=payload, verify=False, timeout=20)
         if r.status_code != 200:
-            print(f"[Alkosto] Status {r.status_code}: {r.text[:200]}")
+            print(f"[Alkosto] Status {r.status_code}")
             return items_out
         results = r.json().get('results', [])
         hits = results[0].get('hits', []) if results else []
-        print(f"[Alkosto] Hits crudos de Algolia: {len(hits)}")
         for h in hits:
             titulo = h.get('name_text_es') or h.get('name') or ''
             if not es_nevera_valida(titulo):
@@ -302,41 +305,4 @@ def main():
         res = fn()
         print(f"{nombre}: {len(res)} neveras extraídas")
         if res:
-            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['litros']}L | ${res[0]['precio_oferta']:,}")
-        datos_hoy.extend(res)
-        time.sleep(1.5)
-
-    if not datos_hoy:
-        print("No se extrajeron registros hoy.")
-        return
-
-    df_hoy = pd.DataFrame(datos_hoy).drop_duplicates(subset=['fecha', 'retailer', 'sku'])
-
-    # Guardar / actualizar histórico acumulado en CSV
-    archivo_csv = 'historico_neveras.csv'
-    if os.path.exists(archivo_csv):
-        df_hist = pd.read_csv(archivo_csv)
-        df_hist = df_hist[df_hist['fecha'] != FECHA_HOY]
-        df_total = pd.concat([df_hist, df_hoy], ignore_index=True)
-    else:
-        df_total = df_hoy
-
-    df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
-    print(f"\nCSV histórico guardado: {len(df_total)} registros totales ({len(df_hoy)} hoy).")
-
-    # Reemplazar NaN por None para generar JSON 100% válido en JavaScript
-    df_hoy_clean = df_hoy.where(pd.notnull(df_hoy), None)
-    df_total_clean = df_total.tail(6000).where(pd.notnull(df_total.tail(6000)), None)
-
-    export_json = {
-        'ultima_actualizacion': datetime.now(TZ_CO).strftime('%Y-%m-%d %H:%M:%S COT'),
-        'fecha_corte': FECHA_HOY,
-        'precios_hoy': df_hoy_clean.to_dict(orient='records'),
-        'historico': df_total_clean.to_dict(orient='records')
-    }
-    with open('data_dashboard.json', 'w', encoding='utf-8') as f:
-        json.dump(export_json, f, ensure_ascii=False, indent=2, allow_nan=False)
-    print("JSON generado: data_dashboard.json listo para el dashboard.")
-
-if __name__ == '__main__':
-    main()
+            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['litros']}L
