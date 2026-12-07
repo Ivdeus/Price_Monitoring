@@ -97,65 +97,8 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Playwright Headless + Intercepción JSON / GraphQL)
+# 2. ÉXITO (Playwright Headless + Lectura DOM renderizado)
 # ---------------------------------------------------------
-def _extraer_nodos_exito(obj, items_out):
-    """Extrae productos desde respuestas GraphQL, Intelligent Search o Schema.org de Éxito."""
-    if isinstance(obj, dict):
-        # Caso A: Formato VTEX / Intelligent Search
-        if 'productName' in obj and 'items' in obj and isinstance(obj['items'], list) and obj['items']:
-            titulo = obj.get('productName', '')
-            if es_nevera_valida(titulo):
-                litros = extraer_litros(titulo)
-                if litros:
-                    sellers = obj['items'][0].get('sellers', [])
-                    if sellers:
-                        offer = sellers[0].get('commertialOffer', {})
-                        p_of = int(offer.get('Price', 0))
-                        p_li = int(offer.get('ListPrice', p_of))
-                        if p_of > 450000:
-                            items_out.append({
-                                'fecha': FECHA_HOY,
-                                'retailer': 'Exito',
-                                'marca': normalizar_marca(obj.get('brand', ''), titulo),
-                                'sku': str(obj.get('productReference') or obj.get('productId') or ''),
-                                'nombre': titulo.strip(),
-                                'litros': litros,
-                                'tecnologia': clasificar_tech(titulo),
-                                'precio_lista': p_li if p_li > 0 else p_of,
-                                'precio_oferta': p_of
-                            })
-
-        # Caso B: Formato FastStore GraphQL (node con name y offers)
-        elif 'name' in obj and 'offers' in obj and isinstance(obj['offers'], dict):
-            titulo = obj.get('name', '')
-            if es_nevera_valida(titulo):
-                litros = extraer_litros(titulo)
-                if litros:
-                    offers = obj['offers']
-                    p_of = int(float(offers.get('lowPrice') or offers.get('price') or 0))
-                    p_li = int(float(offers.get('highPrice') or p_of))
-                    marca_raw = obj.get('brand', {}).get('name', '') if isinstance(obj.get('brand'), dict) else str(obj.get('brand', ''))
-                    sku_ref = str(obj.get('sku') or obj.get('gtin') or obj.get('id') or titulo[:20])
-                    if p_of > 450000:
-                        items_out.append({
-                            'fecha': FECHA_HOY,
-                            'retailer': 'Exito',
-                            'marca': normalizar_marca(marca_raw, titulo),
-                            'sku': sku_ref,
-                            'nombre': titulo.strip(),
-                            'litros': litros,
-                            'tecnologia': clasificar_tech(titulo),
-                            'precio_lista': p_li if p_li > 0 else p_of,
-                            'precio_oferta': p_of
-                        })
-
-        for v in obj.values():
-            _extraer_nodos_exito(v, items_out)
-    elif isinstance(obj, list):
-        for el in obj:
-            _extraer_nodos_exito(el, items_out)
-
 def scrape_exito():
     items_out = []
     urls = [
@@ -167,57 +110,106 @@ def scrape_exito():
         with sync_playwright() as p:
             browser = p.chromium.launch(
                 headless=True,
-                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"]
+                args=[
+                    "--disable-blink-features=AutomationControlled",
+                    "--no-sandbox",
+                    "--disable-dev-shm-usage"
+                ]
             )
             context = browser.new_context(
-                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
                 locale="es-CO",
-                viewport={"width": 1366, "height": 768}
+                timezone_id="America/Bogota",
+                viewport={"width": 1366, "height": 900}
             )
+            context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
             page = context.new_page()
-
-            # Interceptar todas las respuestas JSON de red mientras navega
-            def handle_response(response):
-                try:
-                    ct = response.headers.get("content-type", "")
-                    if "application/json" in ct and response.status in [200, 206, 406]:
-                        if any(k in response.url for k in ["graphql", "intelligent-search", "product", "search"]):
-                            data = response.json()
-                            _extraer_nodos_exito(data, items_out)
-                except Exception:
-                    pass
-
-            page.on("response", handle_response)
 
             for url in urls:
                 try:
-                    page.goto(url, wait_until="domcontentloaded", timeout=35000)
-                    page.wait_for_timeout(4500)
-                    # Hacer scroll para disparar carga perezosa
-                    page.mouse.wheel(0, 2500)
-                    page.wait_for_timeout(2000)
+                    page.goto(url, wait_until="networkidle", timeout=40000)
+                    page.wait_for_timeout(3000)
+                    print(f"[Exito PW] Título cargado ({url}): {page.title()}")
 
-                    # También extraer scripts JSON-LD embebidos en el DOM
-                    ld_scripts = page.locator('script[type="application/ld+json"]').all_inner_texts()
-                    for raw_ld in ld_scripts:
-                        try:
-                            _extraer_nodos_exito(json.loads(raw_ld), items_out)
-                        except Exception:
-                            pass
+                    for y in range(600, 3600, 600):
+                        page.mouse.wheel(0, 600)
+                        page.wait_for_timeout(600)
+
+                    tarjetas = page.evaluate("""() => {
+                        const results = [];
+                        const links = Array.from(document.querySelectorAll('a[href*="/p"]'));
+                        const contenedoresVistos = new Set();
+
+                        for (const a of links) {
+                            let card = a.closest('article, li, div[class*="product"], div[class*="card"]');
+                            if (!card) card = a.parentElement?.parentElement;
+                            if (!card || contenedoresVistos.has(card)) continue;
+                            contenedoresVistos.add(card);
+
+                            const texto = card.innerText || '';
+                            if (!/nevera|nevec[oó]n/i.test(texto)) continue;
+
+                            const preciosMatch = texto.match(/\\$\\s*[\\d\\.]{6,10}/g) || [];
+                            const precios = preciosMatch
+                                .map(p => parseInt(p.replace(/[^\\d]/g, ''), 10))
+                                .filter(n => n > 450000 && n < 25000000);
+
+                            if (precios.length > 0) {
+                                results.push({
+                                    href: a.getAttribute('href') || '',
+                                    texto: texto,
+                                    precio_min: Math.min(...precios),
+                                    precio_max: Math.max(...precios)
+                                });
+                            }
+                        }
+                        return results;
+                    }""")
+
+                    print(f"[Exito PW] Tarjetas detectadas en {url}: {len(tarjetas)}")
+
+                    for t in tarjetas:
+                        lineas = [l.strip() for l in t['texto'].split('\n') if len(l.strip()) > 8]
+                        candidatos_titulo = [
+                            l for l in lineas
+                            if any(k in l.lower() for k in ['nevera', 'nevecon', 'nevecón']) and '$' not in l
+                        ]
+                        titulo = max(candidatos_titulo, key=len) if candidatos_titulo else (lineas[0] if lineas else '')
+
+                        if not es_nevera_valida(titulo):
+                            continue
+
+                        litros = extraer_litros(t['texto'])
+                        if not litros:
+                            continue
+
+                        sku_m = re.search(r'-(\d{5,9})/p', t['href'])
+                        sku_ref = sku_m.group(1) if sku_m else str(abs(hash(titulo)))[:8]
+
+                        items_out.append({
+                            'fecha': FECHA_HOY,
+                            'retailer': 'Exito',
+                            'marca': normalizar_marca('', t['texto']),
+                            'sku': sku_ref,
+                            'nombre': titulo,
+                            'litros': litros,
+                            'tecnologia': clasificar_tech(t['texto']),
+                            'precio_lista': t['precio_max'],
+                            'precio_oferta': t['precio_min']
+                        })
+
                 except Exception as e:
-                    print(f"[Exito PW] Error navegando {url}: {e}")
+                    print(f"[Exito PW] Error en {url}: {e}")
 
             browser.close()
     except Exception as e:
         print(f"[Exito PW] Error general: {e}")
 
-    # Deduplicar resultados de Éxito por SKU/nombre
     vistos = set()
     unicos = []
     for it in items_out:
-        clave = (it['sku'], it['precio_oferta'])
-        if clave not in vistos:
-            vistos.add(clave)
+        if it['sku'] not in vistos:
+            vistos.add(it['sku'])
             unicos.append(it)
     return unicos
 
