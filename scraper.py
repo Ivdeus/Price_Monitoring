@@ -1,5 +1,4 @@
 from curl_cffi import requests
-import requests as std_requests
 import urllib3
 import re
 import json
@@ -37,10 +36,15 @@ def extraer_litros(texto):
     return None
 
 def extraer_litros_exito(producto_dict, titulo):
-    """Busca los litros en el título y, si no están, en las especificaciones técnicas de VTEX."""
+    """Busca los litros en el título, en el nombre del item o en las especificaciones técnicas de VTEX."""
     val = extraer_litros(titulo)
     if val:
         return val
+
+    for item in producto_dict.get("items", []):
+        val_item = extraer_litros(item.get("name", ""))
+        if val_item:
+            return val_item
 
     for spec_key in producto_dict.get("allSpecifications", []):
         if any(k in spec_key.lower() for k in ["capacidad", "litros", "volumen"]):
@@ -114,7 +118,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (VTEX Catalog API por ruta de categoría)
+# 2. ÉXITO (VTEX Catalog API con curl_cffi TLS Chrome 124)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -123,21 +127,15 @@ def scrape_exito():
         "electrodomesticos/refrigeracion/neveras",
         "electrodomesticos/refrigeracion/nevecones",
     ]
-    exito_headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-        "Accept": "application/json",
-    }
-    page_size = 50
+    page_size = 25
 
     for cat_path in categorias:
         for pagina in range(8):
             desde = pagina * page_size
             hasta = desde + page_size - 1
-            url = f"{base_url}/{cat_path}"
-            params = {"_from": desde, "_to": hasta}
+            url = f"{base_url}/{cat_path}?_from={desde}&_to={hasta}"
             try:
-                r = std_requests.get(url, headers=exito_headers, params=params, timeout=20)
+                r = requests.get(url, impersonate="chrome124", verify=False, timeout=20)
                 if r.status_code in (200, 206):
                     data = r.json()
                 elif r.status_code == 416:
