@@ -26,14 +26,31 @@ MARCAS = [
 ]
 
 def extraer_litros(texto):
-    """Extrae capacidad en litros desde el nombre o especificaciones."""
+    """Extrae capacidad en litros desde el nombre."""
     if not texto:
         return None
-    match = re.search(r'(\d{2,3})\s*(?:l\b|lt\b|lts\b|litros\b)', texto.lower())
+    match = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:l\b|lt\b|lts\b|litros\b)', texto.lower())
     if match:
         val = int(match.group(1))
         if 80 <= val <= 850:
             return val
+    return None
+
+def extraer_litros_exito(producto_dict, titulo):
+    """Busca los litros en el título y, si no están, en las especificaciones técnicas de VTEX."""
+    val = extraer_litros(titulo)
+    if val:
+        return val
+
+    for spec_key in producto_dict.get("allSpecifications", []):
+        if any(k in spec_key.lower() for k in ["capacidad", "litros", "volumen"]):
+            vals = producto_dict.get(spec_key, [])
+            if vals:
+                m_spec = re.search(r'(\d{2,3})', str(vals[0]))
+                if m_spec:
+                    val_spec = int(m_spec.group(1))
+                    if 80 <= val_spec <= 850:
+                        return val_spec
     return None
 
 def normalizar_marca(marca_raw, titulo):
@@ -97,7 +114,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (VTEX Catalog API por ruta de categoría - Requests estándar)
+# 2. ÉXITO (VTEX Catalog API por ruta de categoría)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -113,7 +130,7 @@ def scrape_exito():
     page_size = 50
 
     for cat_path in categorias:
-        for pagina in range(6):
+        for pagina in range(8):
             desde = pagina * page_size
             hasta = desde + page_size - 1
             url = f"{base_url}/{cat_path}"
@@ -135,7 +152,7 @@ def scrape_exito():
                     titulo = p.get("productName", "")
                     if not es_nevera_valida(titulo):
                         continue
-                    litros = extraer_litros(titulo)
+                    litros = extraer_litros_exito(p, titulo)
                     if not litros:
                         continue
 
@@ -168,7 +185,7 @@ def scrape_exito():
 
                 if len(data) < page_size:
                     break
-                time.sleep(1.5)
+                time.sleep(2.0)
             except Exception as e:
                 print(f"[Exito] Error en {cat_path}: {e}")
                 break
@@ -308,7 +325,6 @@ def main():
     if os.path.exists(archivo_csv):
         df_hist = pd.read_csv(archivo_csv)
         retailers_activos = df_hoy['retailer'].unique().tolist()
-        # Conservar los registros de hoy de retailers que no respondieron en esta ejecución (ej. Éxito desde nube)
         df_hist = df_hist[~((df_hist['fecha'] == FECHA_HOY) & (df_hist['retailer'].isin(retailers_activos)))]
         df_total = pd.concat([df_hist, df_hoy], ignore_index=True)
     else:
