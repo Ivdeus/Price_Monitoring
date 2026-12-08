@@ -3,7 +3,7 @@ name: Monitoreo Diario Precios Neveras
 on:
   schedule:
     # Se ejecuta todos los días a las 11:00 UTC (6:00 AM hora Bogotá, UTC-5)
-    - cron: '0 11 * * *'
+    - cron: '23 11 * * *'
   workflow_dispatch:
 
 permissions:
