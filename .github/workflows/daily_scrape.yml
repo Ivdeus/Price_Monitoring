@@ -2,16 +2,12 @@ name: Monitoreo Diario Precios Neveras
 
 on:
   schedule:
-    # Se ejecuta todos los días a las 11:00 UTC (6:00 AM hora Bogotá, UTC-5)
-    - cron: '23 11 * * *'
+    # 11:17 UTC = 6:17 AM hora Bogotá (evita congestión de las :00)
+    - cron: '17 11 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
-
-concurrency:
-  group: scrape-prices-group
-  cancel-in-progress: true
 
 jobs:
   scrape-prices:
@@ -29,7 +25,7 @@ jobs:
       - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
-          pip install curl_cffi requests pandas pytz urllib3
+          pip install curl_cffi pandas pytz urllib3
 
       - name: Ejecutar Scraper de Retailers
         run: python scraper.py
@@ -39,4 +35,8 @@ jobs:
           git config --local user.email "bot-pricing@github.com"
           git config --local user.name "Pricing Bot"
           git add historico_neveras.csv data_dashboard.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática precios $(date +'%Y-%m-%d')" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "Actualización automática precios $(date +'%Y-%m-%d')"
+            git pull --rebase origin main
+            git push origin main
+          fi
