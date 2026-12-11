@@ -2,8 +2,8 @@ name: Monitoreo Diario Precios Neveras
 
 on:
   schedule:
-    # 11:17 UTC = 6:17 AM hora Bogotá (evita congestión de las :00)
-    - cron: '17 11 * * *'
+    # 13:10 UTC = 8:10 AM hora Bogotá (UTC-5)
+    - cron: '10 13 * * *'
   workflow_dispatch:
 
 permissions:
