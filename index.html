@@ -26,9 +26,12 @@
         </div>
         <p class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
       </div>
-      <div class="flex items-center gap-2">
-        <button onclick="exportCSV()" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-2 rounded-lg border border-slate-700 transition">
-          Exportar CSV Filtrado
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="exportCSV(false)" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-2 rounded-lg border border-slate-700 transition">
+          Exportar CSV Filtrado (Histórico)
+        </button>
+        <button onclick="exportCSV(true)" class="bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-medium px-3 py-2 rounded-lg border border-emerald-600 transition">
+          Histórico Completo CSV
         </button>
         <button onclick="cargarDatos(true)" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium px-3 py-2 rounded-lg transition">
           Refrescar Datos
@@ -207,31 +210,81 @@
 
     const fmtCOP = (v) => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(v || 0);
 
+    function parseCSV(text) {
+      const lines = text.replace(/^\uFEFF/, '').trim().split(/\r?\n/);
+      if (lines.length < 2) return [];
+      const headers = lines[0].split(',').map(h => h.trim().replace(/^"|"$/g, ''));
+      const rows = [];
+
+      for (let i = 1; i < lines.length; i++) {
+        if (!lines[i].trim()) continue;
+        const values = [];
+        let cur = '';
+        let inQuotes = false;
+        for (let ch of lines[i]) {
+          if (ch === '"') {
+            inQuotes = !inQuotes;
+          } else if (ch === ',' && !inQuotes) {
+            values.push(cur);
+            cur = '';
+          } else {
+            cur += ch;
+          }
+        }
+        values.push(cur);
+
+        const obj = {};
+        headers.forEach((h, idx) => {
+          obj[h] = (values[idx] ?? '').trim().replace(/^"|"$/g, '');
+        });
+        obj.litros = Number(obj.litros || obj.capacidad_l || 0);
+        obj.precio_lista = Number(obj.precio_lista || 0);
+        obj.precio_oferta = Number(obj.precio_oferta || 0);
+        rows.push(obj);
+      }
+      return rows;
+    }
+
     async function cargarDatos(force = false) {
       const badge = document.getElementById('status-badge');
       const tbody = document.getElementById('tabla-catalogo');
       try {
-        const res = await fetch(`data_dashboard.json?t=${Date.now()}`, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP ${res.status} al leer data_dashboard.json`);
+        const ts = Date.now();
+        const [resJson, resCsv] = await Promise.all([
+          fetch(`data_dashboard.json?t=${ts}`, { cache: 'no-store' }),
+          fetch(`historico_neveras.csv?t=${ts}`, { cache: 'no-store' }).catch(() => null)
+        ]);
 
-        const rawText = await res.text();
+        if (!resJson.ok) throw new Error(`HTTP ${resJson.status} al leer data_dashboard.json`);
+
+        const rawText = await resJson.text();
         const cleanText = rawText.replace(/:\s*NaN\b/g, ': null');
         const json = JSON.parse(cleanText);
 
         DATA_HOY = (Array.isArray(json.precios_hoy) ? json.precios_hoy : [])
           .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
-        DATA_HISTORICO = (Array.isArray(json.historico) ? json.historico : DATA_HOY)
-          .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
 
+        let histRows = [];
+        if (resCsv && resCsv.ok) {
+          const csvText = await resCsv.text();
+          histRows = parseCSV(csvText).filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
+        }
+
+        DATA_HISTORICO = histRows.length > 0
+          ? histRows
+          : (Array.isArray(json.historico) ? json.historico : DATA_HOY)
+              .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
+
+        const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
         badge.className = "text-xs px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-medium";
-        badge.textContent = `Datos en Vivo · ${json.ultima_actualizacion || json.fecha_corte}`;
+        badge.textContent = `Datos en Vivo · ${json.ultima_actualizacion || json.fecha_corte} (${fechasUnicas} días)`;
 
         poblarFiltroMarcas();
         aplicarFiltros();
       } catch (err) {
-        console.error("Error cargando data_dashboard.json:", err);
+        console.error("Error cargando datos:", err);
         badge.className = "text-xs px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40 font-medium";
-        badge.textContent = "Error leyendo JSON";
+        badge.textContent = "Error leyendo datos";
         tbody.innerHTML = `
           <tr><td colspan="9" class="py-8 text-center text-rose-600 text-xs">
             <b>Detalle técnico:</b> ${err.message}
@@ -254,7 +307,7 @@
       aplicarFiltros();
     }
 
-    function aplicarFiltros() {
+    function coincideConFiltros(item) {
       const marca = document.getElementById('filtro-marca').value;
       const retailer = document.getElementById('filtro-retailer').value;
       const tech = document.getElementById('filtro-tech').value;
@@ -262,14 +315,18 @@
       const maxL = parseInt(document.getElementById('filtro-max-l').value) || 9999;
       const q = document.getElementById('filtro-texto').value.toLowerCase().trim();
 
-      DATA_FILTRADA = DATA_HOY.filter(item => {
-        if (marca !== 'TODAS' && item.marca !== marca) return false;
-        if (retailer !== 'TODOS' && item.retailer !== retailer) return false;
-        if (tech !== 'TODAS' && item.tecnologia !== tech) return false;
-        if (item.litros < minL || item.litros > maxL) return false;
-        if (q && !(`${item.nombre} ${item.marca} ${item.sku}`.toLowerCase().includes(q))) return false;
-        return true;
-      }).sort((a, b) => a.precio_oferta - b.precio_oferta);
+      if (marca !== 'TODAS' && item.marca !== marca) return false;
+      if (retailer !== 'TODOS' && item.retailer !== retailer) return false;
+      if (tech !== 'TODAS' && item.tecnologia !== tech) return false;
+      if (Number(item.litros) < minL || Number(item.litros) > maxL) return false;
+      if (q && !(`${item.nombre} ${item.marca} ${item.sku}`.toLowerCase().includes(q))) return false;
+      return true;
+    }
+
+    function aplicarFiltros() {
+      DATA_FILTRADA = DATA_HOY
+        .filter(coincideConFiltros)
+        .sort((a, b) => a.precio_oferta - b.precio_oferta);
 
       actualizarKPIs();
       renderTablaCatalogo();
@@ -537,18 +594,39 @@
       });
     }
 
-    function exportCSV() {
-      if (!DATA_FILTRADA.length) return;
+    function exportCSV(completo = false) {
+      const fuente = completo
+        ? DATA_HISTORICO
+        : DATA_HISTORICO.filter(coincideConFiltros);
+
+      if (!fuente.length) {
+        alert('No hay registros históricos disponibles para exportar.');
+        return;
+      }
+
+      const ordenados = [...fuente].sort((a, b) =>
+        String(a.fecha).localeCompare(String(b.fecha)) ||
+        String(a.retailer).localeCompare(String(b.retailer)) ||
+        Number(a.precio_oferta) - Number(b.precio_oferta)
+      );
+
       const cols = ['fecha', 'retailer', 'marca', 'sku', 'nombre', 'litros', 'tecnologia', 'precio_lista', 'precio_oferta'];
       const rows = [cols.join(',')].concat(
-        DATA_FILTRADA.map(r => cols.map(c => `"${String(r[c] ?? '').replace(/"/g, '""')}"`).join(','))
+        ordenados.map(r => cols.map(c => `"${String(r[c] ?? '').replace(/"/g, '""')}"`).join(','))
       );
-      const blob = new Blob([rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+
+      const blob = new Blob(['\uFEFF' + rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
+      const hoy = new Date().toISOString().slice(0, 10);
       a.href = url;
-      a.download = `precios_neveras_${new Date().toISOString().slice(0, 10)}.csv`;
+      a.download = completo
+        ? `historico_neveras_completo_${hoy}.csv`
+        : `historico_neveras_filtrado_${hoy}.csv`;
+      document.body.appendChild(a);
       a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
     }
 
     window.addEventListener('DOMContentLoaded', () => cargarDatos());
