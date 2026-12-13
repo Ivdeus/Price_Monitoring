@@ -19,21 +19,27 @@
     <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
       <div>
         <div class="flex items-center gap-3">
-          <h1 class="text-xl md:text-2xl font-bold tracking-tight">RetailPrice IQ · Neveras Colombia</h1>
+          <h1 data-i18n="header_title" class="text-xl md:text-2xl font-bold tracking-tight">RetailPrice IQ · Neveras Colombia</h1>
           <span id="status-badge" class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 font-medium">
             Cargando datos...
           </span>
         </div>
-        <p class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
+        <p data-i18n="header_subtitle" class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
       </div>
       <div class="flex flex-wrap items-center gap-2">
-        <button onclick="exportCSV(false)" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-2 rounded-lg border border-slate-700 transition">
+        <!-- Selector de Idioma ES / EN -->
+        <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
+          <button id="btn-lang-es" onclick="setLanguage('es')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-blue-600 text-white transition">ES</button>
+          <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">EN</button>
+        </div>
+
+        <button data-i18n="btn_export_filtered" onclick="exportCSV(false)" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-2 rounded-lg border border-slate-700 transition">
           Exportar CSV Filtrado (Histórico)
         </button>
-        <button onclick="exportCSV(true)" class="bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-medium px-3 py-2 rounded-lg border border-emerald-600 transition">
+        <button data-i18n="btn_export_all" onclick="exportCSV(true)" class="bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-medium px-3 py-2 rounded-lg border border-emerald-600 transition">
           Histórico Completo CSV
         </button>
-        <button onclick="cargarDatos(true)" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium px-3 py-2 rounded-lg transition">
+        <button data-i18n="btn_refresh" onclick="cargarDatos(true)" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium px-3 py-2 rounded-lg transition">
           Refrescar Datos
         </button>
       </div>
@@ -46,16 +52,16 @@
     <section class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
         <div>
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Marca</label>
+          <label data-i18n="filter_brand" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Marca</label>
           <select id="filtro-marca" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
             <option value="TODAS">Todas las marcas</option>
           </select>
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Retailer</label>
+          <label data-i18n="filter_retailer" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Retailer</label>
           <select id="filtro-retailer" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
-            <option value="TODOS">Todos los canales</option>
+            <option data-i18n="opt_all_channels" value="TODOS">Todos los canales</option>
             <option value="Exito">Éxito</option>
             <option value="Jumbo">Jumbo</option>
             <option value="Alkosto">Alkosto</option>
@@ -64,66 +70,66 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Tecnología</label>
+          <label data-i18n="filter_tech" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Tecnología</label>
           <select id="filtro-tech" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
-            <option value="TODAS">Todas</option>
+            <option data-i18n="opt_all_tech" value="TODAS">Todas</option>
             <option value="No Frost">No Frost</option>
-            <option value="Nevecón">Nevecón</option>
-            <option value="Convencional">Convencional</option>
+            <option data-i18n="opt_sbs" value="Nevecón">Nevecón</option>
+            <option data-i18n="opt_conv" value="Convencional">Convencional</option>
           </select>
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Mín (L)</label>
+          <label data-i18n="filter_min_l" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Mín (L)</label>
           <input type="number" id="filtro-min-l" value="80" min="50" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Máx (L)</label>
+          <label data-i18n="filter_max_l" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Máx (L)</label>
           <input type="number" id="filtro-max-l" value="850" min="50" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Buscar Referencia</label>
+          <label data-i18n="filter_search" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Buscar Referencia</label>
           <input type="text" id="filtro-texto" placeholder="Ej. 404, Inverter, RT32..." oninput="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
       </div>
 
       <!-- Presets rápidos de capacidad -->
       <div class="flex flex-wrap items-center gap-2 mt-3 pt-3 border-t border-slate-100 text-xs">
-        <span class="text-slate-500 font-medium">Segmentos rápidos:</span>
-        <button onclick="setRango(80, 850)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Todos (80-850L)</button>
-        <button onclick="setRango(150, 260)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Compactas (150-260L)</button>
-        <button onclick="setRango(261, 380)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Medianas (261-380L)</button>
-        <button onclick="setRango(381, 480)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Familiares (381-480L)</button>
-        <button onclick="setRango(481, 850)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Nevecones (+480L)</button>
+        <span data-i18n="quick_segments" class="text-slate-500 font-medium">Segmentos rápidos:</span>
+        <button data-i18n="seg_all" onclick="setRango(80, 850)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Todos (80-850L)</button>
+        <button data-i18n="seg_compact" onclick="setRango(150, 260)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Compactas (150-260L)</button>
+        <button data-i18n="seg_medium" onclick="setRango(261, 380)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Medianas (261-380L)</button>
+        <button data-i18n="seg_family" onclick="setRango(381, 480)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Familiares (381-480L)</button>
+        <button data-i18n="seg_sbs" onclick="setRango(481, 850)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Nevecones (+480L)</button>
       </div>
     </section>
 
     <!-- KPIs Ejecutivos -->
     <section class="grid grid-cols-2 lg:grid-cols-5 gap-4">
       <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-        <p class="text-xs text-slate-500 font-medium">SKUs Monitoreados</p>
+        <p data-i18n="kpi_skus" class="text-xs text-slate-500 font-medium">SKUs Monitoreados</p>
         <p id="kpi-count" class="text-2xl font-bold text-slate-900 mt-1">0</p>
         <p id="kpi-stores" class="text-xs text-slate-400 mt-1">En canales activos</p>
       </div>
       <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-        <p class="text-xs text-slate-500 font-medium">Precio Oferta Promedio</p>
+        <p data-i18n="kpi_avg" class="text-xs text-slate-500 font-medium">Precio Oferta Promedio</p>
         <p id="kpi-avg" class="text-2xl font-bold text-slate-900 mt-1">$0</p>
         <p id="kpi-discount" class="text-xs text-emerald-600 mt-1">Descuento prom: 0%</p>
       </div>
       <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-        <p class="text-xs text-slate-500 font-medium">Precio Mínimo Detectado</p>
+        <p data-i18n="kpi_min" class="text-xs text-slate-500 font-medium">Precio Mínimo Detectado</p>
         <p id="kpi-min" class="text-2xl font-bold text-emerald-700 mt-1">$0</p>
         <p id="kpi-min-detail" class="text-xs text-slate-500 truncate mt-1">—</p>
       </div>
       <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-        <p class="text-xs text-slate-500 font-medium">Costo Promedio / Litro</p>
+        <p data-i18n="kpi_per_liter" class="text-xs text-slate-500 font-medium">Costo Promedio / Litro</p>
         <p id="kpi-per-liter" class="text-2xl font-bold text-blue-700 mt-1">$0/L</p>
-        <p class="text-xs text-slate-400 mt-1">Eficiencia volumétrica</p>
+        <p data-i18n="kpi_per_liter_sub" class="text-xs text-slate-400 mt-1">Eficiencia volumétrica</p>
       </div>
       <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-        <p class="text-xs text-slate-500 font-medium">Canal Más Competitivo</p>
+        <p data-i18n="kpi_leader" class="text-xs text-slate-500 font-medium">Canal Más Competitivo</p>
         <p id="kpi-leader" class="text-2xl font-bold text-slate-900 mt-1">—</p>
         <p id="kpi-leader-sub" class="text-xs text-slate-400 mt-1">Menor $/L promedio</p>
       </div>
@@ -131,9 +137,9 @@
 
     <!-- Navegación de Vistas -->
     <div class="border-b border-slate-200 flex gap-6 text-sm">
-      <button id="tab-btn-catalogo" onclick="cambiarTab('catalogo')" class="pb-3 tab-active">Catálogo & Precios en Vivo</button>
-      <button id="tab-btn-capacidad" onclick="cambiarTab('capacidad')" class="pb-3 text-slate-500 hover:text-slate-800">Comparador Intra-Capacidad (Entre Marcas)</button>
-      <button id="tab-btn-analytics" onclick="cambiarTab('analytics')" class="pb-3 text-slate-500 hover:text-slate-800">Posicionamiento & Histórico</button>
+      <button data-i18n="tab_catalog" id="tab-btn-catalogo" onclick="cambiarTab('catalogo')" class="pb-3 tab-active">Catálogo & Precios en Vivo</button>
+      <button data-i18n="tab_capacity" id="tab-btn-capacidad" onclick="cambiarTab('capacidad')" class="pb-3 text-slate-500 hover:text-slate-800">Comparador Intra-Capacidad (Entre Marcas)</button>
+      <button data-i18n="tab_analytics" id="tab-btn-analytics" onclick="cambiarTab('analytics')" class="pb-3 text-slate-500 hover:text-slate-800">Posicionamiento & Histórico</button>
     </div>
 
     <!-- VISTA 1: CATÁLOGO EN VIVO -->
@@ -142,15 +148,15 @@
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase text-slate-500">
-              <th class="py-3 px-4">Retailer</th>
-              <th class="py-3 px-4">Marca</th>
-              <th class="py-3 px-4">Referencia / Producto</th>
-              <th class="py-3 px-4 text-center">Capacidad</th>
-              <th class="py-3 px-4">Tecnología</th>
-              <th class="py-3 px-4 text-right">Precio Lista</th>
-              <th class="py-3 px-4 text-right">Precio Oferta</th>
-              <th class="py-3 px-4 text-right">$/Litro</th>
-              <th class="py-3 px-4 text-center">Evolución</th>
+              <th data-i18n="th_retailer" class="py-3 px-4">Retailer</th>
+              <th data-i18n="th_brand" class="py-3 px-4">Marca</th>
+              <th data-i18n="th_product" class="py-3 px-4">Referencia / Producto</th>
+              <th data-i18n="th_capacity" class="py-3 px-4 text-center">Capacidad</th>
+              <th data-i18n="th_tech" class="py-3 px-4">Tecnología</th>
+              <th data-i18n="th_list_price" class="py-3 px-4 text-right">Precio Lista</th>
+              <th data-i18n="th_offer_price" class="py-3 px-4 text-right">Precio Oferta</th>
+              <th data-i18n="th_per_liter" class="py-3 px-4 text-right">$/Litro</th>
+              <th data-i18n="th_trend" class="py-3 px-4 text-center">Evolución</th>
             </tr>
           </thead>
           <tbody id="tabla-catalogo" class="divide-y divide-slate-100 text-sm">
@@ -162,7 +168,7 @@
 
     <!-- VISTA 2: COMPARADOR INTRA-CAPACIDAD -->
     <section id="view-capacidad" class="hidden space-y-4">
-      <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-xs text-blue-800">
+      <div data-i18n="capacity_banner" class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-xs text-blue-800">
         <strong>Comparador Intra-Capacidad:</strong> Agrupa neveras con exactamente el mismo volumen en litros para comparar qué ofrece cada marca y retailer por el mismo tamaño.
       </div>
       <div id="contenedor-capacidad" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
@@ -171,14 +177,14 @@
     <!-- VISTA 3: ANALYTICS & HISTÓRICO -->
     <section id="view-analytics" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-6">
       <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
-        <h3 class="text-sm font-bold text-slate-800 mb-1">Dispersión: Capacidad (Litros) vs. Precio Oferta</h3>
-        <p class="text-xs text-slate-400 mb-4">Identifica oportunidades de valor por debajo de la curva de mercado</p>
+        <h3 data-i18n="chart_scatter_title" class="text-sm font-bold text-slate-800 mb-1">Dispersión: Capacidad (Litros) vs. Precio Oferta</h3>
+        <p data-i18n="chart_scatter_sub" class="text-xs text-slate-400 mb-4">Identifica oportunidades de valor por debajo de la curva de mercado</p>
         <div class="h-80"><canvas id="chart-scatter"></canvas></div>
       </div>
 
       <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
-        <h3 class="text-sm font-bold text-slate-800 mb-1">Evolución Histórica de Precio Promedio (COP)</h3>
-        <p class="text-xs text-slate-400 mb-4">Serie acumulada diariamente desde <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code></p>
+        <h3 data-i18n="chart_hist_title" class="text-sm font-bold text-slate-800 mb-1">Evolución Histórica de Precio Promedio (COP)</h3>
+        <p data-i18n="chart_hist_sub" class="text-xs text-slate-400 mb-4">Serie acumulada diariamente desde <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code></p>
         <div class="h-80"><canvas id="chart-history"></canvas></div>
       </div>
     </section>
@@ -204,9 +210,199 @@
     let DATA_HOY = [];
     let DATA_HISTORICO = [];
     let DATA_FILTRADA = [];
+    let LAST_META = { fecha: '', dias: 0, loaded: false, error: null };
     let scatterChart = null;
     let historyChart = null;
     let skuHistoryChart = null;
+
+    const I18N = {
+      es: {
+        page_title: "Monitor de Precios Neveras Colombia | Retail Analytics",
+        header_title: "RetailPrice IQ · Neveras Colombia",
+        header_subtitle: "Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella",
+        status_loading: "Cargando datos...",
+        status_live: (fecha, dias) => `Datos en Vivo · ${fecha} (${dias} días)`,
+        status_error: "Error leyendo datos",
+        btn_export_filtered: "Exportar CSV Filtrado (Histórico)",
+        btn_export_all: "Histórico Completo CSV",
+        btn_refresh: "Refrescar Datos",
+        filter_brand: "Marca",
+        opt_all_brands: "Todas las marcas",
+        filter_retailer: "Retailer",
+        opt_all_channels: "Todos los canales",
+        filter_tech: "Tecnología",
+        opt_all_tech: "Todas",
+        opt_sbs: "Nevecón",
+        opt_conv: "Convencional",
+        filter_min_l: "Capacidad Mín (L)",
+        filter_max_l: "Capacidad Máx (L)",
+        filter_search: "Buscar Referencia",
+        search_placeholder: "Ej. 404, Inverter, RT32...",
+        quick_segments: "Segmentos rápidos:",
+        seg_all: "Todos (80-850L)",
+        seg_compact: "Compactas (150-260L)",
+        seg_medium: "Medianas (261-380L)",
+        seg_family: "Familiares (381-480L)",
+        seg_sbs: "Nevecones (+480L)",
+        kpi_skus: "SKUs Monitoreados",
+        kpi_stores_active: (n) => `En ${n} tienda(s) activa(s)`,
+        kpi_avg: "Precio Oferta Promedio",
+        kpi_discount_avg: (pct) => `Descuento prom: ${pct}%`,
+        kpi_min: "Precio Mínimo Detectado",
+        kpi_per_liter: "Costo Promedio / Litro",
+        kpi_per_liter_sub: "Eficiencia volumétrica",
+        kpi_leader: "Canal Más Competitivo",
+        kpi_leader_sub: (val) => `${val}/L promedio`,
+        kpi_leader_sub_empty: "Menor $/L promedio",
+        tab_catalog: "Catálogo & Precios en Vivo",
+        tab_capacity: "Comparador Intra-Capacidad (Entre Marcas)",
+        tab_analytics: "Posicionamiento & Histórico",
+        th_retailer: "Retailer",
+        th_brand: "Marca",
+        th_product: "Referencia / Producto",
+        th_capacity: "Capacidad",
+        th_tech: "Tecnología",
+        th_list_price: "Precio Lista",
+        th_offer_price: "Precio Oferta",
+        th_per_liter: "$/Litro",
+        th_trend: "Evolución",
+        table_loading: "Cargando catálogo real...",
+        table_empty: "No hay productos que coincidan con los filtros seleccionados.",
+        btn_view_curve: "Ver curva",
+        capacity_banner: "<strong>Comparador Intra-Capacidad:</strong> Agrupa neveras con exactamente el mismo volumen en litros para comparar qué ofrece cada marca y retailer por el mismo tamaño.",
+        capacity_empty: "Amplía el rango de filtros para visualizar grupos con múltiples referencias de la misma capacidad en litros.",
+        capacity_card_title: (l) => `Capacidad: ${l} Litros`,
+        capacity_card_options: (n) => `${n} opciones comparables`,
+        best_price: "MEJOR PRECIO",
+        chart_scatter_title: "Dispersión: Capacidad (Litros) vs. Precio Oferta",
+        chart_scatter_sub: "Identifica oportunidades de valor por debajo de la curva de mercado",
+        chart_hist_title: "Evolución Histórica de Precio Promedio (COP)",
+        chart_hist_sub: 'Serie acumulada diariamente desde <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code>',
+        axis_capacity: "Capacidad (Litros)",
+        axis_offer_price: "Precio Oferta (COP)",
+        series_offer: "Precio Oferta",
+        series_list: "Precio Lista",
+        alert_no_csv: "No hay registros históricos disponibles para exportar.",
+        tech_detail: "Detalle técnico:"
+      },
+      en: {
+        page_title: "Colombia Refrigerators Price Monitor | Retail Analytics",
+        header_title: "RetailPrice IQ · Colombia Refrigerators",
+        header_subtitle: "Automated competitive price monitoring across Éxito, Jumbo, Alkosto & Falabella",
+        status_loading: "Loading data...",
+        status_live: (fecha, dias) => `Live Data · ${fecha} (${dias} days)`,
+        status_error: "Error reading data",
+        btn_export_filtered: "Export Filtered CSV (History)",
+        btn_export_all: "Full Historical CSV",
+        btn_refresh: "Refresh Data",
+        filter_brand: "Brand",
+        opt_all_brands: "All brands",
+        filter_retailer: "Retailer",
+        opt_all_channels: "All channels",
+        filter_tech: "Technology",
+        opt_all_tech: "All",
+        opt_sbs: "Side-by-Side",
+        opt_conv: "Conventional",
+        filter_min_l: "Min Capacity (L)",
+        filter_max_l: "Max Capacity (L)",
+        filter_search: "Search SKU / Model",
+        search_placeholder: "E.g. 404, Inverter, RT32...",
+        quick_segments: "Quick segments:",
+        seg_all: "All (80-850L)",
+        seg_compact: "Compact (150-260L)",
+        seg_medium: "Medium (261-380L)",
+        seg_family: "Family (381-480L)",
+        seg_sbs: "Side-by-Side (+480L)",
+        kpi_skus: "Monitored SKUs",
+        kpi_stores_active: (n) => `Across ${n} active store(s)`,
+        kpi_avg: "Avg. Offer Price",
+        kpi_discount_avg: (pct) => `Avg. discount: ${pct}%`,
+        kpi_min: "Lowest Price Detected",
+        kpi_per_liter: "Avg. Cost / Liter",
+        kpi_per_liter_sub: "Volumetric efficiency",
+        kpi_leader: "Most Competitive Channel",
+        kpi_leader_sub: (val) => `${val}/L average`,
+        kpi_leader_sub_empty: "Lowest avg. $/L",
+        tab_catalog: "Live Catalog & Prices",
+        tab_capacity: "Intra-Capacity Comparator (Cross-Brand)",
+        tab_analytics: "Positioning & History",
+        th_retailer: "Retailer",
+        th_brand: "Brand",
+        th_product: "SKU / Product",
+        th_capacity: "Capacity",
+        th_tech: "Technology",
+        th_list_price: "List Price",
+        th_offer_price: "Offer Price",
+        th_per_liter: "$/Liter",
+        th_trend: "Trend",
+        table_loading: "Loading live catalog...",
+        table_empty: "No products match the selected filters.",
+        btn_view_curve: "View curve",
+        capacity_banner: "<strong>Intra-Capacity Comparator:</strong> Groups refrigerators with the exact same liter volume to compare what each brand and retailer offers for the same size.",
+        capacity_empty: "Widen the filter range to display groups with multiple models of the same liter capacity.",
+        capacity_card_title: (l) => `Capacity: ${l} Liters`,
+        capacity_card_options: (n) => `${n} comparable options`,
+        best_price: "BEST PRICE",
+        chart_scatter_title: "Scatter: Capacity (Liters) vs. Offer Price",
+        chart_scatter_sub: "Identify value opportunities below the market price curve",
+        chart_hist_title: "Historical Average Price Trend (COP)",
+        chart_hist_sub: 'Daily accumulated series from <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code>',
+        axis_capacity: "Capacity (Liters)",
+        axis_offer_price: "Offer Price (COP)",
+        series_offer: "Offer Price",
+        series_list: "List Price",
+        alert_no_csv: "No historical records available to export.",
+        tech_detail: "Technical detail:"
+      }
+    };
+
+    let currentLang = localStorage.getItem('pm_lang') || 'es';
+
+    function t(key, ...args) {
+      const val = I18N[currentLang]?.[key] ?? I18N.es[key] ?? key;
+      return typeof val === 'function' ? val(...args) : val;
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('pm_lang', lang);
+      document.documentElement.lang = lang;
+      document.title = t('page_title');
+
+      const btnEs = document.getElementById('btn-lang-es');
+      const btnEn = document.getElementById('btn-lang-en');
+      btnEs.className = lang === 'es'
+        ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-blue-600 text-white transition'
+        : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
+      btnEn.className = lang === 'en'
+        ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-blue-600 text-white transition'
+        : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (key === 'capacity_banner' || key === 'chart_hist_sub') {
+          el.innerHTML = t(key);
+        } else {
+          el.textContent = t(key);
+        }
+      });
+
+      document.getElementById('filtro-texto').placeholder = t('search_placeholder');
+
+      const badge = document.getElementById('status-badge');
+      if (LAST_META.error) {
+        badge.textContent = t('status_error');
+      } else if (LAST_META.loaded) {
+        badge.textContent = t('status_live', LAST_META.fecha, LAST_META.dias);
+      } else {
+        badge.textContent = t('status_loading');
+      }
+
+      if (DATA_HOY.length > 0) {
+        poblarFiltroMarcas();
+        aplicarFiltros();
+      }
+    }
 
     const fmtCOP = (v) => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(v || 0);
 
@@ -248,6 +444,7 @@
     async function cargarDatos(force = false) {
       const badge = document.getElementById('status-badge');
       const tbody = document.getElementById('tabla-catalogo');
+      badge.textContent = t('status_loading');
       try {
         const ts = Date.now();
         const [resJson, resCsv] = await Promise.all([
@@ -276,18 +473,22 @@
               .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
 
         const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
+        const fechaCorte = json.ultima_actualizacion || json.fecha_corte || '';
+        LAST_META = { fecha: fechaCorte, dias: fechasUnicas, loaded: true, error: null };
+
         badge.className = "text-xs px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-medium";
-        badge.textContent = `Datos en Vivo · ${json.ultima_actualizacion || json.fecha_corte} (${fechasUnicas} días)`;
+        badge.textContent = t('status_live', fechaCorte, fechasUnicas);
 
         poblarFiltroMarcas();
         aplicarFiltros();
       } catch (err) {
         console.error("Error cargando datos:", err);
+        LAST_META = { fecha: '', dias: 0, loaded: false, error: err.message };
         badge.className = "text-xs px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40 font-medium";
-        badge.textContent = "Error leyendo datos";
+        badge.textContent = t('status_error');
         tbody.innerHTML = `
           <tr><td colspan="9" class="py-8 text-center text-rose-600 text-xs">
-            <b>Detalle técnico:</b> ${err.message}
+            <b>${t('tech_detail')}</b> ${err.message}
           </td></tr>`;
       }
     }
@@ -296,7 +497,7 @@
       const select = document.getElementById('filtro-marca');
       const actual = select.value;
       const marcas = [...new Set(DATA_HOY.map(d => d.marca).filter(Boolean))].sort();
-      select.innerHTML = '<option value="TODAS">Todas las marcas</option>' +
+      select.innerHTML = `<option value="TODAS">${t('opt_all_brands')}</option>` +
         marcas.map(m => `<option value="${m}">${m}</option>`).join('');
       if (marcas.includes(actual)) select.value = actual;
     }
@@ -338,13 +539,16 @@
       const n = DATA_FILTRADA.length;
       document.getElementById('kpi-count').textContent = n;
       const canales = new Set(DATA_FILTRADA.map(d => d.retailer)).size;
-      document.getElementById('kpi-stores').textContent = `En ${canales} tienda(s) activa(s)`;
+      document.getElementById('kpi-stores').textContent = t('kpi_stores_active', canales);
 
       if (n === 0) {
         document.getElementById('kpi-avg').textContent = '$0';
+        document.getElementById('kpi-discount').textContent = t('kpi_discount_avg', '0');
         document.getElementById('kpi-min').textContent = '$0';
+        document.getElementById('kpi-min-detail').textContent = '—';
         document.getElementById('kpi-per-liter').textContent = '$0/L';
         document.getElementById('kpi-leader').textContent = '—';
+        document.getElementById('kpi-leader-sub').textContent = t('kpi_leader_sub_empty');
         return;
       }
 
@@ -367,18 +571,18 @@
       });
 
       document.getElementById('kpi-avg').textContent = fmtCOP(avg);
-      document.getElementById('kpi-discount').textContent = `Descuento prom: ${avgDesc.toFixed(1)}%`;
+      document.getElementById('kpi-discount').textContent = t('kpi_discount_avg', avgDesc.toFixed(1));
       document.getElementById('kpi-min').textContent = fmtCOP(minItem.precio_oferta);
       document.getElementById('kpi-min-detail').textContent = `${minItem.marca} ${minItem.litros}L · ${minItem.retailer}`;
       document.getElementById('kpi-per-liter').textContent = `${fmtCOP(avgPerLiter)}/L`;
       document.getElementById('kpi-leader').textContent = bestStore;
-      document.getElementById('kpi-leader-sub').textContent = bestVal < Infinity ? `${fmtCOP(bestVal)}/L promedio` : '—';
+      document.getElementById('kpi-leader-sub').textContent = bestVal < Infinity ? t('kpi_leader_sub', fmtCOP(bestVal)) : '—';
     }
 
     function renderTablaCatalogo() {
       const tbody = document.getElementById('tabla-catalogo');
       if (DATA_FILTRADA.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">No hay productos que coincidan con los filtros seleccionados.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">${t('table_empty')}</td></tr>`;
         return;
       }
 
@@ -421,7 +625,7 @@
             <td class="py-3 px-4 text-right text-xs font-medium text-blue-700">${fmtCOP(ppl)}/L</td>
             <td class="py-3 px-4 text-center">
               <button onclick="verHistoricoSKU('${item.retailer}', '${item.sku}')" class="px-2.5 py-1 text-xs rounded bg-slate-100 hover:bg-blue-100 text-slate-700 hover:text-blue-700 transition">
-                Ver curva
+                ${t('btn_view_curve')}
               </button>
             </td>
           </tr>
@@ -444,7 +648,7 @@
 
       if (litrosOrdenados.length === 0) {
         cont.innerHTML = `<div class="col-span-2 bg-white p-6 rounded-xl border border-slate-200 text-center text-sm text-slate-500">
-          Amplía el rango de filtros para visualizar grupos con múltiples referencias de la misma capacidad en litros.
+          ${t('capacity_empty')}
         </div>`;
         return;
       }
@@ -455,12 +659,12 @@
         return `
           <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
             <div class="flex justify-between items-center border-b border-slate-100 pb-2 mb-3">
-              <h4 class="font-bold text-slate-900">Capacidad: ${litros} Litros</h4>
-              <span class="text-xs text-slate-500">${items.length} opciones comparables</span>
+              <h4 class="font-bold text-slate-900">${t('capacity_card_title', litros)}</h4>
+              <span class="text-xs text-slate-500">${t('capacity_card_options', items.length)}</span>
             </div>
             <div class="space-y-2">
               ${items.map((it, idx) => {
-                const diff = idx === 0 ? 'MEJOR PRECIO' : `+${(((it.precio_oferta - minP) / minP) * 100).toFixed(1)}%`;
+                const diff = idx === 0 ? t('best_price') : `+${(((it.precio_oferta - minP) / minP) * 100).toFixed(1)}%`;
                 return `
                   <div class="flex items-center justify-between text-xs p-2 rounded-lg ${idx === 0 ? 'bg-emerald-50 border border-emerald-200' : 'bg-slate-50'}">
                     <div class="pr-2">
@@ -507,8 +711,8 @@
             }
           },
           scales: {
-            x: { title: { display: true, text: 'Capacidad (Litros)' } },
-            y: { title: { display: true, text: 'Precio Oferta (COP)' } }
+            x: { title: { display: true, text: t('axis_capacity') } },
+            y: { title: { display: true, text: t('axis_offer_price') } }
           }
         }
       });
@@ -562,7 +766,7 @@
           labels: serie.map(s => s.fecha),
           datasets: [
             {
-              label: 'Precio Oferta',
+              label: t('series_offer'),
               data: serie.map(s => s.precio_oferta),
               borderColor: '#2563eb',
               backgroundColor: 'rgba(37,99,235,0.1)',
@@ -570,7 +774,7 @@
               tension: 0.2
             },
             {
-              label: 'Precio Lista',
+              label: t('series_list'),
               data: serie.map(s => s.precio_lista || s.precio_oferta),
               borderColor: '#94a3b8',
               borderDash: [5, 5],
@@ -600,7 +804,7 @@
         : DATA_HISTORICO.filter(coincideConFiltros);
 
       if (!fuente.length) {
-        alert('No hay registros históricos disponibles para exportar.');
+        alert(t('alert_no_csv'));
         return;
       }
 
@@ -629,7 +833,10 @@
       URL.revokeObjectURL(url);
     }
 
-    window.addEventListener('DOMContentLoaded', () => cargarDatos());
+    window.addEventListener('DOMContentLoaded', () => {
+      setLanguage(currentLang);
+      cargarDatos();
+    });
   </script>
 </body>
 </html>
