@@ -118,69 +118,103 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (VTEX Catalog API con curl_cffi TLS Chrome 124)
+# 2. ÉXITO (Sesión VTEX + Fallback Intelligent Search con curl_cffi)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
+    seen_skus = set()
+
+    session = requests.Session(impersonate="chrome")
+    exito_headers = {
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
+        "Referer": "https://www.exito.com/electrodomesticos/refrigeracion/neveras",
+        "Origin": "https://www.exito.com",
+    }
+
+    # 1. Calentar sesión para obtener cookies de WAF/VTEX antes de consultar la API
+    try:
+        session.get(
+            "https://www.exito.com/electrodomesticos/refrigeracion/neveras",
+            headers={"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"},
+            verify=False,
+            timeout=20
+        )
+        time.sleep(1.2)
+    except Exception as e:
+        print(f"[Exito] Aviso warm-up cookies: {e}")
+
+    def procesar_productos_vtex(lista_productos):
+        agregados = 0
+        for p in lista_productos:
+            titulo = p.get("productName", "")
+            if not es_nevera_valida(titulo):
+                continue
+            litros = extraer_litros_exito(p, titulo)
+            if not litros:
+                continue
+
+            marca = normalizar_marca(p.get("brand", ""), titulo)
+            product_id = p.get("productId", "")
+
+            for item in p.get("items", []):
+                sellers = item.get("sellers", [])
+                if not sellers:
+                    continue
+                oferta = sellers[0].get("commertialOffer", {})
+                p_of = int(oferta.get("Price") or 0)
+                p_li = int(oferta.get("ListPrice") or p_of)
+                disponible = oferta.get("AvailableQuantity", 0)
+
+                if p_of > 450000 and disponible > 0:
+                    sku_val = str(item.get("itemId") or p.get("productReference") or product_id)
+                    if sku_val not in seen_skus:
+                        seen_skus.add(sku_val)
+                        items_out.append({
+                            "fecha": FECHA_HOY,
+                            "retailer": "Exito",
+                            "marca": marca,
+                            "sku": sku_val,
+                            "nombre": titulo.strip(),
+                            "litros": litros,
+                            "tecnologia": clasificar_tech(titulo),
+                            "precio_lista": p_li if p_li > 0 else p_of,
+                            "precio_oferta": p_of
+                        })
+                        agregados += 1
+                    break
+        return agregados
+
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     categorias = [
         "electrodomesticos/refrigeracion/neveras",
         "electrodomesticos/refrigeracion/nevecones",
     ]
     page_size = 25
+    bloqueado_classic = False
 
+    # Intento A: VTEX Catalog API con sesión y cookies activas
     for cat_path in categorias:
         for pagina in range(8):
             desde = pagina * page_size
             hasta = desde + page_size - 1
             url = f"{base_url}/{cat_path}?_from={desde}&_to={hasta}"
             try:
-                r = requests.get(url, impersonate="chrome124", verify=False, timeout=20)
+                r = session.get(url, headers=exito_headers, verify=False, timeout=20)
                 if r.status_code in (200, 206):
                     data = r.json()
                 elif r.status_code == 416:
                     break
                 else:
-                    print(f"[Exito] {cat_path} [{desde}-{hasta}] -> Status {r.status_code}")
+                    print(f"[Exito] Classic {cat_path} [{desde}-{hasta}] -> Status {r.status_code}")
+                    if r.status_code == 403:
+                        bloqueado_classic = True
                     break
 
                 if not data:
                     break
 
-                for p in data:
-                    titulo = p.get("productName", "")
-                    if not es_nevera_valida(titulo):
-                        continue
-                    litros = extraer_litros_exito(p, titulo)
-                    if not litros:
-                        continue
-
-                    marca = normalizar_marca(p.get("brand", ""), titulo)
-                    product_id = p.get("productId", "")
-
-                    for item in p.get("items", []):
-                        sellers = item.get("sellers", [])
-                        if not sellers:
-                            continue
-                        oferta = sellers[0].get("commertialOffer", {})
-                        p_of = int(oferta.get("Price") or 0)
-                        p_li = int(oferta.get("ListPrice") or p_of)
-                        disponible = oferta.get("AvailableQuantity", 0)
-
-                        if p_of > 450000 and disponible > 0:
-                            sku_val = str(item.get("itemId") or p.get("productReference") or product_id)
-                            items_out.append({
-                                "fecha": FECHA_HOY,
-                                "retailer": "Exito",
-                                "marca": marca,
-                                "sku": sku_val,
-                                "nombre": titulo.strip(),
-                                "litros": litros,
-                                "tecnologia": clasificar_tech(titulo),
-                                "precio_lista": p_li if p_li > 0 else p_of,
-                                "precio_oferta": p_of
-                            })
-                            break
+                procesar_productos_vtex(data)
 
                 if len(data) < page_size:
                     break
@@ -188,6 +222,30 @@ def scrape_exito():
             except Exception as e:
                 print(f"[Exito] Error en {cat_path}: {e}")
                 break
+
+    # Intento B (Fallback automático): VTEX IO Intelligent Search si Classic devuelve 403
+    if bloqueado_classic and not items_out:
+        print("[Exito] Activando fallback VTEX IO Intelligent Search...")
+        is_base = "https://www.exito.com/api/io/_v/api/intelligent-search/product_search"
+        for cat_path in categorias:
+            for page in range(1, 9):
+                url_is = f"{is_base}/{cat_path}?page={page}&count={page_size}&locale=es-CO"
+                try:
+                    r = session.get(url_is, headers=exito_headers, verify=False, timeout=20)
+                    if r.status_code != 200:
+                        print(f"[Exito IS] {cat_path} p.{page} -> Status {r.status_code}")
+                        break
+                    payload = r.json()
+                    productos = payload.get("products", [])
+                    if not productos:
+                        break
+                    procesar_productos_vtex(productos)
+                    if len(productos) < page_size:
+                        break
+                    time.sleep(1.5)
+                except Exception as e:
+                    print(f"[Exito IS] Error en {cat_path}: {e}")
+                    break
 
     return items_out
 
