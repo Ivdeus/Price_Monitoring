@@ -24,36 +24,44 @@ MARCAS = [
     'PANASONIC', 'PHILIPS', 'JBL', 'BOSE', 'SONOS', 'HARMAN KARDON', 'AIWA', 'HYUNDAI', 'CAIXUN'
 ]
 
+EXCLUIDOS_ACCESORIOS = [
+    'soporte', 'control remoto', 'control ', 'pedestal', 'pared', 'ruedas',
+    'brazo ', 'base ', 'cable ', 'antena', 'decodificador', 'chromecast',
+    'fire tv', 'roku', 'xiaomi tv stick', 'tv box', 'funda', 'forro',
+    'protector', 'limpiador', 'audifonos', 'audífonos', 'microfono', 'micrófono',
+    'proyector', 'camara', 'cámara', 'reloj', 'nevera', 'lavadora', 'secadora',
+    'adaptador', 'conector', 'splitter', 'hdmi', 'bateria', 'batería', 'pila'
+]
+
 def es_audio(titulo):
     t = titulo.lower()
+    if any(x in t for x in EXCLUIDOS_ACCESORIOS):
+        return False
     return any(k in t for k in [
         'barra de sonido', 'soundbar', 'torre de sonido', 'minicomponente',
-        'equipo de sonido', 'parlante', 'teatro en casa', 'subwoofer', 'baffle', 'bafle'
+        'equipo de sonido', 'teatro en casa', 'subwoofer'
     ])
 
-def es_tv_audio_valido(titulo):
+def es_tv_audio_valido(titulo, marca_raw=''):
     t = titulo.lower()
-    excluidos = [
-        'soporte', 'base ', 'control remoto', 'cable ', 'antena', 'decodificador',
-        'chromecast', 'fire tv', 'roku', 'xiaomi tv stick', 'tv box', 'funda', 'forro',
-        'protector', 'limpiador', 'audifonos', 'audífonos', 'microfono', 'micrófono',
-        'proyector', 'camara', 'cámara', 'reloj', 'nevera', 'lavadora'
-    ]
-    if any(x in t for x in excluidos):
+    m_raw = str(marca_raw or '').strip().upper()
+    if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA', '']:
+        return False
+    if any(x in t for x in EXCLUIDOS_ACCESORIOS):
         return False
     es_tv = any(k in t for k in [
-        'televisor', 'tv ', 'smart tv', 'qled', 'oled', 'uhd', 'nanocell',
-        'qned', 'full hd', 'fhd', 'hd ', 'mini led', 'miniled', 'crystal'
+        'televisor', 'smart tv', 'qled', 'oled', 'qned', 'nanocell',
+        'mini led', 'miniled', 'uled', 'crystal', 'uhd', 'full hd', 'fhd'
     ])
     return es_tv or es_audio(titulo)
 
-def extraer_capacidad_tv_audio(texto):
+def extraer_capacidad_tv_audio(texto, es_tv_forzado=False):
     """Extrae pulgadas (24-105) para TV o Watts RMS (50-2500) para Audio."""
     if not texto:
         return None
     t = texto.lower()
 
-    if es_audio(t):
+    if es_audio(t) and not es_tv_forzado:
         m_w = re.search(r'(\d{2,4})\s*(?:w\b|watts\b|vatios\b|rms\b)', t)
         if m_w:
             val = int(m_w.group(1))
@@ -61,33 +69,30 @@ def extraer_capacidad_tv_audio(texto):
                 return val
         return None
 
-    # 1. Pulgadas explícitas ("58 pulgadas", "58\"", "58''", "58 pulg")
     m_in = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:"|\'\'|″|pulgadas\b|pulg\b|in\b)', t)
     if m_in:
         val = int(m_in.group(1))
         if 24 <= val <= 105:
             return val
 
-    # 2. Palabra clave tv/televisor/smart tv seguida de número de pulgadas
     m_tv_num = re.search(r'(?:televisor|smart tv|tv)\s+(?:[a-z0-9]+\s+){0,2}(\d{2,3})\b', t)
     if m_tv_num:
         val = int(m_tv_num.group(1))
         if 24 <= val <= 105:
             return val
 
-    # 3. Código de modelo de TV que inicia con las pulgadas (ej. 58Q6QV, 50Q65V, 43Q45V, 65QN85C)
-    m_code = re.search(r'\b(24|32|40|42|43|48|50|55|58|60|65|70|75|77|83|85|98|100)(?:qled|oled|qned|uhd|fhd|hd|q\d|u\d|n\d|s\d|c\d|b\d|x\d|a\d)', t)
+    m_code = re.search(r'\b(24|32|40|42|43|48|50|55|58|60|65|70|75|77|83|85|98|100)(?:qled|oled|qned|uled|uhd|fhd|hd|q\d|u\d|n\d|s\d|c\d|b\d|x\d|a\d)', t)
     if m_code:
         return int(m_code.group(1))
 
     return None
 
-def extraer_capacidad_exito(producto_dict, titulo):
-    val = extraer_capacidad_tv_audio(titulo)
+def extraer_capacidad_exito(producto_dict, titulo, es_tv_forzado=False):
+    val = extraer_capacidad_tv_audio(titulo, es_tv_forzado=es_tv_forzado)
     if val:
         return val
     for item in producto_dict.get("items", []):
-        val_item = extraer_capacidad_tv_audio(item.get("name", ""))
+        val_item = extraer_capacidad_tv_audio(item.get("name", ""), es_tv_forzado=es_tv_forzado)
         if val_item:
             return val_item
     for spec_key in producto_dict.get("allSpecifications", []):
@@ -116,7 +121,7 @@ def clasificar_tech_tv_audio(titulo):
         return 'OLED'
     if any(k in t for k in ['mini led', 'miniled', 'qned', 'neo qled']):
         return 'Mini LED / QNED'
-    if 'qled' in t:
+    if any(k in t for k in ['qled', 'uled']):
         return 'QLED'
     if any(k in t for k in ['4k', 'uhd', 'ultra hd', 'nanocell', 'crystal']):
         return '4K UHD'
@@ -168,7 +173,8 @@ def scrape_jumbo():
                     break
                 for p in data:
                     titulo = p.get('productName', '')
-                    if not es_tv_audio_valido(titulo):
+                    marca_raw = p.get('brand', '')
+                    if not es_tv_audio_valido(titulo, marca_raw):
                         continue
                     cap = extraer_capacidad_tv_audio(titulo)
                     if not cap:
@@ -184,7 +190,7 @@ def scrape_jumbo():
                                     'retailer': 'Jumbo',
                                     'tipo_vendedor': tipo_v,
                                     'vendedor': vend_nom,
-                                    'marca': normalizar_marca(p.get('brand', ''), titulo),
+                                    'marca': normalizar_marca(marca_raw, titulo),
                                     'sku': sku_val,
                                     'nombre': titulo.strip(),
                                     'capacidad': cap,
@@ -198,7 +204,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Rutas de categoría VTEX verificadas con status 206)
+# 2. ÉXITO (Rutas de categoría VTEX + filtro anti-accesorios)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -223,16 +229,18 @@ def scrape_exito():
     except Exception as e:
         print(f"[Exito TV] Aviso warm-up cookies: {e}")
 
-    def procesar_productos_vtex(lista_productos):
+    def procesar_productos_vtex(lista_productos, es_tv_forzado=False):
+        agregados = 0
         for p in lista_productos:
             titulo = p.get("productName", "")
-            if not es_tv_audio_valido(titulo):
+            marca_raw = p.get("brand", "")
+            if not es_tv_audio_valido(titulo, marca_raw):
                 continue
-            cap = extraer_capacidad_exito(p, titulo)
+            cap = extraer_capacidad_exito(p, titulo, es_tv_forzado=es_tv_forzado)
             if not cap:
                 continue
 
-            marca = normalizar_marca(p.get("brand", ""), titulo)
+            marca = normalizar_marca(marca_raw, titulo)
             product_id = p.get("productId", "")
 
             for item in p.get("items", []):
@@ -254,18 +262,20 @@ def scrape_exito():
                             "precio_lista": p_li,
                             "precio_oferta": p_of
                         })
+                        agregados += 1
                     break
+        return agregados
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     rutas_cat = [
-        ("tecnologia/tv-y-video/televisores", 8),
-        ("tecnologia/televisores", 6),
-        ("tecnologia/audio/barras-de-sonido", 3),
-        ("tecnologia/audio/equipos-de-sonido", 3),
+        ("tecnologia/tv-y-video/televisores", 4, True),
+        ("tecnologia/televisores", 4, True),
+        ("tecnologia/audio/barras-de-sonido", 2, False),
+        ("tecnologia/audio/equipos-de-sonido", 2, False),
     ]
-    page_size = 25
+    page_size = 50
 
-    for cat_path, max_pags in rutas_cat:
+    for cat_path, max_pags, es_tv_forzado in rutas_cat:
         for pagina in range(max_pags):
             desde = pagina * page_size
             hasta = desde + page_size - 1
@@ -280,9 +290,11 @@ def scrape_exito():
                     print(f"[Exito TV] {cat_path} p.{pagina} -> HTTP {r.status_code}")
                     break
 
-                if not data:
+                if not isinstance(data, list) or not data:
                     break
-                procesar_productos_vtex(data)
+
+                n_ok = procesar_productos_vtex(data, es_tv_forzado=es_tv_forzado)
+                print(f"[Exito TV] {cat_path} p.{pagina} -> {len(data)} crudos, {n_ok} TVs/Audio")
                 if len(data) < page_size:
                     break
                 time.sleep(1.2)
@@ -321,7 +333,8 @@ def scrape_alkosto():
         for res_block in r.json().get('results', []):
             for h in res_block.get('hits', []):
                 titulo = h.get('name_text_es') or h.get('name') or ''
-                if not es_tv_audio_valido(titulo):
+                marca_raw = h.get('brand_text_es', '')
+                if not es_tv_audio_valido(titulo, marca_raw):
                     continue
                 cap = extraer_capacidad_tv_audio(titulo)
                 if not cap:
@@ -334,7 +347,7 @@ def scrape_alkosto():
                         'retailer': 'Alkosto',
                         'tipo_vendedor': 'Directo (1P)',
                         'vendedor': 'Alkosto',
-                        'marca': normalizar_marca(h.get('brand_text_es', ''), titulo),
+                        'marca': normalizar_marca(marca_raw, titulo),
                         'sku': str(h.get('code_string') or h.get('objectID')),
                         'nombre': titulo.strip(),
                         'capacidad': cap,
@@ -368,7 +381,8 @@ def scrape_falabella():
                     break
                 for p in results:
                     titulo = p.get('displayName', '')
-                    if not es_tv_audio_valido(titulo):
+                    marca_raw = p.get('brand', '')
+                    if not es_tv_audio_valido(titulo, marca_raw):
                         continue
                     cap = extraer_capacidad_tv_audio(titulo)
                     if not cap:
@@ -391,7 +405,7 @@ def scrape_falabella():
                             'retailer': 'Falabella',
                             'tipo_vendedor': 'Directo (1P)' if es_directo else 'Marketplace (3P)',
                             'vendedor': 'Falabella' if es_directo else seller_fala,
-                            'marca': normalizar_marca(p.get('brand', ''), titulo),
+                            'marca': normalizar_marca(marca_raw, titulo),
                             'sku': str(p.get('skuId') or p.get('productId')),
                             'nombre': titulo.strip(),
                             'capacidad': cap,
