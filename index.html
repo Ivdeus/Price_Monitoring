@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Monitor de Precios Neveras Colombia | Retail Analytics</title>
+  <title>Monitor de Precios Electrodomésticos Colombia | Retail Analytics</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
@@ -18,8 +18,8 @@
   <header class="bg-slate-900 text-white shadow-md">
     <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
       <div>
-        <div class="flex items-center gap-3">
-          <h1 data-i18n="header_title" class="text-xl md:text-2xl font-bold tracking-tight">RetailPrice IQ · Neveras Colombia</h1>
+        <div class="flex flex-wrap items-center gap-3">
+          <h1 id="header-title-el" class="text-xl md:text-2xl font-bold tracking-tight">RetailPrice IQ · Neveras Colombia</h1>
           <span id="status-badge" class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 font-medium">
             Cargando datos...
           </span>
@@ -27,6 +27,12 @@
         <p data-i18n="header_subtitle" class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
       </div>
       <div class="flex flex-wrap items-center gap-2">
+        <!-- Selector de Categoría REF / WM -->
+        <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
+          <button id="btn-cat-REF" onclick="setCategory('REF')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition">Neveras (REF)</button>
+          <button id="btn-cat-WM" onclick="setCategory('WM')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">Lavadoras (WM)</button>
+        </div>
+
         <!-- Selector de Idioma ES / EN -->
         <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
           <button id="btn-lang-es" onclick="setLanguage('es')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-blue-600 text-white transition">ES</button>
@@ -70,23 +76,20 @@
         </div>
 
         <div>
-          <label data-i18n="filter_tech" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Tecnología</label>
+          <label id="label-filter-tech" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Tecnología</label>
           <select id="filtro-tech" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
-            <option data-i18n="opt_all_tech" value="TODAS">Todas</option>
-            <option value="No Frost">No Frost</option>
-            <option data-i18n="opt_sbs" value="Nevecón">Nevecón</option>
-            <option data-i18n="opt_conv" value="Convencional">Convencional</option>
+            <option value="TODAS">Todas</option>
           </select>
         </div>
 
         <div>
-          <label data-i18n="filter_min_l" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Mín (L)</label>
-          <input type="number" id="filtro-min-l" value="80" min="50" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
+          <label id="label-filter-min" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Mín (L)</label>
+          <input type="number" id="filtro-min-l" value="80" min="1" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
-          <label data-i18n="filter_max_l" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Máx (L)</label>
-          <input type="number" id="filtro-max-l" value="850" min="50" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
+          <label id="label-filter-max" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Máx (L)</label>
+          <input type="number" id="filtro-max-l" value="850" min="1" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
@@ -96,13 +99,7 @@
       </div>
 
       <!-- Presets rápidos de capacidad -->
-      <div class="flex flex-wrap items-center gap-2 mt-3 pt-3 border-t border-slate-100 text-xs">
-        <span data-i18n="quick_segments" class="text-slate-500 font-medium">Segmentos rápidos:</span>
-        <button data-i18n="seg_all" onclick="setRango(80, 850)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Todos (80-850L)</button>
-        <button data-i18n="seg_compact" onclick="setRango(150, 260)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Compactas (150-260L)</button>
-        <button data-i18n="seg_medium" onclick="setRango(261, 380)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Medianas (261-380L)</button>
-        <button data-i18n="seg_family" onclick="setRango(381, 480)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Familiares (381-480L)</button>
-        <button data-i18n="seg_sbs" onclick="setRango(481, 850)" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">Nevecones (+480L)</button>
+      <div id="presets-container" class="flex flex-wrap items-center gap-2 mt-3 pt-3 border-t border-slate-100 text-xs">
       </div>
     </section>
 
@@ -124,9 +121,9 @@
         <p id="kpi-min-detail" class="text-xs text-slate-500 truncate mt-1">—</p>
       </div>
       <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-        <p data-i18n="kpi_per_liter" class="text-xs text-slate-500 font-medium">Costo Promedio / Litro</p>
+        <p id="kpi-unit-title" class="text-xs text-slate-500 font-medium">Costo Promedio / Litro</p>
         <p id="kpi-per-liter" class="text-2xl font-bold text-blue-700 mt-1">$0/L</p>
-        <p data-i18n="kpi_per_liter_sub" class="text-xs text-slate-400 mt-1">Eficiencia volumétrica</p>
+        <p id="kpi-unit-sub" class="text-xs text-slate-400 mt-1">Eficiencia volumétrica</p>
       </div>
       <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
         <p data-i18n="kpi_leader" class="text-xs text-slate-500 font-medium">Canal Más Competitivo</p>
@@ -152,10 +149,10 @@
               <th data-i18n="th_brand" class="py-3 px-4">Marca</th>
               <th data-i18n="th_product" class="py-3 px-4">Referencia / Producto</th>
               <th data-i18n="th_capacity" class="py-3 px-4 text-center">Capacidad</th>
-              <th data-i18n="th_tech" class="py-3 px-4">Tecnología</th>
+              <th id="th-tech-el" class="py-3 px-4">Tecnología</th>
               <th data-i18n="th_list_price" class="py-3 px-4 text-right">Precio Lista</th>
               <th data-i18n="th_offer_price" class="py-3 px-4 text-right">Precio Oferta</th>
-              <th data-i18n="th_per_liter" class="py-3 px-4 text-right">$/Litro</th>
+              <th id="th-unit-price-el" class="py-3 px-4 text-right">$/Litro</th>
               <th data-i18n="th_trend" class="py-3 px-4 text-center">Evolución</th>
             </tr>
           </thead>
@@ -168,8 +165,8 @@
 
     <!-- VISTA 2: COMPARADOR INTRA-CAPACIDAD -->
     <section id="view-capacidad" class="hidden space-y-4">
-      <div data-i18n="capacity_banner" class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-xs text-blue-800">
-        <strong>Comparador Intra-Capacidad:</strong> Agrupa neveras con exactamente el mismo volumen en litros para comparar qué ofrece cada marca y retailer por el mismo tamaño.
+      <div id="capacity-banner-el" class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-xs text-blue-800">
+        <strong>Comparador Intra-Capacidad:</strong> Agrupa referencias con exactamente la misma capacidad para comparar qué ofrece cada marca y retailer por el mismo tamaño.
       </div>
       <div id="contenedor-capacidad" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
@@ -177,14 +174,14 @@
     <!-- VISTA 3: ANALYTICS & HISTÓRICO -->
     <section id="view-analytics" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-6">
       <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
-        <h3 data-i18n="chart_scatter_title" class="text-sm font-bold text-slate-800 mb-1">Dispersión: Capacidad (Litros) vs. Precio Oferta</h3>
+        <h3 id="chart-scatter-title-el" class="text-sm font-bold text-slate-800 mb-1">Dispersión: Capacidad vs. Precio Oferta</h3>
         <p data-i18n="chart_scatter_sub" class="text-xs text-slate-400 mb-4">Identifica oportunidades de valor por debajo de la curva de mercado</p>
         <div class="h-80"><canvas id="chart-scatter"></canvas></div>
       </div>
 
       <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
         <h3 data-i18n="chart_hist_title" class="text-sm font-bold text-slate-800 mb-1">Evolución Histórica de Precio Promedio (COP)</h3>
-        <p data-i18n="chart_hist_sub" class="text-xs text-slate-400 mb-4">Serie acumulada diariamente desde <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code></p>
+        <p id="chart-hist-sub-el" class="text-xs text-slate-400 mb-4">Serie acumulada diariamente desde <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code></p>
         <div class="h-80"><canvas id="chart-history"></canvas></div>
       </div>
     </section>
@@ -215,10 +212,159 @@
     let historyChart = null;
     let skuHistoryChart = null;
 
+    const CATEGORIES = {
+      REF: {
+        jsonFile: 'data_dashboard.json',
+        csvFile: 'historico_neveras.csv',
+        csvColCap: 'litros',
+        minDefault: 80,
+        maxDefault: 850,
+        unitShort: 'L',
+        es: {
+          catBtn: 'Neveras (REF)',
+          pageTitle: 'Monitor de Precios Neveras Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Neveras Colombia',
+          techLabel: 'Tecnología',
+          techHeader: 'Tecnología',
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'No Frost', label: 'No Frost' },
+            { value: 'Nevecón', label: 'Nevecón' },
+            { value: 'Convencional', label: 'Convencional' }
+          ],
+          minLabel: 'Capacidad Mín (L)',
+          maxLabel: 'Capacidad Máx (L)',
+          placeholder: 'Ej. 404, Inverter, RT32...',
+          presets: [
+            { label: 'Todos (80-850L)', min: 80, max: 850 },
+            { label: 'Compactas (150-260L)', min: 150, max: 260 },
+            { label: 'Medianas (261-380L)', min: 261, max: 380 },
+            { label: 'Familiares (381-480L)', min: 381, max: 480 },
+            { label: 'Nevecones (+480L)', min: 481, max: 850 }
+          ],
+          kpiUnitTitle: 'Costo Promedio / Litro',
+          kpiUnitSub: 'Eficiencia volumétrica',
+          kpiLeaderEmpty: 'Menor $/L promedio',
+          thUnitPrice: '$/Litro',
+          capBanner: '<strong>Comparador Intra-Capacidad:</strong> Agrupa neveras con exactamente el mismo volumen en litros para comparar qué ofrece cada marca y retailer por el mismo tamaño.',
+          capEmpty: 'Amplía el rango de filtros para visualizar grupos con múltiples referencias de la misma capacidad en litros.',
+          capCardTitle: (v) => `Capacidad: ${v} Litros`,
+          scatterTitle: 'Dispersión: Capacidad (Litros) vs. Precio Oferta',
+          axisCap: 'Capacidad (Litros)'
+        },
+        en: {
+          catBtn: 'Refrigerators (REF)',
+          pageTitle: 'Colombia Refrigerators Price Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia Refrigerators',
+          techLabel: 'Technology',
+          techHeader: 'Technology',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'No Frost', label: 'No Frost' },
+            { value: 'Nevecón', label: 'Side-by-Side' },
+            { value: 'Convencional', label: 'Conventional' }
+          ],
+          minLabel: 'Min Capacity (L)',
+          maxLabel: 'Max Capacity (L)',
+          placeholder: 'E.g. 404, Inverter, RT32...',
+          presets: [
+            { label: 'All (80-850L)', min: 80, max: 850 },
+            { label: 'Compact (150-260L)', min: 150, max: 260 },
+            { label: 'Medium (261-380L)', min: 261, max: 380 },
+            { label: 'Family (381-480L)', min: 381, max: 480 },
+            { label: 'Side-by-Side (+480L)', min: 481, max: 850 }
+          ],
+          kpiUnitTitle: 'Avg. Cost / Liter',
+          kpiUnitSub: 'Volumetric efficiency',
+          kpiLeaderEmpty: 'Lowest avg. $/L',
+          thUnitPrice: '$/Liter',
+          capBanner: '<strong>Intra-Capacity Comparator:</strong> Groups refrigerators with the exact same liter volume to compare what each brand and retailer offers for the same size.',
+          capEmpty: 'Widen the filter range to display groups with multiple models of the same liter capacity.',
+          capCardTitle: (v) => `Capacity: ${v} Liters`,
+          scatterTitle: 'Scatter: Capacity (Liters) vs. Offer Price',
+          axisCap: 'Capacity (Liters)'
+        }
+      },
+      WM: {
+        jsonFile: 'data_dashboard_wm.json',
+        csvFile: 'historico_lavadoras.csv',
+        csvColCap: 'capacidad',
+        minDefault: 5,
+        maxDefault: 32,
+        unitShort: 'kg',
+        es: {
+          catBtn: 'Lavadoras (WM)',
+          pageTitle: 'Monitor de Precios Lavadoras Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Lavadoras Colombia',
+          techLabel: 'Tipo de Carga',
+          techHeader: 'Tipo / Carga',
+          techOptions: [
+            { value: 'TODAS', label: 'Todos' },
+            { value: 'Carga Superior', label: 'Carga Superior' },
+            { value: 'Carga Frontal', label: 'Carga Frontal' },
+            { value: 'Lavasecadora', label: 'Lavasecadora' },
+            { value: 'Secadora', label: 'Secadora' },
+            { value: 'Semiautomática', label: 'Semiautomática' }
+          ],
+          minLabel: 'Capacidad Mín (kg)',
+          maxLabel: 'Capacidad Máx (kg)',
+          placeholder: 'Ej. 18kg, Inverter, TurboDrum...',
+          presets: [
+            { label: 'Todas (5-32 kg)', min: 5, max: 32 },
+            { label: 'Compactas (7-12 kg)', min: 7, max: 12 },
+            { label: 'Medianas (13-17 kg)', min: 13, max: 17 },
+            { label: 'Familiares (18-21 kg)', min: 18, max: 21 },
+            { label: 'Gran Capacidad (+22 kg)', min: 22, max: 32 }
+          ],
+          kpiUnitTitle: 'Costo Promedio / Kilo',
+          kpiUnitSub: 'Costo por kg de carga',
+          kpiLeaderEmpty: 'Menor $/kg promedio',
+          thUnitPrice: '$/Kilo',
+          capBanner: '<strong>Comparador Intra-Capacidad:</strong> Agrupa lavadoras y secadoras con exactamente los mismos kilogramos de carga para comparar qué ofrece cada marca y retailer.',
+          capEmpty: 'Amplía el rango de filtros para visualizar grupos con múltiples referencias de los mismos kilogramos.',
+          capCardTitle: (v) => `Capacidad: ${v} kg`,
+          scatterTitle: 'Dispersión: Capacidad (kg) vs. Precio Oferta',
+          axisCap: 'Capacidad (kg)'
+        },
+        en: {
+          catBtn: 'Washing Machines (WM)',
+          pageTitle: 'Colombia Washing Machines Price Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia Washers & Dryers',
+          techLabel: 'Load Type',
+          techHeader: 'Load / Type',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Carga Superior', label: 'Top Load' },
+            { value: 'Carga Frontal', label: 'Front Load' },
+            { value: 'Lavasecadora', label: 'Washer-Dryer' },
+            { value: 'Secadora', label: 'Dryer' },
+            { value: 'Semiautomática', label: 'Twin Tub / Semi-Auto' }
+          ],
+          minLabel: 'Min Capacity (kg)',
+          maxLabel: 'Max Capacity (kg)',
+          placeholder: 'E.g. 18kg, Inverter, Front Load...',
+          presets: [
+            { label: 'All (5-32 kg)', min: 5, max: 32 },
+            { label: 'Compact (7-12 kg)', min: 7, max: 12 },
+            { label: 'Medium (13-17 kg)', min: 13, max: 17 },
+            { label: 'Family (18-21 kg)', min: 18, max: 21 },
+            { label: 'Heavy Duty (+22 kg)', min: 22, max: 32 }
+          ],
+          kpiUnitTitle: 'Avg. Cost / kg',
+          kpiUnitSub: 'Load capacity efficiency',
+          kpiLeaderEmpty: 'Lowest avg. $/kg',
+          thUnitPrice: '$/kg',
+          capBanner: '<strong>Intra-Capacity Comparator:</strong> Groups washers and dryers with the exact same kilogram load capacity to compare brands and retailers side by side.',
+          capEmpty: 'Widen the filter range to display groups with multiple models of the same kilogram capacity.',
+          capCardTitle: (v) => `Capacity: ${v} kg`,
+          scatterTitle: 'Scatter: Capacity (kg) vs. Offer Price',
+          axisCap: 'Capacity (kg)'
+        }
+      }
+    };
+
     const I18N = {
       es: {
-        page_title: "Monitor de Precios Neveras Colombia | Retail Analytics",
-        header_title: "RetailPrice IQ · Neveras Colombia",
         header_subtitle: "Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella",
         status_loading: "Cargando datos...",
         status_live: (fecha, dias) => `Datos en Vivo · ${fecha} (${dias} días)`,
@@ -230,30 +376,15 @@
         opt_all_brands: "Todas las marcas",
         filter_retailer: "Retailer",
         opt_all_channels: "Todos los canales",
-        filter_tech: "Tecnología",
-        opt_all_tech: "Todas",
-        opt_sbs: "Nevecón",
-        opt_conv: "Convencional",
-        filter_min_l: "Capacidad Mín (L)",
-        filter_max_l: "Capacidad Máx (L)",
         filter_search: "Buscar Referencia",
-        search_placeholder: "Ej. 404, Inverter, RT32...",
         quick_segments: "Segmentos rápidos:",
-        seg_all: "Todos (80-850L)",
-        seg_compact: "Compactas (150-260L)",
-        seg_medium: "Medianas (261-380L)",
-        seg_family: "Familiares (381-480L)",
-        seg_sbs: "Nevecones (+480L)",
         kpi_skus: "SKUs Monitoreados",
         kpi_stores_active: (n) => `En ${n} tienda(s) activa(s)`,
         kpi_avg: "Precio Oferta Promedio",
         kpi_discount_avg: (pct) => `Descuento prom: ${pct}%`,
         kpi_min: "Precio Mínimo Detectado",
-        kpi_per_liter: "Costo Promedio / Litro",
-        kpi_per_liter_sub: "Eficiencia volumétrica",
         kpi_leader: "Canal Más Competitivo",
-        kpi_leader_sub: (val) => `${val}/L promedio`,
-        kpi_leader_sub_empty: "Menor $/L promedio",
+        kpi_leader_sub: (val, unit) => `${val}/${unit} promedio`,
         tab_catalog: "Catálogo & Precios en Vivo",
         tab_capacity: "Comparador Intra-Capacidad (Entre Marcas)",
         tab_analytics: "Posicionamiento & Histórico",
@@ -261,24 +392,17 @@
         th_brand: "Marca",
         th_product: "Referencia / Producto",
         th_capacity: "Capacidad",
-        th_tech: "Tecnología",
         th_list_price: "Precio Lista",
         th_offer_price: "Precio Oferta",
-        th_per_liter: "$/Litro",
         th_trend: "Evolución",
         table_loading: "Cargando catálogo real...",
         table_empty: "No hay productos que coincidan con los filtros seleccionados.",
         btn_view_curve: "Ver curva",
-        capacity_banner: "<strong>Comparador Intra-Capacidad:</strong> Agrupa neveras con exactamente el mismo volumen en litros para comparar qué ofrece cada marca y retailer por el mismo tamaño.",
-        capacity_empty: "Amplía el rango de filtros para visualizar grupos con múltiples referencias de la misma capacidad en litros.",
-        capacity_card_title: (l) => `Capacidad: ${l} Litros`,
         capacity_card_options: (n) => `${n} opciones comparables`,
         best_price: "MEJOR PRECIO",
-        chart_scatter_title: "Dispersión: Capacidad (Litros) vs. Precio Oferta",
         chart_scatter_sub: "Identifica oportunidades de valor por debajo de la curva de mercado",
         chart_hist_title: "Evolución Histórica de Precio Promedio (COP)",
-        chart_hist_sub: 'Serie acumulada diariamente desde <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code>',
-        axis_capacity: "Capacidad (Litros)",
+        chart_hist_sub: (csv) => `Serie acumulada diariamente desde <code class="bg-slate-100 px-1 rounded">${csv}</code>`,
         axis_offer_price: "Precio Oferta (COP)",
         series_offer: "Precio Oferta",
         series_list: "Precio Lista",
@@ -286,8 +410,6 @@
         tech_detail: "Detalle técnico:"
       },
       en: {
-        page_title: "Colombia Refrigerators Price Monitor | Retail Analytics",
-        header_title: "RetailPrice IQ · Colombia Refrigerators",
         header_subtitle: "Automated competitive price monitoring across Éxito, Jumbo, Alkosto & Falabella",
         status_loading: "Loading data...",
         status_live: (fecha, dias) => `Live Data · ${fecha} (${dias} days)`,
@@ -299,30 +421,15 @@
         opt_all_brands: "All brands",
         filter_retailer: "Retailer",
         opt_all_channels: "All channels",
-        filter_tech: "Technology",
-        opt_all_tech: "All",
-        opt_sbs: "Side-by-Side",
-        opt_conv: "Conventional",
-        filter_min_l: "Min Capacity (L)",
-        filter_max_l: "Max Capacity (L)",
         filter_search: "Search SKU / Model",
-        search_placeholder: "E.g. 404, Inverter, RT32...",
         quick_segments: "Quick segments:",
-        seg_all: "All (80-850L)",
-        seg_compact: "Compact (150-260L)",
-        seg_medium: "Medium (261-380L)",
-        seg_family: "Family (381-480L)",
-        seg_sbs: "Side-by-Side (+480L)",
         kpi_skus: "Monitored SKUs",
         kpi_stores_active: (n) => `Across ${n} active store(s)`,
         kpi_avg: "Avg. Offer Price",
         kpi_discount_avg: (pct) => `Avg. discount: ${pct}%`,
         kpi_min: "Lowest Price Detected",
-        kpi_per_liter: "Avg. Cost / Liter",
-        kpi_per_liter_sub: "Volumetric efficiency",
         kpi_leader: "Most Competitive Channel",
-        kpi_leader_sub: (val) => `${val}/L average`,
-        kpi_leader_sub_empty: "Lowest avg. $/L",
+        kpi_leader_sub: (val, unit) => `${val}/${unit} average`,
         tab_catalog: "Live Catalog & Prices",
         tab_capacity: "Intra-Capacity Comparator (Cross-Brand)",
         tab_analytics: "Positioning & History",
@@ -330,24 +437,17 @@
         th_brand: "Brand",
         th_product: "SKU / Product",
         th_capacity: "Capacity",
-        th_tech: "Technology",
         th_list_price: "List Price",
         th_offer_price: "Offer Price",
-        th_per_liter: "$/Liter",
         th_trend: "Trend",
         table_loading: "Loading live catalog...",
         table_empty: "No products match the selected filters.",
         btn_view_curve: "View curve",
-        capacity_banner: "<strong>Intra-Capacity Comparator:</strong> Groups refrigerators with the exact same liter volume to compare what each brand and retailer offers for the same size.",
-        capacity_empty: "Widen the filter range to display groups with multiple models of the same liter capacity.",
-        capacity_card_title: (l) => `Capacity: ${l} Liters`,
         capacity_card_options: (n) => `${n} comparable options`,
         best_price: "BEST PRICE",
-        chart_scatter_title: "Scatter: Capacity (Liters) vs. Offer Price",
         chart_scatter_sub: "Identify value opportunities below the market price curve",
         chart_hist_title: "Historical Average Price Trend (COP)",
-        chart_hist_sub: 'Daily accumulated series from <code class="bg-slate-100 px-1 rounded">historico_neveras.csv</code>',
-        axis_capacity: "Capacity (Liters)",
+        chart_hist_sub: (csv) => `Daily accumulated series from <code class="bg-slate-100 px-1 rounded">${csv}</code>`,
         axis_offer_price: "Offer Price (COP)",
         series_offer: "Offer Price",
         series_list: "List Price",
@@ -357,17 +457,83 @@
     };
 
     let currentLang = localStorage.getItem('pm_lang') || 'es';
+    let currentCat = localStorage.getItem('pm_cat') || 'REF';
+    if (!CATEGORIES[currentCat]) currentCat = 'REF';
 
     function t(key, ...args) {
       const val = I18N[currentLang]?.[key] ?? I18N.es[key] ?? key;
       return typeof val === 'function' ? val(...args) : val;
     }
 
+    function catCfg() {
+      return CATEGORIES[currentCat];
+    }
+
+    function catText() {
+      return CATEGORIES[currentCat][currentLang] || CATEGORIES[currentCat].es;
+    }
+
+    function syncCategoryUI(resetRange = false) {
+      const cfg = catCfg();
+      const ct = catText();
+
+      document.title = ct.pageTitle;
+      document.getElementById('header-title-el').textContent = ct.headerTitle;
+      document.getElementById('btn-cat-REF').textContent = CATEGORIES.REF[currentLang].catBtn;
+      document.getElementById('btn-cat-WM').textContent = CATEGORIES.WM[currentLang].catBtn;
+
+      document.getElementById('btn-cat-REF').className = currentCat === 'REF'
+        ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition'
+        : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
+      document.getElementById('btn-cat-WM').className = currentCat === 'WM'
+        ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition'
+        : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
+
+      document.getElementById('label-filter-tech').textContent = ct.techLabel;
+      document.getElementById('th-tech-el').textContent = ct.techHeader;
+      const techSel = document.getElementById('filtro-tech');
+      const prevTech = techSel.value;
+      techSel.innerHTML = ct.techOptions.map(o => `<option value="${o.value}">${o.label}</option>`).join('');
+      if (ct.techOptions.some(o => o.value === prevTech)) techSel.value = prevTech;
+
+      document.getElementById('label-filter-min').textContent = ct.minLabel;
+      document.getElementById('label-filter-max').textContent = ct.maxLabel;
+      document.getElementById('filtro-texto').placeholder = ct.placeholder;
+
+      if (resetRange) {
+        document.getElementById('filtro-min-l').value = cfg.minDefault;
+        document.getElementById('filtro-max-l').value = cfg.maxDefault;
+        document.getElementById('filtro-texto').value = '';
+        document.getElementById('filtro-tech').value = 'TODAS';
+      }
+
+      const presetsHtml = `<span class="text-slate-500 font-medium">${t('quick_segments')}</span>` +
+        ct.presets.map(p => `<button onclick="setRango(${p.min}, ${p.max})" class="px-2.5 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700">${p.label}</button>`).join('');
+      document.getElementById('presets-container').innerHTML = presetsHtml;
+
+      document.getElementById('kpi-unit-title').textContent = ct.kpiUnitTitle;
+      document.getElementById('kpi-unit-sub').textContent = ct.kpiUnitSub;
+      document.getElementById('th-unit-price-el').textContent = ct.thUnitPrice;
+      document.getElementById('capacity-banner-el').innerHTML = ct.capBanner;
+      document.getElementById('chart-scatter-title-el').textContent = ct.scatterTitle;
+      document.getElementById('chart-hist-sub-el').innerHTML = t('chart_hist_sub', cfg.csvFile);
+    }
+
+    function setCategory(cat) {
+      if (!CATEGORIES[cat] || cat === currentCat) return;
+      currentCat = cat;
+      localStorage.setItem('pm_cat', cat);
+      DATA_HOY = [];
+      DATA_HISTORICO = [];
+      DATA_FILTRADA = [];
+      syncCategoryUI(true);
+      cargarDatos(true);
+    }
+
     function setLanguage(lang) {
       currentLang = lang;
       localStorage.setItem('pm_lang', lang);
       document.documentElement.lang = lang;
-      document.title = t('page_title');
 
       const btnEs = document.getElementById('btn-lang-es');
       const btnEn = document.getElementById('btn-lang-en');
@@ -380,14 +546,10 @@
 
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
-        if (key === 'capacity_banner' || key === 'chart_hist_sub') {
-          el.innerHTML = t(key);
-        } else {
-          el.textContent = t(key);
-        }
+        el.textContent = t(key);
       });
 
-      document.getElementById('filtro-texto').placeholder = t('search_placeholder');
+      syncCategoryUI(false);
 
       const badge = document.getElementById('status-badge');
       if (LAST_META.error) {
@@ -405,6 +567,20 @@
     }
 
     const fmtCOP = (v) => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(v || 0);
+
+    function normalizeRecord(raw) {
+      if (!raw) return null;
+      const cap = Number(raw.litros ?? raw.capacidad ?? raw.capacidad_l ?? 0);
+      const pOf = Number(raw.precio_oferta || 0);
+      const pLi = Number(raw.precio_lista || pOf);
+      if (pOf <= 0 || cap <= 0) return null;
+      return {
+        ...raw,
+        cap,
+        precio_oferta: pOf,
+        precio_lista: pLi > 0 ? pLi : pOf
+      };
+    }
 
     function parseCSV(text) {
       const lines = text.replace(/^\uFEFF/, '').trim().split(/\r?\n/);
@@ -433,44 +609,48 @@
         headers.forEach((h, idx) => {
           obj[h] = (values[idx] ?? '').trim().replace(/^"|"$/g, '');
         });
-        obj.litros = Number(obj.litros || obj.capacidad_l || 0);
-        obj.precio_lista = Number(obj.precio_lista || 0);
-        obj.precio_oferta = Number(obj.precio_oferta || 0);
-        rows.push(obj);
+        const norm = normalizeRecord(obj);
+        if (norm) rows.push(norm);
       }
       return rows;
     }
 
     async function cargarDatos(force = false) {
+      const cfg = catCfg();
       const badge = document.getElementById('status-badge');
       const tbody = document.getElementById('tabla-catalogo');
+      badge.className = "text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 font-medium";
       badge.textContent = t('status_loading');
+      tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">${t('table_loading')}</td></tr>`;
+
       try {
         const ts = Date.now();
         const [resJson, resCsv] = await Promise.all([
-          fetch(`data_dashboard.json?t=${ts}`, { cache: 'no-store' }),
-          fetch(`historico_neveras.csv?t=${ts}`, { cache: 'no-store' }).catch(() => null)
+          fetch(`${cfg.jsonFile}?t=${ts}`, { cache: 'no-store' }),
+          fetch(`${cfg.csvFile}?t=${ts}`, { cache: 'no-store' }).catch(() => null)
         ]);
 
-        if (!resJson.ok) throw new Error(`HTTP ${resJson.status} al leer data_dashboard.json`);
+        if (!resJson.ok) throw new Error(`HTTP ${resJson.status} al leer ${cfg.jsonFile}`);
 
         const rawText = await resJson.text();
         const cleanText = rawText.replace(/:\s*NaN\b/g, ': null');
         const json = JSON.parse(cleanText);
 
         DATA_HOY = (Array.isArray(json.precios_hoy) ? json.precios_hoy : [])
-          .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
+          .map(normalizeRecord)
+          .filter(Boolean);
 
         let histRows = [];
         if (resCsv && resCsv.ok) {
           const csvText = await resCsv.text();
-          histRows = parseCSV(csvText).filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
+          histRows = parseCSV(csvText);
         }
 
         DATA_HISTORICO = histRows.length > 0
           ? histRows
-          : (Array.isArray(json.historico) ? json.historico : DATA_HOY)
-              .filter(d => d && Number(d.precio_oferta) > 0 && Number(d.litros) > 0);
+          : (Array.isArray(json.historico) ? json.historico : [])
+              .map(normalizeRecord)
+              .filter(Boolean);
 
         const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
         const fechaCorte = json.ultima_actualizacion || json.fecha_corte || '';
@@ -519,7 +699,7 @@
       if (marca !== 'TODAS' && item.marca !== marca) return false;
       if (retailer !== 'TODOS' && item.retailer !== retailer) return false;
       if (tech !== 'TODAS' && item.tecnologia !== tech) return false;
-      if (Number(item.litros) < minL || Number(item.litros) > maxL) return false;
+      if (Number(item.cap) < minL || Number(item.cap) > maxL) return false;
       if (q && !(`${item.nombre} ${item.marca} ${item.sku}`.toLowerCase().includes(q))) return false;
       return true;
     }
@@ -536,6 +716,8 @@
     }
 
     function actualizarKPIs() {
+      const u = catCfg().unitShort;
+      const ct = catText();
       const n = DATA_FILTRADA.length;
       document.getElementById('kpi-count').textContent = n;
       const canales = new Set(DATA_FILTRADA.map(d => d.retailer)).size;
@@ -546,9 +728,9 @@
         document.getElementById('kpi-discount').textContent = t('kpi_discount_avg', '0');
         document.getElementById('kpi-min').textContent = '$0';
         document.getElementById('kpi-min-detail').textContent = '—';
-        document.getElementById('kpi-per-liter').textContent = '$0/L';
+        document.getElementById('kpi-per-liter').textContent = `$0/${u}`;
         document.getElementById('kpi-leader').textContent = '—';
-        document.getElementById('kpi-leader-sub').textContent = t('kpi_leader_sub_empty');
+        document.getElementById('kpi-leader-sub').textContent = ct.kpiLeaderEmpty;
         return;
       }
 
@@ -557,12 +739,12 @@
       const avgDesc = descuentos.reduce((s, x) => s + x, 0) / n;
 
       const minItem = DATA_FILTRADA[0];
-      const avgPerLiter = DATA_FILTRADA.reduce((s, d) => s + (Number(d.precio_oferta) / Number(d.litros)), 0) / n;
+      const avgPerUnit = DATA_FILTRADA.reduce((s, d) => s + (Number(d.precio_oferta) / Number(d.cap)), 0) / n;
 
       const byStore = {};
       DATA_FILTRADA.forEach(d => {
         if (!byStore[d.retailer]) byStore[d.retailer] = [];
-        byStore[d.retailer].push(Number(d.precio_oferta) / Number(d.litros));
+        byStore[d.retailer].push(Number(d.precio_oferta) / Number(d.cap));
       });
       let bestStore = '—', bestVal = Infinity;
       Object.entries(byStore).forEach(([st, arr]) => {
@@ -573,13 +755,14 @@
       document.getElementById('kpi-avg').textContent = fmtCOP(avg);
       document.getElementById('kpi-discount').textContent = t('kpi_discount_avg', avgDesc.toFixed(1));
       document.getElementById('kpi-min').textContent = fmtCOP(minItem.precio_oferta);
-      document.getElementById('kpi-min-detail').textContent = `${minItem.marca} ${minItem.litros}L · ${minItem.retailer}`;
-      document.getElementById('kpi-per-liter').textContent = `${fmtCOP(avgPerLiter)}/L`;
+      document.getElementById('kpi-min-detail').textContent = `${minItem.marca} ${minItem.cap}${u} · ${minItem.retailer}`;
+      document.getElementById('kpi-per-liter').textContent = `${fmtCOP(avgPerUnit)}/${u}`;
       document.getElementById('kpi-leader').textContent = bestStore;
-      document.getElementById('kpi-leader-sub').textContent = bestVal < Infinity ? t('kpi_leader_sub', fmtCOP(bestVal)) : '—';
+      document.getElementById('kpi-leader-sub').textContent = bestVal < Infinity ? t('kpi_leader_sub', fmtCOP(bestVal), u) : '—';
     }
 
     function renderTablaCatalogo() {
+      const u = catCfg().unitShort;
       const tbody = document.getElementById('tabla-catalogo');
       if (DATA_FILTRADA.length === 0) {
         tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">${t('table_empty')}</td></tr>`;
@@ -597,7 +780,7 @@
         const pLista = Number(item.precio_lista) || Number(item.precio_oferta);
         const pOferta = Number(item.precio_oferta);
         const dcto = pLista > pOferta ? Math.round(((pLista - pOferta) / pLista) * 100) : 0;
-        const ppl = Math.round(pOferta / Number(item.litros));
+        const ppu = Math.round(pOferta / Number(item.cap));
 
         return `
           <tr class="hover:bg-slate-50 transition">
@@ -612,7 +795,7 @@
               <div class="text-xs text-slate-400">SKU: ${item.sku}</div>
             </td>
             <td class="py-3 px-4 text-center">
-              <span class="px-2 py-0.5 bg-slate-100 rounded font-semibold text-slate-700">${item.litros} L</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded font-semibold text-slate-700">${item.cap} ${u}</span>
             </td>
             <td class="py-3 px-4 text-xs text-slate-600">${item.tecnologia || '—'}</td>
             <td class="py-3 px-4 text-right text-slate-400 line-through text-xs">
@@ -622,7 +805,7 @@
               <span class="font-bold text-slate-900">${fmtCOP(pOferta)}</span>
               ${dcto > 0 ? `<span class="ml-1 text-xs font-semibold text-emerald-600">-${dcto}%</span>` : ''}
             </td>
-            <td class="py-3 px-4 text-right text-xs font-medium text-blue-700">${fmtCOP(ppl)}/L</td>
+            <td class="py-3 px-4 text-right text-xs font-medium text-blue-700">${fmtCOP(ppu)}/${u}</td>
             <td class="py-3 px-4 text-center">
               <button onclick="verHistoricoSKU('${item.retailer}', '${item.sku}')" class="px-2.5 py-1 text-xs rounded bg-slate-100 hover:bg-blue-100 text-slate-700 hover:text-blue-700 transition">
                 ${t('btn_view_curve')}
@@ -634,32 +817,33 @@
     }
 
     function renderComparadorCapacidad() {
+      const ct = catText();
       const cont = document.getElementById('contenedor-capacidad');
       const grupos = {};
       DATA_FILTRADA.forEach(item => {
-        if (!grupos[item.litros]) grupos[item.litros] = [];
-        grupos[item.litros].push(item);
+        if (!grupos[item.cap]) grupos[item.cap] = [];
+        grupos[item.cap].push(item);
       });
 
-      const litrosOrdenados = Object.keys(grupos)
+      const capsOrdenadas = Object.keys(grupos)
         .map(Number)
-        .filter(l => grupos[l].length >= 2)
+        .filter(c => grupos[c].length >= 2)
         .sort((a, b) => a - b);
 
-      if (litrosOrdenados.length === 0) {
+      if (capsOrdenadas.length === 0) {
         cont.innerHTML = `<div class="col-span-2 bg-white p-6 rounded-xl border border-slate-200 text-center text-sm text-slate-500">
-          ${t('capacity_empty')}
+          ${ct.capEmpty}
         </div>`;
         return;
       }
 
-      cont.innerHTML = litrosOrdenados.map(litros => {
-        const items = grupos[litros].sort((a, b) => a.precio_oferta - b.precio_oferta);
+      cont.innerHTML = capsOrdenadas.map(capVal => {
+        const items = grupos[capVal].sort((a, b) => a.precio_oferta - b.precio_oferta);
         const minP = items[0].precio_oferta;
         return `
           <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
             <div class="flex justify-between items-center border-b border-slate-100 pb-2 mb-3">
-              <h4 class="font-bold text-slate-900">${t('capacity_card_title', litros)}</h4>
+              <h4 class="font-bold text-slate-900">${ct.capCardTitle(capVal)}</h4>
               <span class="text-xs text-slate-500">${t('capacity_card_options', items.length)}</span>
             </div>
             <div class="space-y-2">
@@ -685,6 +869,8 @@
     }
 
     function renderGraficos() {
+      const u = catCfg().unitShort;
+      const ct = catText();
       const ctxScatter = document.getElementById('chart-scatter').getContext('2d');
       if (scatterChart) scatterChart.destroy();
 
@@ -692,7 +878,7 @@
       const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella'];
       const datasets = stores.map(st => ({
         label: st,
-        data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({ x: d.litros, y: d.precio_oferta, label: `${d.marca} - ${d.nombre}` })),
+        data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({ x: d.cap, y: d.precio_oferta, label: `${d.marca} - ${d.nombre}` })),
         backgroundColor: palette[st] || '#64748b',
         pointRadius: 5
       }));
@@ -706,12 +892,12 @@
           plugins: {
             tooltip: {
               callbacks: {
-                label: (ctx) => `${ctx.dataset.label}: ${ctx.raw.x}L · ${fmtCOP(ctx.raw.y)} (${ctx.raw.label})`
+                label: (ctx) => `${ctx.dataset.label}: ${ctx.raw.x}${u} · ${fmtCOP(ctx.raw.y)} (${ctx.raw.label})`
               }
             }
           },
           scales: {
-            x: { title: { display: true, text: t('axis_capacity') } },
+            x: { title: { display: true, text: ct.axisCap } },
             y: { title: { display: true, text: t('axis_offer_price') } }
           }
         }
@@ -745,6 +931,7 @@
     }
 
     function verHistoricoSKU(retailer, sku) {
+      const u = catCfg().unitShort;
       const serie = DATA_HISTORICO
         .filter(d => d.retailer === retailer && String(d.sku) === String(sku))
         .sort((a, b) => a.fecha.localeCompare(b.fecha));
@@ -754,7 +941,7 @@
 
       document.getElementById('modal-retailer').textContent = retailer;
       document.getElementById('modal-titulo').textContent = ref.nombre;
-      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.litros} L · SKU ${sku}`;
+      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${sku}`;
       document.getElementById('modal-historico').classList.remove('hidden');
 
       const ctx = document.getElementById('chart-sku-history').getContext('2d');
@@ -799,6 +986,7 @@
     }
 
     function exportCSV(completo = false) {
+      const cfg = catCfg();
       const fuente = completo
         ? DATA_HISTORICO
         : DATA_HISTORICO.filter(coincideConFiltros);
@@ -814,19 +1002,24 @@
         Number(a.precio_oferta) - Number(b.precio_oferta)
       );
 
-      const cols = ['fecha', 'retailer', 'marca', 'sku', 'nombre', 'litros', 'tecnologia', 'precio_lista', 'precio_oferta'];
+      const capCol = cfg.csvColCap;
+      const cols = ['fecha', 'retailer', 'marca', 'sku', 'nombre', capCol, 'tecnologia', 'precio_lista', 'precio_oferta'];
       const rows = [cols.join(',')].concat(
-        ordenados.map(r => cols.map(c => `"${String(r[c] ?? '').replace(/"/g, '""')}"`).join(','))
+        ordenados.map(r => cols.map(c => {
+          const val = c === capCol ? (r[capCol] ?? r.cap ?? '') : (r[c] ?? '');
+          return `"${String(val).replace(/"/g, '""')}"`;
+        }).join(','))
       );
 
       const blob = new Blob(['\uFEFF' + rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       const hoy = new Date().toISOString().slice(0, 10);
+      const baseName = currentCat === 'WM' ? 'historico_lavadoras' : 'historico_neveras';
       a.href = url;
       a.download = completo
-        ? `historico_neveras_completo_${hoy}.csv`
-        : `historico_neveras_filtrado_${hoy}.csv`;
+        ? `${baseName}_completo_${hoy}.csv`
+        : `${baseName}_filtrado_${hoy}.csv`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -834,6 +1027,7 @@
     }
 
     window.addEventListener('DOMContentLoaded', () => {
+      syncCategoryUI(true);
       setLanguage(currentLang);
       cargarDatos();
     });
