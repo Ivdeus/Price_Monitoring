@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Monitor de Precios Electrodomésticos Colombia | Retail Analytics</title>
+  <title>RetailPrice IQ · Monitor de Precios Colombia</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
@@ -27,10 +27,11 @@
         <p data-i18n="header_subtitle" class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
       </div>
       <div class="flex flex-wrap items-center gap-2">
-        <!-- Selector de Categoría REF / WM -->
+        <!-- Selector de Categoría REF / WM / TV -->
         <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
           <button id="btn-cat-REF" onclick="setCategory('REF')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition">Neveras (REF)</button>
           <button id="btn-cat-WM" onclick="setCategory('WM')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">Lavadoras (WM)</button>
+          <button id="btn-cat-TV" onclick="setCategory('TV')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">TV & Audio</button>
         </div>
 
         <!-- Selector de Idioma ES / EN -->
@@ -93,12 +94,12 @@
 
         <div>
           <label id="label-filter-min" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Mín (L)</label>
-          <input type="number" id="filtro-min-l" value="80" min="1" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
+          <input type="number" id="filtro-min-l" value="80" min="1" max="3000" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
           <label id="label-filter-max" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Máx (L)</label>
-          <input type="number" id="filtro-max-l" value="850" min="1" max="900" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
+          <input type="number" id="filtro-max-l" value="850" min="1" max="3000" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
@@ -369,6 +370,86 @@
           scatterTitle: 'Scatter: Capacity (kg) vs. Offer Price',
           axisCap: 'Capacity (kg)'
         }
+      },
+      TV: {
+        jsonFile: 'data_dashboard_tv.json',
+        csvFile: 'historico_tv.csv',
+        csvColCap: 'capacidad',
+        minDefault: 24,
+        maxDefault: 105,
+        unitShort: '"',
+        es: {
+          catBtn: 'TV & Audio',
+          pageTitle: 'Monitor de Precios TV & Audio Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · TV & Audio Colombia',
+          techLabel: 'Panel / Categoría',
+          techHeader: 'Panel / Tipo',
+          techOptions: [
+            { value: 'TODAS', label: 'Todos' },
+            { value: 'OLED', label: 'OLED' },
+            { value: 'Mini LED / QNED', label: 'Mini LED / QNED' },
+            { value: 'QLED', label: 'QLED' },
+            { value: '4K UHD', label: '4K UHD' },
+            { value: 'HD / FHD', label: 'HD / FHD' },
+            { value: 'Audio / Soundbar', label: 'Audio / Soundbar' }
+          ],
+          minLabel: 'Pulgadas / Watts Mín',
+          maxLabel: 'Pulgadas / Watts Máx',
+          placeholder: 'Ej. 55, QLED, OLED, Soundbar...',
+          presets: [
+            { label: 'Todos TV (24-105")', min: 24, max: 105 },
+            { label: 'Compactos (32-43")', min: 32, max: 43 },
+            { label: 'Estándar (50-55")', min: 50, max: 55 },
+            { label: 'Gran Formato (65")', min: 65, max: 65 },
+            { label: 'Cine en Casa (70-100")', min: 70, max: 100 },
+            { label: 'Audio (100-2500W)', min: 100, max: 2500 }
+          ],
+          kpiUnitTitle: 'Costo Promedio / Unidad',
+          kpiUnitSub: 'Eficiencia por pulgada / W',
+          kpiLeaderEmpty: 'Menor $/" promedio',
+          thUnitPrice: '$/Unidad',
+          capBanner: '<strong>Comparador Intra-Tamaño:</strong> Agrupa televisores con exactamente las mismas pulgadas (o sistemas de audio con los mismos Watts) para comparar marca vs. retailer.',
+          capEmpty: 'Amplía el rango de filtros para visualizar grupos con múltiples referencias del mismo tamaño.',
+          capCardTitle: (v) => v > 105 ? `Potencia: ${v} Watts` : `Tamaño: ${v} Pulgadas`,
+          scatterTitle: 'Dispersión: Tamaño (") / Watts vs. Precio Oferta',
+          axisCap: 'Pulgadas / Watts RMS'
+        },
+        en: {
+          catBtn: 'TV & Audio',
+          pageTitle: 'Colombia TV & Audio Price Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia TV & Audio',
+          techLabel: 'Panel / Category',
+          techHeader: 'Panel / Type',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'OLED', label: 'OLED' },
+            { value: 'Mini LED / QNED', label: 'Mini LED / QNED' },
+            { value: 'QLED', label: 'QLED' },
+            { value: '4K UHD', label: '4K UHD' },
+            { value: 'HD / FHD', label: 'HD / FHD' },
+            { value: 'Audio / Soundbar', label: 'Audio / Soundbar' }
+          ],
+          minLabel: 'Min Inches / Watts',
+          maxLabel: 'Max Inches / Watts',
+          placeholder: 'E.g. 55, QLED, OLED, Soundbar...',
+          presets: [
+            { label: 'All TVs (24-105")', min: 24, max: 105 },
+            { label: 'Compact (32-43")', min: 32, max: 43 },
+            { label: 'Standard (50-55")', min: 50, max: 55 },
+            { label: 'Large (65")', min: 65, max: 65 },
+            { label: 'Home Cinema (70-100")', min: 70, max: 100 },
+            { label: 'Audio (100-2500W)', min: 100, max: 2500 }
+          ],
+          kpiUnitTitle: 'Avg. Cost / Unit',
+          kpiUnitSub: 'Price per inch / Watt',
+          kpiLeaderEmpty: 'Lowest avg. $/"',
+          thUnitPrice: '$/Unit',
+          capBanner: '<strong>Intra-Size Comparator:</strong> Groups TVs with the exact same screen inches (or audio systems with the same Watts) to compare brands and retailers side by side.',
+          capEmpty: 'Widen the filter range to display groups with multiple models of the same size.',
+          capCardTitle: (v) => v > 105 ? `Power: ${v} Watts` : `Screen Size: ${v} Inches`,
+          scatterTitle: 'Scatter: Size (") / Watts vs. Offer Price',
+          axisCap: 'Inches / Watts RMS'
+        }
       }
     };
 
@@ -492,21 +573,26 @@
       return CATEGORIES[currentCat][currentLang] || CATEGORIES[currentCat].es;
     }
 
+    function getUnitForItem(item) {
+      if (currentCat === 'TV') {
+        return (item && (item.tecnologia === 'Audio / Soundbar' || Number(item.cap) > 105)) ? 'W' : '"';
+      }
+      return catCfg().unitShort;
+    }
+
     function syncCategoryUI(resetRange = false) {
       const cfg = catCfg();
       const ct = catText();
 
       document.title = ct.pageTitle;
       document.getElementById('header-title-el').textContent = ct.headerTitle;
-      document.getElementById('btn-cat-REF').textContent = CATEGORIES.REF[currentLang].catBtn;
-      document.getElementById('btn-cat-WM').textContent = CATEGORIES.WM[currentLang].catBtn;
-
-      document.getElementById('btn-cat-REF').className = currentCat === 'REF'
-        ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition'
-        : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
-      document.getElementById('btn-cat-WM').className = currentCat === 'WM'
-        ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition'
-        : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
+      ['REF', 'WM', 'TV'].forEach(catKey => {
+        const btn = document.getElementById(`btn-cat-${catKey}`);
+        btn.textContent = CATEGORIES[catKey][currentLang].catBtn;
+        btn.className = currentCat === catKey
+          ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition'
+          : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
+      });
 
       document.getElementById('label-filter-tech').textContent = ct.techLabel;
       document.getElementById('th-tech-el').textContent = ct.techHeader;
@@ -745,7 +831,7 @@
     }
 
     function actualizarKPIs() {
-      const u = catCfg().unitShort;
+      const uDefault = catCfg().unitShort;
       const ct = catText();
       const n = DATA_FILTRADA.length;
       document.getElementById('kpi-count').textContent = n;
@@ -757,7 +843,7 @@
         document.getElementById('kpi-discount').textContent = t('kpi_discount_avg', '0');
         document.getElementById('kpi-min').textContent = '$0';
         document.getElementById('kpi-min-detail').textContent = '—';
-        document.getElementById('kpi-per-liter').textContent = `$0/${u}`;
+        document.getElementById('kpi-per-liter').textContent = `$0/${uDefault}`;
         document.getElementById('kpi-leader').textContent = '—';
         document.getElementById('kpi-leader-sub').textContent = ct.kpiLeaderEmpty;
         return;
@@ -768,6 +854,7 @@
       const avgDesc = descuentos.reduce((s, x) => s + x, 0) / n;
 
       const minItem = DATA_FILTRADA[0];
+      const uMin = getUnitForItem(minItem);
       const avgPerUnit = DATA_FILTRADA.reduce((s, d) => s + (Number(d.precio_oferta) / Number(d.cap)), 0) / n;
 
       const byStore = {};
@@ -784,14 +871,13 @@
       document.getElementById('kpi-avg').textContent = fmtCOP(avg);
       document.getElementById('kpi-discount').textContent = t('kpi_discount_avg', avgDesc.toFixed(1));
       document.getElementById('kpi-min').textContent = fmtCOP(minItem.precio_oferta);
-      document.getElementById('kpi-min-detail').textContent = `${minItem.marca} ${minItem.cap}${u} · ${minItem.retailer}`;
-      document.getElementById('kpi-per-liter').textContent = `${fmtCOP(avgPerUnit)}/${u}`;
+      document.getElementById('kpi-min-detail').textContent = `${minItem.marca} ${minItem.cap}${uMin} · ${minItem.retailer}`;
+      document.getElementById('kpi-per-liter').textContent = `${fmtCOP(avgPerUnit)}/${uDefault}`;
       document.getElementById('kpi-leader').textContent = bestStore;
-      document.getElementById('kpi-leader-sub').textContent = bestVal < Infinity ? t('kpi_leader_sub', fmtCOP(bestVal), u) : '—';
+      document.getElementById('kpi-leader-sub').textContent = bestVal < Infinity ? t('kpi_leader_sub', fmtCOP(bestVal), uDefault) : '—';
     }
 
     function renderTablaCatalogo() {
-      const u = catCfg().unitShort;
       const tbody = document.getElementById('tabla-catalogo');
       if (DATA_FILTRADA.length === 0) {
         tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-slate-400">${t('table_empty')}</td></tr>`;
@@ -806,6 +892,7 @@
       };
 
       tbody.innerHTML = DATA_FILTRADA.map(item => {
+        const u = getUnitForItem(item);
         const pLista = Number(item.precio_lista) || Number(item.precio_oferta);
         const pOferta = Number(item.precio_oferta);
         const dcto = pLista > pOferta ? Math.round(((pLista - pOferta) / pLista) * 100) : 0;
@@ -906,7 +993,6 @@
     }
 
     function renderGraficos() {
-      const u = catCfg().unitShort;
       const ct = catText();
       const ctxScatter = document.getElementById('chart-scatter').getContext('2d');
       if (scatterChart) scatterChart.destroy();
@@ -915,7 +1001,12 @@
       const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella'];
       const datasets = stores.map(st => ({
         label: st,
-        data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({ x: d.cap, y: d.precio_oferta, label: `${d.marca} - ${d.nombre} [${d.vendedor}]` })),
+        data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({
+          x: d.cap,
+          y: d.precio_oferta,
+          u: getUnitForItem(d),
+          label: `${d.marca} - ${d.nombre} [${d.vendedor}]`
+        })),
         backgroundColor: palette[st] || '#64748b',
         pointRadius: 5
       }));
@@ -929,7 +1020,7 @@
           plugins: {
             tooltip: {
               callbacks: {
-                label: (ctx) => `${ctx.dataset.label}: ${ctx.raw.x}${u} · ${fmtCOP(ctx.raw.y)} (${ctx.raw.label})`
+                label: (ctx) => `${ctx.dataset.label}: ${ctx.raw.x}${ctx.raw.u} · ${fmtCOP(ctx.raw.y)} (${ctx.raw.label})`
               }
             }
           },
@@ -968,13 +1059,13 @@
     }
 
     function verHistoricoSKU(retailer, sku) {
-      const u = catCfg().unitShort;
       const serie = DATA_HISTORICO
         .filter(d => d.retailer === retailer && String(d.sku) === String(sku))
         .sort((a, b) => a.fecha.localeCompare(b.fecha));
 
       const ref = serie[serie.length - 1] || DATA_HOY.find(d => d.retailer === retailer && String(d.sku) === String(sku));
       if (!ref) return;
+      const u = getUnitForItem(ref);
 
       document.getElementById('modal-retailer').textContent = `${retailer} · ${ref.tipo_vendedor}`;
       document.getElementById('modal-titulo').textContent = ref.nombre;
@@ -1052,7 +1143,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       const hoy = new Date().toISOString().slice(0, 10);
-      const baseName = currentCat === 'WM' ? 'historico_lavadoras' : 'historico_neveras';
+      const baseName = currentCat === 'WM' ? 'historico_lavadoras' : (currentCat === 'TV' ? 'historico_tv' : 'historico_neveras');
       a.href = url;
       a.download = completo
         ? `${baseName}_completo_${hoy}.csv`
