@@ -21,13 +21,13 @@ HEADERS = {
 
 MARCAS = [
     'SAMSUNG', 'LG', 'SONY', 'HISENSE', 'TCL', 'CHALLENGER', 'KALLEY',
-    'PANASONIC', 'PHILIPS', 'JBL', 'BOSE', 'SONOS', 'HARMAN KARDON', 'AIWA', 'HYUNDAI', 'CAIXUN'
+    'PANASONIC', 'PHILIPS', 'JBL', 'BOSE', 'SONOS', 'HARMAN KARDON', 'AIWA', 'HYUNDAI', 'CAIXUN', 'IFFALCON', 'SANKEY', 'FLY'
 ]
 
 EXCLUIDOS_ACCESORIOS = [
     'soporte', 'control remoto', 'control ', 'pedestal', 'pared', 'ruedas',
-    'brazo ', 'base ', 'cable ', 'antena', 'decodificador', 'chromecast',
-    'fire tv', 'roku', 'xiaomi tv stick', 'tv box', 'funda', 'forro',
+    'brazo ', 'base ', 'mesa tv', 'mueble', 'cable ', 'antena', 'decodificador',
+    'chromecast', 'fire tv', 'roku', 'xiaomi tv stick', 'tv box', 'funda', 'forro',
     'protector', 'limpiador', 'audifonos', 'audífonos', 'microfono', 'micrófono',
     'proyector', 'camara', 'cámara', 'reloj', 'nevera', 'lavadora', 'secadora',
     'adaptador', 'conector', 'splitter', 'hdmi', 'bateria', 'batería', 'pila'
@@ -51,17 +51,17 @@ def es_tv_audio_valido(titulo, marca_raw=''):
         return False
     es_tv = any(k in t for k in [
         'televisor', 'smart tv', 'qled', 'oled', 'qned', 'nanocell',
-        'mini led', 'miniled', 'uled', 'crystal', 'uhd', 'full hd', 'fhd'
+        'mini led', 'miniled', 'uled', 'crystal', 'uhd', 'full hd', 'fhd', 'pulgadas'
     ])
     return es_tv or es_audio(titulo)
 
-def extraer_capacidad_tv_audio(texto, es_tv_forzado=False):
+def extraer_capacidad_tv_audio(texto):
     """Extrae pulgadas (24-105) para TV o Watts RMS (50-2500) para Audio."""
     if not texto:
         return None
     t = texto.lower()
 
-    if es_audio(t) and not es_tv_forzado:
+    if es_audio(t):
         m_w = re.search(r'(\d{2,4})\s*(?:w\b|watts\b|vatios\b|rms\b)', t)
         if m_w:
             val = int(m_w.group(1))
@@ -87,12 +87,12 @@ def extraer_capacidad_tv_audio(texto, es_tv_forzado=False):
 
     return None
 
-def extraer_capacidad_exito(producto_dict, titulo, es_tv_forzado=False):
-    val = extraer_capacidad_tv_audio(titulo, es_tv_forzado=es_tv_forzado)
+def extraer_capacidad_exito(producto_dict, titulo):
+    val = extraer_capacidad_tv_audio(titulo)
     if val:
         return val
     for item in producto_dict.get("items", []):
-        val_item = extraer_capacidad_tv_audio(item.get("name", ""), es_tv_forzado=es_tv_forzado)
+        val_item = extraer_capacidad_tv_audio(item.get("name", ""))
         if val_item:
             return val_item
     for spec_key in producto_dict.get("allSpecifications", []):
@@ -204,7 +204,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Rutas de categoría VTEX + filtro anti-accesorios)
+# 2. ÉXITO (Búsqueda VTEX ?ft= verificada con status 206)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -214,29 +214,29 @@ def scrape_exito():
     exito_headers = {
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
-        "Referer": "https://www.exito.com/tecnologia/televisores",
+        "Referer": "https://www.exito.com/",
         "Origin": "https://www.exito.com",
     }
 
     try:
         session.get(
-            "https://www.exito.com/tecnologia/televisores",
+            "https://www.exito.com/",
             headers={"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"},
             verify=False,
             timeout=20
         )
-        time.sleep(1.2)
+        time.sleep(1.0)
     except Exception as e:
         print(f"[Exito TV] Aviso warm-up cookies: {e}")
 
-    def procesar_productos_vtex(lista_productos, es_tv_forzado=False):
+    def procesar_productos_vtex(lista_productos):
         agregados = 0
         for p in lista_productos:
             titulo = p.get("productName", "")
             marca_raw = p.get("brand", "")
             if not es_tv_audio_valido(titulo, marca_raw):
                 continue
-            cap = extraer_capacidad_exito(p, titulo, es_tv_forzado=es_tv_forzado)
+            cap = extraer_capacidad_exito(p, titulo)
             if not cap:
                 continue
 
@@ -267,19 +267,19 @@ def scrape_exito():
         return agregados
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
-    rutas_cat = [
-        ("tecnologia/tv-y-video/televisores", 4, True),
-        ("tecnologia/televisores", 4, True),
-        ("tecnologia/audio/barras-de-sonido", 2, False),
-        ("tecnologia/audio/equipos-de-sonido", 2, False),
+    queries = [
+        ("televisor", 4),
+        ("barra de sonido", 2),
+        ("torre de sonido", 2),
     ]
     page_size = 50
 
-    for cat_path, max_pags, es_tv_forzado in rutas_cat:
+    for q_term, max_pags in queries:
+        q_enc = q_term.replace(" ", "%20")
         for pagina in range(max_pags):
             desde = pagina * page_size
             hasta = desde + page_size - 1
-            url = f"{base_url}/{cat_path}?_from={desde}&_to={hasta}"
+            url = f"{base_url}?ft={q_enc}&_from={desde}&_to={hasta}"
             try:
                 r = session.get(url, headers=exito_headers, verify=False, timeout=25)
                 if r.status_code in (200, 206):
@@ -287,19 +287,19 @@ def scrape_exito():
                 elif r.status_code == 416:
                     break
                 else:
-                    print(f"[Exito TV] {cat_path} p.{pagina} -> HTTP {r.status_code}")
+                    print(f"[Exito TV] {q_term} p.{pagina} -> HTTP {r.status_code}")
                     break
 
                 if not isinstance(data, list) or not data:
                     break
 
-                n_ok = procesar_productos_vtex(data, es_tv_forzado=es_tv_forzado)
-                print(f"[Exito TV] {cat_path} p.{pagina} -> {len(data)} crudos, {n_ok} TVs/Audio")
+                n_ok = procesar_productos_vtex(data)
+                print(f"[Exito TV] {q_term} p.{pagina} -> {len(data)} crudos, {n_ok} TVs/Audio")
                 if len(data) < page_size:
                     break
-                time.sleep(1.2)
+                time.sleep(1.0)
             except Exception as e:
-                print(f"[Exito TV] Error en {cat_path}: {e}")
+                print(f"[Exito TV] Error en {q_term}: {e}")
                 break
 
     return items_out
