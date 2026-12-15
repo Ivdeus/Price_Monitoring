@@ -1,20 +1,20 @@
-name: Monitoreo Diario Precios Neveras
+name: Monitoreo Diario Precios Electrodomésticos
 
 on:
   schedule:
-    # 13:10 UTC = 8:10 AM hora Bogotá (UTC-5)
-    - cron: '10 13 * * *'
+    # Corre todos los días a las 11:23 UTC (6:23 AM hora Colombia)
+    - cron: '23 11 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  scrape-prices:
+  scrape-and-commit:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Descargar repositorio
+      - name: Checkout del repositorio
         uses: actions/checkout@v4
 
       - name: Configurar Python 3.11
@@ -25,18 +25,22 @@ jobs:
       - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
-          pip install curl_cffi requests pandas pytz urllib3
+          pip install curl_cffi pandas pytz urllib3
 
-      - name: Ejecutar Scraper de Retailers
-        run: python scraper.py
-
-      - name: Guardar cambios en el historial
+      - name: Ejecutar scrapers (REF y WM)
         run: |
-          git config --local user.email "bot-pricing@github.com"
-          git config --local user.name "Pricing Bot"
-          git add historico_neveras.csv data_dashboard.json
-          if ! git diff --staged --quiet; then
-            git commit -m "Actualización automática precios $(date +'%Y-%m-%d')"
-            git pull --rebase origin main
+          python scraper_ref.py
+          python scraper_wm.py
+
+      - name: Hacer commit y push si hay cambios
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git pull --rebase origin main
+          git add historico_neveras.csv data_dashboard.json historico_lavadoras.csv data_dashboard_wm.json
+          if git diff --staged --quiet; then
+            echo "Sin cambios nuevos para subir."
+          else
+            git commit -m "Actualización automática precios $(date -u +'%Y-%m-%d')"
             git push origin main
           fi
