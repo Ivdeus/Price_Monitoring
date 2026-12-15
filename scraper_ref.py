@@ -77,11 +77,40 @@ def es_nevera_valida(titulo):
     excluidos = ['filtro', 'vinera', 'mini bar', 'minibar', 'juguete', 'set ', 'repuesto', 'base ', 'protector']
     return not any(x in t for x in excluidos)
 
+def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=450000):
+    """Evalúa todos los sellers de VTEX y devuelve el ganador de Buy Box + si es Directo (1P) o Marketplace (3P)."""
+    mejor_oferta = None
+    mejor_lista = None
+    tipo_vendedor = 'Directo (1P)'
+    vendedor_nombre = retailer_nombre
+
+    for s in sellers:
+        oferta = s.get("commertialOffer", {})
+        p_of = int(oferta.get("Price") or 0)
+        p_li = int(oferta.get("ListPrice") or p_of)
+        disponible = oferta.get("AvailableQuantity", 0)
+
+        if p_of >= precio_minimo and disponible > 0:
+            if mejor_oferta is None or p_of < mejor_oferta:
+                mejor_oferta = p_of
+                mejor_lista = p_li if p_li > 0 else p_of
+                s_id = str(s.get("sellerId") or "1").strip()
+                s_name = str(s.get("sellerName") or retailer_nombre).strip()
+                if s_id == "1" or s_name.lower() in ["exito", "éxito", "jumbo", "jumbo colombia"]:
+                    tipo_vendedor = 'Directo (1P)'
+                    vendedor_nombre = retailer_nombre
+                else:
+                    tipo_vendedor = 'Marketplace (3P)'
+                    vendedor_nombre = s_name
+
+    return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
+
 # ---------------------------------------------------------
 # 1. JUMBO COLOMBIA (VTEX Legacy API)
 # ---------------------------------------------------------
 def scrape_jumbo():
     items_out = []
+    seen_skus = set()
     for start in range(0, 150, 50):
         url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/nevera?_from={start}&_to={start+49}"
         try:
@@ -98,21 +127,26 @@ def scrape_jumbo():
                 litros = extraer_litros(titulo)
                 if not litros:
                     continue
-                offer = p['items'][0]['sellers'][0]['commertialOffer']
-                p_of = int(offer.get('Price', 0))
-                p_li = int(offer.get('ListPrice', p_of))
-                if p_of > 450000 and offer.get('AvailableQuantity', 0) > 0:
-                    items_out.append({
-                        'fecha': FECHA_HOY,
-                        'retailer': 'Jumbo',
-                        'marca': normalizar_marca(p.get('brand', ''), titulo),
-                        'sku': str(p.get('productReference') or p.get('productId')),
-                        'nombre': titulo.strip(),
-                        'litros': litros,
-                        'tecnologia': clasificar_tech(titulo),
-                        'precio_lista': p_li,
-                        'precio_oferta': p_of
-                    })
+                for item in p.get('items', []):
+                    p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo', 450000)
+                    if p_of:
+                        sku_val = str(p.get('productReference') or item.get('itemId') or p.get('productId'))
+                        if sku_val not in seen_skus:
+                            seen_skus.add(sku_val)
+                            items_out.append({
+                                'fecha': FECHA_HOY,
+                                'retailer': 'Jumbo',
+                                'tipo_vendedor': tipo_v,
+                                'vendedor': vend_nom,
+                                'marca': normalizar_marca(p.get('brand', ''), titulo),
+                                'sku': sku_val,
+                                'nombre': titulo.strip(),
+                                'litros': litros,
+                                'tecnologia': clasificar_tech(titulo),
+                                'precio_lista': p_li,
+                                'precio_oferta': p_of
+                            })
+                        break
         except Exception as e:
             print(f"[Jumbo] Error: {e}")
     return items_out
@@ -132,7 +166,6 @@ def scrape_exito():
         "Origin": "https://www.exito.com",
     }
 
-    # 1. Calentar sesión para obtener cookies de WAF/VTEX antes de consultar la API
     try:
         session.get(
             "https://www.exito.com/electrodomesticos/refrigeracion/neveras",
@@ -145,7 +178,6 @@ def scrape_exito():
         print(f"[Exito] Aviso warm-up cookies: {e}")
 
     def procesar_productos_vtex(lista_productos):
-        agregados = 0
         for p in lista_productos:
             titulo = p.get("productName", "")
             if not es_nevera_valida(titulo):
@@ -158,32 +190,25 @@ def scrape_exito():
             product_id = p.get("productId", "")
 
             for item in p.get("items", []):
-                sellers = item.get("sellers", [])
-                if not sellers:
-                    continue
-                oferta = sellers[0].get("commertialOffer", {})
-                p_of = int(oferta.get("Price") or 0)
-                p_li = int(oferta.get("ListPrice") or p_of)
-                disponible = oferta.get("AvailableQuantity", 0)
-
-                if p_of > 450000 and disponible > 0:
+                p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito", 450000)
+                if p_of:
                     sku_val = str(item.get("itemId") or p.get("productReference") or product_id)
                     if sku_val not in seen_skus:
                         seen_skus.add(sku_val)
                         items_out.append({
                             "fecha": FECHA_HOY,
                             "retailer": "Exito",
+                            "tipo_vendedor": tipo_v,
+                            "vendedor": vend_nom,
                             "marca": marca,
                             "sku": sku_val,
                             "nombre": titulo.strip(),
                             "litros": litros,
                             "tecnologia": clasificar_tech(titulo),
-                            "precio_lista": p_li if p_li > 0 else p_of,
+                            "precio_lista": p_li,
                             "precio_oferta": p_of
                         })
-                        agregados += 1
                     break
-        return agregados
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     categorias = [
@@ -193,7 +218,6 @@ def scrape_exito():
     page_size = 25
     bloqueado_classic = False
 
-    # Intento A: VTEX Catalog API con sesión y cookies activas
     for cat_path in categorias:
         for pagina in range(8):
             desde = pagina * page_size
@@ -206,16 +230,13 @@ def scrape_exito():
                 elif r.status_code == 416:
                     break
                 else:
-                    print(f"[Exito] Classic {cat_path} [{desde}-{hasta}] -> Status {r.status_code}")
                     if r.status_code == 403:
                         bloqueado_classic = True
                     break
 
                 if not data:
                     break
-
                 procesar_productos_vtex(data)
-
                 if len(data) < page_size:
                     break
                 time.sleep(1.5)
@@ -223,7 +244,6 @@ def scrape_exito():
                 print(f"[Exito] Error en {cat_path}: {e}")
                 break
 
-    # Intento B (Fallback automático): VTEX IO Intelligent Search si Classic devuelve 403
     if bloqueado_classic and not items_out:
         print("[Exito] Activando fallback VTEX IO Intelligent Search...")
         is_base = "https://www.exito.com/api/io/_v/api/intelligent-search/product_search"
@@ -233,10 +253,8 @@ def scrape_exito():
                 try:
                     r = session.get(url_is, headers=exito_headers, verify=False, timeout=20)
                     if r.status_code != 200:
-                        print(f"[Exito IS] {cat_path} p.{page} -> Status {r.status_code}")
                         break
-                    payload = r.json()
-                    productos = payload.get("products", [])
+                    productos = r.json().get("products", [])
                     if not productos:
                         break
                     procesar_productos_vtex(productos)
@@ -292,6 +310,8 @@ def scrape_alkosto():
                 items_out.append({
                     'fecha': FECHA_HOY,
                     'retailer': 'Alkosto',
+                    'tipo_vendedor': 'Directo (1P)',
+                    'vendedor': 'Alkosto',
                     'marca': normalizar_marca(h.get('brand_text_es', ''), titulo),
                     'sku': str(h.get('code_string') or h.get('objectID')),
                     'nombre': titulo.strip(),
@@ -339,10 +359,14 @@ def scrape_falabella():
                             p_of = val
                     elif pr.get('type') == 'normalPrice':
                         p_li = val
+                seller_fala = str(p.get('sellerName') or 'Falabella').strip()
+                es_directo = seller_fala.lower() in ['falabella', 'falabella colombia', '']
                 if p_of > 450000:
                     items_out.append({
                         'fecha': FECHA_HOY,
                         'retailer': 'Falabella',
+                        'tipo_vendedor': 'Directo (1P)' if es_directo else 'Marketplace (3P)',
+                        'vendedor': 'Falabella' if es_directo else seller_fala,
                         'marca': normalizar_marca(p.get('brand', ''), titulo),
                         'sku': str(p.get('skuId') or p.get('productId')),
                         'nombre': titulo.strip(),
@@ -357,7 +381,7 @@ def scrape_falabella():
     return items_out
 
 def main():
-    print(f"=== Iniciando monitoreo de precios {FECHA_HOY} ===")
+    print(f"=== Iniciando monitoreo de precios REF (Neveras) {FECHA_HOY} ===")
     datos_hoy = []
     for nombre, fn in [
         ('Jumbo', scrape_jumbo),
@@ -368,7 +392,7 @@ def main():
         res = fn()
         print(f"{nombre}: {len(res)} neveras extraídas")
         if res:
-            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['litros']}L | ${res[0]['precio_oferta']:,}")
+            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['litros']}L | {res[0]['tipo_vendedor']} | ${res[0]['precio_oferta']:,}")
         datos_hoy.extend(res)
         time.sleep(1.5)
 
@@ -387,6 +411,16 @@ def main():
     else:
         df_total = df_hoy
 
+    if 'tipo_vendedor' not in df_total.columns:
+        df_total['tipo_vendedor'] = 'Directo (1P)'
+    else:
+        df_total['tipo_vendedor'] = df_total['tipo_vendedor'].fillna('Directo (1P)')
+
+    if 'vendedor' not in df_total.columns:
+        df_total['vendedor'] = df_total['retailer']
+    else:
+        df_total['vendedor'] = df_total['vendedor'].fillna(df_total['retailer'])
+
     df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
 
     df_hoy_dashboard = df_total[df_total['fecha'] == FECHA_HOY].drop_duplicates(subset=['retailer', 'sku'])
@@ -396,6 +430,8 @@ def main():
     df_total_clean = df_total.tail(6000).where(pd.notnull(df_total.tail(6000)), None)
 
     export_json = {
+        'categoria': 'REF',
+        'unidad': 'L',
         'ultima_actualizacion': datetime.now(TZ_CO).strftime('%Y-%m-%d %H:%M:%S COT'),
         'fecha_corte': FECHA_HOY,
         'precios_hoy': df_hoy_clean.to_dict(orient='records'),
