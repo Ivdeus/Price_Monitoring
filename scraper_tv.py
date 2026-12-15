@@ -21,7 +21,8 @@ HEADERS = {
 
 MARCAS = [
     'SAMSUNG', 'LG', 'SONY', 'HISENSE', 'TCL', 'CHALLENGER', 'KALLEY',
-    'PANASONIC', 'PHILIPS', 'JBL', 'BOSE', 'SONOS', 'HARMAN KARDON', 'AIWA', 'HYUNDAI', 'CAIXUN', 'IFFALCON', 'SANKEY', 'FLY'
+    'PANASONIC', 'PHILIPS', 'JBL', 'BOSE', 'SONOS', 'HARMAN KARDON',
+    'AIWA', 'HYUNDAI', 'CAIXUN', 'IFFALCON', 'SANKEY', 'FLY'
 ]
 
 EXCLUIDOS_ACCESORIOS = [
@@ -204,7 +205,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Búsqueda VTEX ?ft= verificada con status 206)
+# 2. ÉXITO (Búsqueda VTEX ?ft= con diagnóstico claro)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -231,14 +232,18 @@ def scrape_exito():
 
     def procesar_productos_vtex(lista_productos):
         agregados = 0
+        pasaron_filtro = 0
+        pasaron_cap = 0
         for p in lista_productos:
             titulo = p.get("productName", "")
             marca_raw = p.get("brand", "")
             if not es_tv_audio_valido(titulo, marca_raw):
                 continue
+            pasaron_filtro += 1
             cap = extraer_capacidad_exito(p, titulo)
             if not cap:
                 continue
+            pasaron_cap += 1
 
             marca = normalizar_marca(marca_raw, titulo)
             product_id = p.get("productId", "")
@@ -264,7 +269,7 @@ def scrape_exito():
                         })
                         agregados += 1
                     break
-        return agregados
+        return agregados, pasaron_filtro, pasaron_cap
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
@@ -291,15 +296,16 @@ def scrape_exito():
                     break
 
                 if not isinstance(data, list) or not data:
+                    print(f"[Exito TV] {q_term} p.{pagina} -> lista vacía (HTTP {r.status_code})")
                     break
 
-                n_ok = procesar_productos_vtex(data)
-                print(f"[Exito TV] {q_term} p.{pagina} -> {len(data)} crudos, {n_ok} TVs/Audio")
+                n_ok, n_filt, n_cap = procesar_productos_vtex(data)
+                print(f"[Exito TV] {q_term} p.{pagina} -> crudos={len(data)}, filtro={n_filt}, cap={n_cap}, precio_ok={n_ok}")
                 if len(data) < page_size:
                     break
                 time.sleep(1.0)
             except Exception as e:
-                print(f"[Exito TV] Error en {q_term}: {e}")
+                print(f"[Exito TV] Error en {q_term} p.{pagina}: {e}")
                 break
 
     return items_out
