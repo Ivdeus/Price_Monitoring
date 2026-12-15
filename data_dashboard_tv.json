@@ -1,7 +1,7 @@
 {
   "categoria": "TV",
   "unidad": "in",
-  "ultima_actualizacion": "2026-12-15 16:25:05 COT",
+  "ultima_actualizacion": "2026-12-15 16:30:51 COT",
   "fecha_corte": "2026-12-15",
   "precios_hoy": [
     {
@@ -1407,19 +1407,6 @@
       "tecnologia": "QLED",
       "precio_lista": 1899900,
       "precio_oferta": 949900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Exito",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "tecnología y turismo del eje",
-      "marca": "Samsung",
-      "sku": "3688430",
-      "nombre": "Televisor SAMSUNG 65 pulgadas QLED Uhd4K Smart TV QN65Q7FAAKXZL",
-      "capacidad": 65,
-      "tecnologia": "QLED",
-      "precio_lista": 5400000,
-      "precio_oferta": 2999500
     },
     {
       "fecha": "2026-12-15",
@@ -4403,19 +4390,6 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73677567",
-      "nombre": "Televisor 75 pulgadas 4K UHD QNED Mini LED 75QNED65BSA Incluye AI Magic Remote",
-      "capacidad": 75,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 6199900,
-      "precio_oferta": 2999900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
       "marca": "Samsung",
       "sku": "73600042",
       "nombre": "Televisor I I 70 Pulgadas I 4K I UHD I UN70U8500HKXZL",
@@ -4423,6 +4397,19 @@
       "tecnologia": "4K UHD",
       "precio_lista": 4669900,
       "precio_oferta": 2199900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73677567",
+      "nombre": "Televisor 75 pulgadas 4K UHD QNED Mini LED 75QNED65BSA Incluye AI Magic Remote",
+      "capacidad": 75,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 6199900,
+      "precio_oferta": 2999900
     },
     {
       "fecha": "2026-12-15",
@@ -4456,12 +4443,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73704077",
-      "nombre": "Televisor 50 pulgadas 4K UHD QNED MiniLED 50QNED74BSA Incluye AI Magic Remote",
-      "capacidad": 50,
+      "sku": "73647816",
+      "nombre": "Televisor 55 pulgadas|4K UHD QNED Mini LED|55QNED65BSA|Incluye AI Magic Remote",
+      "capacidad": 55,
       "tecnologia": "Mini LED / QNED",
-      "precio_lista": 3199900,
-      "precio_oferta": 1499900
+      "precio_lista": 3599900,
+      "precio_oferta": 1699900
     },
     {
       "fecha": "2026-12-15",
@@ -4482,12 +4469,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73545888",
-      "nombre": "Televisor I 43 Pulgadas I inch GTV I QLED I Multi V1 Series",
-      "capacidad": 43,
-      "tecnologia": "QLED",
-      "precio_lista": 1899900,
-      "precio_oferta": 799900
+      "sku": "73704077",
+      "nombre": "Televisor 50 pulgadas 4K UHD QNED MiniLED 50QNED74BSA Incluye AI Magic Remote",
+      "capacidad": 50,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 3199900,
+      "precio_oferta": 1499900
     },
     {
       "fecha": "2026-12-15",
@@ -4495,12 +4482,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73647816",
-      "nombre": "Televisor 55 pulgadas|4K UHD QNED Mini LED|55QNED65BSA|Incluye AI Magic Remote",
-      "capacidad": 55,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 3599900,
-      "precio_oferta": 1699900
+      "sku": "73545888",
+      "nombre": "Televisor I 43 Pulgadas I inch GTV I QLED I Multi V1 Series",
+      "capacidad": 43,
+      "tecnologia": "QLED",
+      "precio_lista": 1899900,
+      "precio_oferta": 799900
     },
     {
       "fecha": "2026-12-15",
@@ -4570,19 +4557,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Pineda Store",
-      "marca": "LG",
-      "sku": "155005110",
-      "nombre": "Televisor de 55 Pulgadas Android 14 Con Wifi Y Bluetooth Smart TV",
-      "capacidad": 55,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 3249900,
-      "precio_oferta": 2209900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -4592,6 +4566,19 @@
       "tecnologia": "Mini LED / QNED",
       "precio_lista": 4999900,
       "precio_oferta": 2599900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Pineda Store",
+      "marca": "LG",
+      "sku": "155005110",
+      "nombre": "Televisor de 55 Pulgadas Android 14 Con Wifi Y Bluetooth Smart TV",
+      "capacidad": 55,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 3249900,
+      "precio_oferta": 2209900
     },
     {
       "fecha": "2026-12-15",
@@ -4622,19 +4609,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Fantasia Electronica",
-      "marca": "Samsung",
-      "sku": "156853845",
-      "nombre": "Televisor 32” HD LED UN32H5000FKXZL Smart tv",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 999900,
-      "precio_oferta": 999900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -4644,6 +4618,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1159900,
       "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Fantasia Electronica",
+      "marca": "Samsung",
+      "sku": "156853845",
+      "nombre": "Televisor 32” HD LED UN32H5000FKXZL Smart tv",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 999900,
+      "precio_oferta": 999900
     },
     {
       "fecha": "2026-12-15",
@@ -4674,19 +4661,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Hyundai Electronics",
-      "marca": "LG",
-      "sku": "152164427",
-      "nombre": "Televisor 58 Pulgadas Qled 4k Google Smart Tv",
-      "capacidad": 58,
-      "tecnologia": "QLED",
-      "precio_lista": 2300900,
-      "precio_oferta": 1549900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -4696,6 +4670,19 @@
       "tecnologia": "4K UHD",
       "precio_lista": 10499900,
       "precio_oferta": 3899900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Hyundai Electronics",
+      "marca": "LG",
+      "sku": "152164427",
+      "nombre": "Televisor 58 Pulgadas Qled 4k Google Smart Tv",
+      "capacidad": 58,
+      "tecnologia": "QLED",
+      "precio_lista": 2300900,
+      "precio_oferta": 1549900
     },
     {
       "fecha": "2026-12-15",
@@ -4739,15 +4726,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Lg Tienda Oficial",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "156318397",
-      "nombre": "Televisor 58 Pulgadas IA Nano UHD 4k Smart TV HDR10 Pro - AI Picture Pro - AI Sound Pro",
-      "capacidad": 58,
+      "sku": "73669876",
+      "nombre": "Televisor 70 pulgadas NANO 4K UHD webOs26 channels gratís 70NU850BPSD",
+      "capacidad": 70,
       "tecnologia": "4K UHD",
-      "precio_lista": 3299900,
-      "precio_oferta": 1899900
+      "precio_lista": 4499900,
+      "precio_oferta": 2399900
     },
     {
       "fecha": "2026-12-15",
@@ -4761,19 +4748,6 @@
       "tecnologia": "HD / FHD",
       "precio_lista": 1200000,
       "precio_oferta": 744900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73669876",
-      "nombre": "Televisor 70 pulgadas NANO 4K UHD webOs26 channels gratís 70NU850BPSD",
-      "capacidad": 70,
-      "tecnologia": "4K UHD",
-      "precio_lista": 4499900,
-      "precio_oferta": 2399900
     },
     {
       "fecha": "2026-12-15",
@@ -4800,6 +4774,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1600000,
       "precio_oferta": 1289500
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Lg Tienda Oficial",
+      "marca": "LG",
+      "sku": "156318397",
+      "nombre": "Televisor 58 Pulgadas IA Nano UHD 4k Smart TV HDR10 Pro - AI Picture Pro - AI Sound Pro",
+      "capacidad": 58,
+      "tecnologia": "4K UHD",
+      "precio_lista": 3299900,
+      "precio_oferta": 1899900
     },
     {
       "fecha": "2026-12-15",
@@ -4974,19 +4961,6 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "LG",
-      "sku": "155772415",
-      "nombre": "Televisor 55 pulgadas 4k Ultra HD 55UA731C0 Smart TV",
-      "capacidad": 55,
-      "tecnologia": "4K UHD",
-      "precio_lista": 2649900,
-      "precio_oferta": 1599900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnologia Y Turismo Del Eje",
       "marca": "Samsung",
       "sku": "143878211",
@@ -4995,6 +4969,19 @@
       "tecnologia": "QLED",
       "precio_lista": 3835990,
       "precio_oferta": 2795500
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "LG",
+      "sku": "155772415",
+      "nombre": "Televisor 55 pulgadas 4k Ultra HD 55UA731C0 Smart TV",
+      "capacidad": 55,
+      "tecnologia": "4K UHD",
+      "precio_lista": 2649900,
+      "precio_oferta": 1599900
     },
     {
       "fecha": "2026-12-15",
@@ -5129,41 +5116,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Challenger S.a.s",
-      "marca": "LG",
-      "sku": "149270962",
-      "nombre": "Televisor - 32 pulgadas - LED 32KG90 BT T2 -",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 629900,
-      "precio_oferta": 599900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73604252",
-      "nombre": "Televisor 43 pulgadas |4K UHD QNED Mini LED |43QNED70BSA |Incluye AI Magic Remote",
-      "capacidad": 43,
+      "marca": "Samsung",
+      "sku": "73666475",
+      "nombre": "Tv 100\" Mini Led Un100M90Hkxzl",
+      "capacidad": 100,
       "tecnologia": "Mini LED / QNED",
-      "precio_lista": 2599900,
-      "precio_oferta": 1449900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73578914",
-      "nombre": "Televisor | 75 pulgadas |4K UHD QLED |75P7L | Google TV",
-      "capacidad": 75,
-      "tecnologia": "QLED",
-      "precio_lista": 7199900,
-      "precio_oferta": 2999900
+      "precio_lista": 20899900,
+      "precio_oferta": 11999900
     },
     {
       "fecha": "2026-12-15",
@@ -5259,6 +5220,19 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73261429",
+      "nombre": "Televisor | 85 Pulgadas |Hi QLED 4K | 85Q6QV",
+      "capacidad": 85,
+      "tecnologia": "QLED",
+      "precio_lista": 10499900,
+      "precio_oferta": 3929900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "LG",
@@ -5275,12 +5249,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73261429",
-      "nombre": "Televisor | 85 Pulgadas |Hi QLED 4K | 85Q6QV",
-      "capacidad": 85,
-      "tecnologia": "QLED",
-      "precio_lista": 10499900,
-      "precio_oferta": 3929900
+      "sku": "73604252",
+      "nombre": "Televisor 43 pulgadas |4K UHD QNED Mini LED |43QNED70BSA |Incluye AI Magic Remote",
+      "capacidad": 43,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 2599900,
+      "precio_oferta": 1449900
     },
     {
       "fecha": "2026-12-15",
@@ -5402,19 +5376,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Hometec Store",
-      "marca": "LG",
-      "sku": "154775854",
-      "nombre": "Televisor 50 Pulgadas 50W80CPN 4K-UHD Smart TV",
-      "capacidad": 50,
-      "tecnologia": "4K UHD",
-      "precio_lista": 3999900,
-      "precio_oferta": 1539900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Samsung",
@@ -5429,14 +5390,40 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "K-tienda",
+      "vendedor": "Hometec Store",
       "marca": "LG",
-      "sku": "143842553",
-      "nombre": "TV 55\" Pulgadas 139 cm 55GQ405 4K-UHD QLED Smart TV Google",
-      "capacidad": 55,
+      "sku": "154775854",
+      "nombre": "Televisor 50 Pulgadas 50W80CPN 4K-UHD Smart TV",
+      "capacidad": 50,
+      "tecnologia": "4K UHD",
+      "precio_lista": 3999900,
+      "precio_oferta": 1539900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Challenger S.a.s",
+      "marca": "LG",
+      "sku": "149270962",
+      "nombre": "Televisor - 32 pulgadas - LED 32KG90 BT T2 -",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 629900,
+      "precio_oferta": 599900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73578914",
+      "nombre": "Televisor | 75 pulgadas |4K UHD QLED |75P7L | Google TV",
+      "capacidad": 75,
       "tecnologia": "QLED",
-      "precio_lista": 2379900,
-      "precio_oferta": 1519900
+      "precio_lista": 7199900,
+      "precio_oferta": 2999900
     },
     {
       "fecha": "2026-12-15",
@@ -5467,19 +5454,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Celulander",
-      "marca": "LG",
-      "sku": "157507692",
-      "nombre": "Televisor Iffalcon 32 Pulgadas Hd Smart Tv Led 32S53 Android Tv",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 850000,
-      "precio_oferta": 668000
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -5489,6 +5463,19 @@
       "tecnologia": "4K UHD",
       "precio_lista": 5299900,
       "precio_oferta": 2199900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Celulander",
+      "marca": "LG",
+      "sku": "157507692",
+      "nombre": "Televisor Iffalcon 32 Pulgadas Hd Smart Tv Led 32S53 Android Tv",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 850000,
+      "precio_oferta": 668000
     },
     {
       "fecha": "2026-12-15",
@@ -5506,19 +5493,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Distribuidor Oficial Colombia",
-      "marca": "LG",
-      "sku": "157762922",
-      "nombre": "Televisor iFFALCON (by TCL) 32S55 32 Pulgadas HD Google TV Smart TV",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 964000,
-      "precio_oferta": 581900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -5528,6 +5502,19 @@
       "tecnologia": "QLED",
       "precio_lista": 6699900,
       "precio_oferta": 2899900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Distribuidor Oficial Colombia",
+      "marca": "LG",
+      "sku": "157762922",
+      "nombre": "Televisor iFFALCON (by TCL) 32S55 32 Pulgadas HD Google TV Smart TV",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 964000,
+      "precio_oferta": 581900
     },
     {
       "fecha": "2026-12-15",
@@ -5558,15 +5545,28 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Samsung",
+      "sku": "73666476",
+      "nombre": "Tv 65\" Neo Qled Qn65Qn70Hakxzl",
+      "capacidad": 65,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 7999900,
+      "precio_oferta": 3899900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "K-tienda",
-      "marca": "Kalley",
-      "sku": "152240223",
-      "nombre": "TV 40 FHD QLED Smart TV Google 40GQ200",
-      "capacidad": 40,
-      "tecnologia": "QLED",
-      "precio_lista": 1370900,
-      "precio_oferta": 874900
+      "marca": "LG",
+      "sku": "151513073",
+      "nombre": "TV 65\" Pulgadas 164 cm 65G315 4K UHD MAX LED Smart TV",
+      "capacidad": 65,
+      "tecnologia": "4K UHD",
+      "precio_lista": 3294900,
+      "precio_oferta": 2135900
     },
     {
       "fecha": "2026-12-15",
@@ -5610,15 +5610,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Fantasia Electronica",
-      "marca": "Indurama",
-      "sku": "150970525",
-      "nombre": "Smart TV 32” IND-32HDE11",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 839900,
-      "precio_oferta": 549900
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73500145",
+      "nombre": "Televisor | | 65 pulgadas | 4K UHD | 4K Ultra HD | C65KAUG",
+      "capacidad": 65,
+      "tecnologia": "4K UHD",
+      "precio_lista": 5099900,
+      "precio_oferta": 1999900
     },
     {
       "fecha": "2026-12-15",
@@ -5637,27 +5637,14 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Llevame On Line Colombia",
-      "marca": "Nia",
-      "sku": "151299555",
-      "nombre": "Smart TV Original 32 LED Resistente a Golpes con Doble Vidrio Pantalla Indestructible",
+      "vendedor": "Fantasia Electronica",
+      "marca": "Indurama",
+      "sku": "150970525",
+      "nombre": "Smart TV 32” IND-32HDE11",
       "capacidad": 32,
       "tecnologia": "HD / FHD",
-      "precio_lista": 990000,
-      "precio_oferta": 799000
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73500145",
-      "nombre": "Televisor | | 65 pulgadas | 4K UHD | 4K Ultra HD | C65KAUG",
-      "capacidad": 65,
-      "tecnologia": "4K UHD",
-      "precio_lista": 5099900,
-      "precio_oferta": 1999900
+      "precio_lista": 839900,
+      "precio_oferta": 549900
     },
     {
       "fecha": "2026-12-15",
@@ -5689,19 +5676,6 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Distribuidor Oficial Colombia",
-      "marca": "TCL",
-      "sku": "154680333",
-      "nombre": "Televisor iFFALCONby 50 FULL HD SMART TV LED - 50S55",
-      "capacidad": 50,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 2032000,
-      "precio_oferta": 1090900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "K-tienda",
       "marca": "LG",
       "sku": "153305704",
@@ -5710,6 +5684,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1077900,
       "precio_oferta": 645900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Distribuidor Oficial Colombia",
+      "marca": "TCL",
+      "sku": "154680333",
+      "nombre": "Televisor iFFALCONby 50 FULL HD SMART TV LED - 50S55",
+      "capacidad": 50,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 2032000,
+      "precio_oferta": 1090900
     },
     {
       "fecha": "2026-12-15",
@@ -5818,28 +5805,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
       "marca": "Samsung",
-      "sku": "73666475",
-      "nombre": "Tv 100\" Mini Led Un100M90Hkxzl",
-      "capacidad": 100,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 20899900,
-      "precio_oferta": 11999900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "Samsung",
-      "sku": "73666476",
-      "nombre": "Tv 65\" Neo Qled Qn65Qn70Hakxzl",
-      "capacidad": 65,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 7999900,
-      "precio_oferta": 3899900
+      "sku": "158032086",
+      "nombre": "Televisor 40 Pulgadas QLED Qn40q5faafxzx",
+      "capacidad": 40,
+      "tecnologia": "QLED",
+      "precio_lista": 1899900,
+      "precio_oferta": 1049900
     },
     {
       "fecha": "2026-12-15",
@@ -5871,14 +5845,27 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "Samsung",
-      "sku": "158032086",
-      "nombre": "Televisor 40 Pulgadas QLED Qn40q5faafxzx",
-      "capacidad": 40,
+      "vendedor": "Llevame On Line Colombia",
+      "marca": "Nia",
+      "sku": "151299555",
+      "nombre": "Smart TV Original 32 LED Resistente a Golpes con Doble Vidrio Pantalla Indestructible",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 990000,
+      "precio_oferta": 799000
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "K-tienda",
+      "marca": "Kalley",
+      "sku": "155192275",
+      "nombre": "Televisor 75” QLED 4K Smart Google",
+      "capacidad": 75,
       "tecnologia": "QLED",
-      "precio_lista": 1899900,
-      "precio_oferta": 1049900
+      "precio_lista": 4637900,
+      "precio_oferta": 2888900
     },
     {
       "fecha": "2026-12-15",
@@ -5989,6 +5976,19 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "K-tienda",
+      "marca": "Kalley",
+      "sku": "152240223",
+      "nombre": "TV 40 FHD QLED Smart TV Google 40GQ200",
+      "capacidad": 40,
+      "tecnologia": "QLED",
+      "precio_lista": 1370900,
+      "precio_oferta": 874900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "K-tienda",
       "marca": "TCL",
       "sku": "148523141",
       "nombre": "TV 43 43S5K FHD QLED Smart TV Google",
@@ -6065,6 +6065,19 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "LG",
+      "sku": "158031611",
+      "nombre": "Televisor 65 Pulgadas 4k Uhd Oled|dolby Vision Atmos Oled65b6psa Incluye Ai Magic Remote",
+      "capacidad": 65,
+      "tecnologia": "OLED",
+      "precio_lista": 11999900,
+      "precio_oferta": 6699900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -6079,19 +6092,6 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "LG",
-      "sku": "158031611",
-      "nombre": "Televisor 65 Pulgadas 4k Uhd Oled|dolby Vision Atmos Oled65b6psa Incluye Ai Magic Remote",
-      "capacidad": 65,
-      "tecnologia": "OLED",
-      "precio_lista": 11999900,
-      "precio_oferta": 6699900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Fantasia Electronica",
       "marca": "TCL",
       "sku": "154347909",
@@ -6100,6 +6100,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1899900,
       "precio_oferta": 1179900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "K-tienda",
+      "marca": "LG",
+      "sku": "143842553",
+      "nombre": "TV 55\" Pulgadas 139 cm 55GQ405 4K-UHD QLED Smart TV Google",
+      "capacidad": 55,
+      "tecnologia": "QLED",
+      "precio_lista": 2379900,
+      "precio_oferta": 1519900
     },
     {
       "fecha": "2026-12-15",
@@ -6178,19 +6191,6 @@
       "tecnologia": "Audio / Soundbar",
       "precio_lista": 1129900,
       "precio_oferta": 649900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Lg Tienda Oficial",
-      "marca": "LG",
-      "sku": "156686710",
-      "nombre": "Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W",
-      "capacidad": 140,
-      "tecnologia": "Audio / Soundbar",
-      "precio_lista": 449900,
-      "precio_oferta": 449900
     },
     {
       "fecha": "2026-12-15",
@@ -6308,6 +6308,19 @@
       "tecnologia": "Audio / Soundbar",
       "precio_lista": 1999900,
       "precio_oferta": 1099900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Lg Tienda Oficial",
+      "marca": "LG",
+      "sku": "156686710",
+      "nombre": "Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W",
+      "capacidad": 140,
+      "tecnologia": "Audio / Soundbar",
+      "precio_lista": 449900,
+      "precio_oferta": 449900
     },
     {
       "fecha": "2026-12-15",
@@ -7744,19 +7757,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Exito",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "tecnología y turismo del eje",
-      "marca": "Samsung",
-      "sku": "3688430",
-      "nombre": "Televisor SAMSUNG 65 pulgadas QLED Uhd4K Smart TV QN65Q7FAAKXZL",
-      "capacidad": 65,
-      "tecnologia": "QLED",
-      "precio_lista": 5400000,
-      "precio_oferta": 2999500
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Exito",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Exito",
       "marca": "Samsung",
@@ -10736,19 +10736,6 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73677567",
-      "nombre": "Televisor 75 pulgadas 4K UHD QNED Mini LED 75QNED65BSA Incluye AI Magic Remote",
-      "capacidad": 75,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 6199900,
-      "precio_oferta": 2999900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
       "marca": "Samsung",
       "sku": "73600042",
       "nombre": "Televisor I I 70 Pulgadas I 4K I UHD I UN70U8500HKXZL",
@@ -10756,6 +10743,19 @@
       "tecnologia": "4K UHD",
       "precio_lista": 4669900,
       "precio_oferta": 2199900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73677567",
+      "nombre": "Televisor 75 pulgadas 4K UHD QNED Mini LED 75QNED65BSA Incluye AI Magic Remote",
+      "capacidad": 75,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 6199900,
+      "precio_oferta": 2999900
     },
     {
       "fecha": "2026-12-15",
@@ -10789,12 +10789,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73704077",
-      "nombre": "Televisor 50 pulgadas 4K UHD QNED MiniLED 50QNED74BSA Incluye AI Magic Remote",
-      "capacidad": 50,
+      "sku": "73647816",
+      "nombre": "Televisor 55 pulgadas|4K UHD QNED Mini LED|55QNED65BSA|Incluye AI Magic Remote",
+      "capacidad": 55,
       "tecnologia": "Mini LED / QNED",
-      "precio_lista": 3199900,
-      "precio_oferta": 1499900
+      "precio_lista": 3599900,
+      "precio_oferta": 1699900
     },
     {
       "fecha": "2026-12-15",
@@ -10815,12 +10815,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73545888",
-      "nombre": "Televisor I 43 Pulgadas I inch GTV I QLED I Multi V1 Series",
-      "capacidad": 43,
-      "tecnologia": "QLED",
-      "precio_lista": 1899900,
-      "precio_oferta": 799900
+      "sku": "73704077",
+      "nombre": "Televisor 50 pulgadas 4K UHD QNED MiniLED 50QNED74BSA Incluye AI Magic Remote",
+      "capacidad": 50,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 3199900,
+      "precio_oferta": 1499900
     },
     {
       "fecha": "2026-12-15",
@@ -10828,12 +10828,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73647816",
-      "nombre": "Televisor 55 pulgadas|4K UHD QNED Mini LED|55QNED65BSA|Incluye AI Magic Remote",
-      "capacidad": 55,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 3599900,
-      "precio_oferta": 1699900
+      "sku": "73545888",
+      "nombre": "Televisor I 43 Pulgadas I inch GTV I QLED I Multi V1 Series",
+      "capacidad": 43,
+      "tecnologia": "QLED",
+      "precio_lista": 1899900,
+      "precio_oferta": 799900
     },
     {
       "fecha": "2026-12-15",
@@ -10903,19 +10903,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Pineda Store",
-      "marca": "LG",
-      "sku": "155005110",
-      "nombre": "Televisor de 55 Pulgadas Android 14 Con Wifi Y Bluetooth Smart TV",
-      "capacidad": 55,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 3249900,
-      "precio_oferta": 2209900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -10925,6 +10912,19 @@
       "tecnologia": "Mini LED / QNED",
       "precio_lista": 4999900,
       "precio_oferta": 2599900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Pineda Store",
+      "marca": "LG",
+      "sku": "155005110",
+      "nombre": "Televisor de 55 Pulgadas Android 14 Con Wifi Y Bluetooth Smart TV",
+      "capacidad": 55,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 3249900,
+      "precio_oferta": 2209900
     },
     {
       "fecha": "2026-12-15",
@@ -10955,19 +10955,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Fantasia Electronica",
-      "marca": "Samsung",
-      "sku": "156853845",
-      "nombre": "Televisor 32” HD LED UN32H5000FKXZL Smart tv",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 999900,
-      "precio_oferta": 999900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -10977,6 +10964,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1159900,
       "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Fantasia Electronica",
+      "marca": "Samsung",
+      "sku": "156853845",
+      "nombre": "Televisor 32” HD LED UN32H5000FKXZL Smart tv",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 999900,
+      "precio_oferta": 999900
     },
     {
       "fecha": "2026-12-15",
@@ -11007,19 +11007,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Hyundai Electronics",
-      "marca": "LG",
-      "sku": "152164427",
-      "nombre": "Televisor 58 Pulgadas Qled 4k Google Smart Tv",
-      "capacidad": 58,
-      "tecnologia": "QLED",
-      "precio_lista": 2300900,
-      "precio_oferta": 1549900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -11029,6 +11016,19 @@
       "tecnologia": "4K UHD",
       "precio_lista": 10499900,
       "precio_oferta": 3899900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Hyundai Electronics",
+      "marca": "LG",
+      "sku": "152164427",
+      "nombre": "Televisor 58 Pulgadas Qled 4k Google Smart Tv",
+      "capacidad": 58,
+      "tecnologia": "QLED",
+      "precio_lista": 2300900,
+      "precio_oferta": 1549900
     },
     {
       "fecha": "2026-12-15",
@@ -11072,15 +11072,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Lg Tienda Oficial",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "156318397",
-      "nombre": "Televisor 58 Pulgadas IA Nano UHD 4k Smart TV HDR10 Pro - AI Picture Pro - AI Sound Pro",
-      "capacidad": 58,
+      "sku": "73669876",
+      "nombre": "Televisor 70 pulgadas NANO 4K UHD webOs26 channels gratís 70NU850BPSD",
+      "capacidad": 70,
       "tecnologia": "4K UHD",
-      "precio_lista": 3299900,
-      "precio_oferta": 1899900
+      "precio_lista": 4499900,
+      "precio_oferta": 2399900
     },
     {
       "fecha": "2026-12-15",
@@ -11094,19 +11094,6 @@
       "tecnologia": "HD / FHD",
       "precio_lista": 1200000,
       "precio_oferta": 744900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73669876",
-      "nombre": "Televisor 70 pulgadas NANO 4K UHD webOs26 channels gratís 70NU850BPSD",
-      "capacidad": 70,
-      "tecnologia": "4K UHD",
-      "precio_lista": 4499900,
-      "precio_oferta": 2399900
     },
     {
       "fecha": "2026-12-15",
@@ -11133,6 +11120,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1600000,
       "precio_oferta": 1289500
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Lg Tienda Oficial",
+      "marca": "LG",
+      "sku": "156318397",
+      "nombre": "Televisor 58 Pulgadas IA Nano UHD 4k Smart TV HDR10 Pro - AI Picture Pro - AI Sound Pro",
+      "capacidad": 58,
+      "tecnologia": "4K UHD",
+      "precio_lista": 3299900,
+      "precio_oferta": 1899900
     },
     {
       "fecha": "2026-12-15",
@@ -11307,19 +11307,6 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "LG",
-      "sku": "155772415",
-      "nombre": "Televisor 55 pulgadas 4k Ultra HD 55UA731C0 Smart TV",
-      "capacidad": 55,
-      "tecnologia": "4K UHD",
-      "precio_lista": 2649900,
-      "precio_oferta": 1599900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnologia Y Turismo Del Eje",
       "marca": "Samsung",
       "sku": "143878211",
@@ -11328,6 +11315,19 @@
       "tecnologia": "QLED",
       "precio_lista": 3835990,
       "precio_oferta": 2795500
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "LG",
+      "sku": "155772415",
+      "nombre": "Televisor 55 pulgadas 4k Ultra HD 55UA731C0 Smart TV",
+      "capacidad": 55,
+      "tecnologia": "4K UHD",
+      "precio_lista": 2649900,
+      "precio_oferta": 1599900
     },
     {
       "fecha": "2026-12-15",
@@ -11462,41 +11462,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Challenger S.a.s",
-      "marca": "LG",
-      "sku": "149270962",
-      "nombre": "Televisor - 32 pulgadas - LED 32KG90 BT T2 -",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 629900,
-      "precio_oferta": 599900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73604252",
-      "nombre": "Televisor 43 pulgadas |4K UHD QNED Mini LED |43QNED70BSA |Incluye AI Magic Remote",
-      "capacidad": 43,
+      "marca": "Samsung",
+      "sku": "73666475",
+      "nombre": "Tv 100\" Mini Led Un100M90Hkxzl",
+      "capacidad": 100,
       "tecnologia": "Mini LED / QNED",
-      "precio_lista": 2599900,
-      "precio_oferta": 1449900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73578914",
-      "nombre": "Televisor | 75 pulgadas |4K UHD QLED |75P7L | Google TV",
-      "capacidad": 75,
-      "tecnologia": "QLED",
-      "precio_lista": 7199900,
-      "precio_oferta": 2999900
+      "precio_lista": 20899900,
+      "precio_oferta": 11999900
     },
     {
       "fecha": "2026-12-15",
@@ -11592,6 +11566,19 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73261429",
+      "nombre": "Televisor | 85 Pulgadas |Hi QLED 4K | 85Q6QV",
+      "capacidad": 85,
+      "tecnologia": "QLED",
+      "precio_lista": 10499900,
+      "precio_oferta": 3929900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "LG",
@@ -11608,12 +11595,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
-      "sku": "73261429",
-      "nombre": "Televisor | 85 Pulgadas |Hi QLED 4K | 85Q6QV",
-      "capacidad": 85,
-      "tecnologia": "QLED",
-      "precio_lista": 10499900,
-      "precio_oferta": 3929900
+      "sku": "73604252",
+      "nombre": "Televisor 43 pulgadas |4K UHD QNED Mini LED |43QNED70BSA |Incluye AI Magic Remote",
+      "capacidad": 43,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 2599900,
+      "precio_oferta": 1449900
     },
     {
       "fecha": "2026-12-15",
@@ -11735,19 +11722,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Hometec Store",
-      "marca": "LG",
-      "sku": "154775854",
-      "nombre": "Televisor 50 Pulgadas 50W80CPN 4K-UHD Smart TV",
-      "capacidad": 50,
-      "tecnologia": "4K UHD",
-      "precio_lista": 3999900,
-      "precio_oferta": 1539900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Samsung",
@@ -11762,14 +11736,40 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "K-tienda",
+      "vendedor": "Hometec Store",
       "marca": "LG",
-      "sku": "143842553",
-      "nombre": "TV 55\" Pulgadas 139 cm 55GQ405 4K-UHD QLED Smart TV Google",
-      "capacidad": 55,
+      "sku": "154775854",
+      "nombre": "Televisor 50 Pulgadas 50W80CPN 4K-UHD Smart TV",
+      "capacidad": 50,
+      "tecnologia": "4K UHD",
+      "precio_lista": 3999900,
+      "precio_oferta": 1539900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Challenger S.a.s",
+      "marca": "LG",
+      "sku": "149270962",
+      "nombre": "Televisor - 32 pulgadas - LED 32KG90 BT T2 -",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 629900,
+      "precio_oferta": 599900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73578914",
+      "nombre": "Televisor | 75 pulgadas |4K UHD QLED |75P7L | Google TV",
+      "capacidad": 75,
       "tecnologia": "QLED",
-      "precio_lista": 2379900,
-      "precio_oferta": 1519900
+      "precio_lista": 7199900,
+      "precio_oferta": 2999900
     },
     {
       "fecha": "2026-12-15",
@@ -11800,19 +11800,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Celulander",
-      "marca": "LG",
-      "sku": "157507692",
-      "nombre": "Televisor Iffalcon 32 Pulgadas Hd Smart Tv Led 32S53 Android Tv",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 850000,
-      "precio_oferta": 668000
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -11822,6 +11809,19 @@
       "tecnologia": "4K UHD",
       "precio_lista": 5299900,
       "precio_oferta": 2199900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Celulander",
+      "marca": "LG",
+      "sku": "157507692",
+      "nombre": "Televisor Iffalcon 32 Pulgadas Hd Smart Tv Led 32S53 Android Tv",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 850000,
+      "precio_oferta": 668000
     },
     {
       "fecha": "2026-12-15",
@@ -11839,19 +11839,6 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Distribuidor Oficial Colombia",
-      "marca": "LG",
-      "sku": "157762922",
-      "nombre": "Televisor iFFALCON (by TCL) 32S55 32 Pulgadas HD Google TV Smart TV",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 964000,
-      "precio_oferta": 581900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -11861,6 +11848,19 @@
       "tecnologia": "QLED",
       "precio_lista": 6699900,
       "precio_oferta": 2899900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Distribuidor Oficial Colombia",
+      "marca": "LG",
+      "sku": "157762922",
+      "nombre": "Televisor iFFALCON (by TCL) 32S55 32 Pulgadas HD Google TV Smart TV",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 964000,
+      "precio_oferta": 581900
     },
     {
       "fecha": "2026-12-15",
@@ -11891,15 +11891,28 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Samsung",
+      "sku": "73666476",
+      "nombre": "Tv 65\" Neo Qled Qn65Qn70Hakxzl",
+      "capacidad": 65,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 7999900,
+      "precio_oferta": 3899900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "K-tienda",
-      "marca": "Kalley",
-      "sku": "152240223",
-      "nombre": "TV 40 FHD QLED Smart TV Google 40GQ200",
-      "capacidad": 40,
-      "tecnologia": "QLED",
-      "precio_lista": 1370900,
-      "precio_oferta": 874900
+      "marca": "LG",
+      "sku": "151513073",
+      "nombre": "TV 65\" Pulgadas 164 cm 65G315 4K UHD MAX LED Smart TV",
+      "capacidad": 65,
+      "tecnologia": "4K UHD",
+      "precio_lista": 3294900,
+      "precio_oferta": 2135900
     },
     {
       "fecha": "2026-12-15",
@@ -11943,15 +11956,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Fantasia Electronica",
-      "marca": "Indurama",
-      "sku": "150970525",
-      "nombre": "Smart TV 32” IND-32HDE11",
-      "capacidad": 32,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 839900,
-      "precio_oferta": 549900
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "LG",
+      "sku": "73500145",
+      "nombre": "Televisor | | 65 pulgadas | 4K UHD | 4K Ultra HD | C65KAUG",
+      "capacidad": 65,
+      "tecnologia": "4K UHD",
+      "precio_lista": 5099900,
+      "precio_oferta": 1999900
     },
     {
       "fecha": "2026-12-15",
@@ -11970,27 +11983,14 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Llevame On Line Colombia",
-      "marca": "Nia",
-      "sku": "151299555",
-      "nombre": "Smart TV Original 32 LED Resistente a Golpes con Doble Vidrio Pantalla Indestructible",
+      "vendedor": "Fantasia Electronica",
+      "marca": "Indurama",
+      "sku": "150970525",
+      "nombre": "Smart TV 32” IND-32HDE11",
       "capacidad": 32,
       "tecnologia": "HD / FHD",
-      "precio_lista": 990000,
-      "precio_oferta": 799000
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "LG",
-      "sku": "73500145",
-      "nombre": "Televisor | | 65 pulgadas | 4K UHD | 4K Ultra HD | C65KAUG",
-      "capacidad": 65,
-      "tecnologia": "4K UHD",
-      "precio_lista": 5099900,
-      "precio_oferta": 1999900
+      "precio_lista": 839900,
+      "precio_oferta": 549900
     },
     {
       "fecha": "2026-12-15",
@@ -12022,19 +12022,6 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Distribuidor Oficial Colombia",
-      "marca": "TCL",
-      "sku": "154680333",
-      "nombre": "Televisor iFFALCONby 50 FULL HD SMART TV LED - 50S55",
-      "capacidad": 50,
-      "tecnologia": "HD / FHD",
-      "precio_lista": 2032000,
-      "precio_oferta": 1090900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "K-tienda",
       "marca": "LG",
       "sku": "153305704",
@@ -12043,6 +12030,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1077900,
       "precio_oferta": 645900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Distribuidor Oficial Colombia",
+      "marca": "TCL",
+      "sku": "154680333",
+      "nombre": "Televisor iFFALCONby 50 FULL HD SMART TV LED - 50S55",
+      "capacidad": 50,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 2032000,
+      "precio_oferta": 1090900
     },
     {
       "fecha": "2026-12-15",
@@ -12151,28 +12151,15 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
       "marca": "Samsung",
-      "sku": "73666475",
-      "nombre": "Tv 100\" Mini Led Un100M90Hkxzl",
-      "capacidad": 100,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 20899900,
-      "precio_oferta": 11999900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Falabella",
-      "marca": "Samsung",
-      "sku": "73666476",
-      "nombre": "Tv 65\" Neo Qled Qn65Qn70Hakxzl",
-      "capacidad": 65,
-      "tecnologia": "Mini LED / QNED",
-      "precio_lista": 7999900,
-      "precio_oferta": 3899900
+      "sku": "158032086",
+      "nombre": "Televisor 40 Pulgadas QLED Qn40q5faafxzx",
+      "capacidad": 40,
+      "tecnologia": "QLED",
+      "precio_lista": 1899900,
+      "precio_oferta": 1049900
     },
     {
       "fecha": "2026-12-15",
@@ -12204,14 +12191,27 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "Samsung",
-      "sku": "158032086",
-      "nombre": "Televisor 40 Pulgadas QLED Qn40q5faafxzx",
-      "capacidad": 40,
+      "vendedor": "Llevame On Line Colombia",
+      "marca": "Nia",
+      "sku": "151299555",
+      "nombre": "Smart TV Original 32 LED Resistente a Golpes con Doble Vidrio Pantalla Indestructible",
+      "capacidad": 32,
+      "tecnologia": "HD / FHD",
+      "precio_lista": 990000,
+      "precio_oferta": 799000
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "K-tienda",
+      "marca": "Kalley",
+      "sku": "155192275",
+      "nombre": "Televisor 75” QLED 4K Smart Google",
+      "capacidad": 75,
       "tecnologia": "QLED",
-      "precio_lista": 1899900,
-      "precio_oferta": 1049900
+      "precio_lista": 4637900,
+      "precio_oferta": 2888900
     },
     {
       "fecha": "2026-12-15",
@@ -12322,6 +12322,19 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "K-tienda",
+      "marca": "Kalley",
+      "sku": "152240223",
+      "nombre": "TV 40 FHD QLED Smart TV Google 40GQ200",
+      "capacidad": 40,
+      "tecnologia": "QLED",
+      "precio_lista": 1370900,
+      "precio_oferta": 874900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "K-tienda",
       "marca": "TCL",
       "sku": "148523141",
       "nombre": "TV 43 43S5K FHD QLED Smart TV Google",
@@ -12398,6 +12411,19 @@
     {
       "fecha": "2026-12-15",
       "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "LG",
+      "sku": "158031611",
+      "nombre": "Televisor 65 Pulgadas 4k Uhd Oled|dolby Vision Atmos Oled65b6psa Incluye Ai Magic Remote",
+      "capacidad": 65,
+      "tecnologia": "OLED",
+      "precio_lista": 11999900,
+      "precio_oferta": 6699900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -12412,19 +12438,6 @@
       "fecha": "2026-12-15",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "LG",
-      "sku": "158031611",
-      "nombre": "Televisor 65 Pulgadas 4k Uhd Oled|dolby Vision Atmos Oled65b6psa Incluye Ai Magic Remote",
-      "capacidad": 65,
-      "tecnologia": "OLED",
-      "precio_lista": 11999900,
-      "precio_oferta": 6699900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Fantasia Electronica",
       "marca": "TCL",
       "sku": "154347909",
@@ -12433,6 +12446,19 @@
       "tecnologia": "QLED",
       "precio_lista": 1899900,
       "precio_oferta": 1179900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "K-tienda",
+      "marca": "LG",
+      "sku": "143842553",
+      "nombre": "TV 55\" Pulgadas 139 cm 55GQ405 4K-UHD QLED Smart TV Google",
+      "capacidad": 55,
+      "tecnologia": "QLED",
+      "precio_lista": 2379900,
+      "precio_oferta": 1519900
     },
     {
       "fecha": "2026-12-15",
@@ -12511,19 +12537,6 @@
       "tecnologia": "Audio / Soundbar",
       "precio_lista": 1129900,
       "precio_oferta": 649900
-    },
-    {
-      "fecha": "2026-12-15",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Lg Tienda Oficial",
-      "marca": "LG",
-      "sku": "156686710",
-      "nombre": "Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W",
-      "capacidad": 140,
-      "tecnologia": "Audio / Soundbar",
-      "precio_lista": 449900,
-      "precio_oferta": 449900
     },
     {
       "fecha": "2026-12-15",
@@ -12641,6 +12654,19 @@
       "tecnologia": "Audio / Soundbar",
       "precio_lista": 1999900,
       "precio_oferta": 1099900
+    },
+    {
+      "fecha": "2026-12-15",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Lg Tienda Oficial",
+      "marca": "LG",
+      "sku": "156686710",
+      "nombre": "Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W",
+      "capacidad": 140,
+      "tecnologia": "Audio / Soundbar",
+      "precio_lista": 449900,
+      "precio_oferta": 449900
     },
     {
       "fecha": "2026-12-15",
