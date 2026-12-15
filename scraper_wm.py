@@ -21,7 +21,7 @@ HEADERS = {
 
 MARCAS = [
     'SAMSUNG', 'LG', 'HACEB', 'MABE', 'CHALLENGER',
-    'WHIRLPOOL', 'ELECTROLUX', 'CENTRALES', 'HISENSE', 'KALLEY', 'BOSCH', 'FRIGIDAIRE', 'DAEWOO'
+    'WHIRLPOOL', 'ELECTROLUX', 'CENTRALES', 'HISENSE', 'KALLEY', 'BOSCH', 'FRIGIDAIRE', 'DAEWOO', 'INDURAMA'
 ]
 
 def extraer_kilos(texto):
@@ -29,13 +29,11 @@ def extraer_kilos(texto):
     if not texto:
         return None
     t = texto.lower()
-    # Buscar kilogramos explícitos (ej: 18 kg, 22kg, 19.5 kilos)
     m_kg = re.search(r'(\d{1,2})(?:[.,]\d+)?\s*(?:kg\b|kilos\b|kilogramos\b)', t)
     if m_kg:
         val = int(m_kg.group(1))
         if 5 <= val <= 32:
             return val
-    # Buscar libras explícitas (ej: 40 lb, 48 libras -> convertir a kg)
     m_lb = re.search(r'(\d{2})\s*(?:lb\b|lbs\b|libras\b)', t)
     if m_lb:
         val_kg = round(int(m_lb.group(1)) / 2.2046)
@@ -89,11 +87,40 @@ def es_lavadora_valida(titulo):
     ]
     return not any(x in t for x in excluidos)
 
+def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=450000):
+    """Evalúa todos los sellers de VTEX y devuelve el ganador de Buy Box + si es Directo (1P) o Marketplace (3P)."""
+    mejor_oferta = None
+    mejor_lista = None
+    tipo_vendedor = 'Directo (1P)'
+    vendedor_nombre = retailer_nombre
+
+    for s in sellers:
+        oferta = s.get("commertialOffer", {})
+        p_of = int(oferta.get("Price") or 0)
+        p_li = int(oferta.get("ListPrice") or p_of)
+        disponible = oferta.get("AvailableQuantity", 0)
+
+        if p_of >= precio_minimo and disponible > 0:
+            if mejor_oferta is None or p_of < mejor_oferta:
+                mejor_oferta = p_of
+                mejor_lista = p_li if p_li > 0 else p_of
+                s_id = str(s.get("sellerId") or "1").strip()
+                s_name = str(s.get("sellerName") or retailer_nombre).strip()
+                if s_id == "1" or s_name.lower() in ["exito", "éxito", "jumbo", "jumbo colombia"]:
+                    tipo_vendedor = 'Directo (1P)'
+                    vendedor_nombre = retailer_nombre
+                else:
+                    tipo_vendedor = 'Marketplace (3P)'
+                    vendedor_nombre = s_name
+
+    return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
+
 # ---------------------------------------------------------
 # 1. JUMBO COLOMBIA (VTEX Legacy API)
 # ---------------------------------------------------------
 def scrape_jumbo():
     items_out = []
+    seen_skus = set()
     for query in ['lavadora', 'secadora']:
         for start in range(0, 150, 50):
             url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query}?_from={start}&_to={start+49}"
@@ -111,21 +138,26 @@ def scrape_jumbo():
                     kilos = extraer_kilos(titulo)
                     if not kilos:
                         continue
-                    offer = p['items'][0]['sellers'][0]['commertialOffer']
-                    p_of = int(offer.get('Price', 0))
-                    p_li = int(offer.get('ListPrice', p_of))
-                    if p_of > 500000 and offer.get('AvailableQuantity', 0) > 0:
-                        items_out.append({
-                            'fecha': FECHA_HOY,
-                            'retailer': 'Jumbo',
-                            'marca': normalizar_marca(p.get('brand', ''), titulo),
-                            'sku': str(p.get('productReference') or p.get('productId')),
-                            'nombre': titulo.strip(),
-                            'capacidad': kilos,
-                            'tecnologia': clasificar_tipo_wm(titulo),
-                            'precio_lista': p_li,
-                            'precio_oferta': p_of
-                        })
+                    for item in p.get('items', []):
+                        p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo', 450000)
+                        if p_of:
+                            sku_val = str(p.get('productReference') or item.get('itemId') or p.get('productId'))
+                            if sku_val not in seen_skus:
+                                seen_skus.add(sku_val)
+                                items_out.append({
+                                    'fecha': FECHA_HOY,
+                                    'retailer': 'Jumbo',
+                                    'tipo_vendedor': tipo_v,
+                                    'vendedor': vend_nom,
+                                    'marca': normalizar_marca(p.get('brand', ''), titulo),
+                                    'sku': sku_val,
+                                    'nombre': titulo.strip(),
+                                    'capacidad': kilos,
+                                    'tecnologia': clasificar_tipo_wm(titulo),
+                                    'precio_lista': p_li,
+                                    'precio_oferta': p_of
+                                })
+                            break
             except Exception as e:
                 print(f"[Jumbo WM] Error: {e}")
     return items_out
@@ -169,27 +201,22 @@ def scrape_exito():
             product_id = p.get("productId", "")
 
             for item in p.get("items", []):
-                sellers = item.get("sellers", [])
-                if not sellers:
-                    continue
-                oferta = sellers[0].get("commertialOffer", {})
-                p_of = int(oferta.get("Price") or 0)
-                p_li = int(oferta.get("ListPrice") or p_of)
-                disponible = oferta.get("AvailableQuantity", 0)
-
-                if p_of > 500000 and disponible > 0:
+                p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito", 450000)
+                if p_of:
                     sku_val = str(item.get("itemId") or p.get("productReference") or product_id)
                     if sku_val not in seen_skus:
                         seen_skus.add(sku_val)
                         items_out.append({
                             "fecha": FECHA_HOY,
                             "retailer": "Exito",
+                            "tipo_vendedor": tipo_v,
+                            "vendedor": vend_nom,
                             "marca": marca,
                             "sku": sku_val,
                             "nombre": titulo.strip(),
                             "capacidad": kilos,
                             "tecnologia": clasificar_tipo_wm(titulo),
-                            "precio_lista": p_li if p_li > 0 else p_of,
+                            "precio_lista": p_li,
                             "precio_oferta": p_of
                         })
                     break
@@ -287,10 +314,12 @@ def scrape_alkosto():
                     continue
                 p_of = int(float(h.get('lowestprice_double') or h.get('price_double') or 0))
                 p_li = int(float(h.get('price_double') or p_of))
-                if p_of > 500000:
+                if p_of >= 450000:
                     items_out.append({
                         'fecha': FECHA_HOY,
                         'retailer': 'Alkosto',
+                        'tipo_vendedor': 'Directo (1P)',
+                        'vendedor': 'Alkosto',
                         'marca': normalizar_marca(h.get('brand_text_es', ''), titulo),
                         'sku': str(h.get('code_string') or h.get('objectID')),
                         'nombre': titulo.strip(),
@@ -338,10 +367,14 @@ def scrape_falabella():
                             p_of = val
                     elif pr.get('type') == 'normalPrice':
                         p_li = val
-                if p_of > 500000:
+                seller_fala = str(p.get('sellerName') or 'Falabella').strip()
+                es_directo = seller_fala.lower() in ['falabella', 'falabella colombia', '']
+                if p_of >= 450000:
                     items_out.append({
                         'fecha': FECHA_HOY,
                         'retailer': 'Falabella',
+                        'tipo_vendedor': 'Directo (1P)' if es_directo else 'Marketplace (3P)',
+                        'vendedor': 'Falabella' if es_directo else seller_fala,
                         'marca': normalizar_marca(p.get('brand', ''), titulo),
                         'sku': str(p.get('skuId') or p.get('productId')),
                         'nombre': titulo.strip(),
@@ -367,7 +400,7 @@ def main():
         res = fn()
         print(f"{nombre}: {len(res)} lavadoras/secadoras extraídas")
         if res:
-            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['capacidad']} kg | {res[0]['tecnologia']} | ${res[0]['precio_oferta']:,}")
+            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['capacidad']} kg | {res[0]['tipo_vendedor']} | ${res[0]['precio_oferta']:,}")
         datos_hoy.extend(res)
         time.sleep(1.5)
 
@@ -385,6 +418,16 @@ def main():
         df_total = pd.concat([df_hist, df_hoy], ignore_index=True)
     else:
         df_total = df_hoy
+
+    if 'tipo_vendedor' not in df_total.columns:
+        df_total['tipo_vendedor'] = 'Directo (1P)'
+    else:
+        df_total['tipo_vendedor'] = df_total['tipo_vendedor'].fillna('Directo (1P)')
+
+    if 'vendedor' not in df_total.columns:
+        df_total['vendedor'] = df_total['retailer']
+    else:
+        df_total['vendedor'] = df_total['vendedor'].fillna(df_total['retailer'])
 
     df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
 
