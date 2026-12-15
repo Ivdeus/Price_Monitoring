@@ -1,16 +1,19 @@
 @echo off
 cd /d "C:\Users\ivdeu\Price_Monitoring"
 
-echo [%date% %time%] Iniciando sincronizacion local Exito (REF y WM)... > log_exito.txt
-timeout /t 15 /nobreak > nul
+echo [1/4] Ejecutando scraper de Neveras (REF)...
+python scraper_ref.py > log_exito.txt 2>&1
 
-git pull --rebase --autostash origin main >> log_exito.txt 2>&1
-python scraper_ref.py >> log_exito.txt 2>&1
+echo [2/4] Ejecutando scraper de Lavadoras (WM)...
 python scraper_wm.py >> log_exito.txt 2>&1
 
-git add historico_neveras.csv data_dashboard.json historico_lavadoras.csv data_dashboard_wm.json >> log_exito.txt 2>&1
-git commit -m "Sync local Exito REF+WM %date%" >> log_exito.txt 2>&1
-git pull --rebase --autostash origin main >> log_exito.txt 2>&1
+echo [3/4] Sincronizando cambios remotos (GitHub Actions)...
+git add scraper_ref.py scraper_wm.py index.html historico_neveras.csv data_dashboard.json historico_lavadoras.csv data_dashboard_wm.json actualizar_exito.bat
+git commit -m "Actualizacion manual local REF y WM" >> log_exito.txt 2>&1
+git pull origin main -X ours --no-edit >> log_exito.txt 2>&1
+
+echo [4/4] Subiendo precios actualizados a GitHub...
 git push origin main >> log_exito.txt 2>&1
 
-echo [%date% %time%] Proceso finalizado. >> log_exito.txt
+echo Listo! Revisa log_exito.txt si necesitas ver el detalle.
+pause
