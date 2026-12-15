@@ -58,7 +58,6 @@ def extraer_capacidad_tv_audio(texto):
                 return val
         return None
 
-    # Televisores: pulgadas explícitas o patrón clásico "55 pulgadas", "55\"", "55''", "tv 55 "
     m_in = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:"|\'\'|″|pulgadas\b|pulg\b|in\b)', t)
     if m_in:
         val = int(m_in.group(1))
@@ -189,7 +188,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Sesión VTEX + Fallback Intelligent Search)
+# 2. ÉXITO (Búsqueda VTEX ft= + Fallback Intelligent Search)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -199,13 +198,13 @@ def scrape_exito():
     exito_headers = {
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
-        "Referer": "https://www.exito.com/tecnologia/televisores",
+        "Referer": "https://www.exito.com/s?q=televisor",
         "Origin": "https://www.exito.com",
     }
 
     try:
         session.get(
-            "https://www.exito.com/tecnologia/televisores",
+            "https://www.exito.com/s?q=televisor",
             headers={"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"},
             verify=False,
             timeout=20
@@ -248,19 +247,16 @@ def scrape_exito():
                     break
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
-    categorias = [
-        "tecnologia/televisores",
-        "tecnologia/audio/barras-de-sonido",
-        "tecnologia/audio/equipos-de-sonido",
-    ]
+    queries_ft = ["televisor", "barra de sonido", "torre de sonido"]
     page_size = 25
-    bloqueado_classic = False
 
-    for cat_path in categorias:
-        for pagina in range(8):
+    for q_term in queries_ft:
+        max_pags = 8 if q_term == "televisor" else 3
+        for pagina in range(max_pags):
             desde = pagina * page_size
             hasta = desde + page_size - 1
-            url = f"{base_url}/{cat_path}?_from={desde}&_to={hasta}"
+            q_enc = q_term.replace(" ", "%20")
+            url = f"{base_url}?ft={q_enc}&_from={desde}&_to={hasta}"
             try:
                 r = session.get(url, headers=exito_headers, verify=False, timeout=20)
                 if r.status_code in (200, 206):
@@ -268,8 +264,7 @@ def scrape_exito():
                 elif r.status_code == 416:
                     break
                 else:
-                    if r.status_code == 403:
-                        bloqueado_classic = True
+                    print(f"[Exito TV Classic] {q_term} p.{pagina} -> HTTP {r.status_code}")
                     break
 
                 if not data:
@@ -277,20 +272,22 @@ def scrape_exito():
                 procesar_productos_vtex(data)
                 if len(data) < page_size:
                     break
-                time.sleep(1.5)
+                time.sleep(1.2)
             except Exception as e:
-                print(f"[Exito TV] Error en {cat_path}: {e}")
+                print(f"[Exito TV] Error en {q_term}: {e}")
                 break
 
-    if bloqueado_classic and not items_out:
+    if not items_out:
         print("[Exito TV] Activando fallback VTEX IO Intelligent Search...")
         is_base = "https://www.exito.com/api/io/_v/api/intelligent-search/product_search"
-        for cat_path in categorias:
-            for page in range(1, 9):
-                url_is = f"{is_base}/{cat_path}?page={page}&count={page_size}&locale=es-CO"
+        for q_term in queries_ft:
+            for page in range(1, 7):
+                q_enc = q_term.replace(" ", "%20")
+                url_is = f"{is_base}?query={q_enc}&page={page}&count={page_size}&locale=es-CO"
                 try:
                     r = session.get(url_is, headers=exito_headers, verify=False, timeout=20)
                     if r.status_code != 200:
+                        print(f"[Exito TV IS] {q_term} p.{page} -> HTTP {r.status_code}")
                         break
                     productos = r.json().get("products", [])
                     if not productos:
@@ -298,9 +295,9 @@ def scrape_exito():
                     procesar_productos_vtex(productos)
                     if len(productos) < page_size:
                         break
-                    time.sleep(1.5)
+                    time.sleep(1.2)
                 except Exception as e:
-                    print(f"[Exito IS TV] Error en {cat_path}: {e}")
+                    print(f"[Exito IS TV] Error en {q_term}: {e}")
                     break
 
     return items_out
