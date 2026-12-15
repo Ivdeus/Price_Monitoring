@@ -56,7 +56,7 @@
 
     <!-- Panel de Filtros -->
     <section class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-3">
         <div>
           <label data-i18n="filter_brand" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Marca</label>
           <select id="filtro-marca" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
@@ -72,6 +72,15 @@
             <option value="Jumbo">Jumbo</option>
             <option value="Alkosto">Alkosto</option>
             <option value="Falabella">Falabella</option>
+          </select>
+        </div>
+
+        <div>
+          <label data-i18n="filter_seller_type" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Modalidad (1P / 3P)</label>
+          <select id="filtro-seller-type" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
+            <option data-i18n="opt_all_sellers" value="TODOS">Directo + Marketplace</option>
+            <option data-i18n="opt_seller_1p" value="Directo (1P)">Solo Directo (1P)</option>
+            <option data-i18n="opt_seller_3p" value="Marketplace (3P)">Solo Marketplace (3P)</option>
           </select>
         </div>
 
@@ -145,7 +154,7 @@
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase text-slate-500">
-              <th data-i18n="th_retailer" class="py-3 px-4">Retailer</th>
+              <th data-i18n="th_retailer" class="py-3 px-4">Retailer / Canal</th>
               <th data-i18n="th_brand" class="py-3 px-4">Marca</th>
               <th data-i18n="th_product" class="py-3 px-4">Referencia / Producto</th>
               <th data-i18n="th_capacity" class="py-3 px-4 text-center">Capacidad</th>
@@ -376,6 +385,10 @@
         opt_all_brands: "Todas las marcas",
         filter_retailer: "Retailer",
         opt_all_channels: "Todos los canales",
+        filter_seller_type: "Modalidad (1P / 3P)",
+        opt_all_sellers: "Directo + Marketplace",
+        opt_seller_1p: "Solo Directo (1P)",
+        opt_seller_3p: "Solo Marketplace (3P)",
         filter_search: "Buscar Referencia",
         quick_segments: "Segmentos rápidos:",
         kpi_skus: "SKUs Monitoreados",
@@ -388,7 +401,7 @@
         tab_catalog: "Catálogo & Precios en Vivo",
         tab_capacity: "Comparador Intra-Capacidad (Entre Marcas)",
         tab_analytics: "Posicionamiento & Histórico",
-        th_retailer: "Retailer",
+        th_retailer: "Retailer / Canal",
         th_brand: "Marca",
         th_product: "Referencia / Producto",
         th_capacity: "Capacidad",
@@ -407,7 +420,8 @@
         series_offer: "Precio Oferta",
         series_list: "Precio Lista",
         alert_no_csv: "No hay registros históricos disponibles para exportar.",
-        tech_detail: "Detalle técnico:"
+        tech_detail: "Detalle técnico:",
+        direct_1p_label: "1P Directo"
       },
       en: {
         header_subtitle: "Automated competitive price monitoring across Éxito, Jumbo, Alkosto & Falabella",
@@ -421,6 +435,10 @@
         opt_all_brands: "All brands",
         filter_retailer: "Retailer",
         opt_all_channels: "All channels",
+        filter_seller_type: "Channel (1P / 3P)",
+        opt_all_sellers: "Direct + Marketplace",
+        opt_seller_1p: "Direct Only (1P)",
+        opt_seller_3p: "Marketplace Only (3P)",
         filter_search: "Search SKU / Model",
         quick_segments: "Quick segments:",
         kpi_skus: "Monitored SKUs",
@@ -433,7 +451,7 @@
         tab_catalog: "Live Catalog & Prices",
         tab_capacity: "Intra-Capacity Comparator (Cross-Brand)",
         tab_analytics: "Positioning & History",
-        th_retailer: "Retailer",
+        th_retailer: "Retailer / Channel",
         th_brand: "Brand",
         th_product: "SKU / Product",
         th_capacity: "Capacity",
@@ -452,7 +470,8 @@
         series_offer: "Offer Price",
         series_list: "List Price",
         alert_no_csv: "No historical records available to export.",
-        tech_detail: "Technical detail:"
+        tech_detail: "Technical detail:",
+        direct_1p_label: "1P Direct"
       }
     };
 
@@ -574,9 +593,17 @@
       const pOf = Number(raw.precio_oferta || 0);
       const pLi = Number(raw.precio_lista || pOf);
       if (pOf <= 0 || cap <= 0) return null;
+      const tipoV = raw.tipo_vendedor && String(raw.tipo_vendedor).trim()
+        ? String(raw.tipo_vendedor).trim()
+        : 'Directo (1P)';
+      const vend = raw.vendedor && String(raw.vendedor).trim()
+        ? String(raw.vendedor).trim()
+        : (raw.retailer || '');
       return {
         ...raw,
         cap,
+        tipo_vendedor: tipoV,
+        vendedor: vend,
         precio_oferta: pOf,
         precio_lista: pLi > 0 ? pLi : pOf
       };
@@ -691,6 +718,7 @@
     function coincideConFiltros(item) {
       const marca = document.getElementById('filtro-marca').value;
       const retailer = document.getElementById('filtro-retailer').value;
+      const sellerType = document.getElementById('filtro-seller-type').value;
       const tech = document.getElementById('filtro-tech').value;
       const minL = parseInt(document.getElementById('filtro-min-l').value) || 0;
       const maxL = parseInt(document.getElementById('filtro-max-l').value) || 9999;
@@ -698,9 +726,10 @@
 
       if (marca !== 'TODAS' && item.marca !== marca) return false;
       if (retailer !== 'TODOS' && item.retailer !== retailer) return false;
+      if (sellerType !== 'TODOS' && item.tipo_vendedor !== sellerType) return false;
       if (tech !== 'TODAS' && item.tecnologia !== tech) return false;
       if (Number(item.cap) < minL || Number(item.cap) > maxL) return false;
-      if (q && !(`${item.nombre} ${item.marca} ${item.sku}`.toLowerCase().includes(q))) return false;
+      if (q && !(`${item.nombre} ${item.marca} ${item.sku} ${item.vendedor}`.toLowerCase().includes(q))) return false;
       return true;
     }
 
@@ -781,6 +810,7 @@
         const pOferta = Number(item.precio_oferta);
         const dcto = pLista > pOferta ? Math.round(((pLista - pOferta) / pLista) * 100) : 0;
         const ppu = Math.round(pOferta / Number(item.cap));
+        const is3P = item.tipo_vendedor === 'Marketplace (3P)';
 
         return `
           <tr class="hover:bg-slate-50 transition">
@@ -788,6 +818,12 @@
               <span class="text-xs font-bold px-2.5 py-1 rounded-md ${storeColors[item.retailer] || 'bg-slate-100 text-slate-700'}">
                 ${item.retailer}
               </span>
+              <div class="mt-1">
+                ${is3P
+                  ? `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-purple-100 text-purple-800" title="${item.vendedor}">3P · ${item.vendedor}</span>`
+                  : `<span class="text-[10px] text-slate-400">${t('direct_1p_label')}</span>`
+                }
+              </div>
             </td>
             <td class="py-3 px-4 font-semibold text-slate-800">${item.marca}</td>
             <td class="py-3 px-4">
@@ -849,10 +885,11 @@
             <div class="space-y-2">
               ${items.map((it, idx) => {
                 const diff = idx === 0 ? t('best_price') : `+${(((it.precio_oferta - minP) / minP) * 100).toFixed(1)}%`;
+                const sellerTag = it.tipo_vendedor === 'Marketplace (3P)' ? ` (3P: ${it.vendedor})` : '';
                 return `
                   <div class="flex items-center justify-between text-xs p-2 rounded-lg ${idx === 0 ? 'bg-emerald-50 border border-emerald-200' : 'bg-slate-50'}">
                     <div class="pr-2">
-                      <span class="font-bold text-slate-800">${it.marca}</span> · <span class="text-slate-600">${it.retailer}</span>
+                      <span class="font-bold text-slate-800">${it.marca}</span> · <span class="text-slate-600">${it.retailer}${sellerTag}</span>
                       <div class="text-slate-500 truncate max-w-xs">${it.nombre}</div>
                     </div>
                     <div class="text-right shrink-0">
@@ -878,7 +915,7 @@
       const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella'];
       const datasets = stores.map(st => ({
         label: st,
-        data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({ x: d.cap, y: d.precio_oferta, label: `${d.marca} - ${d.nombre}` })),
+        data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({ x: d.cap, y: d.precio_oferta, label: `${d.marca} - ${d.nombre} [${d.vendedor}]` })),
         backgroundColor: palette[st] || '#64748b',
         pointRadius: 5
       }));
@@ -939,9 +976,9 @@
       const ref = serie[serie.length - 1] || DATA_HOY.find(d => d.retailer === retailer && String(d.sku) === String(sku));
       if (!ref) return;
 
-      document.getElementById('modal-retailer').textContent = retailer;
+      document.getElementById('modal-retailer').textContent = `${retailer} · ${ref.tipo_vendedor}`;
       document.getElementById('modal-titulo').textContent = ref.nombre;
-      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${sku}`;
+      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${sku} · Seller: ${ref.vendedor}`;
       document.getElementById('modal-historico').classList.remove('hidden');
 
       const ctx = document.getElementById('chart-sku-history').getContext('2d');
@@ -1003,7 +1040,7 @@
       );
 
       const capCol = cfg.csvColCap;
-      const cols = ['fecha', 'retailer', 'marca', 'sku', 'nombre', capCol, 'tecnologia', 'precio_lista', 'precio_oferta'];
+      const cols = ['fecha', 'retailer', 'tipo_vendedor', 'vendedor', 'marca', 'sku', 'nombre', capCol, 'tecnologia', 'precio_lista', 'precio_oferta'];
       const rows = [cols.join(',')].concat(
         ordenados.map(r => cols.map(c => {
           const val = c === capCol ? (r[capCol] ?? r.cap ?? '') : (r[c] ?? '');
