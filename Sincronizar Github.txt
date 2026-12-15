@@ -1,0 +1,6 @@
+Bash (correr en anaconda prompt)
+
+git init
+git remote add origin https://github.com/ivdeus/Price_Monitoring.git
+git fetch origin
+git reset --mixed origin/main
