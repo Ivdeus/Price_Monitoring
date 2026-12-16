@@ -137,8 +137,8 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=350000):
 
     for s in sellers:
         oferta = s.get("commertialOffer", {})
-        p_of = int(oferta.get("Price") or 0)
-        p_li = int(oferta.get("ListPrice") or p_of)
+        p_of = int(float(oferta.get("Price") or 0))
+        p_li = int(float(oferta.get("ListPrice") or p_of))
         disponible = oferta.get("AvailableQuantity", 0)
 
         if p_of >= precio_minimo and disponible > 0:
@@ -205,7 +205,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Búsqueda VTEX ?ft= amplia para cubrir marcas como Hisense)
+# 2. ÉXITO (Búsqueda VTEX ?ft= incluyendo hisense, smart tv, qled)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -276,7 +276,7 @@ def scrape_exito():
         ("televisor", 5),
         ("smart tv", 3),
         ("qled", 3),
-        ("hisense", 3),
+        ("hisense", 2),
         ("barra de sonido", 2),
         ("torre de sonido", 2),
     ]
