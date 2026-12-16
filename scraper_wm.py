@@ -133,6 +133,15 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MIN
 
     return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
 
+def df_a_records_limpios(df):
+    df_obj = df.astype(object).where(pd.notnull(df), None)
+    records = df_obj.to_dict(orient='records')
+    for row in records:
+        for k, v in list(row.items()):
+            if isinstance(v, float) and (pd.isna(v) or v in (float('inf'), float('-inf'))):
+                row[k] = None
+    return records
+
 # ---------------------------------------------------------
 # 1. JUMBO COLOMBIA
 # ---------------------------------------------------------
@@ -457,16 +466,13 @@ def main():
     df_hoy_dashboard = df_total[df_total['fecha'] == FECHA_HOY].drop_duplicates(subset=['retailer', 'sku'])
     print(f"\nCSV histórico WM guardado: {len(df_total)} registros totales ({len(df_hoy_dashboard)} hoy).")
 
-    df_hoy_clean = df_hoy_dashboard.where(pd.notnull(df_hoy_dashboard), None)
-    df_total_clean = df_total.tail(6000).where(pd.notnull(df_total.tail(6000)), None)
-
     export_json = {
         'categoria': 'WM',
         'unidad': 'kg',
         'ultima_actualizacion': datetime.now(TZ_CO).strftime('%Y-%m-%d %H:%M:%S COT'),
         'fecha_corte': FECHA_HOY,
-        'precios_hoy': df_hoy_clean.to_dict(orient='records'),
-        'historico': df_total_clean.to_dict(orient='records')
+        'precios_hoy': df_a_records_limpios(df_hoy_dashboard),
+        'historico': df_a_records_limpios(df_total.tail(6000))
     }
     with open('data_dashboard_wm.json', 'w', encoding='utf-8') as f:
         json.dump(export_json, f, ensure_ascii=False, indent=2, allow_nan=False)
