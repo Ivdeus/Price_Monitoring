@@ -31,7 +31,8 @@ EXCLUIDOS_ACCESORIOS = [
     'entrepaño', 'entrepano', 'puerta ', 'empaque', 'termostato', 'motor ',
     'compresor', 'tarjeta', 'bomba', 'ventilador', 'funda', 'forro', 'protector',
     'limpiador', 'lavadora', 'secadora', 'estufa', 'horno', 'microondas',
-    'aire acondicionado', 'minisplit', 'dispensador de agua'
+    'aire acondicionado', 'minisplit', 'dispensador de agua', 'organizador',
+    'bolsa nevera', 'abrazadera'
 ]
 
 def es_nevera_valida(titulo, marca_raw=''):
@@ -50,12 +51,18 @@ def extraer_litros(texto):
     if not texto:
         return None
     t = str(texto).lower()
-    m = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:l\b|lt\b|lts\b|litro\b|litros\b)', t)
+    m = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:l\b|lt\b|lts\b|ltrs\b|ltros\b|litro\b|litros\b)', t)
     if m:
         val = int(m.group(1))
         if 40 <= val <= 900:
             return val
-    m_code = re.search(r'\b(?:rt|rs|rf|rm|rb|rl|gs|ls|gm|lm|wt|wr|ww|cr|ne|nv|bc|bd)(\d{2,3})\b', t)
+    m_pies = re.search(r'(\d{1,2}(?:[.,]\d+)?)\s*(?:pies|pie\b|cu\s*ft|ft3)', t)
+    if m_pies:
+        pies = float(m_pies.group(1).replace(',', '.'))
+        val = int(round(pies * 28.3))
+        if 40 <= val <= 900:
+            return val
+    m_code = re.search(r'\b(?:rt|rs|rf|rm|rb|rl|gs|ls|gm|lm|wt|wr|ww|cr|ne|nv|bc|bd|msl)(\d{2,3})\b', t)
     if m_code:
         val = int(m_code.group(1))
         if 40 <= val <= 900:
@@ -130,12 +137,12 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MIN
     return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
 
 # ---------------------------------------------------------
-# 1. JUMBO COLOMBIA (VTEX Legacy API - hasta 250 por término)
+# 1. JUMBO COLOMBIA (VTEX Legacy API)
 # ---------------------------------------------------------
 def scrape_jumbo():
     items_out = []
     seen_skus = set()
-    queries = ['nevera', 'nevecon', 'congelador', 'minibar']
+    queries = ['nevera', 'nevecon', 'congelador', 'minibar', 'refrigerador']
     for query in queries:
         for start in range(0, 250, 50):
             url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query}?_from={start}&_to={start+49}"
@@ -157,7 +164,7 @@ def scrape_jumbo():
                     for item in p.get('items', []):
                         p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo')
                         if p_of:
-                            sku_val = str(p.get('productReference') or item.get('itemId') or p.get('productId'))
+                            sku_val = str(item.get('itemId') or p.get('productReference') or p.get('productId'))
                             if sku_val not in seen_skus:
                                 seen_skus.add(sku_val)
                                 items_out.append({
@@ -173,7 +180,6 @@ def scrape_jumbo():
                                     'precio_lista': p_li,
                                     'precio_oferta': p_of
                                 })
-                            break
                 if len(data) < 50:
                     break
                 time.sleep(0.6)
@@ -210,11 +216,14 @@ def scrape_exito():
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
-        ("nevera", 8),
-        ("nevecon", 4),
-        ("refrigerador", 4),
-        ("congelador", 4),
-        ("minibar", 3),
+        ("nevera", 15),
+        ("nevecon", 8),
+        ("refrigerador", 8),
+        ("congelador", 8),
+        ("minibar", 4),
+        ("side by side", 4),
+        ("no frost", 6),
+        ("inverter", 6),
     ]
     page_size = 50
 
@@ -266,7 +275,6 @@ def scrape_exito():
                                     "precio_oferta": p_of
                                 })
                                 agregados += 1
-                            break
                 print(f"[Exito REF] {q_term} p.{pagina} -> {len(data)} crudos, {agregados} nuevos")
                 if len(data) < page_size:
                     break
@@ -278,7 +286,7 @@ def scrape_exito():
     return items_out
 
 # ---------------------------------------------------------
-# 3. ALKOSTO (Algolia Direct Index - Neveras + Nevecones + Congeladores)
+# 3. ALKOSTO (Algolia Direct Index)
 # ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
@@ -295,10 +303,10 @@ def scrape_alkosto():
     }
     payload = {
         "requests": [
-            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=nevera&hitsPerPage=160"},
-            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=nevecon&hitsPerPage=120"},
-            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=congelador&hitsPerPage=80"},
-            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=minibar&hitsPerPage=60"}
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=nevera&hitsPerPage=180"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=nevecon&hitsPerPage=140"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=congelador&hitsPerPage=100"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=minibar&hitsPerPage=80"}
         ]
     }
     try:
@@ -344,14 +352,16 @@ def scrape_alkosto():
 def scrape_falabella():
     items_out = []
     seen_skus = set()
-    queries = [
-        ('nevera', 8),
-        ('nevecon', 4),
-        ('congelador', 3),
+    urls_y_queries = [
+        ("https://www.falabella.com.co/falabella-co/category/cat1040982/Neveras?page={page}", 20),
+        ("https://www.falabella.com.co/falabella-co/search?Ntt=nevera&page={page}", 15),
+        ("https://www.falabella.com.co/falabella-co/search?Ntt=nevecon&page={page}", 8),
+        ("https://www.falabella.com.co/falabella-co/search?Ntt=congelador&page={page}", 6),
+        ("https://www.falabella.com.co/falabella-co/search?Ntt=refrigerador&page={page}", 6),
     ]
-    for query, max_pages in queries:
+    for url_tmpl, max_pages in urls_y_queries:
         for page in range(1, max_pages + 1):
-            url = f"https://www.falabella.com.co/falabella-co/search?Ntt={query}&page={page}"
+            url = url_tmpl.format(page=page)
             try:
                 r = requests.get(url, impersonate="chrome124", verify=False, timeout=20)
                 if r.status_code != 200:
@@ -363,6 +373,7 @@ def scrape_falabella():
                 results = data_next.get("props", {}).get("pageProps", {}).get("results", [])
                 if not results:
                     break
+                agregados_p = 0
                 for p in results:
                     titulo = p.get('displayName', '')
                     marca_raw = p.get('brand', '')
@@ -399,9 +410,12 @@ def scrape_falabella():
                             'precio_lista': p_li if p_li > 0 else p_of,
                             'precio_oferta': p_of
                         })
+                        agregados_p += 1
+                if agregados_p == 0 and page > 2:
+                    break
                 time.sleep(0.6)
             except Exception as e:
-                print(f"[Falabella REF] Error {query} p.{page}: {e}")
+                print(f"[Falabella REF] Error p.{page}: {e}")
                 break
     return items_out
 
