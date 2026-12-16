@@ -298,9 +298,9 @@
       WM: {
         jsonFile: 'data_dashboard_wm.json',
         csvFile: 'historico_lavadoras.csv',
-        csvColCap: 'capacidad',
-        minDefault: 5,
-        maxDefault: 32,
+        csvColCap: 'kg',
+        minDefault: 4,
+        maxDefault: 35,
         unitShort: 'kg',
         es: {
           catBtn: 'Lavadoras (WM)',
@@ -312,19 +312,20 @@
             { value: 'TODAS', label: 'Todos' },
             { value: 'Carga Superior', label: 'Carga Superior' },
             { value: 'Carga Frontal', label: 'Carga Frontal' },
-            { value: 'Lavasecadora', label: 'Lavasecadora' },
+            { value: 'Lavadora-Secadora', label: 'Lavadora-Secadora' },
             { value: 'Secadora', label: 'Secadora' },
+            { value: 'Torre / Centro Lavado', label: 'Torre / Centro Lavado' },
             { value: 'Semiautomática', label: 'Semiautomática' }
           ],
           minLabel: 'Capacidad Mín (kg)',
           maxLabel: 'Capacidad Máx (kg)',
           placeholder: 'Ej. 18kg, Inverter, TurboDrum...',
           presets: [
-            { label: 'Todas (5-32 kg)', min: 5, max: 32 },
+            { label: 'Todas (4-35 kg)', min: 4, max: 35 },
             { label: 'Compactas (7-12 kg)', min: 7, max: 12 },
             { label: 'Medianas (13-17 kg)', min: 13, max: 17 },
             { label: 'Familiares (18-21 kg)', min: 18, max: 21 },
-            { label: 'Gran Capacidad (+22 kg)', min: 22, max: 32 }
+            { label: 'Gran Capacidad (+22 kg)', min: 22, max: 35 }
           ],
           kpiUnitTitle: 'Costo Promedio / Kilo',
           kpiUnitSub: 'Costo por kg de carga',
@@ -346,19 +347,20 @@
             { value: 'TODAS', label: 'All' },
             { value: 'Carga Superior', label: 'Top Load' },
             { value: 'Carga Frontal', label: 'Front Load' },
-            { value: 'Lavasecadora', label: 'Washer-Dryer' },
+            { value: 'Lavadora-Secadora', label: 'Washer-Dryer' },
             { value: 'Secadora', label: 'Dryer' },
+            { value: 'Torre / Centro Lavado', label: 'Laundry Tower / Center' },
             { value: 'Semiautomática', label: 'Twin Tub / Semi-Auto' }
           ],
           minLabel: 'Min Capacity (kg)',
           maxLabel: 'Max Capacity (kg)',
           placeholder: 'E.g. 18kg, Inverter, Front Load...',
           presets: [
-            { label: 'All (5-32 kg)', min: 5, max: 32 },
+            { label: 'All (4-35 kg)', min: 4, max: 35 },
             { label: 'Compact (7-12 kg)', min: 7, max: 12 },
             { label: 'Medium (13-17 kg)', min: 13, max: 17 },
             { label: 'Family (18-21 kg)', min: 18, max: 21 },
-            { label: 'Heavy Duty (+22 kg)', min: 22, max: 32 }
+            { label: 'Heavy Duty (+22 kg)', min: 22, max: 35 }
           ],
           kpiUnitTitle: 'Avg. Cost / kg',
           kpiUnitSub: 'Load capacity efficiency',
@@ -675,7 +677,7 @@
 
     function normalizeRecord(raw) {
       if (!raw) return null;
-      const cap = Number(raw.litros ?? raw.capacidad ?? raw.capacidad_l ?? 0);
+      const cap = Number(raw.litros ?? raw.capacidad ?? raw.capacidad_l ?? raw.kg ?? 0);
       const pOf = Number(raw.precio_oferta || 0);
       const pLi = Number(raw.precio_lista || pOf);
       if (pOf <= 0 || cap <= 0) return null;
@@ -685,9 +687,13 @@
       const vend = raw.vendedor && String(raw.vendedor).trim()
         ? String(raw.vendedor).trim()
         : (raw.retailer || '');
+      const techVal = raw.tecnologia && String(raw.tecnologia).trim()
+        ? String(raw.tecnologia).trim()
+        : (raw.carga && String(raw.carga).trim() ? String(raw.carga).trim() : '—');
       return {
         ...raw,
         cap,
+        tecnologia: techVal,
         tipo_vendedor: tipoV,
         vendedor: vend,
         precio_oferta: pOf,
