@@ -1,4 +1,4 @@
-name: Daily Price Scrape (REF + WM + TV + AUDIO)
+name: Daily Price Scrape (Tier A + Tier B)
 
 on:
   schedule:
@@ -29,25 +29,29 @@ jobs:
           python -m pip install --upgrade pip
           pip install curl_cffi pandas pytz urllib3
 
-      - name: Ejecutar Scraper Neveras (REF)
-        run: python scraper_ref.py
+      - name: Ejecutar Scrapers Tier A (REF, WM, TV)
+        run: |
+          python scraper_ref.py
+          python scraper_wm.py
+          python scraper_tv.py
 
-      - name: Ejecutar Scraper Lavadoras (WM)
-        run: python scraper_wm.py
-
-      - name: Ejecutar Scraper TV (TV)
-        run: python scraper_tv.py
-
-      - name: Ejecutar Scraper Audio (AUDIO)
-        run: python scraper_audio.py
+      - name: Ejecutar Scrapers Tier B (AUDIO, HOME CARE, KITCHEN, PERSONAL CARE)
+        run: |
+          python scraper_audio.py
+          if [ -f scraper_home_care.py ]; then python scraper_home_care.py; fi
+          if [ -f scraper_kitchen.py ]; then python scraper_kitchen.py; fi
+          if [ -f scraper_personal_care.py ]; then python scraper_personal_care.py; fi
 
       - name: Guardar y subir históricos y JSONs al repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add historico_neveras.csv data_dashboard.json historico_lavadoras.csv data_dashboard_wm.json historico_tv.csv data_dashboard_tv.json historico_audio.csv data_dashboard_audio.json
+          for f in historico_home_care.csv data_dashboard_home_care.json historico_kitchen.csv data_dashboard_kitchen.json historico_personal_care.csv data_dashboard_personal_care.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if ! git diff --cached --quiet; then
-            git commit -m "Actualización automática diaria REF + WM + TV + AUDIO [skip ci]"
+            git commit -m "Actualización automática diaria Tier A + Tier B [skip ci]"
             git pull --rebase origin main
             git push origin main
           else
