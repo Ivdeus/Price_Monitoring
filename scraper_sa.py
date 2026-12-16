@@ -45,7 +45,7 @@ SUBCATEGORIAS = [
 def es_small_appliance_valido(titulo, marca_raw=''):
     t = (titulo or '').lower()
     m_raw = str(marca_raw or '').strip().upper()
-    if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA', '']:
+    if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA']:
         return False
     if any(x in t for x in EXCLUIDOS):
         return False
@@ -59,7 +59,7 @@ def clasificar_small_appliance(titulo):
     return 'Small Appliance'
 
 def extraer_capacidad_sa(texto):
-    """Extrae litros (1-60) o potencia/capacidad numérica relevante; retorna 0 si no aparece."""
+    """Extrae litros o potencia/capacidad numérica relevante; retorna 0 si no aparece."""
     if not texto:
         return 0
     t = texto.lower()
@@ -247,7 +247,7 @@ def scrape_exito():
     return items_out
 
 # ---------------------------------------------------------
-# 3. ALKOSTO
+# 3. ALKOSTO (Algolia Direct Index)
 # ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
@@ -277,10 +277,11 @@ def scrape_alkosto():
         for res_block in r.json().get('results', []):
             for h in res_block.get('hits', []):
                 titulo = h.get('name_text_es') or h.get('name') or ''
-                marca_raw = h.get('brand_text_es', '')
+                marca_raw = h.get('brand_text_es') or h.get('brand') or ''
                 if not es_small_appliance_valido(titulo, marca_raw):
                     continue
-                p_of = int(float(h.get('lowestprice_double') or h.get('price_double') or 0))
+                raw_precio = h.get('price_double') or h.get('lowestprice_double') or 0
+                p_of = int(float(raw_precio or 0))
                 p_li = int(float(h.get('price_double') or p_of))
                 sku_val = str(h.get('code_string') or h.get('objectID'))
                 if p_of >= PRECIO_MINIMO and sku_val not in seen_skus:
