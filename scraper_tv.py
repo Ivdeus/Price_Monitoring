@@ -34,9 +34,18 @@ EXCLUIDOS_ACCESORIOS = [
     'adaptador', 'conector', 'splitter', 'hdmi', 'bateria', 'batería', 'pila'
 ]
 
+INICIO_TV = re.compile(r'^\s*(?:combo\s+)?(?:televisor|smart\s*tv|tv(?!\s*(?:box|stick))|pantalla(?!\s+para))\b')
+INICIO_AUDIO = re.compile(r'^\s*(?:combo\s+)?(?:barra de sonido|soundbar|torre de sonido|minicomponente|equipo de sonido|teatro en casa)\b')
+
+def es_accesorio(titulo):
+    t = titulo.lower()
+    if INICIO_TV.search(t) or INICIO_AUDIO.search(t):
+        return False
+    return any(x in t for x in EXCLUIDOS_ACCESORIOS)
+
 def es_audio(titulo):
     t = titulo.lower()
-    if any(x in t for x in EXCLUIDOS_ACCESORIOS):
+    if INICIO_TV.search(t) or es_accesorio(t):
         return False
     return any(k in t for k in [
         'barra de sonido', 'soundbar', 'torre de sonido', 'minicomponente',
@@ -48,7 +57,7 @@ def es_tv_audio_valido(titulo, marca_raw=''):
     m_raw = str(marca_raw or '').strip().upper()
     if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA', '']:
         return False
-    if any(x in t for x in EXCLUIDOS_ACCESORIOS):
+    if es_accesorio(t):
         return False
     es_tv = any(k in t for k in [
         'televisor', 'smart tv', 'qled', 'oled', 'qned', 'nanocell',
@@ -57,6 +66,7 @@ def es_tv_audio_valido(titulo, marca_raw=''):
     return es_tv or es_audio(titulo)
 
 def extraer_capacidad_tv_audio(texto):
+    """Extrae pulgadas (24-105) para TV o Watts RMS (50-2500) para Audio."""
     if not texto:
         return None
     t = texto.lower()
@@ -69,7 +79,7 @@ def extraer_capacidad_tv_audio(texto):
                 return val
         return None
 
-    m_in = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:"|\'\'|″|pulgadas\b|pulg\b|in\b)', t)
+    m_in = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:"|\'\'|″|”|pulgadas\b|pulg\b|in\b)', t)
     if m_in:
         val = int(m_in.group(1))
         if 24 <= val <= 105:
@@ -81,7 +91,7 @@ def extraer_capacidad_tv_audio(texto):
         if 24 <= val <= 105:
             return val
 
-    m_code = re.search(r'\b(24|32|40|42|43|48|50|55|58|60|65|70|75|77|83|85|98|100)(?:qled|oled|qned|uled|uhd|fhd|hd|q\d|u\d|n\d|s\d|c\d|b\d|x\d|a\d)', t)
+    m_code = re.search(r'\b(?:un|qn)?(24|32|40|42|43|48|50|55|58|60|65|70|75|77|83|85|98|100)(?=(?:qled|oled|qned|uled|uhd|fhd|hd|[a-z]{1,3}\d))', t)
     if m_code:
         return int(m_code.group(1))
 
@@ -107,11 +117,15 @@ def extraer_capacidad_exito(producto_dict, titulo):
     return None
 
 def normalizar_marca(marca_raw, titulo):
-    texto = f"{marca_raw} {titulo}".upper()
-    for m in MARCAS:
-        if m in texto:
-            return m if m in ['LG', 'TCL', 'JBL'] else m.title()
+    for texto in (str(marca_raw or '').upper(), str(titulo or '').upper()):
+        for m in MARCAS:
+            if re.search(rf'\b{re.escape(m)}\b', texto):
+                return m if m in ['LG', 'TCL', 'JBL'] else m.title()
     return str(marca_raw).strip().title() if marca_raw else 'Otra'
+
+def avisar_descarte(retailer, titulo, motivo):
+    if 'hisense' in titulo.lower():
+        print(f"   [descartado {retailer}] {motivo}: {titulo}")
 
 def clasificar_tech_tv_audio(titulo):
     t = titulo.lower()
@@ -128,6 +142,7 @@ def clasificar_tech_tv_audio(titulo):
     return 'HD / FHD'
 
 def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=350000):
+    """Evalúa todos los sellers de VTEX y devuelve el ganador de Buy Box + si es Directo (1P) o Marketplace (3P)."""
     mejor_oferta = None
     mejor_lista = None
     tipo_vendedor = 'Directo (1P)'
@@ -155,12 +170,12 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=350000):
     return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
 
 # ---------------------------------------------------------
-# 1. JUMBO COLOMBIA
+# 1. JUMBO COLOMBIA (VTEX Legacy API)
 # ---------------------------------------------------------
 def scrape_jumbo():
     items_out = []
     seen_skus = set()
-    for query in ['televisor', 'barra de sonido', 'torre de sonido']:
+    for query in ['hisense', 'televisor', 'barra de sonido', 'torre de sonido']:
         for start in range(0, 150, 50):
             url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query}?_from={start}&_to={start+49}"
             try:
@@ -174,9 +189,11 @@ def scrape_jumbo():
                     titulo = p.get('productName', '')
                     marca_raw = p.get('brand', '')
                     if not es_tv_audio_valido(titulo, marca_raw):
+                        avisar_descarte('Jumbo', titulo, 'filtro')
                         continue
                     cap = extraer_capacidad_tv_audio(titulo)
                     if not cap:
+                        avisar_descarte('Jumbo', titulo, 'sin capacidad')
                         continue
                     for item in p.get('items', []):
                         p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo', 350000)
@@ -203,7 +220,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO
+# 2. ÉXITO (Búsqueda VTEX ?ft= amplia para cubrir marcas como Hisense)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -230,14 +247,20 @@ def scrape_exito():
 
     def procesar_productos_vtex(lista_productos):
         agregados = 0
+        pasaron_filtro = 0
+        pasaron_cap = 0
         for p in lista_productos:
             titulo = p.get("productName", "")
             marca_raw = p.get("brand", "")
             if not es_tv_audio_valido(titulo, marca_raw):
+                avisar_descarte('Exito', titulo, 'filtro')
                 continue
+            pasaron_filtro += 1
             cap = extraer_capacidad_exito(p, titulo)
             if not cap:
+                avisar_descarte('Exito', titulo, 'sin capacidad')
                 continue
+            pasaron_cap += 1
 
             marca = normalizar_marca(marca_raw, titulo)
             product_id = str(p.get("productId") or "")
@@ -247,8 +270,9 @@ def scrape_exito():
                 if p_of:
                     item_id = str(item.get("itemId") or "")
                     sku_val = item_id or str(p.get("productReference") or product_id)
-                    if sku_val not in seen_skus:
-                        seen_skus.add(sku_val)
+                    dedup_key = f"{sku_val}_{tipo_v}"
+                    if dedup_key not in seen_skus:
+                        seen_skus.add(dedup_key)
                         items_out.append({
                             "fecha": FECHA_HOY,
                             "retailer": "Exito",
@@ -264,7 +288,7 @@ def scrape_exito():
                         })
                         agregados += 1
                     break
-        return agregados
+        return agregados, pasaron_filtro, pasaron_cap
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
@@ -296,8 +320,8 @@ def scrape_exito():
                 if not isinstance(data, list) or not data:
                     break
 
-                n_ok = procesar_productos_vtex(data)
-                print(f"[Exito TV] {q_term} p.{pagina} -> {len(data)} crudos, {n_ok} nuevos")
+                n_ok, n_filt, n_cap = procesar_productos_vtex(data)
+                print(f"[Exito TV] {q_term} p.{pagina} -> crudos={len(data)}, filtro={n_filt}, cap={n_cap}, precio_ok={n_ok}")
                 if len(data) < page_size:
                     break
                 time.sleep(1.0)
@@ -305,15 +329,14 @@ def scrape_exito():
                 print(f"[Exito TV] Error en {q_term} p.{pagina}: {e}")
                 break
 
-    hisense_exito = [x for x in items_out if x['marca'] == 'Hisense']
-    print(f"[Exito TV] Total Hisense en Exito: {len(hisense_exito)}")
-    for h_item in hisense_exito:
-        print(f"   -> {h_item['sku']} | {h_item['nombre']} | ${h_item['precio_oferta']:,}")
+    if items_out:
+        marcas_cnt = pd.Series([x['marca'] for x in items_out]).value_counts().to_dict()
+        print(f"[Exito TV] Marcas extraídas: {marcas_cnt}")
 
     return items_out
 
 # ---------------------------------------------------------
-# 3. ALKOSTO
+# 3. ALKOSTO (Algolia Direct Index)
 # ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
@@ -329,7 +352,8 @@ def scrape_alkosto():
     }
     payload = {
         "requests": [
-            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=televisor&hitsPerPage=140"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=hisense&hitsPerPage=200"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=televisor&hitsPerPage=300"},
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=barra de sonido&hitsPerPage=60"}
         ]
     }
@@ -343,9 +367,11 @@ def scrape_alkosto():
                 titulo = h.get('name_text_es') or h.get('name') or ''
                 marca_raw = h.get('brand_text_es', '')
                 if not es_tv_audio_valido(titulo, marca_raw):
+                    avisar_descarte('Alkosto', titulo, 'filtro')
                     continue
                 cap = extraer_capacidad_tv_audio(titulo)
                 if not cap:
+                    avisar_descarte('Alkosto', titulo, 'sin capacidad')
                     continue
                 p_of = int(float(h.get('lowestprice_double') or h.get('price_double') or 0))
                 p_li = int(float(h.get('price_double') or p_of))
@@ -368,12 +394,12 @@ def scrape_alkosto():
     return items_out
 
 # ---------------------------------------------------------
-# 4. FALABELLA
+# 4. FALABELLA COLOMBIA (__NEXT_DATA__ JSON Extraction)
 # ---------------------------------------------------------
 def scrape_falabella():
     items_out = []
-    for query in ['televisor', 'barra+de+sonido']:
-        max_pages = 5 if query == 'televisor' else 2
+    for query in ['televisor+hisense', 'televisor', 'barra+de+sonido']:
+        max_pages = 2 if query == 'barra+de+sonido' else 5
         for page in range(1, max_pages + 1):
             url = f"https://www.falabella.com.co/falabella-co/search?Ntt={query}&page={page}"
             try:
@@ -391,9 +417,11 @@ def scrape_falabella():
                     titulo = p.get('displayName', '')
                     marca_raw = p.get('brand', '')
                     if not es_tv_audio_valido(titulo, marca_raw):
+                        avisar_descarte('Falabella', titulo, 'filtro')
                         continue
                     cap = extraer_capacidad_tv_audio(titulo)
                     if not cap:
+                        avisar_descarte('Falabella', titulo, 'sin capacidad')
                         continue
                     p_of, p_li = 0, 0
                     for pr in p.get('prices', []):
@@ -437,6 +465,9 @@ def main():
     ]:
         res = fn()
         print(f"{nombre}: {len(res)} TVs/Audio extraídos")
+        if res:
+            unit_lbl = 'W' if res[0]['tecnologia'] == 'Audio / Soundbar' else '"'
+            print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['capacidad']}{unit_lbl} | {res[0]['tecnologia']} | {res[0]['tipo_vendedor']} | ${res[0]['precio_oferta']:,}")
         datos_hoy.extend(res)
         time.sleep(1.5)
 
@@ -464,6 +495,9 @@ def main():
         df_total['vendedor'] = df_total['retailer']
     else:
         df_total['vendedor'] = df_total['vendedor'].fillna(df_total['retailer'])
+
+    df_total['marca'] = [normalizar_marca('', n) if normalizar_marca('', n) != 'Otra' else m
+                         for n, m in zip(df_total['nombre'], df_total['marca'])]
 
     df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
 
