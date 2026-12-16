@@ -205,7 +205,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Búsqueda VTEX ?ft= incluyendo hisense, smart tv, qled)
+# 2. ÉXITO (Búsqueda VTEX ?ft= amplia para cubrir marcas como Hisense)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -246,14 +246,16 @@ def scrape_exito():
             pasaron_cap += 1
 
             marca = normalizar_marca(marca_raw, titulo)
-            product_id = p.get("productId", "")
+            product_id = str(p.get("productId") or "")
 
             for item in p.get("items", []):
                 p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito", 350000)
                 if p_of:
-                    sku_val = str(item.get("itemId") or p.get("productReference") or product_id)
-                    if sku_val not in seen_skus:
-                        seen_skus.add(sku_val)
+                    item_id = str(item.get("itemId") or "")
+                    sku_val = item_id or str(p.get("productReference") or product_id)
+                    dedup_key = f"{sku_val}_{tipo_v}"
+                    if dedup_key not in seen_skus:
+                        seen_skus.add(dedup_key)
                         items_out.append({
                             "fecha": FECHA_HOY,
                             "retailer": "Exito",
@@ -273,10 +275,10 @@ def scrape_exito():
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
+        ("hisense", 3),
         ("televisor", 5),
         ("smart tv", 3),
         ("qled", 3),
-        ("hisense", 2),
         ("barra de sonido", 2),
         ("torre de sonido", 2),
     ]
@@ -309,6 +311,10 @@ def scrape_exito():
             except Exception as e:
                 print(f"[Exito TV] Error en {q_term} p.{pagina}: {e}")
                 break
+
+    if items_out:
+        marcas_cnt = pd.Series([x['marca'] for x in items_out]).value_counts().to_dict()
+        print(f"[Exito TV] Marcas extraídas: {marcas_cnt}")
 
     return items_out
 
