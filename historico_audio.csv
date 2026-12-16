@@ -1,39 +1,4 @@
 ﻿fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta
-2026-12-16,Jumbo,Directo (1P),Jumbo,Hisense,451778,Barra de Sonido Hisense HS1000,120,Barra de Sonido,549900,229900
-2026-12-16,Jumbo,Directo (1P),Jumbo,TCL,352738,Barra de Sonido Tcl S45H,100,Barra de Sonido,799900,299900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Challenger,432720,Barra de Sonido 100w Challenger SC100,100,Barra de Sonido,449900,449900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,264790,Barra de sonido Aiwa AWSBH1 Negro,40,Barra de Sonido,299900,279900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,264794,Barra de Sonido Aiwa AWSBH22 Negro,130,Barra de Sonido,499000,499000
-2026-12-16,Jumbo,Directo (1P),Jumbo,Challenger,391345,Barra de Sonido 80W Challenger SB80Y,80,Barra de Sonido,449900,449900
-2026-12-16,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20018986,Barra De Sonido Parlante Bluetooth Torre De Sonido 11000 Watt,1000,Barra de Sonido,1389800,694900
-2026-12-16,Jumbo,Marketplace (3P),cambiossystems,Jaltech,20063323,Barra De Sonido Inalámbrica 210w Jal-2049 80465,210,Barra de Sonido,856900,694089
-2026-12-16,Jumbo,Directo (1P),Jumbo,Challenger,391339,Barra de Sonido 50W Challenger SB50Y,50,Barra de Sonido,349900,349900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Samsung,396589,Barra de Sonido Samsung HW-B400F/ZL,40,Barra de Sonido,599900,299900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Caixun,364560,Barra de Sonido Caixun 2.1 Ch 80 Watts de Potencia,80,Barra de Sonido,549900,279900
-2026-12-16,Jumbo,Marketplace (3P),Merpes,Aiwa,20053420,Barra De Sonido Bluetooth 130w Woofer 40w Awsbh22 Mp3 Aiwa,130,Barra de Sonido,874900,567900
-2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20053141,JBL Barra de Sonido SB180 110 W Bluetooth Subwoofer Negro,110,Barra de Sonido,899900,649900
-2026-12-16,Jumbo,Directo (1P),Jumbo,LG,334082,Barra de Sonido Lg con 5.1.1 Canales 500 W S70TR Negro,500,Barra de Sonido,2799900,1699900
-2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20063320,Barra Sonido JBL Bar 800MK2 7.1 Ch 780W Dolby Atmos Subwoofer Inalambrico HDMI eARC Negro + Regalo,780,Teatro / Minicomponente,3499900,2849900
-2026-12-16,Jumbo,Marketplace (3P),Merpes,Aiwa,20062757,Torre de sonido Aiwa portable 800W,800,Torre / Party Speaker,1343900,939900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,402238,Torre de Sonido One Box Aiwa AWPOC15,240,Torre / Party Speaker,2199000,1699900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,402228,Torre de Sonido One Box Aiwa AWPOH5D,80,Torre / Party Speaker,1168000,899900
-2026-12-16,Jumbo,Directo (1P),Jumbo,LG,273089,Minicomponente LG XBOOM RNC7 Negro Torre de Sonido,1000,Torre / Party Speaker,2399900,1099900
-2026-12-16,Jumbo,Directo (1P),Jumbo,LG,273091,Minicomponente LG XBOOM RNC9 Negro Torre de Sonido,1800,Torre / Party Speaker,2799900,1299900
-2026-12-16,Jumbo,Marketplace (3P),Merpes,Hisense,20062755,Torre de Sonido Hisense Party Rocker One Plus HP100,300,Torre / Party Speaker,1599900,939900
-2026-12-16,Jumbo,Marketplace (3P),Merpes,Hisense,20062756,Torre de Sonido Hisense Party Thunder Recargable y Portátil,620,Torre / Party Speaker,2686900,1699900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,402235,Parlante Bluetooth Aiwa AWS544BT,110,Parlante / Altavoz,908700,699900
-2026-12-16,Jumbo,Marketplace (3P),Merpes,Hisense,20059047,Parlante Hisense HP130 400W Negro,400,Parlante / Altavoz,1324900,799900
-2026-12-16,Jumbo,Directo (1P),Jumbo,TCL,431693,Parlante TCL TP300K 340 Watts Negro,340,Parlante / Altavoz,2399900,899900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Esenses,438203,Parlante Esenses Bluetooth 40 Watts Vertical Sp-3740 Azul,40,Parlante / Altavoz,249900,229900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Esenses,438208,Parlante Esenses Bluetooth 40 Watts Vertical Sp-3740 Negro,40,Parlante / Altavoz,249900,229900
-2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20055994,Parlante Bluetooth JBL Charge 6 Azul JBLCHARGE6BLUAM,45,Parlante / Altavoz,939900,689900
-2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,445986,Parlante Bluetooth Aiwa Boombox Ipx6 con Tws 130w AWH51BT,130,Parlante / Altavoz,1168700,899900
-2026-12-16,Jumbo,Directo (1P),Jumbo,LG,376225,Parlante LG Xboom Stage 301 Sonido y Luces para tu Fiesta,120,Torre / Party Speaker,1899900,999900
-2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20053146,Parlante JBL Boombox 4 JBL Pro 180W 34 Hrs Negro Bass Boost Doble Negro,180,Parlante / Altavoz,2199900,1799900
-2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,Harman Kardon,20063150,Parlante Harman Kardon Aura Studio 5 160W Bluetooth 5.4 Auracast Iluminacion Ambiental 360 Grados Negro Original + Accesorio de Regalo,160,Parlante / Altavoz,1299900,1049900
-2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20063076,Parlante Portatil JBL Charge Essential 3 SE 40W Bluetooth 5.4 IP67 20 Horas Powerbank USB-C Auracast Negro,40,Parlante / Altavoz,729900,529900
-2026-12-16,Jumbo,Marketplace (3P),cambiossystems,Jaltech,20063319,Teatro En Casa 5.1 Torre Rgb Jal-2029 80464,90,Teatro / Minicomponente,856900,694089
-2026-12-16,Jumbo,Marketplace (3P),cambiossystems,Jaltech,20058209,Teatro En Casa 5.1 Line Rgb Jal2030 80341,90,Teatro / Minicomponente,856900,694089
 2026-12-16,Exito,Marketplace (3P),cambiossystems,Jaltech,124487735,Barra De Sonido Inalámbrica 210w Jal-2049 80465,210,Barra de Sonido,856900,694089
 2026-12-16,Exito,Marketplace (3P),exonica,Klip Xtreme,103649941,Barra De Sonido 100W Con Optical Bluetooth,100,Barra de Sonido,465900,311900
 2026-12-16,Exito,Directo (1P),Exito,LG,3848336,Barra De Sonido LG SH5WC.DCOLLLX 600 W 4.1 Canales Barra De Sonido 4.1 Ch 600W  Negro,600,Barra de Sonido,1899900,849900
@@ -137,6 +102,41 @@
 2026-12-16,Exito,Directo (1P),Exito,Sony,3913353,Parlante Para Fiestas SONY ULT TOWER 7 420W NEGRO,420,Parlante / Altavoz,2899900,1799900
 2026-12-16,Exito,Marketplace (3P),yaxa,Pyle,101139629,Amplificador Pyle Bluetooth 6 Canales 2000W Para Teatro En Casa,2000,Teatro / Minicomponente,2410990,2339990
 2026-12-16,Exito,Marketplace (3P),simaro co,Pyle,101139410,Amplificador Receptor Pyle Pda7bu Bluetooth 200 W Para Teatro En Casa,200,Teatro / Minicomponente,731550,635550
+2026-12-16,Jumbo,Directo (1P),Jumbo,Hisense,451778,Barra de Sonido Hisense HS1000,120,Barra de Sonido,549900,229900
+2026-12-16,Jumbo,Directo (1P),Jumbo,TCL,352738,Barra de Sonido Tcl S45H,100,Barra de Sonido,799900,299900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Challenger,432720,Barra de Sonido 100w Challenger SC100,100,Barra de Sonido,449900,449900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,264790,Barra de sonido Aiwa AWSBH1 Negro,40,Barra de Sonido,299900,279900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,264794,Barra de Sonido Aiwa AWSBH22 Negro,130,Barra de Sonido,499000,499000
+2026-12-16,Jumbo,Directo (1P),Jumbo,Challenger,391345,Barra de Sonido 80W Challenger SB80Y,80,Barra de Sonido,449900,449900
+2026-12-16,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20018986,Barra De Sonido Parlante Bluetooth Torre De Sonido 11000 Watt,1000,Barra de Sonido,1389800,694900
+2026-12-16,Jumbo,Marketplace (3P),cambiossystems,Jaltech,20063323,Barra De Sonido Inalámbrica 210w Jal-2049 80465,210,Barra de Sonido,856900,694089
+2026-12-16,Jumbo,Directo (1P),Jumbo,Challenger,391339,Barra de Sonido 50W Challenger SB50Y,50,Barra de Sonido,349900,349900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Samsung,396589,Barra de Sonido Samsung HW-B400F/ZL,40,Barra de Sonido,599900,299900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Caixun,364560,Barra de Sonido Caixun 2.1 Ch 80 Watts de Potencia,80,Barra de Sonido,549900,279900
+2026-12-16,Jumbo,Marketplace (3P),Merpes,Aiwa,20053420,Barra De Sonido Bluetooth 130w Woofer 40w Awsbh22 Mp3 Aiwa,130,Barra de Sonido,874900,567900
+2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20053141,JBL Barra de Sonido SB180 110 W Bluetooth Subwoofer Negro,110,Barra de Sonido,899900,649900
+2026-12-16,Jumbo,Directo (1P),Jumbo,LG,334082,Barra de Sonido Lg con 5.1.1 Canales 500 W S70TR Negro,500,Barra de Sonido,2799900,1699900
+2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20063320,Barra Sonido JBL Bar 800MK2 7.1 Ch 780W Dolby Atmos Subwoofer Inalambrico HDMI eARC Negro + Regalo,780,Teatro / Minicomponente,3499900,2849900
+2026-12-16,Jumbo,Marketplace (3P),Merpes,Aiwa,20062757,Torre de sonido Aiwa portable 800W,800,Torre / Party Speaker,1343900,939900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,402238,Torre de Sonido One Box Aiwa AWPOC15,240,Torre / Party Speaker,2199000,1699900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,402228,Torre de Sonido One Box Aiwa AWPOH5D,80,Torre / Party Speaker,1168000,899900
+2026-12-16,Jumbo,Directo (1P),Jumbo,LG,273089,Minicomponente LG XBOOM RNC7 Negro Torre de Sonido,1000,Torre / Party Speaker,2399900,1099900
+2026-12-16,Jumbo,Directo (1P),Jumbo,LG,273091,Minicomponente LG XBOOM RNC9 Negro Torre de Sonido,1800,Torre / Party Speaker,2799900,1299900
+2026-12-16,Jumbo,Marketplace (3P),Merpes,Hisense,20062755,Torre de Sonido Hisense Party Rocker One Plus HP100,300,Torre / Party Speaker,1599900,939900
+2026-12-16,Jumbo,Marketplace (3P),Merpes,Hisense,20062756,Torre de Sonido Hisense Party Thunder Recargable y Portátil,620,Torre / Party Speaker,2686900,1699900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,402235,Parlante Bluetooth Aiwa AWS544BT,110,Parlante / Altavoz,908700,699900
+2026-12-16,Jumbo,Marketplace (3P),Merpes,Hisense,20059047,Parlante Hisense HP130 400W Negro,400,Parlante / Altavoz,1324900,799900
+2026-12-16,Jumbo,Directo (1P),Jumbo,TCL,431693,Parlante TCL TP300K 340 Watts Negro,340,Parlante / Altavoz,2399900,899900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Esenses,438203,Parlante Esenses Bluetooth 40 Watts Vertical Sp-3740 Azul,40,Parlante / Altavoz,249900,229900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Esenses,438208,Parlante Esenses Bluetooth 40 Watts Vertical Sp-3740 Negro,40,Parlante / Altavoz,249900,229900
+2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20055994,Parlante Bluetooth JBL Charge 6 Azul JBLCHARGE6BLUAM,45,Parlante / Altavoz,939900,689900
+2026-12-16,Jumbo,Directo (1P),Jumbo,Aiwa,445986,Parlante Bluetooth Aiwa Boombox Ipx6 con Tws 130w AWH51BT,130,Parlante / Altavoz,1168700,899900
+2026-12-16,Jumbo,Directo (1P),Jumbo,LG,376225,Parlante LG Xboom Stage 301 Sonido y Luces para tu Fiesta,120,Torre / Party Speaker,1899900,999900
+2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20053146,Parlante JBL Boombox 4 JBL Pro 180W 34 Hrs Negro Bass Boost Doble Negro,180,Parlante / Altavoz,2199900,1799900
+2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,Harman Kardon,20063150,Parlante Harman Kardon Aura Studio 5 160W Bluetooth 5.4 Auracast Iluminacion Ambiental 360 Grados Negro Original + Accesorio de Regalo,160,Parlante / Altavoz,1299900,1049900
+2026-12-16,Jumbo,Marketplace (3P),tgelectronicsco,JBL,20063076,Parlante Portatil JBL Charge Essential 3 SE 40W Bluetooth 5.4 IP67 20 Horas Powerbank USB-C Auracast Negro,40,Parlante / Altavoz,729900,529900
+2026-12-16,Jumbo,Marketplace (3P),cambiossystems,Jaltech,20063319,Teatro En Casa 5.1 Torre Rgb Jal-2029 80464,90,Teatro / Minicomponente,856900,694089
+2026-12-16,Jumbo,Marketplace (3P),cambiossystems,Jaltech,20058209,Teatro En Casa 5.1 Line Rgb Jal2030 80341,90,Teatro / Minicomponente,856900,694089
 2026-12-16,Alkosto,Directo (1P),Alkosto,Kalley,7705946952125,Barra de Sonido KALLEY K-ABS50W Negro,50,Barra de Sonido,269900,269900
 2026-12-16,Alkosto,Directo (1P),Alkosto,LG,8806096338728,Barra de Sonido LG S20A 50 Watts Negro,50,Barra de Sonido,249900,249900
 2026-12-16,Alkosto,Directo (1P),Alkosto,LG,8806096022399,Barra de Sonido LG S90TY 570 Watts Negro,570,Barra de Sonido,1999900,1999900
@@ -156,6 +156,7 @@
 2026-12-16,Alkosto,Directo (1P),Alkosto,LG,8806091958891,Minicomponente LG XBOOM RNC5 500 Watts Negro Torre de Sonido,500,Torre / Party Speaker,849900,849900
 2026-12-16,Alkosto,Directo (1P),Alkosto,Panasonic,885170413931,Minicomponente PANASONIC TMAX45 1000 Watts Negro Torre de Sonido,1000,Torre / Party Speaker,849900,849900
 2026-12-16,Alkosto,Directo (1P),Alkosto,TCL,6921732889012,Parlante TCL TP300K 340 Watts Negro,340,Parlante / Altavoz,899900,899900
+2026-12-16,Alkosto,Directo (1P),Alkosto,JBL,1200130021978,Parlante JBL PARTYBOX 520 400W Negro,400,Torre / Party Speaker,2419900,2419900
 2026-12-16,Alkosto,Directo (1P),Alkosto,JBL,1200130022500,Parlante JBL PARTYBOX Encore Essential 2 100W Negro,100,Torre / Party Speaker,899900,899900
 2026-12-16,Alkosto,Directo (1P),Alkosto,Panasonic,885170458031,Parlante PANASONIC SC-BMAX30PPK Negro IPX4 320W,320,Parlante / Altavoz,799900,799900
 2026-12-16,Alkosto,Directo (1P),Alkosto,JBL,1200130035111,Parlante JBL PARTYBOX 130 200W Negro,200,Torre / Party Speaker,1349900,1349900
@@ -163,6 +164,7 @@
 2026-12-16,Alkosto,Directo (1P),Alkosto,Otra,7707138082092,Parlante HYUNDAI HYSPBT991 100 Watts Negro,100,Parlante / Altavoz,339900,339900
 2026-12-16,Alkosto,Directo (1P),Alkosto,JBL,1200130019463,Parlante JBL Inalámbrico Bluetooth Charge 6 45W Negro,45,Parlante / Altavoz,739900,739900
 2026-12-16,Alkosto,Directo (1P),Alkosto,JBL,1200130033711,Parlante JBL Inalámbrico Bluetooth Xtreme5 90W Negro,90,Parlante / Altavoz,1669900,1669900
+2026-12-16,Alkosto,Directo (1P),Alkosto,JBL,1200130037597,Parlante JBL PARTYBOX 330 280W Negro,280,Torre / Party Speaker,1899900,1899900
 2026-12-16,Alkosto,Directo (1P),Alkosto,Kalley,7705946477048,Parlante KALLEY Inalámbrico Bluetooth Puerto USB|Puerto Auxiliar 3.5mm K-PBOOM 40W Negro,40,Parlante / Altavoz,239900,239900
 2026-12-16,Alkosto,Directo (1P),Alkosto,JBL,1200130019487,Parlante JBL Inalámbrico Bluetooth Charge 6 45W Azul,45,Parlante / Altavoz,739900,739900
 2026-12-16,Alkosto,Directo (1P),Alkosto,Otra,7702271829009,Parlante Portable VTA - 82900 con Pantalla Táctil 14.1” 80 Watts,80,Parlante / Altavoz,899900,899900
@@ -179,6 +181,7 @@
 2026-12-16,Falabella,Directo (1P),Falabella,LG,72987621,Barra de Sonido Bluetooth 300W RMS AI Sound Pro S40T,300,Barra de Sonido,1129900,649900
 2026-12-16,Falabella,Directo (1P),Falabella,LG,73282408,"Barra de Sonido Bluetooth 50W RMS AI Sound Pro, ThinQ S20A",50,Barra de Sonido,799900,249900
 2026-12-16,Falabella,Directo (1P),Falabella,LG,72987622,Barra de Sonido Bluetooth 440W RMS AI Sound Pro S60TR,440,Barra de Sonido,2099900,1149900
+2026-12-16,Falabella,Marketplace (3P),Lg Tienda Oficial,LG,156686710,Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W,140,Barra de Sonido,449900,449900
 2026-12-16,Falabella,Marketplace (3P),Trend Pc,LG,155909226,Barra de Sonido 50W RMS AI Sound ProThinQ S20A - Bluetooth,50,Barra de Sonido,399900,399900
 2026-12-16,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,158585579,"Barra de Sonido Soundbar Pro 2.1ch 300W Subwoofer Inalámbrico 6.5"" Dolby Audio DTS Virtual:X.",300,Barra de Sonido,1229900,879900
 2026-12-16,Falabella,Marketplace (3P),K-tienda,Kalley,128947340,Barra de Sonido K-ABS50W Negro,50,Barra de Sonido,458900,269900
@@ -190,7 +193,6 @@
 2026-12-16,Falabella,Marketplace (3P),Jl Lujo,LG,146701725,Barra De Sondo Soundbar S20a Sonido Inteligente - 50w,50,Barra de Sonido,599900,299900
 2026-12-16,Falabella,Marketplace (3P),Belmuz Group,Klip Xtreme,152157936,Barra de Sonido Boombar Air Ultra Dolby Digital 5.1 Canales 300 Watts,300,Barra de Sonido,1999900,1099900
 2026-12-16,Falabella,Marketplace (3P),Exonica Sas,J&R,157935075,TEATRO EN CASA JYR J5285 2.1 100W RMS BLUETOOTH USB MP3 SUBWOOFER BAJOS POTENTES NEGRO AZUL,100,Teatro / Minicomponente,442986,340758
-2026-12-16,Falabella,Marketplace (3P),Lg Tienda Oficial,LG,156686710,Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W,140,Barra de Sonido,449900,449900
 2026-12-16,Falabella,Marketplace (3P),Lgb Shop,LG,160583112,Barra de Sonido 50 Watts S20A Negro,50,Barra de Sonido,390000,273000
 2026-12-16,Falabella,Marketplace (3P),K-tienda,Kalley,139354358,Barra de sonido K-BS40W Negro,40,Barra de Sonido,664900,380900
 2026-12-16,Falabella,Marketplace (3P),Challenger S.a.s,Challenger,146001211,Barra de Sonido negra Bluetooth 50W SB50Y,50,Barra de Sonido,349900,349900
