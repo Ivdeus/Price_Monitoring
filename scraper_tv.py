@@ -27,15 +27,18 @@ MARCAS = [
 ]
 
 EXCLUIDOS_ACCESORIOS = [
-    'soporte', 'control remoto', 'control ', 'pedestal', 'pared', 'ruedas',
-    'brazo ', 'base ', 'mesa tv', 'mueble', 'cable ', 'antena', 'decodificador',
-    'chromecast', 'fire tv', 'roku', 'xiaomi tv stick', 'tv box', 'funda', 'forro',
-    'protector', 'limpiador', 'audifonos', 'audífonos', 'microfono', 'micrófono',
-    'proyector', 'camara', 'cámara', 'reloj', 'nevera', 'lavadora', 'secadora',
-    'adaptador', 'conector', 'splitter', 'hdmi', 'bateria', 'batería', 'pila',
-    'minisplit', 'aire acondicionado', 'freidora', 'minibar', 'horizontal',
-    'nevecon', 'bruto', 'barra de sonido', 'soundbar', 'torre de sonido',
-    'minicomponente', 'equipo de sonido', 'teatro en casa', 'subwoofer', 'parlante'
+    'mesa para tv', 'mesa de tv', 'mesa tv', 'panel de tv', 'panel para tv',
+    'panel tv', 'centro de entretenimiento', 'mueble', 'rack', 'soporte',
+    'control remoto', 'control ', 'pedestal', 'pared', 'ruedas', 'brazo ',
+    'base ', 'cable ', 'antena', 'decodificador', 'chromecast', 'fire tv',
+    'roku', 'xiaomi tv stick', 'tv box', 'funda', 'forro', 'protector',
+    'limpiador', 'audifonos', 'audífonos', 'microfono', 'micrófono',
+    'proyector', 'camara', 'cámara', 'reloj', 'nevera', 'lavadora',
+    'secadora', 'adaptador', 'conector', 'splitter', 'hdmi', 'bateria',
+    'batería', 'pila', 'minisplit', 'aire acondicionado', 'freidora',
+    'minibar', 'horizontal', 'nevecon', 'bruto', 'barra de sonido',
+    'soundbar', 'torre de sonido', 'minicomponente', 'equipo de sonido',
+    'teatro en casa', 'subwoofer', 'parlante'
 ]
 
 def es_tv_valido(titulo, marca_raw=''):
@@ -44,6 +47,8 @@ def es_tv_valido(titulo, marca_raw=''):
     if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA']:
         return False
     if any(x in t for x in EXCLUIDOS_ACCESORIOS):
+        return False
+    if re.search(r'\b(mesa|panel|mueble|rack|gabinete|consola)\b', t):
         return False
     return any(k in t for k in [
         'televisor', 'smart tv', 'tv ', 'qled', 'oled', 'qned', 'nanocell',
