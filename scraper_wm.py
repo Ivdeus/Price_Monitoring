@@ -134,13 +134,7 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MIN
     return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
 
 def df_a_records_limpios(df):
-    df_obj = df.astype(object).where(pd.notnull(df), None)
-    records = df_obj.to_dict(orient='records')
-    for row in records:
-        for k, v in list(row.items()):
-            if isinstance(v, float) and (pd.isna(v) or v in (float('inf'), float('-inf'))):
-                row[k] = None
-    return records
+    return json.loads(df.to_json(orient='records'))
 
 # ---------------------------------------------------------
 # 1. JUMBO COLOMBIA
