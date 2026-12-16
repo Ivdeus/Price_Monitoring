@@ -30,7 +30,7 @@ EXCLUIDOS = [
     'repuesto', 'manguera', 'desague', 'desagüe', 'filtro ', 'base ',
     'soporte', 'pedestal', 'funda', 'forro', 'protector', 'limpiador',
     'nevera', 'nevecon', 'nevecón', 'congelador', 'estufa', 'microondas',
-    'televisor', 'smart tv'
+    'televisor', 'smart tv', 'lavavajillas'
 ]
 
 def es_lavadora_valida(titulo, marca_raw=''):
@@ -49,12 +49,17 @@ def extraer_kg(texto):
     if not texto:
         return None
     t = str(texto).lower()
-    m = re.search(r'(\d{1,2}(?:[.,]\d+)?)\s*(?:kg\b|kilos\b|kilo\b)', t)
+    m = re.search(r'(\d{1,2}(?:[.,]\d+)?)\s*(?:kg\b|kilos\b|kilo\b|kgs\b)', t)
     if m:
-        val = int(float(m.group(1).replace(',', '.')))
+        val = int(round(float(m.group(1).replace(',', '.'))))
         if 4 <= val <= 35:
             return val
-    m_code = re.search(r'\b(?:wa|wt|wm|wd|lm|lc|ls|lme|lse|ww|wf)(\d{2})\b', t)
+    m_lb = re.search(r'(\d{2})\s*(?:lb\b|libras\b|libra\b)', t)
+    if m_lb:
+        val = int(round(int(m_lb.group(1)) * 0.4536))
+        if 4 <= val <= 35:
+            return val
+    m_code = re.search(r'\b(?:wa|wt|wm|wd|lm|lc|ls|lme|lse|ww|wf|vo-wtt)(\d{2})\b', t)
     if m_code:
         val = int(m_code.group(1))
         if 4 <= val <= 35:
@@ -95,7 +100,7 @@ def clasificar_carga(titulo):
         return 'Lavadora-Secadora'
     if 'secadora' in t:
         return 'Secadora'
-    if any(k in t for k in ['semiautomatica', 'semiautomática']):
+    if any(k in t for k in ['semiautomatica', 'semiautomática', 'semi automatica', 'semi automática']):
         return 'Semiautomática'
     if any(k in t for k in ['carga frontal', 'frontal']):
         return 'Carga Frontal'
@@ -135,7 +140,7 @@ def scrape_jumbo():
     items_out = []
     seen_skus = set()
     for query in ['lavadora', 'secadora', 'lavaseca']:
-        for start in range(0, 150, 50):
+        for start in range(0, 200, 50):
             url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query}?_from={start}&_to={start+49}"
             try:
                 r = requests.get(url, headers=HEADERS, impersonate="chrome124", verify=False, timeout=20)
@@ -155,7 +160,7 @@ def scrape_jumbo():
                     for item in p.get('items', []):
                         p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo')
                         if p_of:
-                            sku_val = str(p.get('productReference') or item.get('itemId') or p.get('productId'))
+                            sku_val = str(item.get('itemId') or p.get('productReference') or p.get('productId'))
                             if sku_val not in seen_skus:
                                 seen_skus.add(sku_val)
                                 items_out.append({
@@ -171,7 +176,6 @@ def scrape_jumbo():
                                     'precio_lista': p_li,
                                     'precio_oferta': p_of
                                 })
-                            break
                 if len(data) < 50:
                     break
                 time.sleep(0.6)
@@ -208,10 +212,12 @@ def scrape_exito():
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
-        ("lavadora", 7),
-        ("secadora", 4),
-        ("lavaseca", 3),
-        ("torre de lavado", 2),
+        ("lavadora", 10),
+        ("secadora", 6),
+        ("lavaseca", 4),
+        ("torre de lavado", 3),
+        ("carga frontal", 4),
+        ("carga superior", 4),
     ]
     page_size = 50
 
@@ -263,7 +269,6 @@ def scrape_exito():
                                     "precio_oferta": p_of
                                 })
                                 agregados += 1
-                            break
                 print(f"[Exito WM] {q_term} p.{pagina} -> {len(data)} crudos, {agregados} nuevos")
                 if len(data) < page_size:
                     break
@@ -293,7 +298,8 @@ def scrape_alkosto():
     payload = {
         "requests": [
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=lavadora&hitsPerPage=180"},
-            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=secadora&hitsPerPage=80"}
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=secadora&hitsPerPage=100"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=torre de lavado&hitsPerPage=60"}
         ]
     }
     try:
@@ -339,14 +345,15 @@ def scrape_alkosto():
 def scrape_falabella():
     items_out = []
     seen_skus = set()
-    queries = [
-        ('lavadora', 10),
-        ('secadora', 4),
-        ('lavaseca', 3),
+    urls_y_queries = [
+        ("https://www.falabella.com.co/falabella-co/category/cat50714/Lavado?page={page}", 25),
+        ("https://www.falabella.com.co/falabella-co/search?Ntt=lavadora&page={page}", 15),
+        ("https://www.falabella.com.co/falabella-co/search?Ntt=secadora&page={page}", 8),
+        ("https://www.falabella.com.co/falabella-co/search?Ntt=lavaseca&page={page}", 5),
     ]
-    for query, max_pages in queries:
+    for url_tmpl, max_pages in urls_y_queries:
         for page in range(1, max_pages + 1):
-            url = f"https://www.falabella.com.co/falabella-co/search?Ntt={query}&page={page}"
+            url = url_tmpl.format(page=page)
             try:
                 r = requests.get(url, impersonate="chrome124", verify=False, timeout=20)
                 if r.status_code != 200:
@@ -358,6 +365,7 @@ def scrape_falabella():
                 results = data_next.get("props", {}).get("pageProps", {}).get("results", [])
                 if not results:
                     break
+                agregados_p = 0
                 for p in results:
                     titulo = p.get('displayName', '')
                     marca_raw = p.get('brand', '')
@@ -394,9 +402,12 @@ def scrape_falabella():
                             'precio_lista': p_li if p_li > 0 else p_of,
                             'precio_oferta': p_of
                         })
+                        agregados_p += 1
+                if agregados_p == 0 and page > 2:
+                    break
                 time.sleep(0.6)
             except Exception as e:
-                print(f"[Falabella WM] Error {query} p.{page}: {e}")
+                print(f"[Falabella WM] Error p.{page}: {e}")
                 break
     return items_out
 
