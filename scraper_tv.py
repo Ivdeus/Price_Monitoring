@@ -33,7 +33,9 @@ EXCLUIDOS_ACCESORIOS = [
     'base ', 'cable ', 'antena', 'decodificador', 'chromecast', 'fire tv',
     'roku', 'xiaomi tv stick', 'tv box', 'funda', 'forro', 'protector',
     'limpiador', 'audifonos', 'audífonos', 'microfono', 'micrófono',
-    'proyector', 'camara', 'cámara', 'reloj', 'nevera', 'lavadora',
+    'proyector', 'camara', 'cámara', 'reloj', 'smartwatch', 'smart watch',
+    'reloj inteligente', 'galaxy watch', 'redmi watch', 'huawei watch',
+    'amazfit', 'pulsera inteligente', 'wearable', 'nevera', 'lavadora',
     'secadora', 'adaptador', 'conector', 'splitter', 'hdmi', 'bateria',
     'batería', 'pila', 'minisplit', 'aire acondicionado', 'freidora',
     'minibar', 'horizontal', 'nevecon', 'bruto', 'barra de sonido',
@@ -48,7 +50,9 @@ def es_tv_valido(titulo, marca_raw=''):
         return False
     if any(x in t for x in EXCLUIDOS_ACCESORIOS):
         return False
-    if re.search(r'\b(mesa|panel|mueble|rack|gabinete|consola)\b', t):
+    if re.search(r'\b(mesa|panel|mueble|rack|gabinete|consola|smartwatch|reloj)\b', t):
+        return False
+    if re.search(r'\bsmart\s*watch\b', t):
         return False
     return any(k in t for k in [
         'televisor', 'smart tv', 'tv ', 'qled', 'oled', 'qned', 'nanocell',
