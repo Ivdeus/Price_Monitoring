@@ -16,39 +16,62 @@
 
   <!-- Header -->
   <header class="bg-slate-900 text-white shadow-md">
-    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-      <div>
-        <div class="flex flex-wrap items-center gap-3">
-          <h1 id="header-title-el" class="text-xl md:text-2xl font-bold tracking-tight">RetailPrice IQ · Neveras Colombia</h1>
-          <span id="status-badge" class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 font-medium">
-            Cargando datos...
-          </span>
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-3">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div>
+          <div class="flex flex-wrap items-center gap-3">
+            <h1 id="header-title-el" class="text-xl md:text-2xl font-bold tracking-tight">RetailPrice IQ · Neveras Colombia</h1>
+            <span id="status-badge" class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 font-medium">
+              Cargando datos...
+            </span>
+            <span id="tier-indicator-badge" class="text-xs px-2.5 py-1 rounded-full bg-indigo-500/25 text-indigo-200 border border-indigo-400/50 font-semibold">
+              Tier A · Categoría Principal
+            </span>
+          </div>
+          <p data-i18n="header_subtitle" class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
         </div>
-        <p data-i18n="header_subtitle" class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Selector de Idioma ES / EN -->
+          <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
+            <button id="btn-lang-es" onclick="setLanguage('es')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-blue-600 text-white transition">ES</button>
+            <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">EN</button>
+          </div>
+
+          <button data-i18n="btn_export_filtered" onclick="exportCSV(false)" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-2 rounded-lg border border-slate-700 transition">
+            Exportar CSV Filtrado (Histórico)
+          </button>
+          <button data-i18n="btn_export_all" onclick="exportCSV(true)" class="bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-medium px-3 py-2 rounded-lg border border-emerald-600 transition">
+            Histórico Completo CSV
+          </button>
+          <button data-i18n="btn_refresh" onclick="cargarDatos(true)" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium px-3 py-2 rounded-lg transition">
+            Refrescar Datos
+          </button>
+        </div>
       </div>
-      <div class="flex flex-wrap items-center gap-2">
-        <!-- Selector de Categoría REF / WM / TV -->
-        <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
-          <button id="btn-cat-REF" onclick="setCategory('REF')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition">Neveras (REF)</button>
-          <button id="btn-cat-WM" onclick="setCategory('WM')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">Lavadoras (WM)</button>
-          <button id="btn-cat-TV" onclick="setCategory('TV')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">TV & Audio</button>
+
+      <!-- Barra de Categorías: Tier A resaltados y agrupados por afinidad -->
+      <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800">
+        <span id="tier-legend-el" class="text-[11px] text-slate-400 mr-1">
+          <strong class="text-indigo-300">Tier A</strong> = Principales (REF, WM, TV) · <span class="text-slate-400">Tier B = Small Appliances & Audio</span>
+        </span>
+
+        <!-- Grupo 1: Major & Small Appliances (REF & WM Tier A + Home Care, Kitchen, Personal Care) -->
+        <div class="inline-flex flex-wrap items-center gap-1 rounded-xl border border-slate-700/90 bg-slate-800/90 p-1">
+          <span class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">Appliances (MDA + SDA)</span>
+          <button id="btn-cat-REF" onclick="setCategory('REF')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition flex items-center gap-1.5"></button>
+          <button id="btn-cat-WM" onclick="setCategory('WM')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition flex items-center gap-1.5"></button>
+          <button id="btn-cat-HOME_CARE" onclick="setCategory('HOME_CARE')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
+          <button id="btn-cat-KITCHEN" onclick="setCategory('KITCHEN')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
+          <button id="btn-cat-PERSONAL_CARE" onclick="setCategory('PERSONAL_CARE')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
         </div>
 
-        <!-- Selector de Idioma ES / EN -->
-        <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
-          <button id="btn-lang-es" onclick="setLanguage('es')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-blue-600 text-white transition">ES</button>
-          <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition">EN</button>
+        <!-- Grupo 2: TV & Audio (TV Tier A + Audio) -->
+        <div class="inline-flex flex-wrap items-center gap-1 rounded-xl border border-slate-700/90 bg-slate-800/90 p-1">
+          <span class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">TV & Audio</span>
+          <button id="btn-cat-TV" onclick="setCategory('TV')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition flex items-center gap-1.5"></button>
+          <button id="btn-cat-AUDIO" onclick="setCategory('AUDIO')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
         </div>
-
-        <button data-i18n="btn_export_filtered" onclick="exportCSV(false)" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-2 rounded-lg border border-slate-700 transition">
-          Exportar CSV Filtrado (Histórico)
-        </button>
-        <button data-i18n="btn_export_all" onclick="exportCSV(true)" class="bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-medium px-3 py-2 rounded-lg border border-emerald-600 transition">
-          Histórico Completo CSV
-        </button>
-        <button data-i18n="btn_refresh" onclick="cargarDatos(true)" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium px-3 py-2 rounded-lg transition">
-          Refrescar Datos
-        </button>
       </div>
     </div>
   </header>
@@ -94,12 +117,12 @@
 
         <div>
           <label id="label-filter-min" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Mín (L)</label>
-          <input type="number" id="filtro-min-l" value="80" min="1" max="3000" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
+          <input type="number" id="filtro-min-l" value="80" min="0" max="10000" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
           <label id="label-filter-max" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Capacidad Máx (L)</label>
-          <input type="number" id="filtro-max-l" value="850" min="1" max="3000" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
+          <input type="number" id="filtro-max-l" value="850" min="0" max="10000" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none" />
         </div>
 
         <div>
@@ -224,6 +247,8 @@
 
     const CATEGORIES = {
       REF: {
+        tier: 'A',
+        csvBase: 'historico_neveras',
         jsonFile: 'data_dashboard.json',
         csvFile: 'historico_neveras.csv',
         csvColCap: 'litros',
@@ -296,6 +321,8 @@
         }
       },
       WM: {
+        tier: 'A',
+        csvBase: 'historico_lavadoras',
         jsonFile: 'data_dashboard_wm.json',
         csvFile: 'historico_lavadoras.csv',
         csvColCap: 'kg',
@@ -373,7 +400,239 @@
           axisCap: 'Capacity (kg)'
         }
       },
+      HOME_CARE: {
+        tier: 'B',
+        csvBase: 'historico_home_care',
+        jsonFile: 'data_dashboard_home_care.json',
+        csvFile: 'historico_home_care.csv',
+        csvColCap: 'capacidad',
+        minDefault: 1,
+        maxDefault: 5000,
+        unitShort: 'u',
+        es: {
+          catBtn: 'Home Care',
+          pageTitle: 'Monitor Home Care Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Home Care Colombia',
+          techLabel: 'Subcategoría',
+          techHeader: 'Subcategoría',
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'Robot Aspirador', label: 'Robot Aspirador' },
+            { value: 'Aspiradora', label: 'Aspiradora' },
+            { value: 'Hidrolavadora / Exterior', label: 'Hidrolavadora / Exterior' },
+            { value: 'Planchado / Vapor', label: 'Planchado / Vapor' },
+            { value: 'Calidad de Aire', label: 'Calidad de Aire' },
+            { value: 'Cuidado del Hogar', label: 'Cuidado del Hogar' }
+          ],
+          minLabel: 'Valor / Potencia Mín',
+          maxLabel: 'Valor / Potencia Máx',
+          placeholder: 'Ej. Aspiradora, Robot, Karcher...',
+          presets: [
+            { label: 'Todos (1-5000)', min: 1, max: 5000 },
+            { label: 'Estándar (1-100)', min: 1, max: 100 },
+            { label: 'Presión / Potencia (+100)', min: 101, max: 5000 }
+          ],
+          kpiUnitTitle: 'Precio Promedio / Unidad',
+          kpiUnitSub: 'Referencia de categoría',
+          kpiLeaderEmpty: 'Menor promedio canal',
+          thUnitPrice: '$/Unidad',
+          capBanner: '<strong>Comparador Intra-Valor:</strong> Agrupa equipos de Home Care con el mismo valor numérico o potencia declarada.',
+          capEmpty: 'Amplía el rango de filtros para ver grupos comparables.',
+          capCardTitle: (v) => `Referencia: ${v}`,
+          scatterTitle: 'Dispersión: Valor / Potencia vs. Precio Oferta',
+          axisCap: 'Valor / Potencia'
+        },
+        en: {
+          catBtn: 'Home Care',
+          pageTitle: 'Colombia Home Care Price Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia Home Care',
+          techLabel: 'Subcategory',
+          techHeader: 'Subcategory',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Robot Aspirador', label: 'Robot Vacuum' },
+            { value: 'Aspiradora', label: 'Vacuum' },
+            { value: 'Hidrolavadora / Exterior', label: 'Pressure Washer / Outdoor' },
+            { value: 'Planchado / Vapor', label: 'Garment Care / Steam' },
+            { value: 'Calidad de Aire', label: 'Air Quality' },
+            { value: 'Cuidado del Hogar', label: 'Home Care' }
+          ],
+          minLabel: 'Min Value / Power',
+          maxLabel: 'Max Value / Power',
+          placeholder: 'E.g. Vacuum, Robot, Karcher...',
+          presets: [
+            { label: 'All (1-5000)', min: 1, max: 5000 },
+            { label: 'Standard (1-100)', min: 1, max: 100 },
+            { label: 'Power / Bar (+100)', min: 101, max: 5000 }
+          ],
+          kpiUnitTitle: 'Avg. Price / Unit',
+          kpiUnitSub: 'Category benchmark',
+          kpiLeaderEmpty: 'Lowest channel avg.',
+          thUnitPrice: '$/Unit',
+          capBanner: '<strong>Intra-Value Comparator:</strong> Groups Home Care items with the same numeric value or declared power.',
+          capEmpty: 'Widen filters to see comparable groups.',
+          capCardTitle: (v) => `Spec Value: ${v}`,
+          scatterTitle: 'Scatter: Spec / Power vs. Offer Price',
+          axisCap: 'Spec / Power'
+        }
+      },
+      KITCHEN: {
+        tier: 'B',
+        csvBase: 'historico_kitchen',
+        jsonFile: 'data_dashboard_kitchen.json',
+        csvFile: 'historico_kitchen.csv',
+        csvColCap: 'capacidad',
+        minDefault: 1,
+        maxDefault: 120,
+        unitShort: 'u',
+        es: {
+          catBtn: 'Kitchen',
+          pageTitle: 'Monitor Kitchen & Cooking Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Kitchen & Cooking Colombia',
+          techLabel: 'Subcategoría',
+          techHeader: 'Subcategoría',
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'Freidora de Aire', label: 'Freidora de Aire' },
+            { value: 'Licuadora / Extractor', label: 'Licuadora / Extractor' },
+            { value: 'Cafetera', label: 'Cafetera' },
+            { value: 'Microondas', label: 'Microondas' },
+            { value: 'Horno / Tostado', label: 'Horno / Tostado' },
+            { value: 'Batidora / Procesador', label: 'Batidora / Procesador' },
+            { value: 'Ollas / Hervidor', label: 'Ollas / Hervidor' }
+          ],
+          minLabel: 'Litros / Ref. Mín',
+          maxLabel: 'Litros / Ref. Máx',
+          placeholder: 'Ej. Air Fryer, Oster, Cafetera...',
+          presets: [
+            { label: 'Todos (1-120)', min: 1, max: 120 },
+            { label: 'Sin litros (1)', min: 1, max: 1 },
+            { label: 'Con litros (+2)', min: 2, max: 120 }
+          ],
+          kpiUnitTitle: 'Precio Promedio / Unidad',
+          kpiUnitSub: 'Referencia de categoría',
+          kpiLeaderEmpty: 'Menor promedio canal',
+          thUnitPrice: '$/Unidad',
+          capBanner: '<strong>Comparador Intra-Capacidad:</strong> Agrupa productos de Kitchen & Cooking con la misma capacidad en litros o valor de referencia.',
+          capEmpty: 'Amplía el rango de filtros para ver grupos comparables.',
+          capCardTitle: (v) => `Capacidad / Ref: ${v}`,
+          scatterTitle: 'Dispersión: Litros / Ref vs. Precio Oferta',
+          axisCap: 'Litros / Referencia'
+        },
+        en: {
+          catBtn: 'Kitchen',
+          pageTitle: 'Colombia Kitchen & Cooking Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia Kitchen & Cooking',
+          techLabel: 'Subcategory',
+          techHeader: 'Subcategory',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Freidora de Aire', label: 'Air Fryer' },
+            { value: 'Licuadora / Extractor', label: 'Blender / Juicer' },
+            { value: 'Cafetera', label: 'Coffee Maker' },
+            { value: 'Microondas', label: 'Microwave' },
+            { value: 'Horno / Tostado', label: 'Oven / Toaster' },
+            { value: 'Batidora / Procesador', label: 'Mixer / Food Processor' },
+            { value: 'Ollas / Hervidor', label: 'Cookers / Kettle' }
+          ],
+          minLabel: 'Min Liters / Ref',
+          maxLabel: 'Max Liters / Ref',
+          placeholder: 'E.g. Air Fryer, Oster, Coffee...',
+          presets: [
+            { label: 'All (1-120)', min: 1, max: 120 },
+            { label: 'Unit ref (1)', min: 1, max: 1 },
+            { label: 'With liters (+2)', min: 2, max: 120 }
+          ],
+          kpiUnitTitle: 'Avg. Price / Unit',
+          kpiUnitSub: 'Category benchmark',
+          kpiLeaderEmpty: 'Lowest channel avg.',
+          thUnitPrice: '$/Unit',
+          capBanner: '<strong>Intra-Capacity Comparator:</strong> Groups Kitchen & Cooking items with the same liter capacity or reference value.',
+          capEmpty: 'Widen filters to see comparable groups.',
+          capCardTitle: (v) => `Capacity / Ref: ${v}`,
+          scatterTitle: 'Scatter: Liters / Ref vs. Offer Price',
+          axisCap: 'Liters / Reference'
+        }
+      },
+      PERSONAL_CARE: {
+        tier: 'B',
+        csvBase: 'historico_personal_care',
+        jsonFile: 'data_dashboard_personal_care.json',
+        csvFile: 'historico_personal_care.csv',
+        csvColCap: 'capacidad',
+        minDefault: 1,
+        maxDefault: 5000,
+        unitShort: 'u',
+        es: {
+          catBtn: 'Personal Care',
+          pageTitle: 'Monitor Personal Care Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Personal Care Colombia',
+          techLabel: 'Subcategoría',
+          techHeader: 'Subcategoría',
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'Afeitado / Corte', label: 'Afeitado / Corte' },
+            { value: 'Depilación', label: 'Depilación' },
+            { value: 'Secador Cabello', label: 'Secador Cabello' },
+            { value: 'Alisado / Moldeado', label: 'Alisado / Moldeado' },
+            { value: 'Salud Bucal', label: 'Salud Bucal' },
+            { value: 'Cuidado Personal', label: 'Cuidado Personal' }
+          ],
+          minLabel: 'Watts / Ref. Mín',
+          maxLabel: 'Watts / Ref. Máx',
+          placeholder: 'Ej. Philips, Secador, Trimmer...',
+          presets: [
+            { label: 'Todos (1-5000)', min: 1, max: 5000 },
+            { label: 'Estándar (1-100)', min: 1, max: 100 },
+            { label: 'Watts (+101W)', min: 101, max: 5000 }
+          ],
+          kpiUnitTitle: 'Precio Promedio / Unidad',
+          kpiUnitSub: 'Referencia de categoría',
+          kpiLeaderEmpty: 'Menor promedio canal',
+          thUnitPrice: '$/Unidad',
+          capBanner: '<strong>Comparador Intra-Valor:</strong> Agrupa productos de Personal Care con el mismo valor numérico o potencia.',
+          capEmpty: 'Amplía el rango de filtros para ver grupos comparables.',
+          capCardTitle: (v) => `Referencia / W: ${v}`,
+          scatterTitle: 'Dispersión: Ref / Watts vs. Precio Oferta',
+          axisCap: 'Referencia / Watts'
+        },
+        en: {
+          catBtn: 'Personal Care',
+          pageTitle: 'Colombia Personal Care Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia Personal Care',
+          techLabel: 'Subcategory',
+          techHeader: 'Subcategory',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Afeitado / Corte', label: 'Shaving & Trimming' },
+            { value: 'Depilación', label: 'Hair Removal' },
+            { value: 'Secador Cabello', label: 'Hair Dryer' },
+            { value: 'Alisado / Moldeado', label: 'Straighteners & Styling' },
+            { value: 'Salud Bucal', label: 'Oral Care' },
+            { value: 'Cuidado Personal', label: 'Personal Care' }
+          ],
+          minLabel: 'Min Watts / Ref',
+          maxLabel: 'Max Watts / Ref',
+          placeholder: 'E.g. Philips, Dryer, Trimmer...',
+          presets: [
+            { label: 'All (1-5000)', min: 1, max: 5000 },
+            { label: 'Standard (1-100)', min: 1, max: 100 },
+            { label: 'Watts (+101W)', min: 101, max: 5000 }
+          ],
+          kpiUnitTitle: 'Avg. Price / Unit',
+          kpiUnitSub: 'Category benchmark',
+          kpiLeaderEmpty: 'Lowest channel avg.',
+          thUnitPrice: '$/Unit',
+          capBanner: '<strong>Intra-Value Comparator:</strong> Groups Personal Care items with the same numeric value or power.',
+          capEmpty: 'Widen filters to see comparable groups.',
+          capCardTitle: (v) => `Ref / Watts: ${v}`,
+          scatterTitle: 'Scatter: Ref / Watts vs. Offer Price',
+          axisCap: 'Reference / Watts'
+        }
+      },
       TV: {
+        tier: 'A',
+        csvBase: 'historico_tv',
         jsonFile: 'data_dashboard_tv.json',
         csvFile: 'historico_tv.csv',
         csvColCap: 'capacidad',
@@ -381,9 +640,9 @@
         maxDefault: 105,
         unitShort: '"',
         es: {
-          catBtn: 'TV & Audio',
-          pageTitle: 'Monitor de Precios TV & Audio Colombia | Retail Analytics',
-          headerTitle: 'RetailPrice IQ · TV & Audio Colombia',
+          catBtn: 'TV',
+          pageTitle: 'Monitor de Precios TV Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Televisores Colombia',
           techLabel: 'Panel / Categoría',
           techHeader: 'Panel / Tipo',
           techOptions: [
@@ -392,34 +651,32 @@
             { value: 'Mini LED / QNED', label: 'Mini LED / QNED' },
             { value: 'QLED', label: 'QLED' },
             { value: '4K UHD', label: '4K UHD' },
-            { value: 'HD / FHD', label: 'HD / FHD' },
-            { value: 'Audio / Soundbar', label: 'Audio / Soundbar' }
+            { value: 'HD / FHD', label: 'HD / FHD' }
           ],
-          minLabel: 'Pulgadas / Watts Mín',
-          maxLabel: 'Pulgadas / Watts Máx',
-          placeholder: 'Ej. 55, QLED, OLED, Soundbar...',
+          minLabel: 'Pulgadas Mín (")',
+          maxLabel: 'Pulgadas Máx (")',
+          placeholder: 'Ej. 55, QLED, OLED, Hisense...',
           presets: [
-            { label: 'Todos TV (24-105")', min: 24, max: 105 },
+            { label: 'Todos (24-105")', min: 24, max: 105 },
             { label: 'Compactos (32-43")', min: 32, max: 43 },
             { label: 'Estándar (50-55")', min: 50, max: 55 },
             { label: 'Gran Formato (65")', min: 65, max: 65 },
-            { label: 'Cine en Casa (70-100")', min: 70, max: 100 },
-            { label: 'Audio (100-2500W)', min: 100, max: 2500 }
+            { label: 'Cine en Casa (70-100")', min: 70, max: 100 }
           ],
-          kpiUnitTitle: 'Costo Promedio / Unidad',
-          kpiUnitSub: 'Eficiencia por pulgada / W',
+          kpiUnitTitle: 'Costo Promedio / Pulgada',
+          kpiUnitSub: 'Eficiencia por pulgada',
           kpiLeaderEmpty: 'Menor $/" promedio',
-          thUnitPrice: '$/Unidad',
-          capBanner: '<strong>Comparador Intra-Tamaño:</strong> Agrupa televisores con exactamente las mismas pulgadas (o sistemas de audio con los mismos Watts) para comparar marca vs. retailer.',
+          thUnitPrice: '$/Pulgada',
+          capBanner: '<strong>Comparador Intra-Tamaño:</strong> Agrupa televisores con exactamente las mismas pulgadas para comparar marca vs. retailer.',
           capEmpty: 'Amplía el rango de filtros para visualizar grupos con múltiples referencias del mismo tamaño.',
-          capCardTitle: (v) => v > 105 ? `Potencia: ${v} Watts` : `Tamaño: ${v} Pulgadas`,
-          scatterTitle: 'Dispersión: Tamaño (") / Watts vs. Precio Oferta',
-          axisCap: 'Pulgadas / Watts RMS'
+          capCardTitle: (v) => `Tamaño: ${v} Pulgadas`,
+          scatterTitle: 'Dispersión: Tamaño (") vs. Precio Oferta',
+          axisCap: 'Pulgadas (")'
         },
         en: {
-          catBtn: 'TV & Audio',
-          pageTitle: 'Colombia TV & Audio Price Monitor | Retail Analytics',
-          headerTitle: 'RetailPrice IQ · Colombia TV & Audio',
+          catBtn: 'TV',
+          pageTitle: 'Colombia TV Price Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia TVs',
           techLabel: 'Panel / Category',
           techHeader: 'Panel / Type',
           techOptions: [
@@ -428,29 +685,101 @@
             { value: 'Mini LED / QNED', label: 'Mini LED / QNED' },
             { value: 'QLED', label: 'QLED' },
             { value: '4K UHD', label: '4K UHD' },
-            { value: 'HD / FHD', label: 'HD / FHD' },
-            { value: 'Audio / Soundbar', label: 'Audio / Soundbar' }
+            { value: 'HD / FHD', label: 'HD / FHD' }
           ],
-          minLabel: 'Min Inches / Watts',
-          maxLabel: 'Max Inches / Watts',
-          placeholder: 'E.g. 55, QLED, OLED, Soundbar...',
+          minLabel: 'Min Inches (")',
+          maxLabel: 'Max Inches (")',
+          placeholder: 'E.g. 55, QLED, OLED, Hisense...',
           presets: [
-            { label: 'All TVs (24-105")', min: 24, max: 105 },
+            { label: 'All (24-105")', min: 24, max: 105 },
             { label: 'Compact (32-43")', min: 32, max: 43 },
             { label: 'Standard (50-55")', min: 50, max: 55 },
             { label: 'Large (65")', min: 65, max: 65 },
-            { label: 'Home Cinema (70-100")', min: 70, max: 100 },
-            { label: 'Audio (100-2500W)', min: 100, max: 2500 }
+            { label: 'Home Cinema (70-100")', min: 70, max: 100 }
           ],
-          kpiUnitTitle: 'Avg. Cost / Unit',
-          kpiUnitSub: 'Price per inch / Watt',
+          kpiUnitTitle: 'Avg. Cost / Inch',
+          kpiUnitSub: 'Price per screen inch',
           kpiLeaderEmpty: 'Lowest avg. $/"',
-          thUnitPrice: '$/Unit',
-          capBanner: '<strong>Intra-Size Comparator:</strong> Groups TVs with the exact same screen inches (or audio systems with the same Watts) to compare brands and retailers side by side.',
+          thUnitPrice: '$/Inch',
+          capBanner: '<strong>Intra-Size Comparator:</strong> Groups TVs with the exact same screen inches to compare brands and retailers side by side.',
           capEmpty: 'Widen the filter range to display groups with multiple models of the same size.',
-          capCardTitle: (v) => v > 105 ? `Power: ${v} Watts` : `Screen Size: ${v} Inches`,
-          scatterTitle: 'Scatter: Size (") / Watts vs. Offer Price',
-          axisCap: 'Inches / Watts RMS'
+          capCardTitle: (v) => `Screen Size: ${v} Inches`,
+          scatterTitle: 'Scatter: Size (") vs. Offer Price',
+          axisCap: 'Inches (")'
+        }
+      },
+      AUDIO: {
+        tier: 'B',
+        csvBase: 'historico_audio',
+        jsonFile: 'data_dashboard_audio.json',
+        csvFile: 'historico_audio.csv',
+        csvColCap: 'capacidad',
+        minDefault: 1,
+        maxDefault: 5000,
+        unitShort: 'W',
+        es: {
+          catBtn: 'Audio',
+          pageTitle: 'Monitor Audio Colombia | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Audio Colombia',
+          techLabel: 'Tipo de Audio',
+          techHeader: 'Tipo / Sistema',
+          techOptions: [
+            { value: 'TODAS', label: 'Todos' },
+            { value: 'Soundbar / Barra', label: 'Soundbar / Barra' },
+            { value: 'Torre / PartyBox', label: 'Torre / PartyBox' },
+            { value: 'Minicomponente / Home Theater', label: 'Minicomponente / Home Theater' },
+            { value: 'Parlante Portátil', label: 'Parlante Portátil' },
+            { value: 'Audífonos', label: 'Audífonos' }
+          ],
+          minLabel: 'Watts / Ref. Mín',
+          maxLabel: 'Watts / Ref. Máx',
+          placeholder: 'Ej. Soundbar, JBL, Sony, Bose...',
+          presets: [
+            { label: 'Todos (1-5000)', min: 1, max: 5000 },
+            { label: 'Portátil / Ref (1-100)', min: 1, max: 100 },
+            { label: 'Potencia (+100W)', min: 101, max: 5000 }
+          ],
+          kpiUnitTitle: 'Precio Promedio / Unidad',
+          kpiUnitSub: 'Referencia de categoría',
+          kpiLeaderEmpty: 'Menor promedio canal',
+          thUnitPrice: '$/Unidad',
+          capBanner: '<strong>Comparador Intra-Potencia:</strong> Agrupa equipos de audio con los mismos Watts o valor de referencia.',
+          capEmpty: 'Amplía el rango de filtros para ver grupos comparables.',
+          capCardTitle: (v) => `Potencia / Ref: ${v}`,
+          scatterTitle: 'Dispersión: Watts / Ref vs. Precio Oferta',
+          axisCap: 'Watts / Referencia'
+        },
+        en: {
+          catBtn: 'Audio',
+          pageTitle: 'Colombia Audio Price Monitor | Retail Analytics',
+          headerTitle: 'RetailPrice IQ · Colombia Audio',
+          techLabel: 'Audio Type',
+          techHeader: 'Type / System',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Soundbar / Barra', label: 'Soundbar' },
+            { value: 'Torre / PartyBox', label: 'Party Tower' },
+            { value: 'Minicomponente / Home Theater', label: 'Mini System / Home Theater' },
+            { value: 'Parlante Portátil', label: 'Portable Speaker' },
+            { value: 'Audífonos', label: 'Headphones' }
+          ],
+          minLabel: 'Min Watts / Ref',
+          maxLabel: 'Max Watts / Ref',
+          placeholder: 'E.g. Soundbar, JBL, Sony, Bose...',
+          presets: [
+            { label: 'All (1-5000)', min: 1, max: 5000 },
+            { label: 'Portable / Ref (1-100)', min: 1, max: 100 },
+            { label: 'High Power (+100W)', min: 101, max: 5000 }
+          ],
+          kpiUnitTitle: 'Avg. Price / Unit',
+          kpiUnitSub: 'Category benchmark',
+          kpiLeaderEmpty: 'Lowest channel avg.',
+          thUnitPrice: '$/Unit',
+          capBanner: '<strong>Intra-Power Comparator:</strong> Groups audio products with the same Watts or reference value.',
+          capEmpty: 'Widen filters to see comparable groups.',
+          capCardTitle: (v) => `Power / Ref: ${v}`,
+          scatterTitle: 'Scatter: Watts / Ref vs. Offer Price',
+          axisCap: 'Watts / Reference'
         }
       }
     };
@@ -461,6 +790,8 @@
         status_loading: "Cargando datos...",
         status_live: (fecha, dias) => `Datos en Vivo · ${fecha} (${dias} días)`,
         status_error: "Error leyendo datos",
+        tier_a_badge: "Tier A · Categoría Principal",
+        tier_b_badge: "Tier B · Categoría Secundaria",
         btn_export_filtered: "Exportar CSV Filtrado (Histórico)",
         btn_export_all: "Histórico Completo CSV",
         btn_refresh: "Refrescar Datos",
@@ -511,6 +842,8 @@
         status_loading: "Loading data...",
         status_live: (fecha, dias) => `Live Data · ${fecha} (${dias} days)`,
         status_error: "Error reading data",
+        tier_a_badge: "Tier A · Core Category",
+        tier_b_badge: "Tier B · Secondary Category",
         btn_export_filtered: "Export Filtered CSV (History)",
         btn_export_all: "Full Historical CSV",
         btn_refresh: "Refresh Data",
@@ -582,19 +915,50 @@
       return catCfg().unitShort;
     }
 
+    function renderCategoryButtons() {
+      Object.keys(CATEGORIES).forEach(catKey => {
+        const btn = document.getElementById(`btn-cat-${catKey}`);
+        if (!btn) return;
+        const cfg = CATEGORIES[catKey];
+        const label = cfg[currentLang].catBtn;
+        const isTierA = cfg.tier === 'A';
+        const isActive = currentCat === catKey;
+
+        const tierPill = isTierA
+          ? `<span class="text-[10px] px-1.5 py-0.2 rounded font-extrabold ${isActive ? 'bg-amber-300 text-slate-950' : 'bg-indigo-500/30 text-indigo-200 border border-indigo-400/40'}">Tier A</span>`
+          : `<span class="text-[10px] px-1 py-0.2 rounded font-medium ${isActive ? 'bg-slate-900/40 text-slate-100' : 'text-slate-400'}">Tier B</span>`;
+
+        btn.innerHTML = `<span>${label}</span>${tierPill}`;
+
+        if (isTierA) {
+          btn.className = isActive
+            ? 'px-2.5 py-1 text-xs font-bold rounded-lg bg-indigo-600 text-white ring-2 ring-indigo-300 shadow-sm transition flex items-center gap-1.5'
+            : 'px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-700/80 text-white hover:bg-slate-600 border border-indigo-400/50 transition flex items-center gap-1.5';
+        } else {
+          btn.className = isActive
+            ? 'px-2.5 py-1 text-xs font-semibold rounded-lg bg-slate-600 text-white border border-slate-400 transition flex items-center gap-1.5'
+            : 'px-2.5 py-1 text-xs font-normal rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-700/40 transition flex items-center gap-1.5';
+        }
+      });
+
+      const activeTier = catCfg().tier;
+      const tierBadge = document.getElementById('tier-indicator-badge');
+      if (activeTier === 'A') {
+        tierBadge.textContent = t('tier_a_badge');
+        tierBadge.className = 'text-xs px-2.5 py-1 rounded-full bg-indigo-500/25 text-indigo-200 border border-indigo-400/50 font-semibold';
+      } else {
+        tierBadge.textContent = t('tier_b_badge');
+        tierBadge.className = 'text-xs px-2.5 py-1 rounded-full bg-slate-700/70 text-slate-300 border border-slate-600 font-medium';
+      }
+    }
+
     function syncCategoryUI(resetRange = false) {
       const cfg = catCfg();
       const ct = catText();
 
       document.title = ct.pageTitle;
       document.getElementById('header-title-el').textContent = ct.headerTitle;
-      ['REF', 'WM', 'TV'].forEach(catKey => {
-        const btn = document.getElementById(`btn-cat-${catKey}`);
-        btn.textContent = CATEGORIES[catKey][currentLang].catBtn;
-        btn.className = currentCat === catKey
-          ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-indigo-600 text-white transition'
-          : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
-      });
+      renderCategoryButtons();
 
       document.getElementById('label-filter-tech').textContent = ct.techLabel;
       document.getElementById('th-tech-el').textContent = ct.techHeader;
@@ -813,7 +1177,7 @@
       const sellerType = document.getElementById('filtro-seller-type').value;
       const tech = document.getElementById('filtro-tech').value;
       const minL = parseInt(document.getElementById('filtro-min-l').value) || 0;
-      const maxL = parseInt(document.getElementById('filtro-max-l').value) || 9999;
+      const maxL = parseInt(document.getElementById('filtro-max-l').value) || 99999;
       const q = document.getElementById('filtro-texto').value.toLowerCase().trim();
 
       if (marca !== 'TODAS' && item.marca !== marca) return false;
@@ -1149,7 +1513,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       const hoy = new Date().toISOString().slice(0, 10);
-      const baseName = currentCat === 'WM' ? 'historico_lavadoras' : (currentCat === 'TV' ? 'historico_tv' : 'historico_neveras');
+      const baseName = cfg.csvBase || 'historico_neveras';
       a.href = url;
       a.download = completo
         ? `${baseName}_completo_${hoy}.csv`
