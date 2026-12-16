@@ -5665,12 +5665,12 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Hisense",
-      "sku": "73261423",
-      "nombre": "Televisor |  75 Pulgadas |  UHD 4K Dolby Vision | 75A6NV",
+      "sku": "73261428",
+      "nombre": "Televisor |  75 Pulgadas |  QLED 4K Dolby Vision | 75Q6QV",
       "capacidad": 75,
-      "tecnologia": "4K UHD",
-      "precio_lista": 5499900,
-      "precio_oferta": 2699900
+      "tecnologia": "QLED",
+      "precio_lista": 6699900,
+      "precio_oferta": 2899900
     },
     {
       "fecha": "2026-12-16",
