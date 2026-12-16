@@ -1,4 +1,4 @@
-name: Daily Price Scrape (REF + WM + TV)
+name: Daily Price Scrape (REF + WM + TV + AUDIO)
 
 on:
   schedule:
@@ -35,16 +35,19 @@ jobs:
       - name: Ejecutar Scraper Lavadoras (WM)
         run: python scraper_wm.py
 
-      - name: Ejecutar Scraper TV & Audio (TV)
+      - name: Ejecutar Scraper TV (TV)
         run: python scraper_tv.py
+
+      - name: Ejecutar Scraper Audio (AUDIO)
+        run: python scraper_audio.py
 
       - name: Guardar y subir históricos y JSONs al repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add historico_neveras.csv data_dashboard.json historico_lavadoras.csv data_dashboard_wm.json historico_tv.csv data_dashboard_tv.json
+          git add historico_neveras.csv data_dashboard.json historico_lavadoras.csv data_dashboard_wm.json historico_tv.csv data_dashboard_tv.json historico_audio.csv data_dashboard_audio.json
           if ! git diff --cached --quiet; then
-            git commit -m "Actualización automática diaria REF + WM + TV [skip ci]"
+            git commit -m "Actualización automática diaria REF + WM + TV + AUDIO [skip ci]"
             git pull --rebase origin main
             git push origin main
           else
