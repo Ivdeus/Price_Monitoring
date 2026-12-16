@@ -205,7 +205,7 @@ def scrape_jumbo():
     return items_out
 
 # ---------------------------------------------------------
-# 2. ÉXITO (Búsqueda VTEX ?ft= con diagnóstico claro)
+# 2. ÉXITO (Búsqueda VTEX ?ft= amplia para cubrir marcas como Hisense)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -273,7 +273,10 @@ def scrape_exito():
 
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
-        ("televisor", 4),
+        ("televisor", 5),
+        ("smart tv", 3),
+        ("qled", 3),
+        ("hisense", 3),
         ("barra de sonido", 2),
         ("torre de sonido", 2),
     ]
@@ -296,7 +299,6 @@ def scrape_exito():
                     break
 
                 if not isinstance(data, list) or not data:
-                    print(f"[Exito TV] {q_term} p.{pagina} -> lista vacía (HTTP {r.status_code})")
                     break
 
                 n_ok, n_filt, n_cap = procesar_productos_vtex(data)
