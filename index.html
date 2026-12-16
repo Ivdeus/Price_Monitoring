@@ -24,9 +24,6 @@
             <span id="status-badge" class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 font-medium">
               Cargando datos...
             </span>
-            <span id="tier-indicator-badge" class="text-xs px-2.5 py-1 rounded-full bg-indigo-500/25 text-indigo-200 border border-indigo-400/50 font-semibold">
-              Tier A · Categoría Principal
-            </span>
           </div>
           <p data-i18n="header_subtitle" class="text-xs text-slate-400 mt-1">Monitoreo competitivo automatizado en Éxito, Jumbo, Alkosto y Falabella</p>
         </div>
@@ -50,27 +47,23 @@
         </div>
       </div>
 
-      <!-- Barra de Categorías: Tier A resaltados y agrupados por afinidad -->
+      <!-- Barra de Categorías: Principales destacadas visualmente y agrupadas -->
       <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800">
-        <span id="tier-legend-el" class="text-[11px] text-slate-400 mr-1">
-          <strong class="text-indigo-300">Tier A</strong> = Principales (REF, WM, TV) · <span class="text-slate-400">Tier B = Small Appliances & Audio</span>
-        </span>
-
-        <!-- Grupo 1: Major & Small Appliances (REF & WM Tier A + Home Care, Kitchen, Personal Care) -->
+        <!-- Grupo 1: Appliances (REF & WM principales + Home Care, Kitchen, Personal Care) -->
         <div class="inline-flex flex-wrap items-center gap-1 rounded-xl border border-slate-700/90 bg-slate-800/90 p-1">
-          <span class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">Appliances (MDA + SDA)</span>
-          <button id="btn-cat-REF" onclick="setCategory('REF')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition flex items-center gap-1.5"></button>
-          <button id="btn-cat-WM" onclick="setCategory('WM')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition flex items-center gap-1.5"></button>
-          <button id="btn-cat-HOME_CARE" onclick="setCategory('HOME_CARE')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
-          <button id="btn-cat-KITCHEN" onclick="setCategory('KITCHEN')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
-          <button id="btn-cat-PERSONAL_CARE" onclick="setCategory('PERSONAL_CARE')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
+          <span id="group-label-appliances" class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">Appliances</span>
+          <button id="btn-cat-REF" onclick="setCategory('REF')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
+          <button id="btn-cat-WM" onclick="setCategory('WM')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
+          <button id="btn-cat-HOME_CARE" onclick="setCategory('HOME_CARE')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
+          <button id="btn-cat-KITCHEN" onclick="setCategory('KITCHEN')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
+          <button id="btn-cat-PERSONAL_CARE" onclick="setCategory('PERSONAL_CARE')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
         </div>
 
-        <!-- Grupo 2: TV & Audio (TV Tier A + Audio) -->
+        <!-- Grupo 2: TV & Audio (TV principal + Audio) -->
         <div class="inline-flex flex-wrap items-center gap-1 rounded-xl border border-slate-700/90 bg-slate-800/90 p-1">
-          <span class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">TV & Audio</span>
-          <button id="btn-cat-TV" onclick="setCategory('TV')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition flex items-center gap-1.5"></button>
-          <button id="btn-cat-AUDIO" onclick="setCategory('AUDIO')" class="px-2.5 py-1 text-xs font-medium rounded-lg transition flex items-center gap-1.5"></button>
+          <span id="group-label-tvaudio" class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">TV & Audio</span>
+          <button id="btn-cat-TV" onclick="setCategory('TV')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
+          <button id="btn-cat-AUDIO" onclick="setCategory('AUDIO')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
         </div>
       </div>
     </div>
@@ -247,7 +240,7 @@
 
     const CATEGORIES = {
       REF: {
-        tier: 'A',
+        principal: true,
         csvBase: 'historico_neveras',
         jsonFile: 'data_dashboard.json',
         csvFile: 'historico_neveras.csv',
@@ -321,7 +314,7 @@
         }
       },
       WM: {
-        tier: 'A',
+        principal: true,
         csvBase: 'historico_lavadoras',
         jsonFile: 'data_dashboard_wm.json',
         csvFile: 'historico_lavadoras.csv',
@@ -401,7 +394,7 @@
         }
       },
       HOME_CARE: {
-        tier: 'B',
+        principal: false,
         csvBase: 'historico_home_care',
         jsonFile: 'data_dashboard_home_care.json',
         csvFile: 'historico_home_care.csv',
@@ -477,7 +470,7 @@
         }
       },
       KITCHEN: {
-        tier: 'B',
+        principal: false,
         csvBase: 'historico_kitchen',
         jsonFile: 'data_dashboard_kitchen.json',
         csvFile: 'historico_kitchen.csv',
@@ -520,7 +513,7 @@
           axisCap: 'Litros / Referencia'
         },
         en: {
-          catBtn: 'Kitchen',
+          catBtn: 'Kitchen & Cooking',
           pageTitle: 'Colombia Kitchen & Cooking Monitor | Retail Analytics',
           headerTitle: 'RetailPrice IQ · Colombia Kitchen & Cooking',
           techLabel: 'Subcategory',
@@ -555,7 +548,7 @@
         }
       },
       PERSONAL_CARE: {
-        tier: 'B',
+        principal: false,
         csvBase: 'historico_personal_care',
         jsonFile: 'data_dashboard_personal_care.json',
         csvFile: 'historico_personal_care.csv',
@@ -631,7 +624,7 @@
         }
       },
       TV: {
-        tier: 'A',
+        principal: true,
         csvBase: 'historico_tv',
         jsonFile: 'data_dashboard_tv.json',
         csvFile: 'historico_tv.csv',
@@ -709,7 +702,7 @@
         }
       },
       AUDIO: {
-        tier: 'B',
+        principal: false,
         csvBase: 'historico_audio',
         jsonFile: 'data_dashboard_audio.json',
         csvFile: 'historico_audio.csv',
@@ -790,8 +783,6 @@
         status_loading: "Cargando datos...",
         status_live: (fecha, dias) => `Datos en Vivo · ${fecha} (${dias} días)`,
         status_error: "Error leyendo datos",
-        tier_a_badge: "Tier A · Categoría Principal",
-        tier_b_badge: "Tier B · Categoría Secundaria",
         btn_export_filtered: "Exportar CSV Filtrado (Histórico)",
         btn_export_all: "Histórico Completo CSV",
         btn_refresh: "Refrescar Datos",
@@ -842,8 +833,6 @@
         status_loading: "Loading data...",
         status_live: (fecha, dias) => `Live Data · ${fecha} (${dias} days)`,
         status_error: "Error reading data",
-        tier_a_badge: "Tier A · Core Category",
-        tier_b_badge: "Tier B · Secondary Category",
         btn_export_filtered: "Export Filtered CSV (History)",
         btn_export_all: "Full Historical CSV",
         btn_refresh: "Refresh Data",
@@ -921,35 +910,21 @@
         if (!btn) return;
         const cfg = CATEGORIES[catKey];
         const label = cfg[currentLang].catBtn;
-        const isTierA = cfg.tier === 'A';
+        const isMain = Boolean(cfg.principal);
         const isActive = currentCat === catKey;
 
-        const tierPill = isTierA
-          ? `<span class="text-[10px] px-1.5 py-0.2 rounded font-extrabold ${isActive ? 'bg-amber-300 text-slate-950' : 'bg-indigo-500/30 text-indigo-200 border border-indigo-400/40'}">Tier A</span>`
-          : `<span class="text-[10px] px-1 py-0.2 rounded font-medium ${isActive ? 'bg-slate-900/40 text-slate-100' : 'text-slate-400'}">Tier B</span>`;
+        btn.textContent = label;
 
-        btn.innerHTML = `<span>${label}</span>${tierPill}`;
-
-        if (isTierA) {
+        if (isMain) {
           btn.className = isActive
-            ? 'px-2.5 py-1 text-xs font-bold rounded-lg bg-indigo-600 text-white ring-2 ring-indigo-300 shadow-sm transition flex items-center gap-1.5'
-            : 'px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-700/80 text-white hover:bg-slate-600 border border-indigo-400/50 transition flex items-center gap-1.5';
+            ? 'px-2.5 py-1 text-xs font-bold rounded-lg bg-blue-600 text-white border border-blue-300 shadow-sm transition'
+            : 'px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-700 text-white hover:bg-slate-600 border border-slate-400/70 transition';
         } else {
           btn.className = isActive
-            ? 'px-2.5 py-1 text-xs font-semibold rounded-lg bg-slate-600 text-white border border-slate-400 transition flex items-center gap-1.5'
-            : 'px-2.5 py-1 text-xs font-normal rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-700/40 transition flex items-center gap-1.5';
+            ? 'px-2.5 py-1 text-xs font-semibold rounded-lg bg-slate-600 text-white border border-slate-500 transition'
+            : 'px-2.5 py-1 text-xs font-normal rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-700/40 border border-transparent transition';
         }
       });
-
-      const activeTier = catCfg().tier;
-      const tierBadge = document.getElementById('tier-indicator-badge');
-      if (activeTier === 'A') {
-        tierBadge.textContent = t('tier_a_badge');
-        tierBadge.className = 'text-xs px-2.5 py-1 rounded-full bg-indigo-500/25 text-indigo-200 border border-indigo-400/50 font-semibold';
-      } else {
-        tierBadge.textContent = t('tier_b_badge');
-        tierBadge.className = 'text-xs px-2.5 py-1 rounded-full bg-slate-700/70 text-slate-300 border border-slate-600 font-medium';
-      }
     }
 
     function syncCategoryUI(resetRange = false) {
