@@ -6,6 +6,7 @@ import time
 from datetime import datetime
 from urllib.parse import quote
 
+from bs4 import BeautifulSoup
 from curl_cffi import requests
 
 HOY = datetime.now().strftime("%Y-%m-%d")
@@ -15,7 +16,7 @@ CATEGORIES_CONFIG = {
         "csv": "historico_neveras.csv",
         "json": "data_dashboard.json",
         "cap_col": "litros",
-        "queries": ["nevera no frost", "nevecon"],
+        "queries": ["nevera-no-frost", "nevecon"],
         "default_tech": "No Frost",
         "min_price": 450000,
     },
@@ -23,7 +24,7 @@ CATEGORIES_CONFIG = {
         "csv": "historico_lavadoras.csv",
         "json": "data_dashboard_wm.json",
         "cap_col": "kg",
-        "queries": ["lavadora", "lavadora secadora"],
+        "queries": ["lavadora", "lavadora-secadora"],
         "default_tech": "Carga Superior",
         "min_price": 350000,
     },
@@ -31,7 +32,7 @@ CATEGORIES_CONFIG = {
         "csv": "historico_home_care.csv",
         "json": "data_dashboard_home_care.json",
         "cap_col": "capacidad",
-        "queries": ["aspiradora", "robot aspirador", "hidrolavadora"],
+        "queries": ["aspiradora", "robot-aspirador", "hidrolavadora"],
         "default_tech": "Cuidado del Hogar",
         "min_price": 60000,
     },
@@ -39,7 +40,7 @@ CATEGORIES_CONFIG = {
         "csv": "historico_kitchen.csv",
         "json": "data_dashboard_kitchen.json",
         "cap_col": "capacidad",
-        "queries": ["freidora de aire", "licuadora", "cafetera"],
+        "queries": ["freidora-de-aire", "licuadora", "cafetera"],
         "default_tech": "Freidora de Aire",
         "min_price": 50000,
     },
@@ -47,14 +48,14 @@ CATEGORIES_CONFIG = {
         "csv": "historico_personal_care.csv",
         "json": "data_dashboard_personal_care.json",
         "cap_col": "capacidad",
-        "queries": ["secador cabello", "afeitadora electrica", "plancha cabello"],
+        "queries": ["secador-cabello", "afeitadora-electrica", "plancha-cabello"],
         "default_tech": "Cuidado Personal",
         "min_price": 40000,
     },
 }
 
-HEADERS_DEFAULT = {
-    "Accept": "application/json, text/plain, */*",
+HEADERS_HTML = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
 }
 
@@ -125,54 +126,85 @@ def inferir_tecnologia(nombre, cat, default_tech):
     return default_tech
 
 
+def inferir_marca(nombre):
+    marcas_conocidas = [
+        "Samsung", "LG", "Whirlpool", "Mabe", "Haceb", "Challenger", "Kalley",
+        "Electrolux", "Bosch", "Philips", "Oster", "Imusa", "Black+Decker",
+        "Karcher", "Remington", "Wahl", "Braun", "Xiaomi", "Ninja", "Tefal",
+    ]
+    nl = str(nombre or "").lower()
+    for m in marcas_conocidas:
+        if m.lower() in nl:
+            return m
+    return "Generica"
+
+
 def scrape_meli(session, cat, cfg):
     rows = []
     seen = set()
     for q in cfg["queries"]:
-        url = f"https://api.mercadolibre.com/sites/MCO/search?q={quote(q)}&limit=50"
-        try:
-            resp = session.get(url, headers=HEADERS_DEFAULT, impersonate="chrome124", timeout=25)
-            if resp.status_code != 200:
-                print(f"[MELI][{cat}] HTTP {resp.status_code} para '{q}'")
-                continue
-            results = resp.json().get("results") or []
-            for item in results:
-                sku = str(item.get("id", "")).strip()
-                if not sku or sku in seen:
-                    continue
-                nombre = str(item.get("title", "")).strip()
-                p_oferta = limpiar_numero(item.get("price"))
-                p_lista = limpiar_numero(item.get("original_price")) or p_oferta
-                if p_oferta < cfg["min_price"]:
-                    continue
+        for offset in (1, 51):
+            suffix = "" if offset == 1 else f"_Desde_{offset}"
+            url = f"https://listado.mercadolibre.com.co/{quote(q)}{suffix}"
+            try:
+                resp = session.get(url, headers=HEADERS_HTML, impersonate="chrome124", timeout=25)
+                if resp.status_code != 200:
+                    print(f"[MELI][{cat}] HTTP {resp.status_code} para '{q}' (offset {offset})")
+                    break
 
-                marca = "Generica"
-                for attr in item.get("attributes") or []:
-                    if attr.get("id") == "BRAND" and attr.get("value_name"):
-                        marca = str(attr["value_name"]).strip()
-                        break
+                soup = BeautifulSoup(resp.text, "html.parser")
+                cards = soup.select("li.ui-search-layout__item, div.ui-search-result__wrapper")
+                if not cards:
+                    break
 
-                seller_obj = item.get("seller") or {}
-                seller_name = str(seller_obj.get("nickname") or "Mercado Libre").strip()
-                tipo_v = "Directo (1P)" if item.get("official_store_id") else "Marketplace (3P)"
+                nuevos = 0
+                for card in cards:
+                    link = card.select_one("a[href*='MCO']")
+                    href = link.get("href", "") if link else ""
+                    m_sku = re.search(r"(MCO-?\d{6,})", href)
+                    sku = m_sku.group(1).replace("-", "") if m_sku else ""
+                    if not sku or sku in seen:
+                        continue
 
-                seen.add(sku)
-                rows.append({
-                    "fecha": HOY,
-                    "retailer": "Mercado Libre",
-                    "marca": marca,
-                    "sku": sku,
-                    "nombre": nombre,
-                    "cap": extraer_capacidad(nombre, cat),
-                    "tecnologia": inferir_tecnologia(nombre, cat, cfg["default_tech"]),
-                    "precio_lista": max(p_lista, p_oferta),
-                    "precio_oferta": p_oferta,
-                    "tipo_vendedor": tipo_v,
-                    "vendedor": seller_name,
-                })
-            time.sleep(0.6)
-        except Exception as e:
-            print(f"[MELI][{cat}] Error en '{q}': {e}")
+                    title_el = card.select_one("h2, h3, a.poly-component__title")
+                    nombre = title_el.get_text(" ", strip=True) if title_el else ""
+                    if not nombre:
+                        continue
+
+                    price_el = card.select_one(".andes-money-amount__fraction")
+                    p_oferta = limpiar_numero(price_el.get_text(strip=True)) if price_el else 0
+                    if p_oferta < cfg["min_price"]:
+                        continue
+
+                    prev_el = card.select_one("s .andes-money-amount__fraction")
+                    p_lista = limpiar_numero(prev_el.get_text(strip=True)) if prev_el else p_oferta
+
+                    seller_el = card.select_one(".poly-component__seller, .ui-search-official-store-label")
+                    seller_name = seller_el.get_text(" ", strip=True) if seller_el else "Mercado Libre"
+                    tipo_v = "Directo (1P)" if "tienda oficial" in seller_name.lower() else "Marketplace (3P)"
+
+                    seen.add(sku)
+                    nuevos += 1
+                    rows.append({
+                        "fecha": HOY,
+                        "retailer": "Mercado Libre",
+                        "marca": inferir_marca(nombre),
+                        "sku": sku,
+                        "nombre": nombre,
+                        "cap": extraer_capacidad(nombre, cat),
+                        "tecnologia": inferir_tecnologia(nombre, cat, cfg["default_tech"]),
+                        "precio_lista": max(p_lista, p_oferta),
+                        "precio_oferta": p_oferta,
+                        "tipo_vendedor": tipo_v,
+                        "vendedor": seller_name,
+                    })
+
+                if nuevos == 0:
+                    break
+                time.sleep(0.8)
+            except Exception as e:
+                print(f"[MELI][{cat}] Error en '{q}': {e}")
+                break
     return rows
 
 
