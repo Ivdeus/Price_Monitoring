@@ -134,7 +134,7 @@ def scrape_easy(session, cat, cfg):
     rows = []
     seen = set()
     for q in cfg["easy_queries"]:
-        for start in (0, 50):
+        for start in (0, 50, 100):
             end = start + 49
             url = f"https://www.easy.com.co/api/catalog_system/pub/products/search/{quote(q)}?_from={start}&_to={end}"
             try:
@@ -179,74 +179,82 @@ def scrape_easy(session, cat, cfg):
                         "tipo_vendedor": tipo_v,
                         "vendedor": seller_name,
                     })
-                time.sleep(0.6)
+                time.sleep(0.5)
             except Exception as e:
                 print(f"[Easy][{cat}] Error en '{q}': {e}")
     return rows
 
 
-def scrape_homecenter(session, cat, cfg):
+def scrape_homecenter(session, cat, cfg, max_pages=12):
+    """Homecenter Colombia (Next.js __NEXT_DATA__ con paginación)."""
     rows = []
     seen = set()
     for q in cfg["homecenter_queries"]:
-        url = f"https://www.homecenter.com.co/homecenter-co/search?Ntt={quote(q)}"
-        try:
-            resp = session.get(url, impersonate="chrome124", timeout=25)
-            if resp.status_code != 200:
-                print(f"[Homecenter][{cat}] HTTP {resp.status_code} para '{q}'")
-                continue
-            m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', resp.text, re.DOTALL)
-            if not m:
-                print(f"[Homecenter][{cat}] Sin __NEXT_DATA__ para '{q}'")
-                continue
-            nd = json.loads(m.group(1))
-            props = nd.get("props", {}).get("pageProps", {})
-            results = (
-                props.get("searchProps", {}).get("searchData", {}).get("results")
-                or props.get("results")
-                or []
-            )
-            for item in results:
-                sku = str(item.get("skuId") or item.get("productId") or "").strip()
-                if not sku or sku in seen:
-                    continue
-                nombre = str(item.get("displayName") or item.get("name") or "").strip()
-                marca = str(item.get("brand") or "Generica").strip() or "Generica"
-                prices = item.get("prices") or []
-                p_oferta, p_lista = 0, 0
-                for pr in prices:
-                    val = limpiar_numero(pr.get("priceWithoutFormatting") or pr.get("price"))
-                    if not val:
+        for page in range(1, max_pages + 1):
+            url = f"https://www.homecenter.com.co/homecenter-co/search?Ntt={quote(q)}&currentPage={page}"
+            try:
+                resp = session.get(url, impersonate="chrome124", timeout=25)
+                if resp.status_code != 200:
+                    print(f"[Homecenter][{cat}] HTTP {resp.status_code} para '{q}' (pág {page})")
+                    break
+                m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', resp.text, re.DOTALL)
+                if not m:
+                    print(f"[Homecenter][{cat}] Sin __NEXT_DATA__ para '{q}' (pág {page})")
+                    break
+                nd = json.loads(m.group(1))
+                props = nd.get("props", {}).get("pageProps", {})
+                search_data = props.get("searchProps", {}).get("searchData", {})
+                results = search_data.get("results") or props.get("results") or []
+                if not results:
+                    break
+
+                nuevos_en_pagina = 0
+                for item in results:
+                    sku = str(item.get("skuId") or item.get("productId") or "").strip()
+                    if not sku or sku in seen:
                         continue
-                    pr_type = str(pr.get("type", "")).lower()
-                    if "normal" in pr_type or "list" in pr_type:
-                        p_lista = max(p_lista, val)
-                    else:
-                        if p_oferta == 0 or val < p_oferta:
-                            p_oferta = val
-                if p_oferta == 0 and p_lista > 0:
-                    p_oferta = p_lista
-                if p_oferta < cfg["min_price"]:
-                    continue
-                seller_name = str(item.get("sellerName") or "Homecenter").strip()
-                tipo_v = "Directo (1P)" if ("homecenter" in seller_name.lower() or "sodimac" in seller_name.lower()) else "Marketplace (3P)"
-                seen.add(sku)
-                rows.append({
-                    "fecha": HOY,
-                    "retailer": "Homecenter",
-                    "marca": marca,
-                    "sku": sku,
-                    "nombre": nombre,
-                    "cap": extraer_capacidad(nombre, cat),
-                    "tecnologia": inferir_tecnologia(nombre, cat, cfg["default_tech"]),
-                    "precio_lista": max(p_lista, p_oferta),
-                    "precio_oferta": p_oferta,
-                    "tipo_vendedor": tipo_v,
-                    "vendedor": seller_name,
-                })
-            time.sleep(0.8)
-        except Exception as e:
-            print(f"[Homecenter][{cat}] Error en '{q}': {e}")
+                    nombre = str(item.get("displayName") or item.get("name") or "").strip()
+                    marca = str(item.get("brand") or "Generica").strip() or "Generica"
+                    prices = item.get("prices") or []
+                    p_oferta, p_lista = 0, 0
+                    for pr in prices:
+                        val = limpiar_numero(pr.get("priceWithoutFormatting") or pr.get("price"))
+                        if not val:
+                            continue
+                        pr_type = str(pr.get("type", "")).lower()
+                        if "normal" in pr_type or "list" in pr_type:
+                            p_lista = max(p_lista, val)
+                        else:
+                            if p_oferta == 0 or val < p_oferta:
+                                p_oferta = val
+                    if p_oferta == 0 and p_lista > 0:
+                        p_oferta = p_lista
+                    if p_oferta < cfg["min_price"]:
+                        continue
+                    seller_name = str(item.get("sellerName") or "Homecenter").strip()
+                    tipo_v = "Directo (1P)" if ("homecenter" in seller_name.lower() or "sodimac" in seller_name.lower()) else "Marketplace (3P)"
+                    seen.add(sku)
+                    nuevos_en_pagina += 1
+                    rows.append({
+                        "fecha": HOY,
+                        "retailer": "Homecenter",
+                        "marca": marca,
+                        "sku": sku,
+                        "nombre": nombre,
+                        "cap": extraer_capacidad(nombre, cat),
+                        "tecnologia": inferir_tecnologia(nombre, cat, cfg["default_tech"]),
+                        "precio_lista": max(p_lista, p_oferta),
+                        "precio_oferta": p_oferta,
+                        "tipo_vendedor": tipo_v,
+                        "vendedor": seller_name,
+                    })
+
+                if nuevos_en_pagina == 0:
+                    break
+                time.sleep(0.7)
+            except Exception as e:
+                print(f"[Homecenter][{cat}] Error en '{q}' (pág {page}): {e}")
+                break
     return rows
 
 
