@@ -47,9 +47,8 @@
         </div>
       </div>
 
-      <!-- Barra de Categorías: solo se marca activa la categoría seleccionada -->
+      <!-- Barra de Categorías -->
       <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800">
-        <!-- Grupo 1: Appliances (REF & WM principales + Home Care, Kitchen, Personal Care) -->
         <div class="inline-flex flex-wrap items-center gap-1 rounded-xl border border-slate-700/90 bg-slate-800/90 p-1">
           <span id="group-label-appliances" class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">Appliances</span>
           <button id="btn-cat-REF" onclick="setCategory('REF')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
@@ -59,7 +58,6 @@
           <button id="btn-cat-PERSONAL_CARE" onclick="setCategory('PERSONAL_CARE')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
         </div>
 
-        <!-- Grupo 2: TV & Audio (TV principal + Audio) -->
         <div class="inline-flex flex-wrap items-center gap-1 rounded-xl border border-slate-700/90 bg-slate-800/90 p-1">
           <span id="group-label-tvaudio" class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">TV & Audio</span>
           <button id="btn-cat-TV" onclick="setCategory('TV')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
@@ -125,8 +123,7 @@
       </div>
 
       <!-- Presets rápidos de capacidad -->
-      <div id="presets-container" class="flex flex-wrap items-center gap-2 mt-3 pt-3 border-t border-slate-100 text-xs">
-      </div>
+      <div id="presets-container" class="flex flex-wrap items-center gap-2 mt-3 pt-3 border-t border-slate-100 text-xs"></div>
     </section>
 
     <!-- KPIs Ejecutivos -->
@@ -226,7 +223,10 @@
         <button onclick="cerrarModal()" class="text-slate-400 hover:text-slate-700 text-xl font-bold">&times;</button>
       </div>
       <div id="modal-empty-msg" class="hidden text-center text-xs text-slate-500 py-6 bg-slate-50 rounded-xl border border-slate-200 mb-3">
-        No hay registros históricos previos para este SKU/producto en el CSV cargado.
+        No hay registros históricos para este SKU/producto en el CSV cargado.
+      </div>
+      <div id="modal-single-note" class="hidden text-center text-xs text-amber-700 py-2 px-3 bg-amber-50 rounded-lg border border-amber-200 mb-3">
+        Solo hay 1 fecha registrada en el histórico para este producto hasta el momento.
       </div>
       <div class="h-64"><canvas id="chart-sku-history"></canvas></div>
     </div>
@@ -322,7 +322,7 @@
         jsonFile: 'data_dashboard_wm.json',
         csvFile: 'historico_lavadoras.csv',
         csvColCap: 'kg',
-        minDefault: 4,
+        minDefault: 1,
         maxDefault: 35,
         unitShort: 'kg',
         es: {
@@ -344,7 +344,7 @@
           maxLabel: 'Capacidad Máx (kg)',
           placeholder: 'Ej. 18kg, Inverter, TurboDrum...',
           presets: [
-            { label: 'Todas (4-35 kg)', min: 4, max: 35 },
+            { label: 'Todas (1-35 kg)', min: 1, max: 35 },
             { label: 'Compactas (7-12 kg)', min: 7, max: 12 },
             { label: 'Medianas (13-17 kg)', min: 13, max: 17 },
             { label: 'Familiares (18-21 kg)', min: 18, max: 21 },
@@ -379,7 +379,7 @@
           maxLabel: 'Max Capacity (kg)',
           placeholder: 'E.g. 18kg, Inverter, Front Load...',
           presets: [
-            { label: 'All (4-35 kg)', min: 4, max: 35 },
+            { label: 'All (1-35 kg)', min: 1, max: 35 },
             { label: 'Compact (7-12 kg)', min: 7, max: 12 },
             { label: 'Medium (13-17 kg)', min: 13, max: 17 },
             { label: 'Family (18-21 kg)', min: 18, max: 21 },
@@ -1027,16 +1027,31 @@
       return match ? match[0] : s;
     }
 
+    function parseNumberLoose(val) {
+      if (typeof val === 'number') return Number.isFinite(val) ? val : 0;
+      const s = String(val ?? '').trim();
+      if (!s) return 0;
+      const direct = Number(s);
+      if (Number.isFinite(direct)) return direct;
+      const cleaned = s.replace(/[^\d.-]/g, '');
+      const n = Number(cleaned);
+      return Number.isFinite(n) ? n : 0;
+    }
+
     function normalizeRecord(raw) {
       if (!raw) return null;
       const cleanRaw = {};
       Object.keys(raw).forEach(k => {
         cleanRaw[String(k).replace(/^\uFEFF/, '').trim()] = raw[k];
       });
-      const cap = Number(cleanRaw.litros ?? cleanRaw.capacidad ?? cleanRaw.capacidad_l ?? cleanRaw.kg ?? 0);
-      const pOf = Number(cleanRaw.precio_oferta || 0);
-      const pLi = Number(cleanRaw.precio_lista || pOf);
-      if (pOf <= 0 || cap <= 0) return null;
+
+      const rawCap = parseNumberLoose(cleanRaw.litros ?? cleanRaw.capacidad ?? cleanRaw.capacidad_l ?? cleanRaw.kg ?? 0);
+      const cap = rawCap > 0 ? rawCap : 1;
+
+      const pOf = parseNumberLoose(cleanRaw.precio_oferta || 0);
+      const pLi = parseNumberLoose(cleanRaw.precio_lista || pOf);
+      if (pOf <= 0) return null;
+
       const tipoV = cleanRaw.tipo_vendedor && String(cleanRaw.tipo_vendedor).trim()
         ? String(cleanRaw.tipo_vendedor).trim()
         : 'Directo (1P)';
@@ -1046,6 +1061,7 @@
       const techVal = cleanRaw.tecnologia && String(cleanRaw.tecnologia).trim()
         ? String(cleanRaw.tecnologia).trim()
         : (cleanRaw.carga && String(cleanRaw.carga).trim() ? String(cleanRaw.carga).trim() : '—');
+
       return {
         ...cleanRaw,
         fecha: normalizeFecha(cleanRaw.fecha),
@@ -1450,7 +1466,9 @@
       document.getElementById('modal-historico').classList.remove('hidden');
 
       const emptyMsg = document.getElementById('modal-empty-msg');
+      const singleNote = document.getElementById('modal-single-note');
       emptyMsg.classList.toggle('hidden', serie.length > 0);
+      singleNote.classList.toggle('hidden', serie.length !== 1);
 
       const ctx = document.getElementById('chart-sku-history').getContext('2d');
       if (skuHistoryChart) skuHistoryChart.destroy();
@@ -1467,7 +1485,7 @@
               backgroundColor: 'rgba(37,99,235,0.1)',
               fill: true,
               tension: 0.2,
-              pointRadius: 4
+              pointRadius: serie.length === 1 ? 7 : 4
             },
             {
               label: t('series_list'),
@@ -1475,11 +1493,17 @@
               borderColor: '#94a3b8',
               borderDash: [5, 5],
               tension: 0.2,
-              pointRadius: 3
+              pointRadius: serie.length === 1 ? 6 : 3
             }
           ]
         },
-        options: { responsive: true, maintainAspectRatio: false }
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: { beginAtZero: false }
+          }
+        }
       });
     }
 
