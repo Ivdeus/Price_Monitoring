@@ -27,15 +27,19 @@ jobs:
           python -m pip install --upgrade pip
           pip install curl_cffi beautifulsoup4 pandas requests
 
-      - name: Run core scraper
+      - name: Run category scrapers (Core)
         run: |
-          python scraper.py || echo "scraper.py finalizó con advertencias"
+          for s in scraper_ref.py scraper_wm.py scraper_home_care.py scraper_kitchen.py scraper_personal_care.py scraper_tv.py scraper_audio.py; do
+            if [ -f "$s" ]; then
+              python "$s" || echo "$s finalizó con advertencias"
+            fi
+          done
 
-      - name: Run Easy + Homecenter scraper
+      - name: Run Easy + Homecenter scraper (Pro)
         run: |
           python scraper_homecenter_easy.py || echo "scraper_homecenter_easy.py finalizó con advertencias"
 
-      - name: Run Mercado Libre scraper
+      - name: Run Mercado Libre scraper (Pro)
         run: |
           python scraper_meli.py || echo "scraper_meli.py finalizó con advertencias"
 
@@ -45,5 +49,5 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git pull --no-rebase origin main
           git add historico_*.csv data_dashboard*.json
-          git diff --staged --quiet || git commit -m "Actualización automática diaria Core + Easy/Homecenter + MELI [skip ci]"
+          git diff --staged --quiet || git commit -m "Actualización automática diaria por categoría (Core + Easy/Homecenter + MELI) [skip ci]"
           git push origin main
