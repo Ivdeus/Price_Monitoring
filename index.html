@@ -29,6 +29,12 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
+          <!-- Selector de Plan Starter / Pro -->
+          <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
+            <button id="btn-plan-starter" onclick="setPlan('starter')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-slate-600 text-white transition">Starter</button>
+            <button id="btn-plan-pro" onclick="setPlan('pro')" class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-300 hover:text-white transition">Pro</button>
+          </div>
+
           <!-- Selector de Idioma ES / EN -->
           <div class="inline-flex rounded-lg border border-slate-700 bg-slate-800 p-0.5 mr-1">
             <button id="btn-lang-es" onclick="setLanguage('es')" class="px-2.5 py-1 text-xs font-bold rounded-md bg-blue-600 text-white transition">ES</button>
@@ -87,6 +93,9 @@
             <option value="Jumbo">Jumbo</option>
             <option value="Alkosto">Alkosto</option>
             <option value="Falabella">Falabella</option>
+            <option value="Homecenter">Homecenter</option>
+            <option value="Easy">Easy</option>
+            <option value="Mercado Libre">Mercado Libre</option>
           </select>
         </div>
 
@@ -233,6 +242,8 @@
   </div>
 
   <script>
+    let DATA_HOY_RAW = [];
+    let DATA_HISTORICO_RAW = [];
     let DATA_HOY = [];
     let DATA_HISTORICO = [];
     let DATA_FILTRADA = [];
@@ -240,6 +251,12 @@
     let scatterChart = null;
     let historyChart = null;
     let skuHistoryChart = null;
+
+    const CORE_RETAILERS = new Set(['Exito', 'Jumbo', 'Alkosto', 'Falabella']);
+    const PRO_ONLY_RETAILERS = new Set(['Homecenter', 'Easy', 'Mercado Libre']);
+    const urlParams = new URLSearchParams(window.location.search);
+    let currentPlan = (urlParams.get('plan') || localStorage.getItem('pm_plan') || 'starter').toLowerCase();
+    if (currentPlan !== 'starter' && currentPlan !== 'pro') currentPlan = 'starter';
 
     const CATEGORIES = {
       REF: {
@@ -887,6 +904,58 @@
     let currentCat = localStorage.getItem('pm_cat') || 'REF';
     if (!CATEGORIES[currentCat]) currentCat = 'REF';
 
+    function isRetailerAllowedInPlan(retailer) {
+      const r = String(retailer || '').trim();
+      if (currentPlan === 'pro') return true;
+      if (PRO_ONLY_RETAILERS.has(r)) return false;
+      return CORE_RETAILERS.has(r) || r !== '';
+    }
+
+    function syncPlanDatasets() {
+      DATA_HOY = DATA_HOY_RAW.filter(d => isRetailerAllowedInPlan(d.retailer));
+      DATA_HISTORICO = DATA_HISTORICO_RAW.filter(d => isRetailerAllowedInPlan(d.retailer));
+
+      const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
+      const badge = document.getElementById('status-badge');
+      if (LAST_META.loaded && !LAST_META.error) {
+        badge.textContent = t('status_live', LAST_META.fecha, fechasUnicas);
+      }
+    }
+
+    function setPlan(plan) {
+      currentPlan = plan === 'pro' ? 'pro' : 'starter';
+      localStorage.setItem('pm_plan', currentPlan);
+
+      const btnStarter = document.getElementById('btn-plan-starter');
+      const btnPro = document.getElementById('btn-plan-pro');
+      if (btnStarter && btnPro) {
+        btnStarter.className = currentPlan === 'starter'
+          ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-slate-600 text-white transition'
+          : 'px-2.5 py-1 text-xs font-medium rounded-md text-slate-300 hover:text-white transition';
+        btnPro.className = currentPlan === 'pro'
+          ? 'px-2.5 py-1 text-xs font-bold rounded-md bg-amber-500 text-slate-950 transition'
+          : 'px-2.5 py-1 text-xs font-medium rounded-md text-slate-300 hover:text-white transition';
+      }
+
+      const selRet = document.getElementById('filtro-retailer');
+      if (selRet) {
+        Array.from(selRet.options).forEach(opt => {
+          if (PRO_ONLY_RETAILERS.has(opt.value)) {
+            opt.hidden = currentPlan !== 'pro';
+            if (currentPlan !== 'pro' && selRet.value === opt.value) {
+              selRet.value = 'TODOS';
+            }
+          }
+        });
+      }
+
+      syncPlanDatasets();
+      if (DATA_HOY_RAW.length > 0 || DATA_HISTORICO_RAW.length > 0) {
+        poblarFiltroMarcas();
+        aplicarFiltros();
+      }
+    }
+
     function t(key, ...args) {
       const val = I18N[currentLang]?.[key] ?? I18N.es[key] ?? key;
       return typeof val === 'function' ? val(...args) : val;
@@ -972,6 +1041,8 @@
       if (!CATEGORIES[cat] || cat === currentCat) return;
       currentCat = cat;
       localStorage.setItem('pm_cat', cat);
+      DATA_HOY_RAW = [];
+      DATA_HISTORICO_RAW = [];
       DATA_HOY = [];
       DATA_HISTORICO = [];
       DATA_FILTRADA = [];
@@ -1001,10 +1072,11 @@
       syncCategoryUI(false);
 
       const badge = document.getElementById('status-badge');
+      const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
       if (LAST_META.error) {
         badge.textContent = t('status_error');
       } else if (LAST_META.loaded) {
-        badge.textContent = t('status_live', LAST_META.fecha, LAST_META.dias);
+        badge.textContent = t('status_live', LAST_META.fecha, fechasUnicas);
       } else {
         badge.textContent = t('status_loading');
       }
@@ -1130,7 +1202,7 @@
         const cleanText = rawText.replace(/:\s*NaN\b/g, ': null');
         const json = JSON.parse(cleanText);
 
-        DATA_HOY = (Array.isArray(json.precios_hoy) ? json.precios_hoy : [])
+        DATA_HOY_RAW = (Array.isArray(json.precios_hoy) ? json.precios_hoy : [])
           .map(normalizeRecord)
           .filter(Boolean);
 
@@ -1140,18 +1212,17 @@
           histRows = parseCSV(csvText);
         }
 
-        DATA_HISTORICO = histRows.length > 0
+        DATA_HISTORICO_RAW = histRows.length > 0
           ? histRows
           : (Array.isArray(json.historico) ? json.historico : [])
               .map(normalizeRecord)
               .filter(Boolean);
 
-        const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
         const fechaCorte = json.ultima_actualizacion || json.fecha_corte || '';
-        LAST_META = { fecha: fechaCorte, dias: fechasUnicas, loaded: true, error: null };
+        LAST_META = { fecha: fechaCorte, dias: 0, loaded: true, error: null };
 
         badge.className = "text-xs px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-medium";
-        badge.textContent = t('status_live', fechaCorte, fechasUnicas);
+        syncPlanDatasets();
 
         poblarFiltroMarcas();
         aplicarFiltros();
@@ -1183,6 +1254,7 @@
     }
 
     function coincideConFiltros(item) {
+      if (!isRetailerAllowedInPlan(item.retailer)) return false;
       const marca = document.getElementById('filtro-marca').value;
       const retailer = document.getElementById('filtro-retailer').value;
       const sellerType = document.getElementById('filtro-seller-type').value;
@@ -1269,7 +1341,10 @@
         'Exito': 'bg-yellow-100 text-yellow-800',
         'Jumbo': 'bg-emerald-100 text-emerald-800',
         'Alkosto': 'bg-orange-100 text-orange-800',
-        'Falabella': 'bg-lime-100 text-lime-800'
+        'Falabella': 'bg-lime-100 text-lime-800',
+        'Homecenter': 'bg-sky-100 text-sky-800',
+        'Easy': 'bg-red-100 text-red-800',
+        'Mercado Libre': 'bg-amber-100 text-amber-900'
       };
 
       tbody.innerHTML = DATA_FILTRADA.map(item => {
@@ -1378,8 +1453,16 @@
       const ctxScatter = document.getElementById('chart-scatter').getContext('2d');
       if (scatterChart) scatterChart.destroy();
 
-      const palette = { 'Exito': '#eab308', 'Jumbo': '#10b981', 'Alkosto': '#f97316', 'Falabella': '#84cc16' };
-      const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella'];
+      const palette = {
+        'Exito': '#eab308',
+        'Jumbo': '#10b981',
+        'Alkosto': '#f97316',
+        'Falabella': '#84cc16',
+        'Homecenter': '#0284c7',
+        'Easy': '#dc2626',
+        'Mercado Libre': '#f59e0b'
+      };
+      const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella', 'Homecenter', 'Easy', 'Mercado Libre'].filter(isRetailerAllowedInPlan);
       const datasets = stores.map(st => ({
         label: st,
         data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({
@@ -1440,6 +1523,7 @@
     }
 
     function verHistoricoSKU(retailer, sku) {
+      if (!isRetailerAllowedInPlan(retailer)) return;
       const ref = DATA_HOY.find(d => d.retailer === retailer && String(d.sku) === String(sku))
         || DATA_HISTORICO.find(d => d.retailer === retailer && String(d.sku) === String(sku));
       if (!ref) return;
@@ -1562,6 +1646,7 @@
 
     window.addEventListener('DOMContentLoaded', () => {
       syncCategoryUI(true);
+      setPlan(currentPlan);
       setLanguage(currentLang);
       cargarDatos();
     });
