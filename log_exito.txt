@@ -1,166 +1,234 @@
-=== Iniciando monitoreo de precios REF (Neveras) 2026-12-16 ===
-Jumbo: 94 neveras extraídas
-   Ejemplo -> Haceb | 240L | Marketplace (3P) | $2,116,900
-Exito: 275 neveras extraídas
-   Ejemplo -> Haceb | 404L | Directo (1P) | $1,813,707
-Alkosto: 118 neveras extraídas
-   Ejemplo -> Mabe | 394L | Directo (1P) | $1,849,900
-Falabella: 157 neveras extraídas
-   Ejemplo -> Electrolux | 438L | Marketplace (3P) | $2,249,900
+[1/7] Ejecutando scrapers Tier A (REF, WM, TV)... 
+=== Iniciando monitoreo de precios Neveras (REF) 2026-12-17 ===
+Jumbo: 160 Neveras/Nevecones extraídos
+   Ejemplo -> Haceb | 240L | Convencional | Marketplace (3P) | $2,116,900
+[Exito REF] nevera p.0 -> 50 crudos, 1 nuevos
+[Exito REF] nevera p.1 -> 50 crudos, 6 nuevos
+[Exito REF] nevera p.2 -> 50 crudos, 6 nuevos
+[Exito REF] nevera p.3 -> 50 crudos, 33 nuevos
+[Exito REF] nevera p.4 -> 50 crudos, 36 nuevos
+[Exito REF] nevera p.5 -> 50 crudos, 40 nuevos
+[Exito REF] nevera p.6 -> 50 crudos, 27 nuevos
+[Exito REF] nevera p.7 -> 50 crudos, 1 nuevos
+[Exito REF] nevera p.8 -> 50 crudos, 10 nuevos
+[Exito REF] nevera p.9 -> 50 crudos, 17 nuevos
+[Exito REF] nevera p.10 -> 50 crudos, 14 nuevos
+[Exito REF] nevera p.11 -> 50 crudos, 22 nuevos
+[Exito REF] nevera p.12 -> 50 crudos, 4 nuevos
+[Exito REF] nevera p.13 -> 50 crudos, 5 nuevos
+[Exito REF] nevera p.14 -> 50 crudos, 0 nuevos
+[Exito REF] nevecon p.0 -> 50 crudos, 43 nuevos
+[Exito REF] nevecon p.1 -> 50 crudos, 44 nuevos
+[Exito REF] nevecon p.2 -> 50 crudos, 2 nuevos
+[Exito REF] nevecon p.3 -> 50 crudos, 0 nuevos
+[Exito REF] nevecon p.4 -> 50 crudos, 0 nuevos
+[Exito REF] nevecon p.5 -> 50 crudos, 0 nuevos
+[Exito REF] nevecon p.6 -> 5 crudos, 0 nuevos
+[Exito REF] refrigerador p.0 -> 50 crudos, 11 nuevos
+[Exito REF] refrigerador p.1 -> 50 crudos, 9 nuevos
+[Exito REF] refrigerador p.2 -> 50 crudos, 3 nuevos
+[Exito REF] refrigerador p.3 -> 50 crudos, 0 nuevos
+[Exito REF] refrigerador p.4 -> 50 crudos, 0 nuevos
+[Exito REF] refrigerador p.5 -> 50 crudos, 0 nuevos
+[Exito REF] refrigerador p.6 -> 50 crudos, 0 nuevos
+[Exito REF] refrigerador p.7 -> 10 crudos, 0 nuevos
+[Exito REF] congelador p.0 -> 50 crudos, 36 nuevos
+[Exito REF] congelador p.1 -> 50 crudos, 41 nuevos
+[Exito REF] congelador p.2 -> 50 crudos, 27 nuevos
+[Exito REF] congelador p.3 -> 50 crudos, 12 nuevos
+[Exito REF] congelador p.4 -> 50 crudos, 12 nuevos
+[Exito REF] congelador p.5 -> 50 crudos, 5 nuevos
+[Exito REF] congelador p.6 -> 50 crudos, 1 nuevos
+[Exito REF] congelador p.7 -> 50 crudos, 0 nuevos
+[Exito REF] minibar p.0 -> 50 crudos, 7 nuevos
+[Exito REF] minibar p.1 -> 50 crudos, 0 nuevos
+[Exito REF] minibar p.2 -> 4 crudos, 0 nuevos
+[Exito REF] side by side p.0 -> 50 crudos, 7 nuevos
+[Exito REF] side by side p.1 -> 50 crudos, 4 nuevos
+[Exito REF] side by side p.2 -> 50 crudos, 0 nuevos
+[Exito REF] side by side p.3 -> 50 crudos, 0 nuevos
+[Exito REF] no frost p.0 -> 50 crudos, 6 nuevos
+[Exito REF] no frost p.1 -> 50 crudos, 5 nuevos
+[Exito REF] no frost p.2 -> 50 crudos, 6 nuevos
+[Exito REF] no frost p.3 -> 50 crudos, 3 nuevos
+[Exito REF] no frost p.4 -> 50 crudos, 2 nuevos
+[Exito REF] no frost p.5 -> 50 crudos, 0 nuevos
+[Exito REF] inverter p.0 -> 50 crudos, 0 nuevos
+[Exito REF] inverter p.1 -> 50 crudos, 0 nuevos
+[Exito REF] inverter p.2 -> 50 crudos, 0 nuevos
+[Exito REF] inverter p.3 -> 50 crudos, 0 nuevos
+[Exito REF] inverter p.4 -> 50 crudos, 0 nuevos
+[Exito REF] inverter p.5 -> 50 crudos, 0 nuevos
+Exito: 508 Neveras/Nevecones extraídos
+   Ejemplo -> Indurama | 400L | Convencional | Marketplace (3P) | $2,489,000
+Alkosto: 191 Neveras/Nevecones extraídos
+   Ejemplo -> Mabe | 394L | Congelador | Directo (1P) | $1,849,900
+Falabella: 521 Neveras/Nevecones extraídos
+   Ejemplo -> Mabe | 565L | Nevecón | Directo (1P) | $2,729,900
 
-CSV histórico guardado: 5345 registros totales (616 hoy).
+CSV histórico REF guardado: 7382 registros totales (1380 hoy).
 JSON generado: data_dashboard.json listo para el dashboard.
-=== Iniciando monitoreo de precios WM (Lavadoras) 2026-12-16 ===
-Jumbo: 91 lavadoras/secadoras extraídas
-   Ejemplo -> Whirlpool | 12 kg | Directo (1P) | $1,299,900
-Exito: 197 lavadoras/secadoras extraídas
-   Ejemplo -> LG | 20 kg | Directo (1P) | $1,943,000
-Alkosto: 167 lavadoras/secadoras extraídas
-   Ejemplo -> Samsung | 19 kg | Directo (1P) | $1,999,900
-Falabella: 144 lavadoras/secadoras extraídas
-   Ejemplo -> Mabe | 18 kg | Marketplace (3P) | $1,429,900
+=== Iniciando monitoreo de precios Lavadoras (WM) 2026-12-17 ===
+Jumbo: 93 Lavadoras/Secadoras extraídas
+   Ejemplo -> Whirlpool | 12kg | Carga Superior | Directo (1P) | $1,299,900
+[Exito WM] lavadora p.0 -> 50 crudos, 1 nuevos
+[Exito WM] lavadora p.1 -> 50 crudos, 11 nuevos
+[Exito WM] lavadora p.2 -> 50 crudos, 35 nuevos
+[Exito WM] lavadora p.3 -> 50 crudos, 46 nuevos
+[Exito WM] lavadora p.4 -> 50 crudos, 41 nuevos
+[Exito WM] lavadora p.5 -> 50 crudos, 42 nuevos
+[Exito WM] lavadora p.6 -> 50 crudos, 50 nuevos
+[Exito WM] lavadora p.7 -> 50 crudos, 3 nuevos
+[Exito WM] lavadora p.8 -> 50 crudos, 1 nuevos
+[Exito WM] lavadora p.9 -> 50 crudos, 0 nuevos
+[Exito WM] secadora p.0 -> 50 crudos, 17 nuevos
+[Exito WM] secadora p.1 -> 50 crudos, 9 nuevos
+[Exito WM] secadora p.2 -> 50 crudos, 5 nuevos
+[Exito WM] secadora p.3 -> 50 crudos, 0 nuevos
+[Exito WM] secadora p.4 -> 50 crudos, 0 nuevos
+[Exito WM] secadora p.5 -> 50 crudos, 0 nuevos
+[Exito WM] lavaseca p.0 -> 5 crudos, 0 nuevos
+[Exito WM] torre de lavado p.0 -> 20 crudos, 10 nuevos
+[Exito WM] carga frontal p.0 -> 50 crudos, 2 nuevos
+[Exito WM] carga frontal p.1 -> 50 crudos, 0 nuevos
+[Exito WM] carga frontal p.2 -> 50 crudos, 0 nuevos
+[Exito WM] carga frontal p.3 -> 50 crudos, 0 nuevos
+[Exito WM] carga superior p.0 -> 50 crudos, 10 nuevos
+[Exito WM] carga superior p.1 -> 50 crudos, 5 nuevos
+[Exito WM] carga superior p.2 -> 50 crudos, 7 nuevos
+[Exito WM] carga superior p.3 -> 50 crudos, 5 nuevos
+Exito: 300 Lavadoras/Secadoras extraídas
+   Ejemplo -> Indurama | 15kg | Carga Superior | Marketplace (3P) | $1,269,000
+Alkosto: 182 Lavadoras/Secadoras extraídas
+   Ejemplo -> Samsung | 19kg | Carga Superior | Directo (1P) | $1,999,900
+Falabella: 446 Lavadoras/Secadoras extraídas
+   Ejemplo -> Mabe | 18kg | Carga Superior | Marketplace (3P) | $1,429,900
 
-CSV histórico WM guardado: 1163 registros totales (579 hoy).
+CSV histórico WM guardado: 2599 registros totales (1021 hoy).
 JSON generado: data_dashboard_wm.json listo para el dashboard.
-=== Iniciando monitoreo de precios TV & Audio 2026-12-16 ===
-   [descartado Jumbo] sin capacidad: Barra de Sonido Hisense HS1000
-   [descartado Jumbo] sin capacidad: Torre de Sonido Hisense Party Rocker One Plus HP100
-   [descartado Jumbo] sin capacidad: Torre de Sonido Hisense Party Thunder Recargable y Portátil
-   [descartado Jumbo] filtro: Lavadora Hisense Carga Superior WT3K 10.5 kg
-   [descartado Jumbo] filtro: Parlante Hisense HP130 400W Negro
-   [descartado Jumbo] filtro: Mini Proyector Laser Portátil Hisense M2 Pro 4K 1300 Lumens
-   [descartado Jumbo] filtro: Mini Proyector Laser Portátil Hisense C2 Ultra 4K
-   [descartado Jumbo] sin capacidad: Barra de Sonido Hisense HS1000
-   [descartado Jumbo] sin capacidad: Torre de Sonido Hisense Party Rocker One Plus HP100
-   [descartado Jumbo] sin capacidad: Torre de Sonido Hisense Party Thunder Recargable y Portátil
-Jumbo: 73 TVs/Audio extraídos
-   Ejemplo -> Hisense | 55" | QLED | Directo (1P) | $1,599,900
-   [descartado Exito] filtro: Horizontal HISENSE 297L    BD300
-   [descartado Exito] filtro: Horizontal HISENSE 97L    BD100
-   [descartado Exito] filtro: Horizontal HISENSE 172L    BD200
-   [descartado Exito] filtro: Horizontal HISENSE 141L    BD145
-   [descartado Exito] filtro: Parlante HISENSE Portatil HP100 300W Negro
-   [descartado Exito] filtro: Horizontal HISENSE 275 litro BRUTO    BD250
-   [descartado Exito] filtro: Minisplit 18,00Btu Hisense 220V Inverter
-   [descartado Exito] filtro: Minisplit 12,000Btu Hisense 220V Inverter
-   [descartado Exito] filtro: Horizontal HISENSE 245 litros Frost  Blanco BD249
-   [descartado Exito] filtro: Minisplit 12,000Btu Hisense 110V On/Off
-   [descartado Exito] filtro: Minisplit 12.000Btu 110V Tipo B Hisense As 12Tw1hb
-   [descartado Exito] filtro: Aire Acondicionado Hisense 18000 Btu Brissa Convencional On
-   [descartado Exito] filtro: Lavadora HISENSE Carga superior 20 kg (44lb) WT5I20
-   [descartado Exito] filtro: Aire Acondicionado On/Off Hisense 12000Btu Mini Split 220V
-   [descartado Exito] filtro: Nevecon HISENSE Side By Side 425 Litros  Silver BCD431
-   [descartado Exito] filtro: Nevecon HISENSE Side By Side 439 Litros  Black BCD428B
-   [descartado Exito] filtro: Lavadora HISENSE Carga superior 23 kg (51 lb) WT5I23
-   [descartado Exito] filtro: Minibar HISENSE Frost Congelador Superior 45 Litros BC45 Silver BC45
-   [descartado Exito] filtro: Freidora de Aire Hisense 6.7 Litros 1350W H06AFBS2S3 Negra
-   [descartado Exito] filtro: Lavadora Hisense Carga Superior 23 Kg (51 Lb) Wt5i23
-   [descartado Exito] filtro: Lavadora HISENSE Carga superior 14 kg (31 lb) WT5K14
-   [descartado Exito] filtro: Lavadora HISENSE Carga superior 10 kg (22lb) WT3K1123UT
-   [descartado Exito] filtro: Lavadora HISENSE Carga superior 16 kg (35 lb) WT5K16
-   [descartado Exito] filtro: Lavadora Hisense Carga Superior 16 Kg WT5K1623DT Gris
-   [descartado Exito] filtro: Proyector HISENSE 300 pulgadas LED Uhd4K Smart TV C2 Ultra
-   [descartado Exito] filtro: Aire Acondicionado Inverter Hisense 12000Btu Mini Split 110V
-   [descartado Exito] filtro: Aire Acondicionado Hisense Perla Inverter 12.000 Btu 220V
-[Exito TV] hisense p.0 -> crudos=50, filtro=23, cap=23, precio_ok=22
-   [descartado Exito] filtro: Nevecon HISENSE Side By Side 544 Litros NETA  Silver BCD540W
-   [descartado Exito] filtro: Nevecon HISENSE Side By Side 632 litros BCD628W Silver BCD628
-   [descartado Exito] filtro: Lavadora Hisense Carga Superior Wifi 23 Kg WT5T2325DT Gris
-   [descartado Exito] filtro: Nevecón Hisense Side by Side No Frost 428 Litros BCD-428 Gris
-   [descartado Exito] sin capacidad: Barra De Sonido Hisense 3.1 Canales Subwoofer Inalámbrico Dolby Atmos Bluetooth 5.3
-   [descartado Exito] filtro: Nevecon HISENSE Side By Side 541 litros BCD558B Negro BCD558B
-   [descartado Exito] filtro: Nevecón HISENSE Tipo Europeo 483 Litros BCD470W Premium Inox BCD 470
-   [descartado Exito] filtro: Control Remoto Compatible Con Hisense, Kalley Smart Tv En2b27 Repuesto, Reemplazo
-   [descartado Exito] filtro: Nevera Congelador Superior HISENSE Frost Congelador Superior 206 Litros BCD205 Silver BCD205
-   [descartado Exito] filtro: Minibar HISENSE Frost Congelador Superior 94 litros BC93 Silver BC93A/HC1
-   [descartado Exito] filtro: Control Remoto Compatible Con Tv Hisense Smart Tv, En2a27 Repuesto, Reemplazo
-   [descartado Exito] filtro: Nevecon HISENSE Side By Side 528 Litros NETA  Black Glass BCD528W
-   [descartado Exito] filtro: Nevera Compacta HISENSE Frost Congelador Superior 177 litros BC179 Gris  BC179R/HC1
-   [descartado Exito] filtro: Aire Acondicionado Perla+  R32 Inverter HISENSE 12000 Btu 110 V AS12TW1CK
-   [descartado Exito] filtro: Aire Acondicionado Perla+  R32 Inverter HISENSE 12000 Btu 220 V AS12TW5CK
-   [descartado Exito] filtro: Lavadora Secadora HISENSE Eléctrica 15 kg (33 lb)  Titanium Gray WD3S1543BT
-   [descartado Exito] filtro: Nevera Tipo Europeo HISENSE No Frost Tipo europeo 304 Litros BCD300 Negro BCD300
-   [descartado Exito] filtro: Nevera Congelador Superior HISENSE No Frost Congelador Superior 324 Litros BCD320 Silver BCD 320
-   [descartado Exito] filtro: Nevera Congelador Superior HISENSE No Frost Congelador Superior 382 Litros BCD375 Silver BCD 375
-   [descartado Exito] filtro: Control Remoto Universal Tv Marcas Samsung, Lg, Sony, Panasonic, Tcl, Hisense Y Más (Leer Descripción Completa)
-   [descartado Exito] filtro: Nevera Bottom Mount HISENSE No Frost Tipo europeo 415 litros BCD422W Negro BCD422W
-   [descartado Exito] filtro: Nevera Top Mount HISENSE No Frost Congelador Superior 248 Litros BCD251W Negra BCD251W
-   [descartado Exito] filtro: Control Remoto Compatible Con Hisense, Caixun, Erf3q90h Smart Tv Sin Voz Repuesto, Reemplazo
-   [descartado Exito] filtro: Control Remoto Compatible Con Hisense Y Sharp Tv Erf3i69h, Sin Comando De Voz Repuesto, Reemplazo
-[Exito TV] hisense p.1 -> crudos=50, filtro=25, cap=24, precio_ok=24
-   [descartado Exito] filtro: Hisense U965 Celular 1Gb+8Gb ,Quad Core 1.3 Rosado
-   [descartado Exito] filtro: Control Remoto EN2B27 HISENSE
-   [descartado Exito] filtro: Soporte Pared 85  100 LG100040 HISENSE
-   [descartado Exito] filtro: Soporte Pared 32 43 LG016 HISENSE
-   [descartado Exito] filtro: Purificador De Aire Hisense Con Tecnología Hepa
-   [descartado Exito] filtro: Control Remoto ERF3I69H HISENSE
-   [descartado Exito] filtro: Congelador Horizontal Hisense 7 Pies Cúbicos Blanco
-   [descartado Exito] filtro: Horizontal HISENSE 297 litros Frost  Blanco BD297
-   [descartado Exito] filtro: Congelador Horizontal Hisense 7 Pies Cúbicos Blanco
-   [descartado Exito] filtro: Minisplit 24,000Btu Hisense 220V On/Off
-   [descartado Exito] filtro: Horizontal HISENSE 500 Litros Frost  Blanco BD500
-   [descartado Exito] filtro: Horizontal HISENSE 198 litros Frost  Blanco BD199
-   [descartado Exito] filtro: Horizontal HISENSE 95 litros Frost  Blanco BD96
-   [descartado Exito] filtro: Horizontal HISENSE 198 litros Frost  Blanco BD199
-   [descartado Exito] filtro: Horizontal HISENSE 142 litros Frost  Blanco BD144
-   [descartado Exito] filtro: Lavadora Hisense Carga Superior 10.5Kg Wt3k1123ut
-   [descartado Exito] filtro: Lavadora Hisense 18Kg Carga Superior Wt3w1823ut
-   [descartado Exito] filtro: Aire Acondicionado Inverter 12000 Btu A 220V Negro Hisense
-   [descartado Exito] filtro: Aire Acondicionado Hisense Inverter 9000Btu 220V Bl As 09Tg03
-   [descartado Exito] filtro: Aire Acondicionado Inverter Hisense 10000Btu Mini Split 220V
-   [descartado Exito] filtro: Lavadora Hisense Semiautomatica 10Kg Bajoconsu Bl Wscb1001p
-   [descartado Exito] filtro: Aire Acondicionado Minisplit On/Off 12000Btu Hisense 220V
-   [descartado Exito] filtro: Celular Hisense H30 Lite 32 Gb 3Gb Ram
-   [descartado Exito] filtro: Lavadora HISENSE Carga Superior 10 kg (22lb) WSB10
-   [descartado Exito] filtro: Aire Acondicionado Minisplit 12.000 Btu Inverter 220V Marca Hisense
-   [descartado Exito] filtro: Aire Acondicionado On/Off Hisense 9000Btu Mini Split 220V
-   [descartado Exito] filtro: Congelador Dual Hisense 95 Lts Blanco Fc12d1nzwc
-   [descartado Exito] filtro: Lavadora HISENSE Carga superior 15 kg (33 lb) WSB15
-   [descartado Exito] filtro: Control Remoto Universal Para Hisense Tv Rm L1776 Repuesto
-   [descartado Exito] filtro: Lavadora HISENSE Carga Superior 7 kg (15 lb) WSB07
-[Exito TV] hisense p.2 -> crudos=50, filtro=14, cap=14, precio_ok=3
-[Exito TV] televisor p.0 -> crudos=50, filtro=23, cap=20, precio_ok=18
-[Exito TV] televisor p.1 -> crudos=50, filtro=40, cap=39, precio_ok=32
-[Exito TV] televisor p.2 -> crudos=50, filtro=50, cap=50, precio_ok=44
-[Exito TV] televisor p.3 -> crudos=50, filtro=50, cap=49, precio_ok=43
-[Exito TV] televisor p.4 -> crudos=50, filtro=39, cap=38, precio_ok=35
-[Exito TV] smart tv p.0 -> crudos=50, filtro=16, cap=10, precio_ok=8
-[Exito TV] smart tv p.1 -> crudos=50, filtro=24, cap=21, precio_ok=7
-   [descartado Exito] filtro: Control Remoto Compatible Con Tv Hisense Smart Tv, En2a27 Repuesto, Reemplazo
-[Exito TV] smart tv p.2 -> crudos=50, filtro=37, cap=34, precio_ok=8
-[Exito TV] qled p.0 -> crudos=50, filtro=50, cap=49, precio_ok=17
-[Exito TV] qled p.1 -> crudos=50, filtro=50, cap=49, precio_ok=28
-[Exito TV] qled p.2 -> crudos=50, filtro=49, cap=48, precio_ok=31
-[Exito TV] barra de sonido p.0 -> crudos=50, filtro=42, cap=15, precio_ok=8
-[Exito TV] barra de sonido p.1 -> crudos=50, filtro=47, cap=20, precio_ok=10
-[Exito TV] torre de sonido p.0 -> crudos=50, filtro=20, cap=11, precio_ok=9
-[Exito TV] torre de sonido p.1 -> crudos=50, filtro=40, cap=19, precio_ok=3
-[Exito TV] Marcas extraídas: {'Samsung': 90, 'Hisense': 46, 'LG': 42, 'Kalley': 25, 'Hyundai': 25, 'Challenger': 24, 'Caixun': 20, 'TCL': 19, 'Iffalcon': 7, 'Visivo': 5, 'Indurama': 5, 'Panasonic': 5, 'Finlandek': 4, 'Xiaomi': 3, 'Otra Marca': 3, 'Nia': 3, 'Sony': 3, 'JBL': 3, 'Fly': 2, 'Xkim': 2, 'Jvc': 2, 'Shimasu': 2, 'Sankey': 1, '10': 1, 'Jlc': 1, 'Rta Desing': 1, 'Jaltech': 1, 'Janus': 1, 'Klip Xtreme': 1, 'Aiwa': 1, 'Geoyeao': 1, 'Philips': 1}
-Exito: 350 TVs/Audio extraídos
-   Ejemplo -> Hisense | 400W | Audio / Soundbar | Marketplace (3P) | $827,900
-Alkosto: 0 TVs/Audio extraídos
-Falabella: 217 TVs/Audio extraídos
-   Ejemplo -> Hisense | 85" | QLED | Directo (1P) | $3,929,900
+=== Iniciando monitoreo de precios Televisores (TV) 2026-12-17 ===
+Jumbo: 74 Televisores extraídos
+   Ejemplo -> LG | 75" | QLED | Directo (1P) | $3,099,900
+[Exito TV] televisor p.0 -> 50 crudos, 17 nuevos
+[Exito TV] televisor p.1 -> 50 crudos, 34 nuevos
+[Exito TV] televisor p.2 -> 50 crudos, 40 nuevos
+[Exito TV] televisor p.3 -> 50 crudos, 43 nuevos
+[Exito TV] televisor p.4 -> 50 crudos, 48 nuevos
+[Exito TV] televisor p.5 -> 50 crudos, 45 nuevos
+[Exito TV] televisor p.6 -> 50 crudos, 42 nuevos
+[Exito TV] televisor p.7 -> 50 crudos, 29 nuevos
+[Exito TV] televisor p.8 -> 50 crudos, 22 nuevos
+[Exito TV] televisor p.9 -> 50 crudos, 44 nuevos
+[Exito TV] televisor p.10 -> 50 crudos, 1 nuevos
+[Exito TV] televisor p.11 -> 50 crudos, 0 nuevos
+[Exito TV] televisor p.12 -> 50 crudos, 2 nuevos
+[Exito TV] televisor p.13 -> 50 crudos, 7 nuevos
+[Exito TV] smart tv p.0 -> 50 crudos, 2 nuevos
+[Exito TV] smart tv p.1 -> 50 crudos, 5 nuevos
+[Exito TV] smart tv p.2 -> 50 crudos, 12 nuevos
+[Exito TV] smart tv p.3 -> 50 crudos, 5 nuevos
+[Exito TV] smart tv p.4 -> 50 crudos, 0 nuevos
+[Exito TV] smart tv p.5 -> 50 crudos, 0 nuevos
+[Exito TV] smart tv p.6 -> 50 crudos, 7 nuevos
+[Exito TV] smart tv p.7 -> 50 crudos, 12 nuevos
+[Exito TV] smart tv p.8 -> 50 crudos, 7 nuevos
+[Exito TV] smart tv p.9 -> 50 crudos, 7 nuevos
+[Exito TV] qled p.0 -> 50 crudos, 0 nuevos
+[Exito TV] qled p.1 -> 50 crudos, 2 nuevos
+[Exito TV] qled p.2 -> 50 crudos, 3 nuevos
+[Exito TV] qled p.3 -> 50 crudos, 3 nuevos
+[Exito TV] qled p.4 -> 50 crudos, 0 nuevos
+[Exito TV] qled p.5 -> 50 crudos, 0 nuevos
+[Exito TV] oled p.0 -> 50 crudos, 4 nuevos
+[Exito TV] oled p.1 -> 50 crudos, 2 nuevos
+[Exito TV] oled p.2 -> 50 crudos, 0 nuevos
+[Exito TV] oled p.3 -> 50 crudos, 0 nuevos
+[Exito TV] oled p.4 -> 50 crudos, 0 nuevos
+[Exito TV] uhd p.0 -> 50 crudos, 2 nuevos
+[Exito TV] uhd p.1 -> 50 crudos, 1 nuevos
+[Exito TV] uhd p.2 -> 50 crudos, 1 nuevos
+[Exito TV] uhd p.3 -> 50 crudos, 3 nuevos
+[Exito TV] uhd p.4 -> 50 crudos, 0 nuevos
+[Exito TV] uhd p.5 -> 50 crudos, 3 nuevos
+[Exito TV] hisense p.0 -> 50 crudos, 0 nuevos
+[Exito TV] hisense p.1 -> 50 crudos, 0 nuevos
+[Exito TV] hisense p.2 -> 50 crudos, 0 nuevos
+[Exito TV] hisense p.3 -> 50 crudos, 0 nuevos
+Exito: 455 Televisores extraídos
+   Ejemplo -> LG | 65" | Mini LED / QNED | Marketplace (3P) | $3,245,900
+Alkosto: 159 Televisores extraídos
+   Ejemplo -> LG | 60" | QLED | Directo (1P) | $1,649,900
+Falabella: 382 Televisores extraídos
+   Ejemplo -> LG | 75" | Mini LED / QNED | Directo (1P) | $3,199,900
 
-CSV histórico TV guardado: 1323 registros totales (606 hoy).
+CSV histórico TV guardado: 2821 registros totales (1070 hoy).
 JSON generado: data_dashboard_tv.json listo para el dashboard.
-[main 7f4fd0a] Actualizacion local REF+WM+TV
- 6 files changed, 37545 insertions(+), 13839 deletions(-)
-From https://github.com/ivdeus/Price_Monitoring
- * branch            main       -> FETCH_HEAD
-   988abcb..c782013  main       -> origin/main
-warning: in the working copy of 'log_exito.txt', LF will be replaced by CRLF the next time Git touches it
-Auto-merging data_dashboard.json
-Auto-merging data_dashboard_tv.json
-Auto-merging data_dashboard_wm.json
-Auto-merging historico_lavadoras.csv
-Auto-merging historico_neveras.csv
-Auto-merging historico_tv.csv
-Merge made by the 'ort' strategy.
- data_dashboard_tv.json | 10 +++++-----
- data_dashboard_wm.json |  4 ++--
- 2 files changed, 7 insertions(+), 7 deletions(-)
+[2/7] Ejecutando scraper AUDIO... 
+=== Iniciando monitoreo de precios Audio 2026-12-17 ===
+Jumbo: 36 Equipos de Audio extraídos
+   Ejemplo -> Hisense | 120W | Barra de Sonido | Directo (1P) | $229,900
+[Exito AUDIO] barra de sonido p.0 -> 50 crudos, 15 nuevos
+[Exito AUDIO] barra de sonido p.1 -> 50 crudos, 23 nuevos
+[Exito AUDIO] barra de sonido p.2 -> 50 crudos, 19 nuevos
+[Exito AUDIO] barra de sonido p.3 -> 50 crudos, 2 nuevos
+[Exito AUDIO] barra de sonido p.4 -> 50 crudos, 0 nuevos
+[Exito AUDIO] torre de sonido p.0 -> 50 crudos, 8 nuevos
+[Exito AUDIO] torre de sonido p.1 -> 50 crudos, 4 nuevos
+[Exito AUDIO] torre de sonido p.2 -> 50 crudos, 0 nuevos
+[Exito AUDIO] torre de sonido p.3 -> 50 crudos, 0 nuevos
+[Exito AUDIO] torre de sonido p.4 -> 50 crudos, 0 nuevos
+[Exito AUDIO] parlante p.0 -> 50 crudos, 16 nuevos
+[Exito AUDIO] parlante p.1 -> 50 crudos, 11 nuevos
+[Exito AUDIO] parlante p.2 -> 50 crudos, 3 nuevos
+[Exito AUDIO] parlante p.3 -> 50 crudos, 2 nuevos
+[Exito AUDIO] parlante p.4 -> 50 crudos, 3 nuevos
+[Exito AUDIO] parlante p.5 -> 50 crudos, 3 nuevos
+[Exito AUDIO] parlante p.6 -> 50 crudos, 3 nuevos
+[Exito AUDIO] parlante p.7 -> 50 crudos, 4 nuevos
+[Exito AUDIO] minicomponente p.0 -> 50 crudos, 5 nuevos
+[Exito AUDIO] minicomponente p.1 -> 50 crudos, 0 nuevos
+[Exito AUDIO] minicomponente p.2 -> 50 crudos, 0 nuevos
+[Exito AUDIO] teatro en casa p.0 -> 50 crudos, 3 nuevos
+[Exito AUDIO] teatro en casa p.1 -> 50 crudos, 0 nuevos
+[Exito AUDIO] teatro en casa p.2 -> 50 crudos, 0 nuevos
+[Exito AUDIO] soundbar p.0 -> HTTP 503
+Exito: 124 Equipos de Audio extraídos
+   Ejemplo -> Jaltech | 210W | Barra de Sonido | Marketplace (3P) | $694,089
+Alkosto: 41 Equipos de Audio extraídos
+   Ejemplo -> Kalley | 50W | Barra de Sonido | Directo (1P) | $269,900
+Falabella: 67 Equipos de Audio extraídos
+   Ejemplo -> LG | 50W | Barra de Sonido | Directo (1P) | $249,900
+
+CSV histórico AUDIO guardado: 513 registros totales (268 hoy).
+JSON generado: data_dashboard_audio.json listo para el dashboard.
+[3/7] Ejecutando scraper HOME CARE... 
+=== Iniciando monitoreo de precios Home Care 2026-12-17 ===
+Jumbo: 54 productos Home Care extraídos
+Exito: 304 productos Home Care extraídos
+Alkosto: 74 productos Home Care extraídos
+Falabella: 412 productos Home Care extraídos
+Guardados historico_home_care.csv y data_dashboard_home_care.json.
+[4/7] Ejecutando scraper KITCHEN... 
+=== Iniciando monitoreo de precios Kitchen & Cooking 2026-12-17 ===
+Jumbo: 157 productos Kitchen & Cooking extraídos
+Exito: 946 productos Kitchen & Cooking extraídos
+Alkosto: 268 productos Kitchen & Cooking extraídos
+Falabella: 651 productos Kitchen & Cooking extraídos
+Guardados historico_kitchen.csv y data_dashboard_kitchen.json.
+[5/7] Ejecutando scraper PERSONAL CARE... 
+=== Iniciando monitoreo de precios Personal Care 2026-12-17 ===
+Jumbo: 37 productos Personal Care extraídos
+Exito: 502 productos Personal Care extraídos
+Alkosto: 72 productos Personal Care extraídos
+Falabella: 380 productos Personal Care extraídos
+Guardados historico_personal_care.csv y data_dashboard_personal_care.json.
+[6/7] Sincronizando con remoto y preparando commit... 
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+[main 726855d] Actualizacion local Tier A + Home Care + Kitchen + Audio + Personal Care
+ 14 files changed, 193510 insertions(+), 164158 deletions(-)
+[7/7] Subiendo precios actualizados a GitHub... 
 remote: This repository moved. Please use the new location:        
 remote:   https://github.com/Ivdeus/Price_Monitoring.git        
 To https://github.com/ivdeus/Price_Monitoring.git
-   c782013..f66b8b8  main -> main
+   eaca843..726855d  main -> main
