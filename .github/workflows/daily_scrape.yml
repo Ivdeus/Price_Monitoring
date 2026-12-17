@@ -1,59 +1,49 @@
-name: Daily Price Scrape (Tier A + Tier B)
+name: Monitoreo Diario Precios RetailPrice IQ
 
 on:
   schedule:
-    # Corre todos los días a las 11:30 UTC (6:30 AM hora Colombia)
-    - cron: '30 11 * * *'
+    - cron: '23 11 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  scrape-and-publish:
+  scrape:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repositorio
+      - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          ref: main
 
-      - name: Configurar Python 3.11
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Instalar dependencias
+      - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install curl_cffi pandas pytz urllib3
+          pip install curl_cffi beautifulsoup4 pandas requests
 
-      - name: Ejecutar Scrapers Tier A (REF, WM, TV)
+      - name: Run core scraper
         run: |
-          python scraper_ref.py
-          python scraper_wm.py
-          python scraper_tv.py
+          python scraper.py || echo "scraper.py finalizó con advertencias"
 
-      - name: Ejecutar Scrapers Tier B (AUDIO, HOME CARE, KITCHEN, PERSONAL CARE)
+      - name: Run Easy + Homecenter scraper
         run: |
-          python scraper_audio.py
-          if [ -f scraper_home_care.py ]; then python scraper_home_care.py; fi
-          if [ -f scraper_kitchen.py ]; then python scraper_kitchen.py; fi
-          if [ -f scraper_personal_care.py ]; then python scraper_personal_care.py; fi
+          python scraper_homecenter_easy.py || echo "scraper_homecenter_easy.py finalizó con advertencias"
 
-      - name: Guardar y subir históricos y JSONs al repositorio
+      - name: Run Mercado Libre scraper
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add historico_neveras.csv data_dashboard.json historico_lavadoras.csv data_dashboard_wm.json historico_tv.csv data_dashboard_tv.json historico_audio.csv data_dashboard_audio.json
-          for f in historico_home_care.csv data_dashboard_home_care.json historico_kitchen.csv data_dashboard_kitchen.json historico_personal_care.csv data_dashboard_personal_care.json; do
-            if [ -f "$f" ]; then git add "$f"; fi
-          done
-          if ! git diff --cached --quiet; then
-            git commit -m "Actualización automática diaria Tier A + Tier B [skip ci]"
-            git pull --rebase origin main
-            git push origin main
-          else
-            echo "Sin cambios nuevos para publicar."
-          fi
+          python scraper_meli.py || echo "scraper_meli.py finalizó con advertencias"
+
+      - name: Commit and push updated data
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git pull --no-rebase origin main
+          git add historico_*.csv data_dashboard*.json
+          git diff --staged --quiet || git commit -m "Actualización automática diaria Core + Easy/Homecenter + MELI [skip ci]"
+          git push origin main
