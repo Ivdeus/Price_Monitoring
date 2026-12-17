@@ -1014,6 +1014,10 @@
 
     const fmtCOP = (v) => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(v || 0);
 
+    function normalizeName(s) {
+      return String(s || '').toLowerCase().replace(/[^a-z0-9áéíóúñ]+/g, ' ').trim();
+    }
+
     function normalizeRecord(raw) {
       if (!raw) return null;
       const cap = Number(raw.litros ?? raw.capacidad ?? raw.capacidad_l ?? raw.kg ?? 0);
@@ -1404,17 +1408,29 @@
     }
 
     function verHistoricoSKU(retailer, sku) {
-      const serie = DATA_HISTORICO
+      const ref = DATA_HOY.find(d => d.retailer === retailer && String(d.sku) === String(sku))
+        || DATA_HISTORICO.find(d => d.retailer === retailer && String(d.sku) === String(sku));
+      if (!ref) return;
+
+      let matchedByName = false;
+      let serie = DATA_HISTORICO
         .filter(d => d.retailer === retailer && String(d.sku) === String(sku))
         .sort((a, b) => a.fecha.localeCompare(b.fecha));
 
-      const ref = serie[serie.length - 1] || DATA_HOY.find(d => d.retailer === retailer && String(d.sku) === String(sku));
-      if (!ref) return;
+      if (serie.length === 0 && ref.nombre) {
+        const targetNorm = normalizeName(ref.nombre);
+        serie = DATA_HISTORICO
+          .filter(d => d.retailer === retailer && normalizeName(d.nombre) === targetNorm)
+          .sort((a, b) => a.fecha.localeCompare(b.fecha));
+        if (serie.length > 0) matchedByName = true;
+      }
+
       const u = getUnitForItem(ref);
+      const matchNote = matchedByName ? ' · Historial vinculado por nombre (SKU varió)' : '';
 
       document.getElementById('modal-retailer').textContent = `${retailer} · ${ref.tipo_vendedor}`;
       document.getElementById('modal-titulo').textContent = ref.nombre;
-      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${sku} · Seller: ${ref.vendedor}`;
+      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${sku} · Seller: ${ref.vendedor}${matchNote}`;
       document.getElementById('modal-historico').classList.remove('hidden');
 
       const ctx = document.getElementById('chart-sku-history').getContext('2d');
