@@ -1957,6 +1957,10 @@
 2026-12-17,Jumbo,Directo (1P),Jumbo,Ambiente Gourmet,349557,Cafetera Ambiente Gourmet Moka Negro 300ml,1.0,Cafetera,70690,70690
 2026-12-17,Jumbo,Directo (1P),Jumbo,Ambiente Gourmet,349218,Cafetera Ambiente Gourmet Moka Negro 600ml,1.0,Cafetera,109990,109990
 2026-12-17,Jumbo,Directo (1P),Jumbo,Krea,207659,Cafetera Italiana 6 Tazas Metal Krea,1.0,Cafetera,59990,59990
+<<<<<<< HEAD
+=======
+2026-12-17,Jumbo,Marketplace (3P),E-BRANDS,Home Elements,20055836,Cafetera Hervidora 2 En 1 Home elements,1.0,Cafetera,99900,85900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Jumbo,Directo (1P),Jumbo,Bergner,371333,Cafetera bergner embolo vidrio coffee lovers 800ml,1.0,Cafetera,79900,79900
 2026-12-17,Jumbo,Marketplace (3P),moreproducts,Tezzio,20056968,Cafetera Tezzio con Filtro Removible 6 Tazas,1.0,Cafetera,109900,76900
 2026-12-17,Jumbo,Directo (1P),Jumbo,Bergner,371405,Cafetera bergner aluminio coffee lovers 300mlx6taz,1.0,Cafetera,99900,99900
@@ -1968,8 +1972,13 @@
 2026-12-17,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20044555,Cafetera Electrica Facil De Usar Ideal Para Hogar U Oficina,1.0,Cafetera,339800,169900
 2026-12-17,Jumbo,Directo (1P),Jumbo,Hasbro,210864,Masas y Plastilinas Play-Doh Kitchen Creations Cafetera Hasbro,1.0,Cafetera,129990,77994
 2026-12-17,Jumbo,Directo (1P),Jumbo,Black+Decker,247135,Cafetera Black+Decker 5 Tazas Filtro Permanente CM0701B,1.0,Cafetera,134900,89900
+<<<<<<< HEAD
 2026-12-17,Jumbo,Directo (1P),Jumbo,Bergner,333661,Cafetera 6 Tazas Aluminio 300 ml Mango/Pomo Madera Acacia Noia Bergner,1.0,Cafetera,149990,149990
 2026-12-17,Jumbo,Marketplace (3P),electroluxco,Electrolux,20061666,"Cafetera Eléctrica Electrolux 1,2L 30 Tazas Programable Negra ECM25",1.2,Cafetera,229900,119900
+=======
+2026-12-17,Jumbo,Marketplace (3P),electroluxco,Electrolux,20061666,"Cafetera Eléctrica Electrolux 1,2L 30 Tazas Programable Negra ECM25",1.2,Cafetera,229900,119900
+2026-12-17,Jumbo,Directo (1P),Jumbo,Bergner,333661,Cafetera 6 Tazas Aluminio 300 ml Mango/Pomo Madera Acacia Noia Bergner,1.0,Cafetera,149990,149990
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Jumbo,Marketplace (3P),electroluxco,Electrolux,20061765,"Cafetera Eléctrica Electrolux 1,5L 38 Tazas Programable y Aroma Strength Plata ECM30",1.5,Cafetera,289900,169900
 2026-12-17,Jumbo,Marketplace (3P),electroluxco,Electrolux,20061760,"Cafetera Eléctrica Electrolux 1,2L 30 Tazas Función Mantener Caliente Negra ECM20",1.2,Cafetera,149900,99900
 2026-12-17,Jumbo,Marketplace (3P),electroluxco,Electrolux,20061764,Cafetera Eléctrica Electrolux 600ml 15 Tazas Filtro Extraíble Permanente Negra ECM10,1.0,Cafetera,119900,79900
@@ -2033,6 +2042,7 @@
 2026-12-17,Jumbo,Marketplace (3P),electroluxco,Electrolux,20061733,"Olla arrocera Electrolux multiusos 3,5L negra ERC30",3.5,Ollas / Hervidor,259900,169900
 2026-12-17,Jumbo,Directo (1P),Jumbo,Black+Decker,8522,Olla Arrocera Black+Decker 4.7 Lt Gris RC5200M,4.7,Ollas / Hervidor,249900,187900
 2026-12-17,Jumbo,Marketplace (3P),electroluxco,Electrolux,20061694,"Olla Arrocera Electrolux Multiusos 10 tazas 1,8L Timer Gris ECC20",1.8,Ollas / Hervidor,299900,189900
+<<<<<<< HEAD
 2026-12-17,Exito,Directo (1P),Exito,Oster,3062868,Freidora de Aire OSTER 1.8Lt Freidora de aire  2128609,1.8,Freidora de Aire,439800,439800
 2026-12-17,Exito,Marketplace (3P),VMI_TV_NOVEDADES,Tv Novedades,1638934,Freidora De Aire TV NOVEDADES  Freidora de aire  11ZXX0606,1.0,Freidora de Aire,1199900,1199900
 2026-12-17,Exito,Directo (1P),Exito,Cuisinart,3544490,FREIDORA CUISINART 7.2 Lt Freidora de aire  AIR700BRFP,7.2,Freidora de Aire,699900,349900
@@ -2849,16 +2859,37 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175913,Freidora de aire OSTER 6 Litros Digital DiamondForce con ventana Negra,6.0,Freidora de Aire,389030,389030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175920,"Freidora de Aire Oster 6 Litros Manual, Recubrimiento DiamondForce, con Ventana y Luz Interna Negro",6.0,Freidora de Aire,359030,359030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3045380027770,Freidora de aire IMUSA Mega Mecánica 7.5L Negra,7.5,Freidora de Aire,379030,379030
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891178068,Freidora de aire OSTER 3.8 Litros Manual recubrimiento antiadherente Negra,3.8,Freidora de Aire,219030,219030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7700149140027,Freidora de Aire KALLEY  6.3 Litros K-MAF6 Negro,6.3,Freidora de Aire,264900,264900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7700149140010,Freidora de Aire KALLEY 4.5 Litros K-MAF45 Negro,4.5,Freidora de Aire,199900,199900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891176002,Freidora de aire OSTER 7.5 Litros Digital DiamondForce con ventana Negra,7.5,Freidora de Aire,459030,459030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946482677,Freidora de Aire Digital KALLEY 9 Litros K-MAF9IN Negro,9.0,Freidora de Aire,179900,179900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946806725,Freidora de Aire KALLEY 3.5Litros K-MAF35 Negro,3.5,Freidora de Aire,184900,184900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875005716,Freidora de Aire BLACK+DECKER 4.2 Litros AFBD42-3B Negro,4.2,Freidora de Aire,229030,229030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175913,Freidora de aire OSTER 6 Litros Digital DiamondForce con ventana Negra,6.0,Freidora de Aire,389030,389030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875004504,Freidora de Aire BLACK+DECKER 8.0 Litros AFBD82-1BDLA Negro,8.0,Freidora de Aire,399030,399030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3045380027770,Freidora de aire IMUSA Mega Mecánica 7.5L Negra,7.5,Freidora de Aire,379030,379030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175920,"Freidora de Aire Oster 6 Litros Manual, Recubrimiento DiamondForce, con Ventana y Luz Interna Negro",6.0,Freidora de Aire,359030,359030
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356662574,Freidora de aire NINJA Crispi™ FN101GY  1.4 y 3.8 Litros Gris,3.8,Freidora de Aire,569900,569900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175944,Freidora de aire OSTER 4 Litros Digital DiamondForce Negra,4.0,Freidora de Aire,309030,309030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073245809,Freidora de aire IMUSA Max 5L digital negra-lanzamiento,5.0,Freidora de Aire,279030,279030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891181877,"Freidora de Aire OSTER UltraCrisp XL 10 Litros, 8 en 1, DiamondForce Gris",10.0,Freidora de Aire,599030,599030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875003835,Freidora de Aire BLACK+DECKER 4.2 Litros AFBD42 Digital Negro,4.2,Freidora de Aire,269030,269030
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175937,Freidora de aire OSTER 4 Litros Manual DiamondForce Negra,4.0,Freidora de Aire,259030,259030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356356121,Freidora de aire NINJA Crispi™ FN101LAAGY 1.4 y 3.8 litros azul,3.8,Freidora de Aire,599900,599900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356320610,Freidora de aire NINJA 9.45 litros DoubleStack™ doble canasta SL401LAA Gris,9.4,Freidora de Aire,899900,899900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3045380020665,Freidora de aire IMUSA Esencial 3.2L Manual Negra,3.2,Freidora de Aire,189030,189030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356309844,Freidora de Aire NINJA Pro 4.7 Litros AF141LAA Negro,4.7,Freidora de Aire,409900,409900
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356320610,Freidora de aire NINJA 9.45 litros DoubleStack™ doble canasta SL401LAA Gris,9.4,Freidora de Aire,899900,899900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175937,Freidora de aire OSTER 4 Litros Manual DiamondForce Negra,4.0,Freidora de Aire,259030,259030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356356121,Freidora de aire NINJA Crispi™ FN101LAAGY 1.4 y 3.8 litros azul,3.8,Freidora de Aire,599900,599900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356309844,Freidora de Aire NINJA Pro 4.7 Litros AF141LAA Negro,4.7,Freidora de Aire,409900,409900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3045380020665,Freidora de aire IMUSA Esencial 3.2L Manual Negra,3.2,Freidora de Aire,189030,189030
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353459661,Freidora de Aire HACEB 6 Litros Gris Negro,6.0,Freidora de Aire,299900,299900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875004511,Freidora de Aire BLACK+DECKER 9.0 Litros doble cesta AFBD92-1BDLA Negro,9.0,Freidora de Aire,649030,649030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353459647,Freidora de Aire HACEB 4.2 Litros Negra,4.2,Freidora de Aire,199900,199900
@@ -2882,7 +2913,10 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356406260,"Freidora de aire NINJA CRISPi™ Pro, recipiente de vidrio de 5,7 Litros, 1.800 watts AS101LAABL azul",5.7,Freidora de Aire,1099900,1099900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561857293,Freidora de Aire UNIVERSAL 3.5 litros Easyfryer Pro Negra,3.5,Freidora de Aire,183900,183900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,7909569506103,Freidora de aire ELECTROLUX 5.1 Lt EAF170 360° Gris,5.1,Freidora de Aire,339900,339900
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7700149140027,Freidora de Aire KALLEY  6.3 Litros K-MAF6 Negro,6.3,Freidora de Aire,264900,264900
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356309943,"Freidora de Aire NINJA Pro XL 6,2 Litros 1.750 watts AF181LAA Negro",6.2,Freidora de Aire,499900,499900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3045380027718,"Freidora de aire IMUSA Dual 8,3L doble canasta Plateado",8.3,Freidora de Aire,699030,699030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,7707338073357,Combo Oster Freidora 4 litros Manual + Sanduchera panini compacta,4.0,Freidora de Aire,299030,299030
@@ -2900,11 +2934,21 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Challenger,7705191042756,Horno Tostador CHALLENGER HAF2023 23 Litros Con Freidora de Aire Plateado,23.0,Freidora de Aire,629900,629900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,4897065204766,Set de Juego INFUNBEBE Freidora de Aire,1.0,Freidora de Aire,49740,49740
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356304917,Licuadora NINJA Clásica BE200LAA Negra,1.0,Licuadora / Extractor,379900,379900
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356561914,Licuadora BN801 técnología Auto-iQ NINJA 5 funciones,1.0,Licuadora / Extractor,799900,799900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073858566,Licuadora IMUSA Powermix glass 2 velocidades negra 550 Watts,1.0,Licuadora / Extractor,109030,109030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356603713,Licuadora NINJA Detect Pro TB 301 Negra,1.0,Licuadora / Extractor,599900,599900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875820029,Licuadora BLACK+DECKER DuraPro BLBD210GB Negro,1.0,Licuadora / Extractor,99030,99030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891140294,Licuadora OSTER Clásica BLST4655 700W Plateado,1.0,Licuadora / Extractor,295030,295030
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356603713,Licuadora NINJA Detect Pro TB 301 Negra,1.0,Licuadora / Extractor,599900,599900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073858566,Licuadora IMUSA Powermix glass 2 velocidades negra 550 Watts,1.0,Licuadora / Extractor,109030,109030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356561914,Licuadora BN801 técnología Auto-iQ NINJA 5 funciones,1.0,Licuadora / Extractor,799900,799900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875820029,Licuadora BLACK+DECKER DuraPro BLBD210GB Negro,1.0,Licuadora / Extractor,99030,99030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891140294,Licuadora OSTER Clásica BLST4655 700W Plateado,1.0,Licuadora / Extractor,295030,295030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073108562,"Licuadora IMUSA Infiny Force 10 Velocidades Vaso de Vidrio 1,75 Litros Cuchillas Powelix 600 Watts Negra",1.8,Licuadora / Extractor,149030,149030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356536820,Licuadora NINJA Profesional BL610 Negro,1.0,Licuadora / Extractor,379900,379900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891181129,"Licuadora OSTER Vortex Plus Motor de 1200 Watts, Vaso de Vidrio 2.2 Litros,Tecnología Reversible Negro",2.2,Licuadora / Extractor,399030,399030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7701023115827,Licuadora KALLEY K-LPV40 Blanco,1.0,Licuadora / Extractor,69900,69900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891175685,Licuadora OSTER Xtreme Mix Profesional Negro,1.0,Licuadora / Extractor,659030,659030
@@ -2922,6 +2966,7 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073831569,Licuadora IMUSA Powermix glass 2 Velocidades + función de pulso 550 Watts Blanca,1.0,Licuadora / Extractor,109030,109030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946475921,"Licuadora KALLEY Cromada 1,25 Litros K-LC Plateada",1.2,Licuadora / Extractor,159900,159900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561508867,"Licuadora UNIVERSAL L50886 1.5 Litros, 300 Watts Vital Glass Negro",1.5,Licuadora / Extractor,83900,83900
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946480437,Licuadora KALLEY 10 Velocidades de botones K-LBV10 1.75 Litros Negro,1.8,Licuadora / Extractor,124900,124900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875825062,Licuadora BLACK+DECKER Pulverix BL1140MS Gris,1.0,Licuadora / Extractor,199030,199030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891143066,Licuadora OSTER Xpert Textura Niquelada,1.0,Licuadora / Extractor,649030,649030
@@ -2932,6 +2977,19 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Hamilton Beach,040094954575,Licuadora HAMILTON BEACH MULTIBLEND® con procesador de alimentos 2 en 1 Plateada,1.0,Licuadora / Extractor,199900,199900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073848567,Licuadora IMUSA Powermix 5 velocidades Negra,1.0,Licuadora / Extractor,89030,89030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875004597,Licuadora BLACK+DECKER PB2209BD Personal Gris,1.0,Licuadora / Extractor,149030,149030
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875825062,Licuadora BLACK+DECKER Pulverix BL1140MS Gris,1.0,Licuadora / Extractor,199030,199030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891143066,Licuadora OSTER Xpert Textura Niquelada,1.0,Licuadora / Extractor,649030,649030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946480437,Licuadora KALLEY 10 Velocidades de botones K-LBV10 1.75 Litros Negro,1.8,Licuadora / Extractor,124900,124900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875004597,Licuadora BLACK+DECKER PB2209BD Personal Gris,1.0,Licuadora / Extractor,149030,149030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561621801,Licuadora UNIVERSAL Platinium L62180 Gris,1.0,Licuadora / Extractor,186900,186900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,027043003188,Licuadora POWERXL Sensimax BL7019 Gris,1.0,Licuadora / Extractor,479030,479030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946204552,Licuadora  KALLEY Personal K-MVL700 plateado,1.0,Licuadora / Extractor,169900,169900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891152082,Licuadora OSTER Niquelado BLSTKAGNRD 550W Plateado,1.0,Licuadora / Extractor,219030,219030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,883049931746,Licuadora Pure Power 2 litros + 2 vasos personales Negro Mate,2.0,Licuadora / Extractor,529900,529900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Hamilton Beach,040094954575,Licuadora HAMILTON BEACH MULTIBLEND® con procesador de alimentos 2 en 1 Plateada,1.0,Licuadora / Extractor,199900,199900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073848567,Licuadora IMUSA Powermix 5 velocidades Negra,1.0,Licuadora / Extractor,89030,89030
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3016661175787,Licuadora de mano IMUSA Turbomix Negra + Batidora Negra,1.0,Licuadora / Extractor,99030,99030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kitchenaid,883049952147,Licuadora KITCHENAID Pure Power 1.8 Litros vaso de vidrio Negro Mate,1.8,Licuadora / Extractor,479900,479900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3016667292389,Licuadora Profesional IMUSA Ultraforce 2X con Picatodo + Molino Vaso de Vidrio 1100 Watts Plateada,1.0,Licuadora / Extractor,439030,439030
@@ -2941,6 +2999,7 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875003224,Licuadora BLACK+DECKER Digits BL0976-1MDLA Plateada,1.0,Licuadora / Extractor,189030,189030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875003019,Licuadora BLACK+DECKER Ice Crush BL0876-4 + contenedores para moler Negra,1.0,Licuadora / Extractor,199030,199030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875002890,Licuadora BLACK+DECKER Silenciosa BL1516 Gris,1.0,Licuadora / Extractor,259030,259030
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561508959,Licuadora UNIVERSAL L50895 esencial mix Negro,1.0,Licuadora / Extractor,111900,111900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Hamilton Beach,040094535248,Licuadora HAMILTON BEACH con exprimidor y 2 vasos para llevar 3 en 1 Negro,1.0,Licuadora / Extractor,279900,279900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561508805,"Licuadora UNIVERSAL  L50880 1.5 Litros, 650 watts Mass Vital Plus Negro",1.5,Licuadora / Extractor,102900,102900
@@ -2948,6 +3007,15 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875003316,Licuadora BLACK+DECKER BL1516 Silenciosa Plateado,1.0,Licuadora / Extractor,274030,274030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891181044,"Licuadora OSTER Vortex Motor 800 Watts, Vaso de Vidrio 1.6 Litros,Tecnología Reversible Negro",1.6,Licuadora / Extractor,329030,329030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3016667297827,Licuadora de Mano IMUSA Quickchef+ Plateada,1.0,Licuadora / Extractor,299030,299030
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Hamilton Beach,040094535248,Licuadora HAMILTON BEACH con exprimidor y 2 vasos para llevar 3 en 1 Negro,1.0,Licuadora / Extractor,279900,279900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561508805,"Licuadora UNIVERSAL  L50880 1.5 Litros, 650 watts Mass Vital Plus Negro",1.5,Licuadora / Extractor,102900,102900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561508959,Licuadora UNIVERSAL L50895 esencial mix Negro,1.0,Licuadora / Extractor,111900,111900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Hamilton Beach,040094581498,Licuadora HAMILTON BEACH Power Eite 58149 con picatodo Negro,1.0,Licuadora / Extractor,179900,179900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875003316,Licuadora BLACK+DECKER BL1516 Silenciosa Plateado,1.0,Licuadora / Extractor,274030,274030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3016667297827,Licuadora de Mano IMUSA Quickchef+ Plateada,1.0,Licuadora / Extractor,299030,299030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891181044,"Licuadora OSTER Vortex Motor 800 Watts, Vaso de Vidrio 1.6 Litros,Tecnología Reversible Negro",1.6,Licuadora / Extractor,329030,329030
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3016667295113,Licuadora IMUSA Ultraforce Cook Multifuncional 10 programas automáticos 2 Litros Plateada,2.0,Licuadora / Extractor,649030,649030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,027043003171,Licuadora POWERXL Sensimax con procesador BL7019-2 Negro,1.0,Licuadora / Extractor,659030,659030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356557672,Licuadora NINJA Nutri  BN300 Plateado,1.0,Licuadora / Extractor,299900,299900
@@ -2978,12 +3046,18 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,883049931760,Licuadora Pure Power 2 litros + 2 vasos personales Rojo,2.0,Licuadora / Extractor,529900,529900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356713139,Licuadora NINJA Personal Blendboss DB351GN 1100 watts 760 mililitros Verde y rosado,1.0,Licuadora / Extractor,479900,479900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kitchenaid,883049925530,Licuadora KITCHENAID Pure Power 2 Litros Blanco Porcelana,2.0,Licuadora / Extractor,435900,435900
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073108562,"Licuadora IMUSA Infiny Force 10 Velocidades Vaso de Vidrio 1,75 Litros Cuchillas Powelix 600 Watts Negra",1.8,Licuadora / Extractor,149030,149030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356536820,Licuadora NINJA Profesional BL610 Negro,1.0,Licuadora / Extractor,379900,379900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891152082,Licuadora OSTER Niquelado BLSTKAGNRD 550W Plateado,1.0,Licuadora / Extractor,219030,219030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946518642,Combo KALLEY Licuadora K-LPP40S Blanca + Sanduchera Blanca K-SM101,1.0,Licuadora / Extractor,114900,114900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561501677,Combo UNIVERSAL Licuadora + Sanduchera + MiniWaflera Azul Navy,1.0,Licuadora / Extractor,186900,186900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561501660,Combo UNIVERSAL Licuadora + Sanduchera + Picatodo Azul Navy,1.0,Licuadora / Extractor,186900,186900
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946518642,Combo KALLEY Licuadora K-LPP40S Blanca + Sanduchera Blanca K-SM101,1.0,Licuadora / Extractor,114900,114900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561501660,Combo UNIVERSAL Licuadora + Sanduchera + Picatodo Azul Navy,1.0,Licuadora / Extractor,186900,186900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Universal,7702561501677,Combo UNIVERSAL Licuadora + Sanduchera + MiniWaflera Azul Navy,1.0,Licuadora / Extractor,186900,186900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875006966,Combo BLACK+DECKER Licuadora + Cafetera + Sanduchera Blanco,1.0,Licuadora / Extractor,279030,279030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875004177,Combo BLACK+DECKER Cafetera + Plancha + Licuadora,1.0,Licuadora / Extractor,299030,299030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946478366,Combo KALLEY Sanduchera K-SM101 + Licuadora K-ML400N,1.0,Licuadora / Extractor,129900,129900
@@ -2999,12 +3073,25 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356635165,Cafetera Expreso NINJA Luxe™ ES601 Plateado,1.0,Cafetera,2099900,2099900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Krups,010942229599,"Cafetera expreso KRUPS Coffee Crush Experience automática compacta con molinillo, cold brew y espumador Gris",1.0,Cafetera,1599030,1599030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946478540,Cafetera Termica KALLEY 8 Tazas K-CTN Negro,1.0,Cafetera,104900,104900
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891176644,"Cafetera Expreso OSTER Perfect Brew 2208825, con Molinillo de Muelas, Tubo de Vapor Tempsense y Porta filtro de 58 milimetros Negro",1.0,Cafetera,1899030,1899030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Hamilton Beach,040094405183,Cafetera Percoladora HAMILTON BEACH 45 Tazas Doble Boquilla Plateado,1.0,Cafetera,249900,249900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Krups,010942227182,Cafetera Expreso KRUPS Evidence One Negra,1.0,Cafetera,3999030,3999030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356309905,Cafetera Expreso NINJA Luxe™ ES601LAA Plateado,1.0,Cafetera,2099900,2099900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3045380029361,Cafetera IMUSA Programable de filtro 14 Tazas Grand Café+ Plateada,1.0,Cafetera,249030,249030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875808508,Cafetera personal BLACK+DECKER CM618 1tz Negro,1.0,Cafetera,99030,99030
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946997089,Cafetera Expreso KALLEY K-EX Negra,1.0,Cafetera,274900,274900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891176644,"Cafetera Expreso OSTER Perfect Brew 2208825, con Molinillo de Muelas, Tubo de Vapor Tempsense y Porta filtro de 58 milimetros Negro",1.0,Cafetera,1899030,1899030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875828247,Cafetera BLACK+DECKER Térmica 12 tazas CM2046S Negro,1.0,Cafetera,209030,209030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Hamilton Beach,040094405183,Cafetera Percoladora HAMILTON BEACH 45 Tazas Doble Boquilla Plateado,1.0,Cafetera,249900,249900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Krups,010942227182,Cafetera Expreso KRUPS Evidence One Negra,1.0,Cafetera,3999030,3999030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356309905,Cafetera Expreso NINJA Luxe™ ES601LAA Plateado,1.0,Cafetera,2099900,2099900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875828520,Cafetera BLACK+DECKER 5 tazas CM0701B Negro,1.0,Cafetera,89030,89030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3045380029361,Cafetera IMUSA Programable de filtro 14 Tazas Grand Café+ Plateada,1.0,Cafetera,249030,249030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875808508,Cafetera personal BLACK+DECKER CM618 1tz Negro,1.0,Cafetera,99030,99030
+2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3016661146749,Cafetera IMUSA Café City 6 Tazas Negra,1.0,Cafetera,89030,89030
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891176668,Cafetera Expreso OSTER Semi Automática Plateado,1.0,Cafetera,655030,655030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,053891176576,"Cafetera OSTER Expreso Perfect Brew Compacta, con Bomba Italiana de 15 bar, Tubo de Vapor de Acero Inoxidable Negra",1.0,Cafetera,999030,999030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875005839,Cafetera Expreso BLACK+DECKER EM0412 Cafe Crema Plateado,1.0,Cafetera,799030,799030
@@ -3046,12 +3133,17 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kitchenaid,883049545103,Cafetera KITCHENAID 12 tazas KCM1208OB Negro,1.0,Cafetera,469900,469900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Ninja,622356392792,Cafetera NINJA 12 tazas programable CE250LAA Plateada,1.0,Cafetera,399900,399900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,027043001511,Cafetera POWERXL de 14 tazas o taza individual  Dual Brew SS0441 Negro,1.0,Cafetera,299030,299030
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946997089,Cafetera Expreso KALLEY K-EX Negra,1.0,Cafetera,274900,274900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Nespresso,7630751709360,Cafetera NESPRESSO Lattissima One Blanca,1.0,Cafetera,1174900,1174900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Nespresso,7630477833707,Cafetera NESPRESSO Citiz Platinum,1.0,Cafetera,629900,629900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,3016661146749,Cafetera IMUSA Café City 6 Tazas Negra,1.0,Cafetera,89030,89030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875828520,Cafetera BLACK+DECKER 5 tazas CM0701B Negro,1.0,Cafetera,89030,89030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Black+Decker,050875828247,Cafetera BLACK+DECKER Térmica 12 tazas CM2046S Negro,1.0,Cafetera,209030,209030
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Nespresso,7630751709360,Cafetera NESPRESSO Lattissima One Blanca,1.0,Cafetera,1174900,1174900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Nespresso,7630477833707,Cafetera NESPRESSO Citiz Platinum,1.0,Cafetera,629900,629900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Krups,010942229216,Máquina de Espresso Manual con Molino KRUPS Precision,1.0,Cafetera,2499030,2499030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Oster,7703486534993,Combo OSTER Cafetera 5 tazas + Sanduchera Tipo Panini + Batidora de mano 5 Velocidades + Procesador Alimentos 2 Velocidades,1.0,Cafetera,399030,399030
 2026-12-17,Alkosto,Directo (1P),Alkosto,Imusa,7702073514370,Combo IMUSA Cafetera Café city 6 tazas + Sanduchera basic,1.0,Cafetera,149030,149030
@@ -3077,6 +3169,7 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,LG,8806084128102,Horno Microondas LG 0.7 Pies MS2032GAS Negro,1.0,Microondas,399900,399900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Challenger,7705191045399,Horno Microondas CHALLENGER 0.7 Pies HM8008 Negro Acabado Espejo,1.0,Microondas,249900,249900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946481670,Horno Microondas KALLEY 1.1 Pies K-MW11N2 Negro,1.0,Microondas,399900,399900
+<<<<<<< HEAD
 2026-12-17,Alkosto,Directo (1P),Alkosto,Mabe,757638379441,Horno Microondas MABE 1.1 HMM11NPO Negro,1.0,Microondas,399900,399900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353489835,Horno microondas HACEB 0.7 Pies 20 Litros negro manija,20.0,Microondas,259900,259900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353392579,Horno Microondas HACEB 0.7 Pies Azafrán Negro,1.0,Microondas,289900,289900
@@ -3084,12 +3177,24 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,8887549892394,Horno Microondas PANASONIC 0.9 Pies NN-SB43QSRPH Negro,1.0,Microondas,339990,339990
 2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7700149297417,Horno Microondas KALLEY 0.9 Pies K-MW09N Negro,1.0,Microondas,354900,354900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,7861106387340,Horno Microondas ELECTROLUX 1.0 Pies EMDO30 Grill Gris,1.0,Microondas,449900,449900
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353489835,Horno microondas HACEB 0.7 Pies 20 Litros negro manija,20.0,Microondas,259900,259900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Mabe,757638379441,Horno Microondas MABE 1.1 HMM11NPO Negro,1.0,Microondas,399900,399900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353392579,Horno Microondas HACEB 0.7 Pies Azafrán Negro,1.0,Microondas,289900,289900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,8887549892394,Horno Microondas PANASONIC 0.9 Pies NN-SB43QSRPH Negro,1.0,Microondas,339990,339990
+2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,7861106387340,Horno Microondas ELECTROLUX 1.0 Pies EMDO30 Grill Gris,1.0,Microondas,449900,449900
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7700149297417,Horno Microondas KALLEY 0.9 Pies K-MW09N Negro,1.0,Microondas,354900,354900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353043457,Horno Microondas HACEB 1.1 Pies Assento Manija Externa Grill Gris,1.0,Microondas,439900,439900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,7861106387319,Horno Microondas ELECTROLUX 0.9 Pies EMDO25 Gris,1.0,Microondas,369900,369900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353489880,Horno microondas HACEB 1.1 Pies 31 Litros negro,31.0,Microondas,429900,429900
 2026-12-17,Alkosto,Directo (1P),Alkosto,LG,8806084786555,Horno Microondas LG 0.9 Pies MS0936GIR EasyClean Negro,1.0,Microondas,476900,476900
 2026-12-17,Alkosto,Directo (1P),Alkosto,LG,8806098121120,Horno Microondas LG 1.5 Pies MH1596DIR Neo Chef Negro,1.0,Microondas,647900,647900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353459715,Horno Microondas HACEB 0.7 Pies Blanco,1.0,Microondas,239900,239900
+<<<<<<< HEAD
+=======
+2026-12-17,Alkosto,Directo (1P),Alkosto,Kalley,7705946479752,Horno Microondas KALLEY 0.7 Pies K-MWB07BLV Blanco,1.0,Microondas,199900,199900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Alkosto,Directo (1P),Alkosto,Whirlpool,7501545633294,Horno Microondas WHIRLPOOL 1.1 Pies WM1811D Plateado,1.0,Microondas,499900,499900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Haceb,7704353489842,Horno microondas HACEB 0.7 Pies 20 Litros negro push,20.0,Microondas,299900,299900
 2026-12-17,Alkosto,Directo (1P),Alkosto,LG,8806084127952,Horno Microondas LG 1.05 Pies MS3032JAS Negro,1.0,Microondas,448700,448700
@@ -3109,6 +3214,10 @@
 2026-12-17,Alkosto,Directo (1P),Alkosto,Mabe,757638379410,Horno Microondas MABE 0.7 Pies HMM07CEBN Negro,1.0,Microondas,368900,368900
 2026-12-17,Alkosto,Directo (1P),Alkosto,Otra,7706112833910,Auxiliar Microondas MADERKIT Olivo Blanco,1.0,Microondas,519900,519900
 2026-12-17,Falabella,Directo (1P),Falabella,Black+Decker,73587720,Air Fyer Freidora de Aire 4.2 lt,4.2,Freidora de Aire,439900,199900
+<<<<<<< HEAD
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Imusa,73663148,"Freidora De Aire Easy Fry Turbo Imusa. Tecnología Infra-Heat, Hasta 2X Más Rápida. 7L",7.0,Freidora de Aire,699900,429900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Directo (1P),Falabella,Holstein,73503522,Freidora De Aire Digital De 8 It,1.0,Freidora de Aire,499900,219900
 2026-12-17,Falabella,Directo (1P),Falabella,Holstein,73336565,Freidora de Aire 9 Litros Doble Canasta,9.0,Freidora de Aire,599900,299900
 2026-12-17,Falabella,Directo (1P),Falabella,Recco,883403538,Freidora de aire | 2.1 Lts | 6 programas predeterminados,2.1,Freidora de Aire,199900,99900
@@ -3134,7 +3243,10 @@
 2026-12-17,Falabella,Marketplace (3P),52 Bits,One Pixel,129181316,Freidora de Aire Air Fryer 8L21 1800WONE PIXEL,1.0,Freidora de Aire,499900,269900
 2026-12-17,Falabella,Marketplace (3P),Ac La  Montana,Oster,159110469,Freidora de Aire Digital,1.0,Freidora de Aire,385000,355000
 2026-12-17,Falabella,Marketplace (3P),Ac La  Montana,Oster,159110401,Freidora de Aire Manual,1.0,Freidora de Aire,314000,284800
+<<<<<<< HEAD
 2026-12-17,Falabella,Directo (1P),Falabella,Imusa,73663148,"Freidora De Aire Easy Fry Turbo Imusa. Tecnología Infra-Heat, Hasta 2X Más Rápida. 7L",7.0,Freidora de Aire,699900,429900
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,142450788,Freidora de Aire Gris,1.0,Freidora de Aire,1339900,1339900
 2026-12-17,Falabella,Directo (1P),Falabella,Imusa,73371532,Freidora de Aire Easy Fry Turbo Tecnología Infra Heat 6 Litros,6.0,Freidora de Aire,649900,389900
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Imusa,127668648,Freidora de aire 3,1.0,Freidora de Aire,350900,205900
@@ -3153,6 +3265,7 @@
 2026-12-17,Falabella,Marketplace (3P),One Pixel Co,One Pixel,146649168,Freidora De Aire Air Fryer 6LTS Pantalla Táctil Sin Aceite,6.0,Freidora de Aire,299900,199900
 2026-12-17,Falabella,Marketplace (3P),Aquishopco,Oster,158168280,"Freidora De Aire Oster, Panel Digital, 6 L,",6.0,Freidora de Aire,899900,455900
 2026-12-17,Falabella,Directo (1P),Falabella,Dreame,73637397,Freidora de Aire PT60,1.0,Freidora de Aire,1499900,599900
+<<<<<<< HEAD
 2026-12-17,Falabella,Directo (1P),Falabella,Black+Decker,73378542,Freidora de Aire B+D 9lt doble cesta AFBD92,9.0,Freidora de Aire,845900,599900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,152145475,"Freidora Profesional Crispi Vidrio para Freir, Asar, Recalentar y Deshidratar 3.78 L",3.8,Freidora de Aire,1799900,889900
 2026-12-17,Falabella,Marketplace (3P),Ocnatech Importaciones,One Pixel,152298071,Freidora De Aire Digital 8 Litros Sin Aceite Air Fryer,8.0,Freidora de Aire,699999,284900
@@ -3160,6 +3273,13 @@
 2026-12-17,Falabella,Marketplace (3P),Claudia Yate,Schaffhausen,151281362,Freidora Aire Olla Air Fryer 8 Litros Blanco,8.0,Freidora de Aire,330000,330000
 2026-12-17,Falabella,Directo (1P),Falabella,Hamilton Beach,73349452,"Freidora de aire digital elegante acero inoxidable, capacidad de 5,5 lt",5.5,Freidora de Aire,599900,379900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,152145507,Freidora Profesional Crispi Vidrio p 3.78 L,3.8,Freidora de Aire,1799900,889900
+=======
+2026-12-17,Falabella,Marketplace (3P),Compra Tecnología,Xiaomi,159962644,Freidora de Aire Smart Double Stack Air Fryer 12L con Doble Bandeja y 2800W,12.0,Freidora de Aire,1299900,639900
+2026-12-17,Falabella,Marketplace (3P),Ocnatech Importaciones,One Pixel,152298071,Freidora De Aire Digital 8 Litros Sin Aceite Air Fryer,8.0,Freidora de Aire,699999,284900
+2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155389598,Freidora de Aire Manual 4L,4.0,Freidora de Aire,1000000,375000
+2026-12-17,Falabella,Marketplace (3P),Claudia Yate,Schaffhausen,151281362,Freidora Aire Olla Air Fryer 8 Litros Blanco,8.0,Freidora de Aire,330000,330000
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,152145475,"Freidora Profesional Crispi Vidrio para Freir, Asar, Recalentar y Deshidratar 3.78 L",3.8,Freidora de Aire,1799900,889900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),52 Bits,One Pixel,143824049,Freidora de Aire Multifuncional Air Fryer Electrica 10 Litros De Vidrio Digital,10.0,Freidora de Aire,499900,269900
 2026-12-17,Falabella,Directo (1P),Falabella,Wurden,883403546,Freidora de aire de 4.2 Lts Negra con Panel Digital,4.2,Freidora de Aire,549900,179900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,118639089,Freidora De Aire de 2 Cestas 7.5 Lts,7.5,Freidora de Aire,799900,699900
@@ -3179,16 +3299,27 @@
 2026-12-17,Falabella,Marketplace (3P),Ehommer,Bravva Haus,153836455,Freidora de Aire Digital Maxi de 5 Litros VV002,5.0,Freidora de Aire,650000,359900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,159022060,"Freidora de Aire Digital 4 Litros ,8 Programas, Hasta 200 °C",4.0,Freidora de Aire,359900,259900
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Kalley,127668654,Freidora de Aire 3,1.0,Freidora de Aire,319900,189900
+<<<<<<< HEAD
+=======
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,152145507,Freidora Profesional Crispi Vidrio p 3.78 L,3.8,Freidora de Aire,1799900,889900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Directo (1P),Falabella,Black+Decker,73474293,Air Fyer Freidora de Aire 5.5 lt,5.5,Freidora de Aire,599900,299900
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Oster,151214474,Freidora de aire 7.5 Litros Digital DiamondForce con ventana Negra,7.5,Freidora de Aire,407800,407800
 2026-12-17,Falabella,Directo (1P),Falabella,Haceb,73520155,Freidora de aire - Negra 4.2 lt,4.2,Freidora de Aire,356900,239900
 2026-12-17,Falabella,Directo (1P),Falabella,Powerxl,73555236,Air Fyer Freidora de Aire 7.5 lt,7.5,Freidora de Aire,699900,419900
+<<<<<<< HEAD
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Black+Decker,73378542,Freidora de Aire B+D 9lt doble cesta AFBD92,9.0,Freidora de Aire,845900,599900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Tecnohogarjs,Schaffhausen,138610969,Freidora De Aire Sin Aceite Digital 12 Litros,12.0,Freidora de Aire,599990,329990
 2026-12-17,Falabella,Marketplace (3P),Grupo Comercia,Shen Huang,130214759,Freidora De Aire 1100w 45l Nobelsound Original Diseño Nuevo,45.0,Freidora de Aire,399900,233900
 2026-12-17,Falabella,Marketplace (3P),More Products,Tezzio,133613787,Freidora de Aire Digital 4 L con Ventana,4.0,Freidora de Aire,269900,188900
 2026-12-17,Falabella,Marketplace (3P),Electrolux Group,Electrolux,119603343,Freidora de Aire 32L Digital Función Girar 1400W Negra EAF20,32.0,Freidora de Aire,449900,209900
 2026-12-17,Falabella,Marketplace (3P),Grupo Comercia,Innova,155382904,Freidora De Aire 12 Litros 2600W Táctil Ventana Visible XHome,12.0,Freidora de Aire,299000,206900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Compra Tecnología,Xiaomi,159962644,Freidora de Aire Smart Double Stack Air Fryer 12L con Doble Bandeja y 2800W,12.0,Freidora de Aire,1299900,639900
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Gseb Andean S.a.,Imusa,156028276,"Easy Fry Turbo Freidora de Aire, Tecnología Infra-Heat, hasta 2X más rápida, 7L",7.0,Freidora de Aire,699900,499900
 2026-12-17,Falabella,Marketplace (3P),Grupo Comercia,Innova,155436966,Freidora De Aire 8 Litros 2400W Digital Ventana Visible Negra,8.0,Freidora de Aire,230000,185900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Oster,137207960,"Freidora de Aire Manual Recubrimiento DiamondForce 4 Litros de Capacidad, con Controles de Tiempo y Temperatura",4.0,Freidora de Aire,298900,259900
@@ -3201,6 +3332,10 @@
 2026-12-17,Falabella,Marketplace (3P),Macrocell,Xiaomi,156443290,Freidora de Aire 6.5L Digital 1200W Blanca,6.5,Freidora de Aire,499000,389000
 2026-12-17,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,150458798,Freidora de aire digital Easyfryer Pro 3.5 Litros,3.5,Freidora de Aire,319900,172746
 2026-12-17,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,128540620,Horno Freidora De Aire Multiuso Renahouse 12 Litros Original,12.0,Freidora de Aire,1118990,614990
+<<<<<<< HEAD
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Hamilton Beach,73349452,"Freidora de aire digital elegante acero inoxidable, capacidad de 5,5 lt",5.5,Freidora de Aire,599900,379900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,145738900,Freidora Profesional 6 en 1 Digital Doble Cesta Smart Finish 7.5L,7.5,Freidora de Aire,1999900,899900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Sankey,123007791,Freidora de Aire Cesta de Vidrio de 3 Litros,3.0,Freidora de Aire,1199900,419900
 2026-12-17,Falabella,Marketplace (3P),Sube Sas,Sube,122836106,Freidora De Aire digital para hogar Massive Rock 4.5 Litros,4.5,Freidora de Aire,349900,159900
@@ -3221,6 +3356,7 @@
 2026-12-17,Falabella,Marketplace (3P),Llevame On Line,Sky,141121991,Freidora de aire Original NIA Digital 7 Litros Air Fryer 110V,7.0,Freidora de Aire,350000,290000
 2026-12-17,Falabella,Marketplace (3P),Llevame On Line,Silver,151408554,Freidora de Aire Original Crest 6 Litros,6.0,Freidora de Aire,339000,299900
 2026-12-17,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,160324472,Freidora de Aire Air Fryer 6.5L,6.5,Freidora de Aire,510000,430000
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Hometec Store,Imusa,124896195,"Freidora De Aire Air Fryer Esencial 3,2 Litros Gris",3.2,Freidora de Aire,481800,356900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,133952612,Freidora De Aire Air Fryer Esencial 3.2 Litros Gris,3.2,Freidora de Aire,399900,399900
 2026-12-17,Falabella,Marketplace (3P),Go Grandes Ofertas,Oster,153372921,Freidora De Aire Manual 3.8L De Capacidad,3.8,Freidora de Aire,269900,269900
@@ -3251,10 +3387,43 @@
 2026-12-17,Falabella,Marketplace (3P),Llevame On Line,Sky,139827911,Freidora Original de aire - inteligente de 6 litros,6.0,Freidora de Aire,340000,269000
 2026-12-17,Falabella,Marketplace (3P),Jl Lujo,Imusa,152525219,"Freidora De Aire Imusa, 3.5 Litros, 1280w, 4 Funciones",3.5,Freidora de Aire,449900,316990
 2026-12-17,Falabella,Marketplace (3P),Magic Hogar,Oster,157932381,"Freidora de Aire Digital Oster, 6L, Recubrimiento DiamondForce",6.0,Freidora de Aire,688900,688900
+=======
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,133952612,Freidora De Aire Air Fryer Esencial 3.2 Litros Gris,3.2,Freidora de Aire,399900,399900
+2026-12-17,Falabella,Marketplace (3P),Hometec Store,Imusa,124896195,"Freidora De Aire Air Fryer Esencial 3,2 Litros Gris",3.2,Freidora de Aire,481800,356900
+2026-12-17,Falabella,Marketplace (3P),Go Grandes Ofertas,Oster,153372921,Freidora De Aire Manual 3.8L De Capacidad,3.8,Freidora de Aire,269900,269900
+2026-12-17,Falabella,Marketplace (3P),Entorno A & C Sas,Home Elements,146310268,Freidora De Aire 8 Litros Air Fryer,8.0,Freidora de Aire,699900,699900
+2026-12-17,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,152729836,Freidora de Aire Smart Air Fryer 6.5L Negra,6.5,Freidora de Aire,530000,430000
+2026-12-17,Falabella,Marketplace (3P),Pineda Store,Nobelsound,155743148,Freidora De Aire Digital 5 Litros Air Fryer Familiar 1000w,5.0,Freidora de Aire,579900,365300
+2026-12-17,Falabella,Marketplace (3P),Colmetecno Store,Renahouse,145952524,Freidora De Aire Sin Aceite Air Fryer 35lt 1500W Recetario,35.0,Freidora de Aire,535984,334990
+2026-12-17,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,160349605,Freidora de Aire Smart Double Stack Air Fryer 12L,12.0,Freidora de Aire,1030000,955000
+2026-12-17,Falabella,Marketplace (3P),Colmetecno Store,Swisshome,146121874,Freidora De Aire Sin Aceite Air Fryer Oven 55L,55.0,Freidora de Aire,679984,439990
+2026-12-17,Falabella,Marketplace (3P),52 Bits,One Pixel,128774199,"Freidora de Aire 4,5 Litros Air Fryer Esential",4.5,Freidora de Aire,399900,269900
+2026-12-17,Falabella,Marketplace (3P),One Pixel Co,One Pixel,146708240,Freidora De Aire Sin Aceite 12 Litros Air Fryer Esential,12.0,Freidora de Aire,459900,249900
+2026-12-17,Falabella,Marketplace (3P),Wijusas,Altezza,155996513,"Freidora de Aire air Fryer 4,5 Lts",4.5,Freidora de Aire,330000,289900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148356844,Freidora de aire Max 5L mecánica inox,5.0,Freidora de Aire,657350,657350
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148373674,Freidora de aire Max 5L Digital Inox,5.0,Freidora de Aire,687960,687960
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148419257,Freidora de aire Extra Superficie 4L Digital,4.0,Freidora de Aire,998750,998750
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148445099,Freidora de aire Extra Superficie 4L Digital,4.0,Freidora de Aire,1078360,1078360
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148491204,Freidora de aire Esencial 32L Mecánica Gris,32.0,Freidora de Aire,493860,493860
+2026-12-17,Falabella,Marketplace (3P),Tulocompras.com,Oster,151282761,Freidora de aire Oster® grande 3.8 litros,3.8,Freidora de Aire,328900,279900
+2026-12-17,Falabella,Marketplace (3P),Netxone,Oster,155543256,Freidora De Aire Manual Oster® Capacidad 3.8L Antiadherente,3.8,Freidora de Aire,312500,259000
+2026-12-17,Falabella,Marketplace (3P),Mptechnology,Renahouse,140808883,Freidora De Aire Sin Aceite Air Fryer 4.5 Litros Electrica,4.5,Freidora de Aire,380000,282900
+2026-12-17,Falabella,Marketplace (3P),Llevame On Line,Silver,147813402,Freidora de Aire Original Crest 6 Litros,6.0,Freidora de Aire,320000,279000
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,142729474,Freidora Profesional Digital Doble Cesta Doublestack Xl 10L,10.0,Freidora de Aire,2999900,1199900
+2026-12-17,Falabella,Marketplace (3P),Llevame On Line Colombia,Sky,139824056,Freidora Original de aire inteligente de 6 litros,6.0,Freidora de Aire,389000,269000
+2026-12-17,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Renahouse,118314727,Freidora De Aire Sin Aceite Air Fryer 4.5 Litros Electrica,4.5,Freidora de Aire,380000,285900
+2026-12-17,Falabella,Marketplace (3P),Magic Hogar,Oster,157932381,"Freidora de Aire Digital Oster, 6L, Recubrimiento DiamondForce",6.0,Freidora de Aire,688900,688900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148362524,"Freidora de aire Dual 8.3 Litros, doble canasta.",8.3,Freidora de Aire,989990,989990
+2026-12-17,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Xiaomi,151508053,"Air Fryer 6,5L Blanca",6.5,Freidora de Aire,599900,364900
+2026-12-17,Falabella,Marketplace (3P),Llevame On Line,Sky,139827911,Freidora Original de aire - inteligente de 6 litros,6.0,Freidora de Aire,340000,269000
+2026-12-17,Falabella,Marketplace (3P),Jl Lujo,Imusa,152525219,"Freidora De Aire Imusa, 3.5 Litros, 1280w, 4 Funciones",3.5,Freidora de Aire,449900,316990
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148447596,"Freidora de Aire Turbo 6L, Tecnología Infra Heat",6.0,Freidora de Aire,1136988,1136988
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,160327263,Freidora de Aire a Vapor Mijia Smart Steam Air Fryer 7L,7.0,Freidora de Aire,999000,855000
 2026-12-17,Falabella,Marketplace (3P),Variedades Rausang,Oster,153266630,Freidora De Aire Digital Diamondforce 4L,4.0,Freidora de Aire,397900,397900
 2026-12-17,Falabella,Marketplace (3P),Magic Hogar,Oster,158171909,"Freidora de Aire Manual, 4L de Capacidad, Recubrimiento DiamondForce",4.0,Freidora de Aire,389900,389900
 2026-12-17,Falabella,Marketplace (3P),Tv Hogar,Home,154925454,Freidora de Aire Multifuncional Canasta Vidrio Air Fryer Digital 8 Litros,8.0,Freidora de Aire,319900,264900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,151215968,Freidora de aire Extra Superficie 4 Litros Digital Negro,4.0,Freidora de Aire,476900,476900
 2026-12-17,Falabella,Marketplace (3P),Boldu Sas,Oster,152090194,Freidora de Aire 4L DiamondForce 1300W Manual Negro 110V,4.0,Freidora de Aire,499999,349900
 2026-12-17,Falabella,Marketplace (3P),Jl Lujo,Imusa,152307244,Freidora de aire Extra Superficie 4 Litros Digital Negro,4.0,Freidora de Aire,1249900,1050900
@@ -3264,6 +3433,17 @@
 2026-12-17,Falabella,Marketplace (3P),52 Bits,Oster,118333362,Freidora de Aire Digital con Diamond Force Extra grande 9Litros,9.0,Freidora de Aire,899900,849900
 2026-12-17,Falabella,Marketplace (3P),Variedades Rausang,Oster,138227989,Freidora de aire 4Lts Manual DiamondForce Negra,4.0,Freidora de Aire,275900,275900
 2026-12-17,Falabella,Marketplace (3P),Grupo Litoral S.a.s,Imusa,160943643,Freidora de aire Esencial 3.2L Mecánica Gris,3.2,Freidora de Aire,300000,264900
+=======
+2026-12-17,Falabella,Marketplace (3P),Boldu Sas,Oster,152090194,Freidora de Aire 4L DiamondForce 1300W Manual Negro 110V,4.0,Freidora de Aire,499999,349900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,151215968,Freidora de aire Extra Superficie 4 Litros Digital Negro,4.0,Freidora de Aire,476900,476900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148395496,Freidora de aire EasyFry & Grill XXL 65L Digital negra,65.0,Freidora de Aire,1027890,1027890
+2026-12-17,Falabella,Marketplace (3P),Jl Lujo,Imusa,152307244,Freidora de aire Extra Superficie 4 Litros Digital Negro,4.0,Freidora de Aire,1249900,1050900
+2026-12-17,Falabella,Marketplace (3P),Mptechnology,Schaffhausen,158957451,Freidora De Aire Digital 8 Litros Air Fryer Con Panel Táctil,8.0,Freidora de Aire,449900,312900
+2026-12-17,Falabella,Marketplace (3P),52 Bits,Oster,118343921,Freidora de Aire Digital con Diamond Force Extra grande 9Litros,9.0,Freidora de Aire,899900,849900
+2026-12-17,Falabella,Marketplace (3P),52 Bits,Oster,118333362,Freidora de Aire Digital con Diamond Force Extra grande 9Litros,9.0,Freidora de Aire,899900,849900
+2026-12-17,Falabella,Marketplace (3P),Grupo Litoral S.a.s,Imusa,160943643,Freidora de aire Esencial 3.2L Mecánica Gris,3.2,Freidora de Aire,300000,264900
+2026-12-17,Falabella,Marketplace (3P),Variedades Rausang,Oster,138227989,Freidora de aire 4Lts Manual DiamondForce Negra,4.0,Freidora de Aire,275900,275900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Magic Hogar,Oster,158170748,"Freidora de Aire Manual Oster, 3.8L de Capacidad, con Controles de Tiempo",3.8,Freidora de Aire,324900,324900
 2026-12-17,Falabella,Marketplace (3P),Msmart,Schaffhausen,160575422,Freidora De Aire 4.5 Litros Air Fryer 4 Modos,4.5,Freidora de Aire,439900,439900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,52 Bits,133744979,Freidora De Aire Digital 8 Litros Sin Aceite Air Fryer,8.0,Freidora de Aire,399900,239900
@@ -3272,6 +3452,7 @@
 2026-12-17,Falabella,Marketplace (3P),Zenko-tech,Schaffhausen,160586337,Freidora De Aire 4.5 Litros Air Fryer 4 Modos,4.5,Freidora de Aire,439900,339900
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Imusa,155321354,Freidora Aire 5L 1450W Mecánica Inox Familiar,5.0,Freidora de Aire,516900,303900
 2026-12-17,Falabella,Marketplace (3P),Tulocompras.com,Oster,137057265,Freidora aire digital extra grande Oster® 6 litros Diamond force,6.0,Freidora de Aire,649800,499900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Electrodomesticos Balma & Cia S.a.s,Imusa,156107327,"Freidora de aire Easy Fry MEGA 7,5L Digital",7.5,Freidora de Aire,469900,469900
 2026-12-17,Falabella,Marketplace (3P),Mega Accesorios,Oster,144625103,Freidora de aire Manual Recubrimiento Antiadherente 38 lt,38.0,Freidora de Aire,425900,233900
 2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155574912,Freidora De Aire 4 Litros Manual CKSTAF401MDF DiamondForce,4.0,Freidora de Aire,750000,375000
@@ -3286,15 +3467,38 @@
 2026-12-17,Falabella,Marketplace (3P),De  Todo Para El Hogar,Oster,158246423,Freidora De Aire Digital 4l Diamondforce Ckstaf40wddf Negro 110v,4.0,Freidora de Aire,387000,387000
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,143967929,Freidora de Aire 8.3 Litros Easy Fry Dual Semiprofesional Gris,8.3,Freidora de Aire,899900,699900
 2026-12-17,Falabella,Marketplace (3P),Two Home,Oster,145916038,Freidora de aire 75Lts Digital DiamondForce con ventana Negra,75.0,Freidora de Aire,800000,800000
+=======
+2026-12-17,Falabella,Marketplace (3P),Mega Accesorios,Oster,144625103,Freidora de aire Manual Recubrimiento Antiadherente 38 lt,38.0,Freidora de Aire,425900,233900
+2026-12-17,Falabella,Marketplace (3P),Electrodomesticos Balma & Cia S.a.s,Imusa,156107327,"Freidora de aire Easy Fry MEGA 7,5L Digital",7.5,Freidora de Aire,469900,469900
+2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155574912,Freidora De Aire 4 Litros Manual CKSTAF401MDF DiamondForce,4.0,Freidora de Aire,750000,375000
+2026-12-17,Falabella,Marketplace (3P),Tu Tienda En Linea,China,158114404,Freidora de aire crispy blanco 4.5L,4.5,Freidora de Aire,330000,259900
+2026-12-17,Falabella,Marketplace (3P),Tu Tienda En Linea,China,158114368,Freidora de aire crispy negra 4.5L,4.5,Freidora de Aire,330000,259900
+2026-12-17,Falabella,Marketplace (3P),Fenix Store,China,158114040,Freidora de aire crispy negra 4.5L,4.5,Freidora de Aire,330000,259900
+2026-12-17,Falabella,Marketplace (3P),Fenix Store,China,158113840,Freidora de aire crispy Blanca 4.5L,4.5,Freidora de Aire,330000,259900
+2026-12-17,Falabella,Marketplace (3P),Ehommer,Oster,136616919,Freidora de Aire Manual de 3.8 Litros Negra CKSTAF38MNS,3.8,Freidora de Aire,299900,210000
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Renahouse,146749290,Freidora de Aire Sin Aceite Air Fryer 3.5lt 1500w + Recetario,3.5,Freidora de Aire,509900,509900
+2026-12-17,Falabella,Marketplace (3P),Tecnohogarjs,Swisshome,118239048,Freidora De Aire Digital 4.5 Lts,4.5,Freidora de Aire,690990,379990
+2026-12-17,Falabella,Marketplace (3P),De  Todo Para El Hogar,Oster,158246423,Freidora De Aire Digital 4l Diamondforce Ckstaf40wddf Negro 110v,4.0,Freidora de Aire,387000,387000
+2026-12-17,Falabella,Marketplace (3P),Two Home,Oster,145916038,Freidora de aire 75Lts Digital DiamondForce con ventana Negra,75.0,Freidora de Aire,800000,800000
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,143967929,Freidora de Aire 8.3 Litros Easy Fry Dual Semiprofesional Gris,8.3,Freidora de Aire,899900,699900
+2026-12-17,Falabella,Marketplace (3P),Hometec Store,Oster,150356056,Freidora De Aire Digital 6 itros Diamond Force Ckstaf60wddf,1.0,Freidora de Aire,699900,394900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Gema Sas,Honor,154846802,Freidora De Aire Airfryer 7L Capacidad Grande Sin Aceite,7.0,Freidora de Aire,510000,510000
 2026-12-17,Falabella,Marketplace (3P),Tecnosoluciones.,Altezza,156743851,Freidora Aire 6.5L AFF-7612B,6.5,Freidora de Aire,280000,280000
 2026-12-17,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,155823119,Freidora De Aire Inteligente De Dos Puestos Familiar,1.0,Freidora de Aire,899900,539900
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147000409,Freidora de aire PURIFRY 55Lts,55.0,Freidora de Aire,785870,785870
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148454228,Freidora de aire PURIFRY 55Lts,55.0,Freidora de Aire,877990,877990
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146999931,Freidora de aire PURIFRY 44Lts,44.0,Freidora de Aire,645740,645740
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147134918,Freidora de aire PURIFRY 8Lts,8.0,Freidora de Aire,789970,789970
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148492664,Freidora de Aire 45L Professional,45.0,Freidora de Aire,583970,583970
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148532452,Freidora de aire PURIFRY 44Lts,44.0,Freidora de Aire,683820,683820
+=======
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148532452,Freidora de aire PURIFRY 44Lts,44.0,Freidora de Aire,683820,683820
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146999931,Freidora de aire PURIFRY 44Lts,44.0,Freidora de Aire,645740,645740
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147134918,Freidora de aire PURIFRY 8Lts,8.0,Freidora de Aire,789970,789970
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148492664,Freidora de Aire 45L Professional,45.0,Freidora de Aire,583970,583970
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146999249,Freidora de Aire 45L Negra,45.0,Freidora de Aire,595740,595740
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148302719,Freidora de aire PURIFRY 44Lts,44.0,Freidora de Aire,978560,978560
 2026-12-17,Falabella,Marketplace (3P),Mi Tata,Oster,152202993,"Freidora de Aire Manual Oster, 3.8L de Capacidad, con Controles de Tiempo",3.8,Freidora de Aire,380000,325000
@@ -3302,6 +3506,7 @@
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Otra,152558840,Freidora de Aire Sin Aceite Led Táctil Air Fryer Oven 5.5lt Swisshome,5.5,Freidora de Aire,439900,439900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Swisshome,146749288,Freidora de Aire Sin Aceite Led Táctil Air Fryer Oven 5.5lt,5.5,Freidora de Aire,669900,669900
 2026-12-17,Falabella,Marketplace (3P),Home Improvement,Hamilton Beach,146652319,Freidora De Aire Dos 2 Canastas Air Fryer 76 Lt Ninja Dz201,76.0,Freidora de Aire,1299000,1199000
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Two Home,Oster,158676549,"Freidora de Aire Digital, 7.5L Oster® DiamondForce, 10 Programas Automática",7.5,Freidora de Aire,630000,630000
 2026-12-17,Falabella,Marketplace (3P),De  Todo Para El Hogar,Oster,158243149,Freidora De Aire Panel Digital 6 L Ckstaf60wddf Negro 110v,6.0,Freidora de Aire,499000,499000
 2026-12-17,Falabella,Marketplace (3P),T & B Group,Vortex,127343334,"Freidora De Aire Plus 3,79 Litros (4Qt) 6 en 1 Air Fryer",3.8,Freidora de Aire,899900,607900
@@ -3312,11 +3517,24 @@
 2026-12-17,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,155823154,Freidora De Aire Inteligente 2 Puestos Independientes - 9ltr,1.0,Freidora de Aire,899900,539900
 2026-12-17,Falabella,Marketplace (3P),Pineda Store,Nobelsound,148291696,Freidora De Aire Inteligente 2 Puestos Independientes - 9ltr,1.0,Freidora de Aire,899900,539900
 2026-12-17,Falabella,Marketplace (3P),Lz Importaciones,Tecnohogar Js,152644925,Freidora De Aire Ayr Fryer Power Oven Digital,1.0,Freidora de Aire,439899,334899
+=======
+2026-12-17,Falabella,Marketplace (3P),De  Todo Para El Hogar,Oster,158243149,Freidora De Aire Panel Digital 6 L Ckstaf60wddf Negro 110v,6.0,Freidora de Aire,499000,499000
+2026-12-17,Falabella,Marketplace (3P),Two Home,Oster,158676549,"Freidora de Aire Digital, 7.5L Oster® DiamondForce, 10 Programas Automática",7.5,Freidora de Aire,630000,630000
+2026-12-17,Falabella,Marketplace (3P),T & B Group,Vortex,127343334,"Freidora De Aire Plus 3,79 Litros (4Qt) 6 en 1 Air Fryer",3.8,Freidora de Aire,899900,639900
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146997683,Freidora de Aire de 4.5 Litros,4.5,Freidora de Aire,686900,686900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148529176,Freidora de Aire de 4.5 Litros,4.5,Freidora de Aire,494680,494680
+2026-12-17,Falabella,Marketplace (3P),Llevame On Line Colombia,Silver,147813416,Freidora de Aire Original Crest 6 Litros,6.0,Freidora de Aire,349000,279000
+2026-12-17,Falabella,Marketplace (3P),Lz Importaciones,Tecnohogar Js,152644925,Freidora De Aire Ayr Fryer Power Oven Digital,1.0,Freidora de Aire,439899,334899
+2026-12-17,Falabella,Marketplace (3P),One Pixel Co,One Pixel,146649170,Freidora De Aire Electrica Con Temporizador 4.5L Analoga,4.5,Freidora de Aire,459900,299900
+2026-12-17,Falabella,Marketplace (3P),Pineda Store,Nobelsound,148291696,Freidora De Aire Inteligente 2 Puestos Independientes - 9ltr,1.0,Freidora de Aire,899900,539900
+2026-12-17,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,155823154,Freidora De Aire Inteligente 2 Puestos Independientes - 9ltr,1.0,Freidora de Aire,899900,539900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155572377,Freidora De Aire 3.8 Litros CKSTAF38MNS Con Temporizador De 60 Minutos,3.8,Freidora de Aire,400000,280000
 2026-12-17,Falabella,Marketplace (3P),Inversiones Y Distribuciones J9 Sas,Oster,160285379,Freidora De Aire UltraCrisp XL CKSTAF10UW140 10 L 8 En 1,10.0,Freidora de Aire,998000,716900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,158032534,Freidora de Aire Crispi 1.4 y 3.8 Litros 4 Funciones Fn101laagy,3.8,Freidora de Aire,799900,599900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Chefman,133952500,Freidora Aire de Doble Cesta de 6 Cuartos,1.0,Freidora de Aire,679900,679900
 2026-12-17,Falabella,Marketplace (3P),Distribuidor Oficial Colombia,Oster,151773939,Freidora de Aire Digital 4 Litros Negra DiamondForce con Luz Interna,4.0,Freidora de Aire,524000,349000
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Distribuidor Oficial Colombia,Oster,151773064,Freidora de Aire Digital 6 Litros Negra DiamondForce con Luz Interna,6.0,Freidora de Aire,642000,379000
 2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155630001,Freidora De Aire 4 Litros Digital CKSTAF40WDDL Con 10 Programas Automáticos,4.0,Freidora de Aire,920000,460000
 2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155635150,Freidora De Aire 6 Litros Digital CKSTAF60WDDI Con 10 Programas Automáticos,6.0,Freidora de Aire,1200000,600000
@@ -3327,6 +3545,18 @@
 2026-12-17,Falabella,Marketplace (3P),Electrolux Group,Electrolux,147028695,Freidora de aire 7L Expert negra EAF180,7.0,Freidora de Aire,849900,599900
 2026-12-17,Falabella,Marketplace (3P),Urbana Tecnologia,Fly,153205932,Freidora de Aire Digital – Capacidad 10 Litros,10.0,Freidora de Aire,297000,297000
 2026-12-17,Falabella,Marketplace (3P),Maeko Shop,Electrolux,138417904,Freidora de Aire 4L Grand Efficient EAF31,4.0,Freidora de Aire,489900,359900
+=======
+2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155630001,Freidora De Aire 4 Litros Digital CKSTAF40WDDL Con 10 Programas Automáticos,4.0,Freidora de Aire,920000,460000
+2026-12-17,Falabella,Marketplace (3P),Bhu Colombia,Oster,155635150,Freidora De Aire 6 Litros Digital CKSTAF60WDDI Con 10 Programas Automáticos,6.0,Freidora de Aire,1200000,600000
+2026-12-17,Falabella,Marketplace (3P),Distribuidor Oficial Colombia,Oster,151773064,Freidora de Aire Digital 6 Litros Negra DiamondForce con Luz Interna,6.0,Freidora de Aire,642000,379000
+2026-12-17,Falabella,Marketplace (3P),Jl Lujo,Haceb,152327325,Freidora de Aire 6 Litros Gris Negro,6.0,Freidora de Aire,849900,694900
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147144172,Freidora de aire PURIFRY 9Lts doble,9.0,Freidora de Aire,1025653,1025653
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147134518,Freidora de Aire Blanca Black + Decker 3.5 Litros,3.5,Freidora de Aire,786920,786920
+2026-12-17,Falabella,Marketplace (3P),Electrolux Group,Electrolux,147028695,Freidora de aire 7L Expert negra EAF180,7.0,Freidora de Aire,849900,599900
+2026-12-17,Falabella,Marketplace (3P),Urbana Tecnologia,Fly,153205932,Freidora de Aire Digital – Capacidad 10 Litros,10.0,Freidora de Aire,297000,297000
+2026-12-17,Falabella,Marketplace (3P),Maeko Shop,Electrolux,138417904,Freidora de Aire 4L Grand Efficient EAF31,4.0,Freidora de Aire,489900,359900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148602270,Freidora de Aire 8.0 Litros Negro,8.0,Freidora de Aire,895780,895780
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Universal,159786309,Freidora de Aire 3.2 Litros,3.2,Freidora de Aire,319900,319900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Home Elements,152526438,Megafryer Max Freidora de Aire 8l,8.0,Freidora de Aire,889900,469900
 2026-12-17,Falabella,Marketplace (3P),Two Home,Black+Decker,150829450,Freidora de Aire 8.0 Litros Negro,8.0,Freidora de Aire,510000,510000
@@ -3357,14 +3587,24 @@
 2026-12-17,Falabella,Marketplace (3P),Falla Store,Schaffhausen,159120229,FREIDORA DE AIRE DIGITAL CRISPY 4.5 L – AIR FRYER MULTIFUNCIÓN CON RECIPIENTE DE VIDRIO,4.5,Freidora de Aire,489000,350000
 2026-12-17,Falabella,Marketplace (3P),Two Home,Kalley,154999849,Freidora de Aire 4.5 Litros Negro,4.5,Freidora de Aire,390000,390000
 2026-12-17,Falabella,Marketplace (3P),Two Home,Black+Decker,156753426,Freidora de aire Black+Decker PURIFRY 5.5Lts,5.5,Freidora de Aire,518000,518000
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,160368397,"Licuadora Profesional Multifuncional con Procesador, Rayador Auto-IQ 1200 W Deluxe Kitchen System",1.0,Licuadora / Extractor,2999900,1199900
 2026-12-17,Falabella,Directo (1P),Falabella,Ninja,72969432,Licuadora Inteligente Detect Power Pro con 2 Vasos Adicionales | 10 Velocidades | TB301 | Controla Velocidad y Potencia según Tamaño y Tipo de Alimento | Potencia 1800 W,1.0,Licuadora / Extractor,899900,599900
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Ninja,72969432,Licuadora Inteligente Detect Power Pro con 2 Vasos Adicionales | 10 Velocidades | TB301 | Controla Velocidad y Potencia según Tamaño y Tipo de Alimento | Potencia 1800 W,1.0,Licuadora / Extractor,899900,599900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,160368397,"Licuadora Profesional Multifuncional con Procesador, Rayador Auto-IQ 1200 W Deluxe Kitchen System",1.0,Licuadora / Extractor,2999900,1199900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Directo (1P),Falabella,Ninja,73646008,Licuadora Inteligente Detect Power Pro con vaso individual y procesador de alimentos | 10 Velocidades | TB401 | Controla Velocidad y Potencia según Tamaño y Tipo de Alimento,1.0,Licuadora / Extractor,999900,699900
 2026-12-17,Falabella,Directo (1P),Falabella,Ninja,73619266,"Licuadora Profesional BN701 | 3 Velocidades | 3 Programas Predeterminados Auto IQ para Smoothies, Helados y Trituración de Hielo | 1400 W | 1,9 litros | Vaso de Tritán |Potencia máxima 1400 W",1.9,Licuadora / Extractor,599900,399900
 2026-12-17,Falabella,Directo (1P),Falabella,Imusa,9818213,Licuadora Infiny Force 10 Velocidades 600 W,1.0,Licuadora / Extractor,269900,149900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Black+Decker,118629864,Licuadora Black+Decker 1.25 Litros DuraPro 550W 10 Vel BLBD210GB,1.2,Licuadora / Extractor,156900,99900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Oster,148766868,Licuadora Control de Perilla Oster® con Vaso de Plástico,1.0,Licuadora / Extractor,138800,138800
 2026-12-17,Falabella,Directo (1P),Falabella,Imusa,73265333,Licuadora Profesional Ultraforce 2X Negra + Picatodo,1.0,Licuadora / Extractor,569900,389000
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Hamilton Beach,3451795,Licuadora Personal Negra,1.0,Licuadora / Extractor,159900,89900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Oster,151224732,Licuadora Reversible Negra,1.0,Licuadora / Extractor,288800,288800
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Directo (1P),Falabella,Black+Decker,4176392,"Licuadora DuraPro 550 Watts con 4 Cuchillas y Jarra de Vidrio, BLBD210",1.0,Licuadora / Extractor,156900,89900
 2026-12-17,Falabella,Directo (1P),Falabella,Hamilton Beach,73349462,Combo Licuadora Y Procesador De Alimentos Multiblend 2 En 1 700 W 5 Velocidades,1.0,Licuadora / Extractor,379900,199900
 2026-12-17,Falabella,Directo (1P),Falabella,Oster,12788171,Licuadora Oster® Clásica 3 Velocidades 700 W,1.0,Licuadora / Extractor,348900,285900
@@ -3372,15 +3612,25 @@
 2026-12-17,Falabella,Directo (1P),Falabella,Oster,73330847,Licuadora profesional XTREME MIX |1500 W| 3 velocidades | 3 programas automáticos,1.0,Licuadora / Extractor,760000,629900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,118658166,"Licuadora Powermix Plus, 5 Velocidades, 2L, 550 Watts, Negra",2.0,Licuadora / Extractor,169900,99900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,122840186,Licuadora y Procesador de Alimentos de 700 W,1.0,Licuadora / Extractor,749900,269900
+<<<<<<< HEAD
 2026-12-17,Falabella,Directo (1P),Falabella,Ninja,73596228,Licuadora personal Blendboss 1 Velocidad DB351CY,1.0,Licuadora / Extractor,649900,479900
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Ninja,73718060,Licuadora personal Blendboss 1 Velocidad DB351CY,1.0,Licuadora / Extractor,649900,479900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,118653402,Licuadora Profesional 1000W Crushing TECH BL610,1.0,Licuadora / Extractor,449900,379900
 2026-12-17,Falabella,Directo (1P),Falabella,Black+Decker,73012109,"Licuadora Digital, BL0976-1MDLA",1.0,Licuadora / Extractor,279900,189900
 2026-12-17,Falabella,Marketplace (3P),Two Home,Ninja,150879877,Licuadora y procesador de alimentos,1.0,Licuadora / Extractor,1050000,1050000
 2026-12-17,Falabella,Marketplace (3P),Continente Sas,Hamilton Beach,136599604,Licuadora para Batidos 50180FG Negra.,1.0,Licuadora / Extractor,149900,99900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,137938700,Licuadora Sistema Profesional de Cocina Inteligente 1700 W Auto.,1.0,Licuadora / Extractor,3199900,1199900
+<<<<<<< HEAD
 2026-12-17,Falabella,Directo (1P),Falabella,Hamilton Beach,3451795,Licuadora Personal Negra,1.0,Licuadora / Extractor,159900,89900
 2026-12-17,Falabella,Directo (1P),Falabella,Oster,64224444,Licuadora Oster® 6 Velocidades 800 W,1.0,Licuadora / Extractor,239900,219900
 2026-12-17,Falabella,Directo (1P),Falabella,Imusa,73297325,Licuadora Ultraforce Cook |10 programas automáticos| 1400 Watts | Capacidad 2 Lt,2.0,Licuadora / Extractor,899900,649900
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Imusa,73265333,Licuadora Profesional Ultraforce 2X Negra + Picatodo,1.0,Licuadora / Extractor,569900,389000
+2026-12-17,Falabella,Directo (1P),Falabella,Oster,64224444,Licuadora Oster® 6 Velocidades 800 W,1.0,Licuadora / Extractor,239900,219900
+2026-12-17,Falabella,Marketplace (3P),Tech Market,Nutribullet,153027574,Licuadora Personal Magic Bullet 11 Piezas – Compacta y Multifuncional,1.0,Licuadora / Extractor,399900,239900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Ehommer,Black+Decker,124844170,"Licuadora Black + Decker DuraPro de 1,25 Lt Vaso Vidrio 10 V BLBD210B",1.2,Licuadora / Extractor,220000,115000
 2026-12-17,Falabella,Directo (1P),Falabella,Kitchenaid,73060995,Licuadora de mano de inmersion 180 W 2 velocidades,1.0,Licuadora / Extractor,379900,325900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,145256070,Licuadora y Procesador de Alimentos Sistema de Cocina,1.0,Licuadora / Extractor,999900,329900
@@ -3400,6 +3650,7 @@
 2026-12-17,Falabella,Directo (1P),Falabella,Holstein,73134778,Licuadoras Housewares 300 W 2 Velocidades,1.0,Licuadora / Extractor,149900,80900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,132272788,Licuadora Ultra Profesional Automática de 1800 W Super Potente,1.0,Licuadora / Extractor,1999900,999900
 2026-12-17,Falabella,Marketplace (3P),Comercializadora Sistemas P & A,Ninja,156878970,Licuadora Ultracrush Bp201 1000w Negro,1.0,Licuadora / Extractor,780000,680900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,124828747,Licuadora Profesional con 2 Vasos 1100 Watts,1.0,Licuadora / Extractor,1599900,789900
 2026-12-17,Falabella,Marketplace (3P),Ehommer,Ninja,143980251,Licuadora Profesional de 1000 W Color Negro/Plata,1.0,Licuadora / Extractor,580000,470000
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Oster,151224732,Licuadora Reversible Negra,1.0,Licuadora / Extractor,288800,288800
@@ -3407,6 +3658,15 @@
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,139933637,Licuadora 1800 Watts Blendsense para Batidos,1.0,Licuadora / Extractor,699900,599900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,132584783,Licuadora Recargable Personal Profesional Inalámbrica 532 ml.,1.0,Licuadora / Extractor,649900,389900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,122829204,Licuadora Profesional Plus Con Auto Iq 1400 W Ultra Potente,1.0,Licuadora / Extractor,1599900,579900
+=======
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Oster,148766868,Licuadora Control de Perilla Oster® con Vaso de Plástico,1.0,Licuadora / Extractor,138800,138800
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,124828747,Licuadora Profesional con 2 Vasos 1100 Watts,1.0,Licuadora / Extractor,1599900,789900
+2026-12-17,Falabella,Marketplace (3P),Ehommer,Ninja,143980251,Licuadora Profesional de 1000 W Color Negro/Plata,1.0,Licuadora / Extractor,580000,470000
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,124318661,Licuadora Profesional de Alta Potencia 1000 W.,1.0,Licuadora / Extractor,699900,489900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,122829204,Licuadora Profesional Plus Con Auto Iq 1400 W Ultra Potente,1.0,Licuadora / Extractor,1599900,579900
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,139933637,Licuadora 1800 Watts Blendsense para Batidos,1.0,Licuadora / Extractor,699900,599900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,132584783,Licuadora Recargable Personal Profesional Inalámbrica 532 ml.,1.0,Licuadora / Extractor,649900,389900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Directo (1P),Falabella,Oster,64224442,Licuadora Oster® Reversible Touch Screen 3 velocidades 1000 W,1.0,Licuadora / Extractor,497900,419000
 2026-12-17,Falabella,Marketplace (3P),Cova Elegant Sas,Ninja,158444184,SmoothieiQ Licuadora con 3 Funciones 1 200 W CO750BPTLA,1.0,Licuadora / Extractor,506000,506000
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,133289590,Licuadora Profesional Plus Con Auto Iq 1400 W Ultra Potente,1.0,Licuadora / Extractor,1599900,579900
@@ -3419,6 +3679,10 @@
 2026-12-17,Falabella,Marketplace (3P),Llevame On Line Colombia,Waer,153137260,Mini Licuadora Doble Vaso Calidad Premium,1.0,Licuadora / Extractor,67000,54900
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Kalley,127668656,Licuadora personal k-mvl700 plateado,1.0,Licuadora / Extractor,321900,177900
 2026-12-17,Falabella,Marketplace (3P),Aquishop,Oster,158478021,Licuadora Classic con control de perilla 3 velocidades 1.25L,1.2,Licuadora / Extractor,519900,298900
+<<<<<<< HEAD
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Imusa,73297325,Licuadora Ultraforce Cook |10 programas automáticos| 1400 Watts | Capacidad 2 Lt,2.0,Licuadora / Extractor,899900,649900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Ventas Varias,Black+Decker,156600004,Licuadora Black + Decker Durapro,1.0,Licuadora / Extractor,350000,196000
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,118663096,Licuadora 2.2 Lts 10 Velocidades InfinyforceXL Negro,2.2,Licuadora / Extractor,279900,169900
 2026-12-17,Falabella,Directo (1P),Falabella,Oster,28782766,Licuadora Xpert Series 1100W 3 Velocidades,1.0,Licuadora / Extractor,799900,619900
@@ -3426,7 +3690,10 @@
 2026-12-17,Falabella,Directo (1P),Falabella,Hamilton Beach,73619265,Licuadora PowerBlend Duo 54505J con vaso personal para llevar. 12 funciones 825 watts de potencia,1.0,Licuadora / Extractor,379900,224900
 2026-12-17,Falabella,Marketplace (3P),Importadora Damak Sas,Sankey,154752181,LICUADORA BLENDER,1.0,Licuadora / Extractor,180000,180000
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Imusa,119364641,Licuadora powermix glass blanco,1.0,Licuadora / Extractor,198900,116900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Tech Market,Nutribullet,153027574,Licuadora Personal Magic Bullet 11 Piezas – Compacta y Multifuncional,1.0,Licuadora / Extractor,399900,239900
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Imusa,156959498,Licuadora Powermix Glass 5 Velocidades,1.0,Licuadora / Extractor,203900,119900
 2026-12-17,Falabella,Marketplace (3P),Grupo Litoral S.a.s,Universal,160094970,"Licuadora 1,7 Litros Platinium",1.7,Licuadora / Extractor,240000,199900
 2026-12-17,Falabella,Marketplace (3P),Lgb Shop,Electrolux,137836706,Licuadora EBS20 Negra,1.0,Licuadora / Extractor,241000,169000
@@ -3461,8 +3728,13 @@
 2026-12-17,Falabella,Marketplace (3P),P & N Compustar Ltda,Ninja,161066755,"Licuadora y procesador Deluxe Kitchen System CO905KS de 2,6 L con dos vasos",2.6,Licuadora / Extractor,1144900,995900
 2026-12-17,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,137988423,Batidora Licuadora De Mano Inmersión Con Recipiente 600ml,1.0,Licuadora / Extractor,236990,129990
 2026-12-17,Falabella,Marketplace (3P),Electroestufas.,Oster,159659783,Tarjeta para Licuadora Brly,1.0,Licuadora / Extractor,209115,209115
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,155820513,Licuadora Y Picatodo Multiusos 2en1 600w 3 Velocida - Vidrio,1.0,Licuadora / Extractor,329900,217500
 2026-12-17,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,155820610,Licuadora Y Picatodo Multiusos 2en1 600w 3 Velocida - Vidrio,1.0,Licuadora / Extractor,329900,217500
+=======
+2026-12-17,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,155820610,Licuadora Y Picatodo Multiusos 2en1 600w 3 Velocida - Vidrio,1.0,Licuadora / Extractor,329900,217500
+2026-12-17,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,155820513,Licuadora Y Picatodo Multiusos 2en1 600w 3 Velocida - Vidrio,1.0,Licuadora / Extractor,329900,217500
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Pineda Store,Nobelsound,148292718,Licuadora Y Picatodo Multiusos 2en1 600w 3 Velocidades - Vidrio,1.0,Licuadora / Extractor,329900,217500
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Kitchenaid,149420996,Licuadora pure power 2l negro,2.0,Licuadora / Extractor,699900,435900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Kitchenaid,149420997,Licuadora Pure Power 2Litros Rojo,2.0,Licuadora / Extractor,699900,435900
@@ -3477,9 +3749,15 @@
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,133411752,Licuadora Powermix Glass 2 Velocidades + Función de pulso 550 Watts Negra,1.0,Licuadora / Extractor,219900,109900
 2026-12-17,Falabella,Marketplace (3P),Llevame On Line Colombia,Sky,151916884,"Licuadora Original RAF 1.5Litro, 5 Vel Vaso De Vidrio",1.5,Licuadora / Extractor,290000,239900
 2026-12-17,Falabella,Marketplace (3P),Llevame On Line,Sky,151916460,"Licuadora Original RAF1.5Litro, 5 Vel. Vaso De Vidrio",1.5,Licuadora / Extractor,270000,239900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Electroestufas.,Imusa,159947932,Suiche para Licuadora Powermix 5 Velocidades,1.0,Licuadora / Extractor,48465,48465
 2026-12-17,Falabella,Marketplace (3P),Grupo Litoral S.a.s,Imusa,139853652,Licuadora de Mano Turbomix 200 Watts,1.0,Licuadora / Extractor,180000,149900
 2026-12-17,Falabella,Marketplace (3P),Real Tex Home,Hamilton Beach,155177107,Licuadora De 10 Velocidades 50167,1.0,Licuadora / Extractor,189900,189900
+=======
+2026-12-17,Falabella,Marketplace (3P),Real Tex Home,Hamilton Beach,155177107,Licuadora De 10 Velocidades 50167,1.0,Licuadora / Extractor,189900,189900
+2026-12-17,Falabella,Marketplace (3P),Electroestufas.,Imusa,159947932,Suiche para Licuadora Powermix 5 Velocidades,1.0,Licuadora / Extractor,48465,48465
+2026-12-17,Falabella,Marketplace (3P),Grupo Litoral S.a.s,Imusa,139853652,Licuadora de Mano Turbomix 200 Watts,1.0,Licuadora / Extractor,180000,149900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Continente Sas,Hamilton Beach,139400380,Licuadora de Inmersión Professional 59750,1.0,Licuadora / Extractor,379900,269900
 2026-12-17,Falabella,Marketplace (3P),Electroestufas.,Imusa,159916648,Tarjeta Principal para Licuadora Infiny Force Automatic,1.0,Licuadora / Extractor,121365,121365
 2026-12-17,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,128145769,Batidora Licuadora De Mano Eléctrica Inmersión Buma Bm-1980,1.0,Licuadora / Extractor,218990,119990
@@ -3505,6 +3783,7 @@
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503005,Licuadora Clásica Blst4655,1.0,Licuadora / Extractor,439990,439990
 2026-12-17,Falabella,Marketplace (3P),Entorno A & C Sas,Home Elements,148529688,LICUADORA MEGA FORCE JARRA POLICARBONATO 1500W,1.0,Licuadora / Extractor,599900,599900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Finlandek,143742180,Licuadora SuperTrituradora 8 Velocidades 700 W.,1.0,Licuadora / Extractor,399900,229900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,154900269,Licuadora Personal con 2 Vasos de 414 ml,1.0,Licuadora / Extractor,419900,179900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,132584875,Licuadora Personal de 414 ml Rosa,1.0,Licuadora / Extractor,419900,159900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Oster,155833172,Licuadora Profesional Automática 1500W 2 Litros Extreme Mix.,2.0,Licuadora / Extractor,1599900,649900
@@ -3523,10 +3802,31 @@
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503012,Licuadora Clasica Con Vaso Plastico,1.0,Licuadora / Extractor,389990,389990
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503000,Licuadora Clasica 125 Ltrs Gris,1.0,Licuadora / Extractor,394990,394990
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503007,Licuadora Clasica Con Vaso Metalico,1.0,Licuadora / Extractor,449990,449990
+=======
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Nex,123234597,Licuadora Ultra Potente de 10 velocidades + Pulso,1.0,Licuadora / Extractor,449900,169900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Universal,146620466,Licuadora Ultra y Procesador de Alimentos de 600 W,1.0,Licuadora / Extractor,899900,349900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,132584875,Licuadora Personal de 414 ml Rosa,1.0,Licuadora / Extractor,419900,159900
+2026-12-17,Falabella,Marketplace (3P),Azucena Diaz Ayala,Sokany,156467913,LICUADORA 03053,1.0,Licuadora / Extractor,645900,544900
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503042,Licuadora Reversible Modelo 2021,1.0,Licuadora / Extractor,619990,619990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151502997,Licuadora Clasica - Vaso De Vidrio E,1.0,Licuadora / Extractor,349990,349990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151502987,Licuadora - Motor Original,1.0,Licuadora / Extractor,164990,164990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503040,Licuadora Reversible Brly07-z00,1.0,Licuadora / Extractor,599970,599970
+2026-12-17,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,156800613,Licuadora Personal Con Vasos Para Smoothies,1.0,Licuadora / Extractor,229900,149400
+2026-12-17,Falabella,Marketplace (3P),Swar Group,Nobelsound,156827647,Licuadora 2 Velocidades para Cocina,1.0,Licuadora / Extractor,379900,246900
+2026-12-17,Falabella,Marketplace (3P),Maeko Shop,Oster,129017405,Licuadora Cromada 3 Velocidades 4655,1.0,Licuadora / Extractor,449900,329900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,130166374,Licuadora Trituradora y Pulverizadora de Hielo de 700W,1.0,Licuadora / Extractor,749900,259900
+2026-12-17,Falabella,Marketplace (3P),Ehommer,Plus Solutions,130003693,Licuadora Profesional OnOff de 3 Litros 2200 Watts RP1998,3.0,Licuadora / Extractor,620000,469000
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503012,Licuadora Clasica Con Vaso Plastico,1.0,Licuadora / Extractor,389990,389990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503000,Licuadora Clasica 125 Ltrs Gris,1.0,Licuadora / Extractor,394990,394990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151502978,Licuadora Con Vaso Metalico - Kaliman,1.0,Licuadora / Extractor,299990,299990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503007,Licuadora Clasica Con Vaso Metalico,1.0,Licuadora / Extractor,449990,449990
+2026-12-17,Falabella,Marketplace (3P),Pineda Store,Nobelsound,156822995,Licuadora Turbo 500W Vaso de Vidrio,1.0,Licuadora / Extractor,379900,246900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503027,Licuadora Cup Glass Jar,1.0,Licuadora / Extractor,134990,134990
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503034,Licuadora Original Con Vaso En Plastico,1.0,Licuadora / Extractor,329970,329970
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503061,Licuadora Xpert Series - Cuchilla Original,1.0,Licuadora / Extractor,199990,199990
 2026-12-17,Falabella,Marketplace (3P),Swar Group,Nobelsound,155820641,Licuadora Manual De Inmersión 300w Blanca,1.0,Licuadora / Extractor,119900,76700
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148418458,Licuadora Personal,1.0,Licuadora / Extractor,429870,429870
 2026-12-17,Falabella,Directo (1P),Falabella,Xiaomi,6808513,Licuadora personal mijia,1.0,Licuadora / Extractor,160000,160000
 2026-12-17,Falabella,Marketplace (3P),Basar,Sokany,150921556,Licuadora 3 En 1,1.0,Licuadora / Extractor,420000,310000
@@ -3550,6 +3850,32 @@
 2026-12-17,Falabella,Marketplace (3P),Home Supplier Sas,Whiteline,144235952,LICUADORA PROFESIONAL PERSONAL 2 VASOS,1.0,Licuadora / Extractor,320000,139900
 2026-12-17,Falabella,Marketplace (3P),Technologya Mg,Sokany,157824332,Licuadora 4 En 1 800w,1.0,Licuadora / Extractor,197000,159000
 2026-12-17,Falabella,Marketplace (3P),Bloopia Store,Oster,158596953,Licuadora Vortex 800W Vaso Vidrio 1.6L Negra,1.6,Licuadora / Extractor,648990,450300
+=======
+2026-12-17,Falabella,Marketplace (3P),Basar,Sokany,150921556,Licuadora 3 En 1,1.0,Licuadora / Extractor,420000,310000
+2026-12-17,Falabella,Marketplace (3P),Magic Hogar,Oster,157930856,Licuadora Clásica Cromada,1.0,Licuadora / Extractor,415900,415900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148418458,Licuadora Personal,1.0,Licuadora / Extractor,429870,429870
+2026-12-17,Falabella,Directo (1P),Falabella,Xiaomi,6808513,Licuadora personal mijia,1.0,Licuadora / Extractor,160000,160000
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,141997884,Licuadora con Sistema Wave Action de 650 W.,1.0,Licuadora / Extractor,599900,189900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,154900269,Licuadora Personal con 2 Vasos de 414 ml,1.0,Licuadora / Extractor,419900,179900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,143556163,Licuadora Sistema 3 en 1 Pro Con Exprimidor 825 W.,1.0,Licuadora / Extractor,1199900,489900
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151502995,Licuadora Clásica - Modelo 4655 - Vaso Metalico,1.0,Licuadora / Extractor,429990,429990
+2026-12-17,Falabella,Marketplace (3P),Swar Group,Nobelsound,155820645,Licuadora Con Jarra De Vidrio Y Molino De Café Especias,1.0,Licuadora / Extractor,329900,217500
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503018,Licuadora Clasica Con Vaso Termoresistente Boroclass,1.0,Licuadora / Extractor,429990,429990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503038,Licuadora Reversible Blstpyg1209b - Vaso De 2 Litros,2.0,Licuadora / Extractor,449990,449990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503014,Licuadora Clasica Con Vaso Termoresistente Boroclass,1.0,Licuadora / Extractor,439990,439990
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503025,Licuadora Con Tecnología Reversible Modelo 2021,1.0,Licuadora / Extractor,599970,599970
+2026-12-17,Falabella,Marketplace (3P),America Store,Imusa,150082235,Licuadora Powermix Glass 2 Velocidades Gris,1.0,Licuadora / Extractor,209900,167920
+2026-12-17,Falabella,Marketplace (3P),Lemond,Sokany,158123146,Licuadora 1.6litros 2en1 Profesional Molino De Café Práctico,1.6,Licuadora / Extractor,231885,149900
+2026-12-17,Falabella,Marketplace (3P),52 Bits,One Pixel,133340930,Mini Licuadora Personal Con Copa Deportiva Recargable,1.0,Licuadora / Extractor,69900,49900
+2026-12-17,Falabella,Marketplace (3P),America Store,Imusa,150083001,Licuadora Powermix Glass 2 Velocidades Blanco,1.0,Licuadora / Extractor,209900,167920
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,148599954,Licuadora Picadora de Hielo Azul,1.0,Licuadora / Extractor,374860,374860
+2026-12-17,Falabella,Marketplace (3P),Technologya Mg,Sokany,157824308,Licuadora 4 En 1 800w,1.0,Licuadora / Extractor,190000,160000
+2026-12-17,Falabella,Marketplace (3P),Multitienda Express,Sokany,157174762,Licuadora 4 En 1 800w,1.0,Licuadora / Extractor,190000,165000
+2026-12-17,Falabella,Marketplace (3P),Technologya Mg,Sokany,157824332,Licuadora 4 En 1 800w,1.0,Licuadora / Extractor,197000,159000
+2026-12-17,Falabella,Marketplace (3P),Home Supplier Sas,Whiteline,144235952,LICUADORA PROFESIONAL PERSONAL 2 VASOS,1.0,Licuadora / Extractor,320000,139900
+2026-12-17,Falabella,Marketplace (3P),Bloopia Store,Oster,158596953,Licuadora Vortex 800W Vaso Vidrio 1.6L Negra,1.6,Licuadora / Extractor,648990,450300
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,151503002,Licuadora Clasica 125 Ltrs Gris - Vaso De Vidrio E,1.0,Licuadora / Extractor,409990,409990
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Directo (1P),Falabella,Oster,73369676,Cafetera de Espresso Perfect Brew | con Molinillo de Muelas | Tubo de Vapor Tempsense | Porta filtro de 58 mm,1.0,Cafetera,2749900,1849900
 2026-12-17,Falabella,Directo (1P),Falabella,Ninja,73662696,"Cafetera Espresso Luxe Café ES601 3 en 1| Molinillo Integrado, Cold Brew y Espumador Automático",1.0,Cafetera,2999900,1999900
 2026-12-17,Falabella,Directo (1P),Falabella,Recco,883275754,Cafetera de filtro negra para 6 tazas.,1.0,Cafetera,99900,49900
@@ -3610,14 +3936,20 @@
 2026-12-17,Falabella,Marketplace (3P),Stiven Universe,Home Elements,154721326,Cafetera Eléctrica 12 Tazas Vidrio,1.0,Cafetera,196500,178000
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Black+Decker,119410619,Cafetera Black+Decker 5 Tazas Compacta Negra con Filtro CM0701B,1.0,Cafetera,129900,89900
 2026-12-17,Falabella,Marketplace (3P),Gseb Andean S.a.,Imusa,119276768,Cafetera 6 tazas cafe city,1.0,Cafetera,144900,89900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Kalley,135884199,Cafetera Basica 10 Tazas K-CN10 negro,1.0,Cafetera,120900,75900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Krups,144834694,Cafetera Espressería Sensation Semiautomática 1.7 Litros,1.7,Cafetera,3999900,2699900
+=======
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Krups,144834694,Cafetera Espressería Sensation Semiautomática 1.7 Litros,1.7,Cafetera,3999900,2699900
+2026-12-17,Falabella,Marketplace (3P),K-tienda,Kalley,135884199,Cafetera Basica 10 Tazas K-CN10 negro,1.0,Cafetera,120900,75900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,128760493,Cafetera Eléctrica Digital de 10 Tazas,1.0,Cafetera,799900,349900
 2026-12-17,Falabella,Marketplace (3P),Variedades Rausang,Kalley,152353341,Cafetera Digital 10 Tazas Kmcmd,1.0,Cafetera,158900,158900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Wurden,142860767,Cafetera Eléctrica W Cm-Capuccino,1.0,Cafetera,599900,499900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,149420981,Cafetera Espresso Luxe Es601 Molino Integrado Cold Brew y Espumador de Leche,1.0,Cafetera,2999900,2099900
 2026-12-17,Falabella,Marketplace (3P),Ehommer,Black+Decker,132655877,Cafetera de 12 Tazas Digital Programable CM1110B-LA,1.0,Cafetera,230000,153000
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Imusa,128335216,Cafetera 6 tazas café city - negro,1.0,Cafetera,142900,83900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,142053722,Cafetera Profesional de 42 Tazas Preparación Rápida,1.0,Cafetera,899900,379900
 2026-12-17,Falabella,Marketplace (3P),Commagicsas,Multilaser,154915448,Cafetera 500w + 2 Tazas Incluidas Multi Be009USA,1.0,Cafetera,89900,89900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Black+Decker,122446106,Cafetera Eléctrica BLACK+DECKER 12 Tazas Filtro Permanente CM0916B,1.0,Cafetera,139900,124900
@@ -3625,6 +3957,14 @@
 2026-12-17,Falabella,Marketplace (3P),Ehommer,Black+Decker,154757646,Cafetera Eléctrica Vortex de 12 Tazas con Filtro CM0916B,1.0,Cafetera,195000,129500
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Black+Decker,142505157,Cafetera SemiAutomática Esspreso y Capuccino Doble BlackandDecker,1.0,Cafetera,1499900,789900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,123300756,Máquina Cafetera Automática Esspreso y Capuccino Doble,1.0,Cafetera,1499900,679900
+=======
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,123300756,Máquina Cafetera Automática Esspreso y Capuccino Doble,1.0,Cafetera,1499900,679900
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Black+Decker,122446106,Cafetera Eléctrica BLACK+DECKER 12 Tazas Filtro Permanente CM0916B,1.0,Cafetera,139900,124900
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Kitchenaid,133625453,Cafetera Digital de Goteo 12 Tazas Negro,1.0,Cafetera,499900,469900
+2026-12-17,Falabella,Marketplace (3P),Ehommer,Black+Decker,154757646,Cafetera Eléctrica Vortex de 12 Tazas con Filtro CM0916B,1.0,Cafetera,195000,129500
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,142053722,Cafetera Profesional de 42 Tazas Preparación Rápida,1.0,Cafetera,899900,379900
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Universal,146595568,Cafetera Eléctrica Moka Esspreso 6 Tazas Apagado Automático,1.0,Cafetera,699900,219900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Ehommer,Kalley,153311620,Cafetera Basica de 10 Tazas Negro K-CN10,1.0,Cafetera,142000,81000
 2026-12-17,Falabella,Marketplace (3P),One Pixel Co,One Pixel,152447281,Maquina Cafetera Expresso Con Espumador De Leche Profesional,1.0,Cafetera,799900,470900
 2026-12-17,Falabella,Marketplace (3P),Continente Sas,Hamilton Beach,158864848,Cafetera Programable 12 Tazas Para Cafe Frio Y Caliente Pantalla Tactil,1.0,Cafetera,259900,194900
@@ -3637,6 +3977,7 @@
 2026-12-17,Falabella,Marketplace (3P),Aucasttechnology,De'Longhi,147461889,Cafetera automática Magnifica Evo café expreso con espumador,1.0,Cafetera,5400000,3949000
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Imusa,150380452,Cafetera Expreso Súbito 4 Tazas Negro 8010001291,1.0,Cafetera,344900,269900
 2026-12-17,Falabella,Marketplace (3P),K-tienda,Kalley,119364727,Cafetera 4tazas k-mcm4n negro,1.0,Cafetera,113900,67900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Continente Sas,Hamilton Beach,158914102,Cafetera Espresso 40731 15 Bares Con Espumado,1.0,Cafetera,649900,449900
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Universal,146595568,Cafetera Eléctrica Moka Esspreso 6 Tazas Apagado Automático,1.0,Cafetera,699900,219900
 2026-12-17,Falabella,Directo (1P),Falabella,Krups,72807854,Cafetera profesional Expressería Evidence | Panel táctil | 12 Bebidas programables | Molino integrado,1.0,Cafetera,4784900,3999000
@@ -3647,17 +3988,37 @@
 2026-12-17,Falabella,Marketplace (3P),Ac La  Montana,Kalley,159284557,CAFETERA PARA HACER CAFE,1.0,Cafetera,96800,89900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Otra,129754067,Cafetera de Una Sola Porción Evergreen Keurig,1.0,Cafetera,609900,609900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,129754087,Cafetera de Una Sola Porción,1.0,Cafetera,769900,769900
+=======
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Black+Decker,142505157,Cafetera SemiAutomática Esspreso y Capuccino Doble BlackandDecker,1.0,Cafetera,1499900,789900
+2026-12-17,Falabella,Marketplace (3P),Continente Sas,Hamilton Beach,158914102,Cafetera Espresso 40731 15 Bares Con Espumado,1.0,Cafetera,649900,449900
+2026-12-17,Falabella,Marketplace (3P),Mundial De Mercancias S.a.s.,Bigcenter,158461931,Jarra Tetera Hervidor Calentadora De Agua Eléctrica Cocina Contemporánea Café Té en Acero Inoxidable,1.0,Ollas / Hervidor,129900,46900
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Recco,153330124,Cafetera con Filtro 18 Tazas CM1449,1.0,Cafetera,99900,99900
+2026-12-17,Falabella,Directo (1P),Falabella,Black+Decker,73662702,Máquina de Espresso Black+Decker CafeCrema EM0412,1.0,Cafetera,959900,699900
+2026-12-17,Falabella,Marketplace (3P),Electroestufas.,Oster,156607240,Jarra para Cafetera 12 Tazas Modelo Nuevo,1.0,Cafetera,122713,122713
+2026-12-17,Falabella,Marketplace (3P),Ac La  Montana,Kalley,159284557,CAFETERA PARA HACER CAFE,1.0,Cafetera,96800,89900
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,129754087,Cafetera de Una Sola Porción,1.0,Cafetera,769900,769900
+2026-12-17,Falabella,Marketplace (3P),Homecenter,Otra,129754067,Cafetera de Una Sola Porción Evergreen Keurig,1.0,Cafetera,609900,609900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146641765,Cafetera de Gran Capacidad 40 Tazas,1.0,Cafetera,766000,766000
 2026-12-17,Falabella,Marketplace (3P),Tecnosoluciones.,Home Elements,148369585,Jarra para cafetera HE7025HECM9420,1.0,Cafetera,50000,50000
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Otra,129754020,Cafetera de Una Sola Porción Keuring Preparacion Caliente,1.0,Cafetera,499900,499900
 2026-12-17,Falabella,Marketplace (3P),Tecnosoluciones.,Kalley,148343814,Jarra Para Cafetera K-CM500K Original,1.0,Cafetera,47000,47000
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Otra,129753950,Cafetera de Una Sola Porción para Keurig K-min,1.0,Cafetera,719900,719900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,160047065,Jarra Para Cafetera Oster 12 Tazas Compatible BVSTDCDW12B,1.0,Cafetera,64900,64900
 2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,160046889,Jarra Para Cafetera Oster 12 Tazas Compatible BVSTDC4403,1.0,Cafetera,64900,64900
+=======
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,160046889,Jarra Para Cafetera Oster 12 Tazas Compatible BVSTDC4403,1.0,Cafetera,64900,64900
+2026-12-17,Falabella,Marketplace (3P),Innova Store,Oster,160047065,Jarra Para Cafetera Oster 12 Tazas Compatible BVSTDCDW12B,1.0,Cafetera,64900,64900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Todo En Casa A Un Click,Sokany,155842286,Cafetera De Goteo Eléctrica Moderna Para Café Recién Hecho,1.0,Cafetera,234900,140900
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146642121,Cafetera de Gran Capacidad 45 Tazas Doble Dispensador,1.0,Cafetera,538000,538000
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,155056360,Cafetera de filtro KRUPS Simply Brew to go Inox,1.0,Cafetera,415980,415980
 2026-12-17,Falabella,Marketplace (3P),Mundial De Mercancias S.a.s.,Bigcenter,151820446,Cafetera Artesanal Goteo Chemex Vidrio Borosilicato 400ml,1.0,Cafetera,136900,72900
+<<<<<<< HEAD
+=======
+2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Universal,129215730,Cafetera Personal de 1 solo Toque con Taza de Acero Inox,1.0,Cafetera,399900,149900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Yunata Essentials,Sokany,155842278,Cafetera De Goteo Con Indicador De Nivel De Agua 1v,1.0,Cafetera,234900,140900
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Imusa,155055095,Cafetera de filtro Perfectta 6 Tazas Acero Inoxidable Plateada,1.0,Cafetera,279854,279854
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153384888,Cafetera para Espresso de de 15 Bares.,1.0,Cafetera,939900,939900
@@ -3676,7 +4037,11 @@
 2026-12-17,Falabella,Marketplace (3P),Wijusas,Sankey,155726313,Cafetera de goteo CM - 1228 - 12 tazas. 800 W,1.0,Cafetera,200000,142900
 2026-12-17,Falabella,Marketplace (3P),Real Tex Home,Hamilton Beach,121757357,Cafetera para Espresso y Capuchino 40792,1.0,Cafetera,1075000,1075000
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,142460065,Cafetera Profesional con Moledor de Café 42 Tazas,1.0,Cafetera,1299900,489900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Jesucristo Electro,Universal,129215730,Cafetera Personal de 1 solo Toque con Taza de Acero Inox,1.0,Cafetera,399900,149900
+=======
+2026-12-17,Falabella,Directo (1P),Falabella,Krups,72807854,Cafetera profesional Expressería Evidence | Panel táctil | 12 Bebidas programables | Molino integrado,1.0,Cafetera,4784900,3999000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Nespresso,119409256,Cafetera Lattisima One Black,1.0,Cafetera,1468900,1027900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Nespresso,122447014,Cafetera Lattisima One White,1.0,Cafetera,1468900,1027900
 2026-12-17,Falabella,Marketplace (3P),Idea Colombia S.a.s,De'Longhi,149736880,Cafetera Especialista Arte EVO,1.0,Cafetera,4499900,4499900
@@ -3687,7 +4052,10 @@
 2026-12-17,Falabella,Marketplace (3P),Hometec Store,Oster,160874027,Cafetera 5 tazas 2217254 Negro,1.0,Cafetera,149900,94900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Nespresso,119411388,Cafetera Essenza Mini Negro + Espumador de Leche,1.0,Cafetera,881900,616900
 2026-12-17,Falabella,Marketplace (3P),Lisertec,Oster,153177422,Cafetera 12 tazas 2217256 Negro,1.0,Cafetera,209900,149900
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Electroferia De La Carrera 13 Sas,Oster,145180314,Cafetera 12 Tazas 900W BVSTDCS121B Negro,1.0,Cafetera,249900,172300
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Nespresso,146750079,"Cafetera Inissia 0,7 Litros Con Espumador de Leche Negro",0.7,Cafetera,791900,553900
 2026-12-17,Falabella,Marketplace (3P),Two Home,Oster,156332359,"Cafetera, 5 Tazas de Capacidad, con Filtro Reutilizable, Botón con Luz de Encendido y Apagado, Color Negro",1.0,Cafetera,140000,140000
 2026-12-17,Falabella,Marketplace (3P),Mi Tata,Oster,130673920,CAFETERA 12 TAZAS R E F . B V S T D C S 1 2 B,1.0,Cafetera,290000,226500
@@ -3710,15 +4078,23 @@
 2026-12-17,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,157428865,Cafetera Chemex Método Filtrado 800 Ml Vidrio Borosilicato,1.0,Cafetera,219990,120990
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Krups,155091340,Cafetera Espresso Authentic+ Acero Inoxidable 15 Bares de Presión,1.0,Cafetera,1587990,1587990
 2026-12-17,Falabella,Marketplace (3P),Stiven Universe,Kalley,151909675,Cafetera Percoladora 6 Tazas ✨,1.0,Cafetera,120000,105500
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146652719,Cafetera Programable Fácil Acceso 12 Tazas,1.0,Cafetera,937600,937600
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146651758,Cafetera Programable Fácil Acceso 12 Tazas,1.0,Cafetera,1245000,1245000
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,150021659,Cafetera 12 tazas Negro,1.0,Cafetera,377860,377860
 2026-12-17,Falabella,Marketplace (3P),Multitienda Express,Home Elements,154462650,Cafetera 6 Tazas Con Jarra De Vidrio,1.0,Cafetera,189900,119900
+=======
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146651758,Cafetera Programable Fácil Acceso 12 Tazas,1.0,Cafetera,1245000,1245000
+2026-12-17,Falabella,Marketplace (3P),Multitienda Express,Home Elements,154462650,Cafetera 6 Tazas Con Jarra De Vidrio,1.0,Cafetera,189900,119900
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,150021659,Cafetera 12 tazas Negro,1.0,Cafetera,377860,377860
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146652719,Cafetera Programable Fácil Acceso 12 Tazas,1.0,Cafetera,937600,937600
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),America Store,Imusa,155163311,Cafetera Programable De Filtro 14 Tazas Grand Cafe+ Pl,1.0,Cafetera,364900,310165
 2026-12-17,Falabella,Marketplace (3P),America Store,Imusa,151889707,Cafetera Cafe City 6 Tazas 0.9L Color Negro,0.9,Cafetera,144900,124614
 2026-12-17,Falabella,Marketplace (3P),Afm Colombia Sas,Afm,156159723,Cafetera Prensa Francesa Manual Para Té O Café De 1000 Ml + Molino de cafe,1.0,Cafetera,75000,75000
 2026-12-17,Falabella,Marketplace (3P),Comercializadora Lyfosmart Sas,Kalley,154376355,Cafetera 12 Tazas K-CM500K Negra,1.0,Cafetera,235000,185000
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147196697,Cafetera Jarra de Vidrio12 Tazas y Filtro,1.0,Cafetera,487800,487800
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),More Products,Tezzio,122559152,Cafetera Con Filtro Removible 6 Tazas,1.0,Cafetera,109900,76900
 2026-12-17,Falabella,Marketplace (3P),Jl Lujo,Imusa,151346584,"Cafetera 6 Tazas, Color Negro 110v",1.0,Cafetera,199900,139900
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147197600,"Cafetera Programable 12 tazas, Filtro",1.0,Cafetera,627990,627990
@@ -3731,15 +4107,36 @@
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148597855,Cafetera 12 Tazas Goteo Mejorado En Vórtice,1.0,Cafetera,578970,578970
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146622250,Cafetera programable Bold Brew de 12 tazas,1.0,Cafetera,937600,937600
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147156632,Cafetera Tecnología Vortex filtro 12 Tazas,1.0,Cafetera,677850,677850
+=======
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147197600,"Cafetera Programable 12 tazas, Filtro",1.0,Cafetera,627990,627990
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147196580,Cafetera individual con taza térmica,1.0,Cafetera,387800,387800
+2026-12-17,Falabella,Marketplace (3P),More Products,Tezzio,122559152,Cafetera Con Filtro Removible 6 Tazas,1.0,Cafetera,109900,76900
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147196873,Cafetera Programable 12 Tazas + filtro,1.0,Cafetera,497300,497300
+2026-12-17,Falabella,Marketplace (3P),Jl Lujo,Imusa,151346584,"Cafetera 6 Tazas, Color Negro 110v",1.0,Cafetera,199900,139900
+2026-12-17,Falabella,Marketplace (3P),Stiven Universe,Home Elements,154722794,Cafetera Eléctrica 10 Tazas Jarra En Acero,1.0,Cafetera,320000,258000
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153719477,Cafetera Programable Capacidad para 12 tazas Hamilton Beach®,1.0,Cafetera,399890,399890
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146622250,Cafetera programable Bold Brew de 12 tazas,1.0,Cafetera,937600,937600
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146624207,Cafetera FlexBrew® Advanced 5 en 1,1.0,Cafetera,1452000,1452000
+2026-12-17,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147156632,Cafetera Tecnología Vortex filtro 12 Tazas,1.0,Cafetera,677850,677850
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Black+Decker,148597855,Cafetera 12 Tazas Goteo Mejorado En Vórtice,1.0,Cafetera,578970,578970
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Llevame On Line,Sky,144769286,Cafetera Prensa Francesa 1000 Ml Embolo Acero Inoxida,1.0,Cafetera,57800,48900
 2026-12-17,Falabella,Marketplace (3P),Azucena Diaz Ayala,Oster,131924178,Cafetera Espresso R E F . B V S T E M 3 3 0 0,1.0,Cafetera,580000,475900
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Oster,153382741,"Cafetera Compacta Oster, Prepara 2 Espressos, 15 Bar, Tubo Vapor Y Espumosa para Capuccinos y Lattes",1.0,Cafetera,558800,558800
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153465815,Cafetera con Filtro de 12 tazas y Jarra de Vidrio,1.0,Cafetera,277890,277890
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Ecommerce Innova,Chemex,160072735,Cafetera Clásica De Vidrio Para Café Por Goteo 6 Tazas CM-6A,1.0,Cafetera,494340,420189
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153420543,Cafetera BrewStation® Dispensadora 12 tazas 47380 Negra,1.0,Cafetera,487900,487900
 2026-12-17,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153466329,Cafetera Eléctrica 42 tazas Acero Inoxidable tipo Greca,1.0,Cafetera,467960,467960
 2026-12-17,Falabella,Marketplace (3P),Ecommerce Innova,Chemex,160073357,Cafetera Manual Serie Clásica 8 Tazas De Vidrio Para Café Por Goteo,1.0,Cafetera,527340,448239
 2026-12-17,Falabella,Marketplace (3P),Tecnosoluciones.,Universal,149458270,Jarra Cafetera 10-12 Tazas Nueva Original L66700-L66709,1.0,Cafetera,60000,60000
+=======
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153466329,Cafetera Eléctrica 42 tazas Acero Inoxidable tipo Greca,1.0,Cafetera,467960,467960
+2026-12-17,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153420543,Cafetera BrewStation® Dispensadora 12 tazas 47380 Negra,1.0,Cafetera,487900,487900
+2026-12-17,Falabella,Marketplace (3P),Tecnosoluciones.,Universal,149458270,Jarra Cafetera 10-12 Tazas Nueva Original L66700-L66709,1.0,Cafetera,60000,60000
+2026-12-17,Falabella,Marketplace (3P),Ecommerce Innova,Chemex,160072735,Cafetera Clásica De Vidrio Para Café Por Goteo 6 Tazas CM-6A,1.0,Cafetera,494340,420189
+2026-12-17,Falabella,Marketplace (3P),Ecommerce Innova,Chemex,160073357,Cafetera Manual Serie Clásica 8 Tazas De Vidrio Para Café Por Goteo,1.0,Cafetera,527340,448239
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Maeko Shop,Kalley,158871140,Cafetera K-CM100K 8 Tazas 1.25 L Blanca 750W,1.2,Cafetera,179900,85900
 2026-12-17,Falabella,Marketplace (3P),Estilo Net,Kalley,158870093,Cafetera K-CM100K 8 Tazas 1.25 L Blanca 750W Con Filtro Permanente,1.2,Cafetera,159900,89900
 2026-12-17,Falabella,Marketplace (3P),Tecnohogarjs,Universal,140927929,Cafetera Eléctrica Universal Royal Multiusos 1.5 Lts Blanca,1.5,Cafetera,227990,124990
@@ -3748,8 +4145,13 @@
 2026-12-17,Falabella,Marketplace (3P),Gseb Andean S.a.,Krups,153637632,Cafetera Espressería Evidence One,1.0,Cafetera,4784900,3999900
 2026-12-17,Falabella,Marketplace (3P),Variedades Rausang,Kalley,158868183,Cafetera CM500K 12tzNg,1.0,Cafetera,111900,111900
 2026-12-17,Falabella,Marketplace (3P),Triple Clean Sas,Sokany,155452039,Cafetera Eléctrica 6 tazas,1.0,Cafetera,129000,119000
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Thom360,Gener,160821595,Cafetera Scarlett 2.0 Litros,2.0,Cafetera,95000,85000
 2026-12-17,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,150476094,Cafetera Inox 10 tazas,1.0,Cafetera,164900,107185
+=======
+2026-12-17,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,150476094,Cafetera Inox 10 tazas,1.0,Cafetera,164900,107185
+2026-12-17,Falabella,Marketplace (3P),Thom360,Gener,160821595,Cafetera Scarlett 2.0 Litros,2.0,Cafetera,95000,85000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
 2026-12-17,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254192,Cafetera 12 Tazas,1.0,Cafetera,184900,134100
 2026-12-17,Falabella,Marketplace (3P),Two Home,Kalley,157078937,Cafetera 4 Tazas Negra,1.0,Cafetera,90000,90000
 2026-12-17,Falabella,Marketplace (3P),Gseb Andean S.a.,Krups,153638288,Cafetera espressería Intuition Preference+ con panel digital,1.0,Cafetera,5499900,4999900
@@ -3757,4 +4159,8 @@
 2026-12-17,Falabella,Marketplace (3P),Gseb Andean S.a.,Imusa,119276826,Cafetera café city xl,1.0,Cafetera,239900,149900
 2026-12-17,Falabella,Marketplace (3P),Homecenter,Ninja,153410077,Cafetera de Goteo con Preparación Fría y Caliente y Jarra Térmica,1.0,Cafetera,2029900,2029900
 2026-12-17,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254185,Cafetera 6 Tazas Negra,1.0,Cafetera,167900,113200
+<<<<<<< HEAD
 2026-12-17,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146823416,Cafetera programable Bold Brew 12 tazas,1.0,Cafetera,168800,168800
+=======
+2026-12-17,Falabella,Marketplace (3P),Electroestufas.,On Off,154697079,Jarra Cafetera 12 Tazas,1.0,Cafetera,47115,47115
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23

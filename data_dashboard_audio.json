@@ -1,7 +1,11 @@
 {
   "categoria": "AUDIO",
   "unidad": "W",
+<<<<<<< HEAD
   "ultima_actualizacion": "2026-12-17 09:22:17 COT",
+=======
+  "ultima_actualizacion": "2026-12-17 08:34:22 COT",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
   "fecha_corte": "2026-12-17",
   "precios_hoy": [
     {
@@ -409,6 +413,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "tgelectronicsco",
+      "marca": "JBL",
+      "sku": "20053146",
+      "nombre": "Parlante JBL Boombox 4 JBL Pro 180W 34 Hrs Negro Bass Boost Doble Negro",
+      "capacidad": 180,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 2199900,
+      "precio_oferta": 1799900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "tgelectronicsco",
@@ -461,6 +481,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Exito",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "cambiossystems",
@@ -1995,6 +2016,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -2710,6 +2733,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Lg Tienda Oficial",
@@ -2723,6 +2747,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Lgb Shop",
@@ -2775,6 +2801,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Lg Tienda Oficial",
+      "marca": "LG",
+      "sku": "156686710",
+      "nombre": "Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W",
+      "capacidad": 140,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 449900,
+      "precio_oferta": 449900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Steren Colombia Sas",
@@ -3195,12 +3237,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
+<<<<<<< HEAD
       "sku": "150563015",
       "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
       "capacidad": 45,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 999900,
       "precio_oferta": 739900
+=======
+      "sku": "150563753",
+      "nombre": "Parlante Boombox 4 Camuflado de 210 W Rms",
+      "capacidad": 210,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 2649900,
+      "precio_oferta": 1999000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -3208,12 +3259,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
+<<<<<<< HEAD
       "sku": "150563753",
       "nombre": "Parlante Boombox 4 Camuflado de 210 W Rms",
       "capacidad": 210,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 2649900,
       "precio_oferta": 1999000
+=======
+      "sku": "150563015",
+      "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 999900,
+      "precio_oferta": 739900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -3349,6 +3409,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Homecenter",
       "marca": "JBL",
       "sku": "150563718",
@@ -3362,6 +3423,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tecnooptima",
       "marca": "JBL",
       "sku": "152980305",
@@ -6758,6 +6821,22 @@
       "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "tgelectronicsco",
+<<<<<<< HEAD
+=======
+      "marca": "JBL",
+      "sku": "20053146",
+      "nombre": "Parlante JBL Boombox 4 JBL Pro 180W 34 Hrs Negro Bass Boost Doble Negro",
+      "capacidad": 180,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 2199900,
+      "precio_oferta": 1799900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "tgelectronicsco",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Harman Kardon",
       "sku": "20063150",
       "nombre": "Parlante Harman Kardon Aura Studio 5 160W Bluetooth 5.4 Auracast Iluminacion Ambiental 360 Grados Negro Original + Accesorio de Regalo",
@@ -6807,6 +6886,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Exito",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "cambiossystems",
@@ -8341,6 +8421,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -9058,6 +9140,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Lg Tienda Oficial",
       "marca": "LG",
       "sku": "156686710",
@@ -9071,6 +9154,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Lgb Shop",
       "marca": "LG",
       "sku": "160583112",
@@ -9123,6 +9208,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Lg Tienda Oficial",
+      "marca": "LG",
+      "sku": "156686710",
+      "nombre": "Barra sonido Soundbar S30A Sonido Inteligente 2.1 de 140W",
+      "capacidad": 140,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 449900,
+      "precio_oferta": 449900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Steren Colombia Sas",
       "marca": "Steren",
       "sku": "151947007",
@@ -9541,12 +9642,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
+<<<<<<< HEAD
       "sku": "150563015",
       "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
       "capacidad": 45,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 999900,
       "precio_oferta": 739900
+=======
+      "sku": "150563753",
+      "nombre": "Parlante Boombox 4 Camuflado de 210 W Rms",
+      "capacidad": 210,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 2649900,
+      "precio_oferta": 1999000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -9554,12 +9664,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
+<<<<<<< HEAD
       "sku": "150563753",
       "nombre": "Parlante Boombox 4 Camuflado de 210 W Rms",
       "capacidad": 210,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 2649900,
       "precio_oferta": 1999000
+=======
+      "sku": "150563015",
+      "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 999900,
+      "precio_oferta": 739900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -9695,6 +9814,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Homecenter",
       "marca": "JBL",
       "sku": "150563718",
@@ -9708,6 +9828,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tecnooptima",
       "marca": "JBL",
       "sku": "152980305",

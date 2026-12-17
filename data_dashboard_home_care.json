@@ -1,7 +1,11 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
+<<<<<<< HEAD
   "ultima_actualizacion": "2026-12-17 09:24:02 COT",
+=======
+  "ultima_actualizacion": "2026-12-17 08:34:59 COT",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
   "fecha_corte": "2026-12-17",
   "precios_hoy": [
     {
@@ -413,6 +417,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "electroluxco",
       "marca": "Electrolux",
+<<<<<<< HEAD
       "sku": "20061686",
       "nombre": "Aspiradora Vertical con Cable Electrolux 1000W 2 en 1 Filtro HEPA Negra STK12",
       "capacidad": 1000,
@@ -465,6 +470,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "electroluxco",
       "marca": "Electrolux",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "20061691",
       "nombre": "Aspiradora Sin Bolsa Electrolux 1500W 1,8L Boquilla 2 en 1 Azul ABS05",
       "capacidad": 1500,
@@ -578,6 +585,61 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061686",
+      "nombre": "Aspiradora Vertical con Cable Electrolux 1000W 2 en 1 Filtro HEPA Negra STK12",
+      "capacidad": 1000,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 249900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061843",
+      "nombre": "Aspiradora Vertical Inalámbrica Electrolux 2 en 1 Cyclonic Hasta 30 min Azul ERG019",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061841",
+      "nombre": "Aspiradora con Bolsa Electrolux 1600W 3L Compacto Filtro Hepa Blanco EQP30",
+      "capacidad": 1600,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 549900,
+      "precio_oferta": 359900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061732",
+      "nombre": "Aspiradora Vertical con Cable Electrolux 1300W 3 en 1 Filtro HEPA Azul PTE10",
+      "capacidad": 1300,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 349900,
+      "precio_oferta": 209900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "moreproducts",
@@ -708,6 +770,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Exito",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "3 tiendas",
@@ -4218,6 +4281,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -4257,19 +4322,8 @@
     },
     {
       "fecha": "2026-12-17",
-      "retailer": "Alkosto",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Alkosto",
-      "marca": "Xiaomi",
-      "sku": "6932554464295",
-      "nombre": "Aspiradora Robótica Trapeadora XIAOMI Robot Vacuum H50 Pro US Blanco",
-      "capacidad": 1,
-      "tecnologia": "Robot Aspirador",
-      "precio_lista": 2299900,
-      "precio_oferta": 2299900
-    },
-    {
-      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -4283,6 +4337,36 @@
     },
     {
       "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Xiaomi",
+      "sku": "6932554464295",
+      "nombre": "Aspiradora Robótica Trapeadora XIAOMI Robot Vacuum H50 Pro US Blanco",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 2299900,
+      "precio_oferta": 2299900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Electrolux",
+      "sku": "7707305818776",
+      "nombre": "Aspiradora Barredora ELECTROLUX STK14 Power Speed Plus Gris + Filtro de respuesto FES15",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 119900,
+      "precio_oferta": 119900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -4465,19 +4549,8 @@
     },
     {
       "fecha": "2026-12-17",
-      "retailer": "Alkosto",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Alkosto",
-      "marca": "Otra",
-      "sku": "622356313636",
-      "nombre": "Aspiradora inalámbrica SHARK® IZ142LAA vertical  Pet Pro Naranja",
-      "capacidad": 1,
-      "tecnologia": "Aspiradora",
-      "precio_lista": 899900,
-      "precio_oferta": 899900
-    },
-    {
-      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -4491,6 +4564,36 @@
     },
     {
       "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Otra",
+      "sku": "622356313636",
+      "nombre": "Aspiradora inalámbrica SHARK® IZ142LAA vertical  Pet Pro Naranja",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 899900,
+      "precio_oferta": 899900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Xiaomi",
+      "sku": "6932554440923",
+      "nombre": "Aspiradora Robótica Trapeadora XIAOMI Robot Vacuum S40 US Blanca",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1059900,
+      "precio_oferta": 1059900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -5258,6 +5361,412 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "147848026",
+      "nombre": "Aspiradora robot 4 en 1 Azul Oscuro ERB44",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 899900,
+      "precio_oferta": 549900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "157658267",
+      "nombre": "Aspiradora en Seco Y Húmedo H60 GT Color Negro",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 2699900,
+      "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Compra Tecnología",
+      "marca": "Xiaomi",
+      "sku": "154848878",
+      "nombre": "Aspiradora Robot X iaomi H50 10000pa",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 2199900,
+      "precio_oferta": 1479900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "153412166",
+      "nombre": "Aspiradora Sin Bolsa 2200W 2L Boquilla Para Mascotas Gris EAS41",
+      "capacidad": 2200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 669900,
+      "precio_oferta": 479900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Shark",
+      "sku": "72928637",
+      "nombre": "Aspiradora Vertical Rocket Pet Liviana Multifuncional HV301",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 799900,
+      "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "S & N Bienes Y Servicios Sas",
+      "marca": "Xiaomi",
+      "sku": "154917675",
+      "nombre": "Aspiradora Robot H50 10000pa Autovaciado",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 2109900,
+      "precio_oferta": 1549900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Shark",
+      "sku": "73349487",
+      "nombre": "Aspiradora barredora vertical inalámbrica Pet Pro IZ142LAA",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1599900,
+      "precio_oferta": 899900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Dreame",
+      "sku": "73637400",
+      "nombre": "Aspiradora Inalámbrica Z30",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 3999900,
+      "precio_oferta": 1699900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Shark",
+      "sku": "73455784",
+      "nombre": "Aspiradora barredora inalámbrica con sistema de vaciado automático Clean & Empty BU3120",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1999900,
+      "precio_oferta": 1199900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "122737866",
+      "nombre": "Aspiradora con Bolsa 1400W 12L Triple Filtrado Azul SON10",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 499900,
+      "precio_oferta": 239900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "S & N Bienes Y Servicios Sas",
+      "marca": "Xiaomi",
+      "sku": "149115143",
+      "nombre": "Aspiradora Robot Vacuum S40C LiDAR Barre y Trapea + Mapeo Preciso + App",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1399900,
+      "precio_oferta": 689900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Wurden",
+      "sku": "883335299",
+      "nombre": "Aspiradora vertical inalámbrica 2 en 1, tecnología Self-stand.",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 369900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Dreame",
+      "sku": "73637405",
+      "nombre": "Aspiradora humedo/seco H12Pro Flex",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 3699900,
+      "precio_oferta": 1999900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Dreame",
+      "sku": "73637399",
+      "nombre": "Aspiradora de vapor 2en1 N20",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1499900,
+      "precio_oferta": 899900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "T-Fal",
+      "sku": "73434283",
+      "nombre": "Aspiradora Trapeadora X-Clean 4 Inalámbrica, función 2 en 1 para suelos duros",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1999900,
+      "precio_oferta": 1699900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Black+Decker",
+      "sku": "118574288",
+      "nombre": "Aspiradora para Polvo y Líquido de 10 Litros 1200W Black+Decker BDWD10-B3",
+      "capacidad": 1200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 654900,
+      "precio_oferta": 292900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Dreame",
+      "sku": "73637404",
+      "nombre": "Robot Aspirador X50 Ultra Complete",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 7999900,
+      "precio_oferta": 4899900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Recco",
+      "sku": "883335303",
+      "nombre": "Aspiradora de arrastre de 2Lts de capacidad, bolsa de tela re-utilizable y 4.2 mts de cable.",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 229900,
+      "precio_oferta": 109900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Karcher",
+      "marca": "Karcher",
+      "sku": "138419523",
+      "nombre": "Aspiradora 3 en 1 agua y polvo WDL1s 12L",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 499900,
+      "precio_oferta": 369900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "118649933",
+      "nombre": "Aspiradora Vertical 1 Lts Powerspeed Gris/Azul",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 279900,
+      "precio_oferta": 119900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "149034868",
+      "nombre": "Aspiradora Trapeadora Robot 4 en 1 con estación de descarga ERB80 Gris",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1799900,
+      "precio_oferta": 1299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "153411391",
+      "nombre": "Aspiradora Sin Bolsa 1500W 1,8L Boquilla 2 en 1 Azul ABS05",
+      "capacidad": 1500,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 349900,
+      "precio_oferta": 219900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Compra Tecnología",
+      "marca": "Xiaomi",
+      "sku": "150960052",
+      "nombre": "Aspiradora Robot Vacuum S40 Pro 15 000 Pa",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1799900,
+      "precio_oferta": 1169900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Dreame",
+      "sku": "73637406",
+      "nombre": "Aspiradora humedo/seco H60 GT",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 2999900,
+      "precio_oferta": 1199900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Wurden",
+      "sku": "883349956",
+      "nombre": "Aspiradora de Arrastre WVC-STARKEN3200 3Lt",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 349900,
+      "precio_oferta": 229900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Galaxitel Electronics",
+      "marca": "Truper",
+      "sku": "154036398",
+      "nombre": "Aspiradora de sólidos y líquidos, 3 gal, plástica,",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 367500,
+      "precio_oferta": 294900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Wurden",
+      "sku": "883403550",
+      "nombre": "Aspiradora de arrastre Wurden, ciclónica sin bolsa de fácil limpieza, 5 mts de cable.",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 399900,
+      "precio_oferta": 179900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "159454783",
+      "nombre": "Aspiradora Robot D20 Air Plus con 20.000 Pa de Succión, Base de Vaciado Automático",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 2099900,
+      "precio_oferta": 1299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Dreame",
+      "sku": "73637401",
+      "nombre": "Aspiradora E10 Car Vacumm",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 799900,
+      "precio_oferta": 329900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jd Market Sas",
+      "marca": "Xiaomi",
+      "sku": "150216596",
+      "nombre": "Robot Vacuum S40 Aspiradora Y Trapeadora con 10000Pa.",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1299900,
+      "precio_oferta": 899900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "118649601",
+      "nombre": "Aspiradora PTE10 Cyclone Power Gris",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 259900,
+      "precio_oferta": 209900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
@@ -5271,6 +5780,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tienda Oficial Dreame",
@@ -5674,6 +6184,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "One Pixel Co",
@@ -5847,6 +6359,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
+<<<<<<< HEAD
       "sku": "147023158",
       "nombre": "Aspiradora Vertical Inalámbrica 3 en 1 Ciclónica Hasta 30min Gris PTEC100",
       "capacidad": 1,
@@ -5860,6 +6373,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "120423217",
       "nombre": "Aspiradora tanque 1800W Rojo EAS31",
       "capacidad": 1800,
@@ -5882,6 +6397,21 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Xiaomi",
+      "sku": "73052549",
+      "nombre": "Aspiradora Robot Vacuum S20",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1299900,
+      "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
@@ -5960,6 +6490,297 @@
     },
     {
       "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jrp Distribuciones",
+      "marca": "Electrolux",
+      "sku": "159517554",
+      "nombre": "Aspiradora Vertical Pte10 3 En 1",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 300000,
+      "precio_oferta": 300000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Shark",
+      "sku": "138004944",
+      "nombre": "Aspiradora Rocket Deluxe Pro para Mascotas con Gran Capacidad y Luz LED",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 849900,
+      "precio_oferta": 849900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "147023158",
+      "nombre": "Aspiradora Vertical Inalámbrica 3 en 1 Ciclónica Hasta 30min Gris PTEC100",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 749900,
+      "precio_oferta": 399900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tulocompras.com",
+      "marca": "Electrolux",
+      "sku": "151321007",
+      "nombre": "Aspiradora vertical 3 en 1 manual potente 1450 watts",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 299800,
+      "precio_oferta": 249900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Shark",
+      "sku": "138004728",
+      "nombre": "Aspiradora Navigator Lift Away con Filtro HEPA y Gran Capacidad",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1029900,
+      "precio_oferta": 1029900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "River Technology Sas",
+      "marca": "Xiaomi",
+      "sku": "155849344",
+      "nombre": "Aspiradora Robot Vacuum H50 10.000 Pa Trapeo",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 2299900,
+      "precio_oferta": 1649900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "147855089",
+      "nombre": "Aspiradora robot 4 en 1 Laser Urban Gris ERB80",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1799900,
+      "precio_oferta": 1199900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "121041308",
+      "nombre": "Aspiradora Vertical Inalámbrica 2 en 1 Luz LED Frontal Hasta 30min Negra ERG24N",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 739900,
+      "precio_oferta": 459900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "S & N Bienes Y Servicios Sas",
+      "marca": "Xiaomi",
+      "sku": "153430407",
+      "nombre": "Robot Vacuum H40 Aspiradora Robot Inteligente Autovaciado 10000Pa WiFi Mapeo Láser y Trapeado",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1799900,
+      "precio_oferta": 1189900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "One Pixel Co",
+      "marca": "One Pixel",
+      "sku": "152205045",
+      "nombre": "Aspiradora Inalámbrica Para El Hogar Con Pantalla Led Multiciclonica / ...",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 259900,
+      "precio_oferta": 165900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Smartbuy",
+      "marca": "Xiaomi",
+      "sku": "156323791",
+      "nombre": "Aspiradora Vacuum Cleaner G20 Lite US",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 542900,
+      "precio_oferta": 426900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "155772776",
+      "nombre": "Aspiradora Inalámbrica Barredora Erg019 Azul V",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Shark",
+      "sku": "158033137",
+      "nombre": "Aspiradora PowerPro Flex Pet Plus Inalámbrica HiperVelocidad MultiFLEX FloorDetect HEPA 99.97% 50 min FurFins LED",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 2169900,
+      "precio_oferta": 2169900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Belltec",
+      "marca": "Black+Decker",
+      "sku": "117339122",
+      "nombre": "ASPIRADORA LIQUIDOS Y SOLIDOS 10LTS BLACK & DECKER BDWD10-B3_.",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 469900,
+      "precio_oferta": 406500
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "120297265",
+      "nombre": "Aspiradora Vertical Inalámbrica 2 en 1 Boquilla Pet Hasta 45min Dorado ERG26",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 939900,
+      "precio_oferta": 669900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "141337899",
+      "nombre": "Aspiradora con Bolsa 1800W 3L Compacto Filtro Hepa Azul EQP40",
+      "capacidad": 1800,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 409900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Xiaomi",
+      "sku": "73413043",
+      "nombre": "Aspiradora robot Vacuum S40 US",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1599900,
+      "precio_oferta": 1059900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Simoniz",
+      "sku": "118866903",
+      "nombre": "Aspiradora Ultra Full Equipo",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 87900,
+      "precio_oferta": 87900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "120297936",
+      "nombre": "Aspiradora Agua y Polvo 1300W 20L Función Soplado Amarillo GT30N",
+      "capacidad": 1300,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 559900,
+      "precio_oferta": 329900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Xiaomi",
+      "sku": "73174024",
+      "nombre": "Aspiradora robot Robot Vacuum E5 Bl",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 599900,
+      "precio_oferta": 529900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "122433628",
+      "nombre": "Aspiradora Sonic 1400W con Bolsa 1.5 Litros 3010CJG",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 499900,
+      "precio_oferta": 259900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "120474262",
+      "nombre": "Aspiradora Vertical Inalámbrica 2 en 1 Filtrado Cyclonic Hasta 30 min Blanco ERG21",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 644900,
+      "precio_oferta": 379900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Jrp Distribuciones",
@@ -6077,6 +6898,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
@@ -6090,6 +6913,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Smartbuy",
@@ -6246,6 +7070,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "52 Bits",
@@ -6298,6 +7124,737 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Elite",
+      "sku": "119401553",
+      "nombre": "Aspiradora 2.5 Gal 2.5 Hp Tanque Poly-Húmedo Seco-Sopladora 110V 60Hz",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 316900,
+      "precio_oferta": 240900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Karcher",
+      "marca": "Karcher",
+      "sku": "138547253",
+      "nombre": "Aspiradora Vertical 2 en 1 VCL2",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 359900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jesucristo Electro",
+      "marca": "Sankey",
+      "sku": "129011547",
+      "nombre": "Aspiradora Profesional Seco y Húmedo con Soplador 20 Litros",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 999900,
+      "precio_oferta": 419900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Landers Y Cia S.a.s",
+      "marca": "Universal",
+      "sku": "150476479",
+      "nombre": "ASPIRADORA 2 EN 1",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 209900,
+      "precio_oferta": 209900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "52 Bits",
+      "sku": "144544334",
+      "nombre": "Aspiradora Portátil Inalámbrica Vertical Color Blanco",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 169900,
+      "precio_oferta": 84900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Global Ventas",
+      "marca": "Magnux Company",
+      "sku": "128600937",
+      "nombre": "Aspiradora Vertical Mano Hogar Carro Inalambrica",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 199900,
+      "precio_oferta": 82382
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "138005022",
+      "nombre": "Aspiradora para Aspiradoras",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1239900,
+      "precio_oferta": 1239900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jd Market Sas",
+      "marca": "Xiaomi",
+      "sku": "152228487",
+      "nombre": "Robot Vacuum S40 Pro Aspiradora Y Trapeadora con 15000Pa.",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1999900,
+      "precio_oferta": 1449900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "133407711",
+      "nombre": "Aspiradora de 6 Galones",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 583900,
+      "precio_oferta": 554900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "129754099",
+      "nombre": "Aspiradora de Deposito Zing",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 659900,
+      "precio_oferta": 659900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jd Market Sas",
+      "marca": "Xiaomi",
+      "sku": "150053677",
+      "nombre": "Aspiradora y Trapeadora Inteligente Robot Vacuum H40 con Estación 10000Pa 5200mAh.",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1999900,
+      "precio_oferta": 1299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Atrial Sas",
+      "marca": "Truper",
+      "sku": "126285558",
+      "nombre": "Aspiradora de 16gal en acero inoxidable sólidos-líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1456423,
+      "precio_oferta": 1456423
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Atrial Sas",
+      "marca": "Truper",
+      "sku": "126283906",
+      "nombre": "Aspiradora de sólidos y líquidos de 6 gal, plástica,",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 420000,
+      "precio_oferta": 420000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Atrial Sas",
+      "marca": "Truper",
+      "sku": "126284987",
+      "nombre": "Aspiradora de sólidos y líquidos de 12 gal, plástica,",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 800003,
+      "precio_oferta": 800003
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Atrial Sas",
+      "marca": "Truper",
+      "sku": "126282921",
+      "nombre": "Aspiradora de sólidos y líquidos de 3 gal, plástica,",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 380400,
+      "precio_oferta": 380400
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "128168575",
+      "nombre": "Aspiradora y Sopladora 12 Galones",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1114900,
+      "precio_oferta": 1114900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Atrial Sas",
+      "marca": "Truper",
+      "sku": "126285279",
+      "nombre": "Aspiradora de sólidos y líquidos de 5 gal en acero inoxidable",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 783465,
+      "precio_oferta": 783465
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Galaxitel Electronics",
+      "marca": "Truper",
+      "sku": "154015077",
+      "nombre": "Aspiradora de sólidos y líquidos 16 galones",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1760000,
+      "precio_oferta": 1408000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Galaxitel Electronics",
+      "marca": "Truper",
+      "sku": "154046116",
+      "nombre": "Aspiradora de sólidos y líquidos 12 gal plástica",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1093000,
+      "precio_oferta": 875000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "129753876",
+      "nombre": "Aspiradora de Deposito 9 Amperios Zing",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 739900,
+      "precio_oferta": 739900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Galaxitel Electronics",
+      "marca": "Truper",
+      "sku": "154044275",
+      "nombre": "Aspiradora de sólidos y liquidos 5 gal acero inoxidable",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 820000,
+      "precio_oferta": 656000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Galaxitel Electronics",
+      "marca": "Truper",
+      "sku": "154042067",
+      "nombre": "Aspiradora de sólidos y líquidos, 16 gal, plástica,",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1270000,
+      "precio_oferta": 1016000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Galaxitel Electronics",
+      "marca": "Truper",
+      "sku": "154045941",
+      "nombre": "Aspiradora de sólidos y líquidos 12 gal acero inox",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1489000,
+      "precio_oferta": 1191000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Tramontina",
+      "sku": "128199123",
+      "nombre": "Aspiradora de Sólidos y Líquidos 1400W 30 L",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 3459900,
+      "precio_oferta": 2279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Ferreteria Electroventas",
+      "marca": "Total",
+      "sku": "146004593",
+      "nombre": "Aspiradora Y Sopladora Para Humedoseco 10l 1200w",
+      "capacidad": 1200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 353100,
+      "precio_oferta": 353100
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jrp Distribuciones",
+      "marca": "Electrolux",
+      "sku": "159518153",
+      "nombre": "Aspiradora Sin Bolsa 1500W 1,8L Boquilla 2 en 1 Azul ABS05",
+      "capacidad": 1500,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 350000,
+      "precio_oferta": 350000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jrp Distribuciones",
+      "marca": "Electrolux",
+      "sku": "159519885",
+      "nombre": "Aspiradora Agua y Polvo 1800W 20L Función Soplado Acero Inoxidable GT20I",
+      "capacidad": 1800,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 520000,
+      "precio_oferta": 520000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "122410265",
+      "nombre": "Aspiradora De Secos/Humedos 5.5 Cf 37.85 L Negra",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 599900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "122433986",
+      "nombre": "Aspiradora de Secos/Húmedos 2.5 Cf 9.46 L Negra",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 449900,
+      "precio_oferta": 449900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "122445901",
+      "nombre": "Aspiradora de Secos/Húmedos 5.5 Cf 45.42 L Negra",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 949900,
+      "precio_oferta": 949900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119413659",
+      "nombre": "Aspiradora y Sopladora de 5 Galones Para Sólidos y Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 543900,
+      "precio_oferta": 543900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "122457613",
+      "nombre": "Aspiradora y Sopladora de 16 Galones para Sólidos y Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1112900,
+      "precio_oferta": 1112900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Karcher",
+      "marca": "Karcher",
+      "sku": "145378849",
+      "nombre": "Aspiradora y limpiador de muebles 5 en 1 SE4",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1799900,
+      "precio_oferta": 1799900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119415441",
+      "nombre": "Aspiradora de 12 Galones Para Sólidos y Líquidos 5 Hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 716900,
+      "precio_oferta": 716900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119418129",
+      "nombre": "Aspiradora En Acero Inoxidable De 5 Galones, Sólidos Y Liquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 589900,
+      "precio_oferta": 589900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119407622",
+      "nombre": "Aspiradora De 4 Galones Para Sólidos Y Líquidos 3 Hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 355900,
+      "precio_oferta": 355900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119402665",
+      "nombre": "Aspiradora de 16 Galones Para Sólidos y Líquidos 5 Hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 816900,
+      "precio_oferta": 816900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Richpower",
+      "sku": "122456361",
+      "nombre": "Aspiradora para Cenizas 11.4 L con Función de Soplado PowerSmith",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 619900,
+      "precio_oferta": 619900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "133407721",
+      "nombre": "Aspiradora de Sólidos y Líquidos 5 Gal Acero Inox",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 877900,
+      "precio_oferta": 835900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "122411407",
+      "nombre": "Aspiradora de Mano Inalámbrica 14.4 V para Pelo de Mascotas",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 609900,
+      "precio_oferta": 609900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Ivofid",
+      "marca": "Black+Decker",
+      "sku": "161514375",
+      "nombre": "Aspiradora de Mano Inalámbrica Dustbuster 8V HNVC215B10 Blanca",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 289900,
+      "precio_oferta": 241900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Us Stove",
+      "sku": "122447322",
+      "nombre": "Aspiradora para Cenizas 24.6 L 2.5 HP Metal Negro",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 549900,
+      "precio_oferta": 549900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "133409521",
+      "nombre": "Aspiradora de Sólidos y Líquidos 60 L con Cepillo Trabajo Pesado",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 2564900,
+      "precio_oferta": 1286900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "133409527",
+      "nombre": "Aspiradora de Sólidos y Líquidos 19 L con Cepillo Trabajo Pesado",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1294900,
+      "precio_oferta": 647900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "159032007",
+      "nombre": "Aspiradora de Líquidos y Sólidos Kärcher WD 3 17.03 L 1000 W",
+      "capacidad": 1000,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 689900,
+      "precio_oferta": 689900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "159787128",
+      "nombre": "Aspiradora de Líquidos y Sólidos Shop-Vac de 37.85 L y 4.5 HP",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 559900,
+      "precio_oferta": 559900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Black+Decker",
+      "sku": "159787132",
+      "nombre": "Aspiradora de Líquidos y Sólidos Black+Decker de 15 L y 1600 W",
+      "capacidad": 1600,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 499900,
+      "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "143780789",
+      "nombre": "Aspiradora y Mopa a Vapor PowerFresh 2 en 1",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1509900,
+      "precio_oferta": 1509900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Shark",
+      "sku": "129155968",
+      "nombre": "Aspiradora Robot IA Mapeo Inteligente Rv2001",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 3979900,
+      "precio_oferta": 3979900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "159787131",
+      "nombre": "Aspiradora de Líquidos y Sólidos de 18.93 L y 3 HP en Acero Inoxidable",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 519900,
+      "precio_oferta": 519900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "River Technology Sas",
+      "marca": "Xiaomi",
+      "sku": "143820691",
+      "nombre": "Aspiradora Robot Vacuum S20+ Black",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1999900,
+      "precio_oferta": 1149900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "America Store",
+      "marca": "Electrolux",
+      "sku": "159743489",
+      "nombre": "Aspiradora Vertical con Cable 1000W 2 en 1 Filtro",
+      "capacidad": 1000,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 279900,
+      "precio_oferta": 209925
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Compra Tecnología",
+      "marca": "Xiaomi",
+      "sku": "146786827",
+      "nombre": "Aspiradora Robot S40C Blanca 5000 Pa",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1099000,
+      "precio_oferta": 639900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Xiaomi",
+      "sku": "73532377",
+      "nombre": "Aspiradora robot Robot Vacuum S40Pro US",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1999900,
+      "precio_oferta": 1399900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "157658310",
+      "nombre": "Aspiradora Robot Vacuum D15 Succión 13.000pa",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1599900,
+      "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "River Technology Sas",
+      "marca": "Xiaomi",
+      "sku": "153881552",
+      "nombre": "Aspiradora Xaomi Robot Vacuum H40 10.000 Pa Potencia, Trapeo",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1999900,
+      "precio_oferta": 1198900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Jd Market Sas",
@@ -6314,6 +7871,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Elite",
       "sku": "119401553",
       "nombre": "Aspiradora 2.5 Gal 2.5 Hp Tanque Poly-Húmedo Seco-Sopladora 110V 60Hz",
@@ -7029,6 +8587,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Makita",
       "sku": "122446726",
       "nombre": "Aspiradora de Mano Inalámbrica 18 V 2 Ah con Batería y Cargador",
@@ -7184,6 +8744,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Comprando Ando",
       "marca": "Xiaomi",
       "sku": "153191797",
@@ -7197,6 +8758,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Casa Magna",
       "marca": "Dreame",
       "sku": "155855791",
@@ -7212,6 +8775,22 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Comprando Ando",
       "marca": "Xiaomi",
+<<<<<<< HEAD
+=======
+      "sku": "153191797",
+      "nombre": "Aspiradora Robot Vacuum S40 US Blanca",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1119900,
+      "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Comprando Ando",
+      "marca": "Xiaomi",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "153880671",
       "nombre": "Aspiradora Inteligente Mi Robot Vacuum S20 Blanco",
       "capacidad": 1,
@@ -7286,6 +8865,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7299,6 +8879,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "S & N Bienes Y Servicios Sas",
@@ -7327,6 +8909,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "149034869",
+      "nombre": "Aspiradora Trapeadora Robot 4 en 1 ERB62 Blanco",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1149900,
+      "precio_oferta": 849900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Karcher",
       "marca": "Karcher",
       "sku": "138421767",
@@ -7390,6 +8988,8 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "P & N Compustar Ltda",
@@ -7416,6 +9016,36 @@
     },
     {
       "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "P & N Compustar Ltda",
+      "marca": "Xiaomi",
+      "sku": "161062122",
+      "nombre": "Aspiradora robot Robot Vacuum H40 US blanca con base de autovaciado",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1385900,
+      "precio_oferta": 1205900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jd Market Sas",
+      "marca": "Xiaomi",
+      "sku": "146928343",
+      "nombre": "Aspiradora Trapeadora Inteligente Robot Vacuum S40C 5000Pa Navegación Láser LDS.",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1199900,
+      "precio_oferta": 799900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
@@ -7429,6 +9059,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7442,6 +9073,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Comprando Ando",
@@ -7457,6 +9090,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Tienda Oficial Dreame",
       "marca": "Dreame",
       "sku": "157658306",
@@ -7465,6 +9099,16 @@
       "tecnologia": "Robot Aspirador",
       "precio_lista": 7999900,
       "precio_oferta": 4699900
+=======
+      "vendedor": "Comprando Ando",
+      "marca": "Xiaomi",
+      "sku": "161376667",
+      "nombre": "Aspiradora Robot Robot Vacuum E5 Aspira y Trapea 2000Pa Autonomía 110 min Blanca",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 519900,
+      "precio_oferta": 399900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -7481,6 +9125,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "157658306",
+      "nombre": "Combo Aspiradora Robot X50 Ultra Complete Succión 20.000pa mas Secador Glory Mix",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 7999900,
+      "precio_oferta": 4699900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
@@ -7507,6 +9167,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7520,6 +9181,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
@@ -7536,6 +9199,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "T-Fal",
+      "sku": "149454080",
+      "nombre": "Aspiradora Trapeadora X-clean 4 Inalámbrica Función 2 En 1 para Suelos Duros",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1999900,
+      "precio_oferta": 1699900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "North",
       "sku": "138197896",
       "nombre": "Aspiradora Húmedo/Seco 24.948L",
@@ -7598,6 +9277,8 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7637,6 +9318,49 @@
     },
     {
       "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Wurden",
+      "sku": "134249835",
+      "nombre": "Aspiradora Arrastre Wvc-starkenpro",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 399900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Autostyle",
+      "sku": "128177409",
+      "nombre": "Aspiradora 450ml 3.7vol R6657",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 149900,
+      "precio_oferta": 149900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Ridgid",
+      "sku": "139277507",
+      "nombre": "Aspiradora RT1600 en Seco Mojado de 16 Galones",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1871900,
+      "precio_oferta": 1670900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7650,6 +9374,48 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Ranger",
+      "sku": "140556865",
+      "nombre": "Aspiradora 6 Galones Voltaje 110v y Frecuencia 60hz",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 852900,
+      "precio_oferta": 425900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "140600029",
+      "nombre": "Aspiradora Robot de Limpieza RCV 1 310 ml",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 519900,
+      "precio_oferta": 469900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Eureka",
+      "sku": "138004942",
+      "nombre": "Aspiradora 3670M Compacta y Potente para Todo Tipo de Piso",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 539900,
+      "precio_oferta": 539900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7663,6 +9429,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7715,6 +9482,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Triple Clean Sas",
@@ -7741,32 +9510,8 @@
     },
     {
       "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "Truper",
-      "sku": "119402234",
-      "nombre": "Aspiradora Sopladora 23LT Sólidos Líquidos",
-      "capacidad": 1,
-      "tecnologia": "Aspiradora",
-      "precio_lista": 519900,
-      "precio_oferta": 519900
-    },
-    {
-      "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "Truper",
-      "sku": "119417944",
-      "nombre": "Aspiradora Sopladora 11LT Sólidos Líquidos",
-      "capacidad": 1,
-      "tecnologia": "Aspiradora",
-      "precio_lista": 369900,
-      "precio_oferta": 369900
-    },
-    {
-      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7796,6 +9541,75 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119417944",
+      "nombre": "Aspiradora Sopladora 11LT Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 369900,
+      "precio_oferta": 369900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119402234",
+      "nombre": "Aspiradora Sopladora 23LT Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 519900,
+      "precio_oferta": 519900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119417944",
+      "nombre": "Aspiradora Sopladora 11LT Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 369900,
+      "precio_oferta": 369900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "118639244",
+      "nombre": "Aspiradora Pro 30Lts 1400W",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1189900,
+      "precio_oferta": 1189900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119402469",
+      "nombre": "Aspiradora Sopladora 45LT Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 800900,
+      "precio_oferta": 800900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
       "marca": "Eureka",
       "sku": "138004720",
       "nombre": "Aspiradora Compacta Whirlwind sin Bolsa para Pisos y Alfombras",
@@ -7819,6 +9633,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7832,6 +9647,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7848,6 +9665,48 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "Toolcraft",
+      "sku": "128174052",
+      "nombre": "Aspiradora 12 Galones Líquidos y Sólidos 5.5Hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 776900,
+      "precio_oferta": 628900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "133407715",
+      "nombre": "Aspiradora 16 Galones 5 Hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1328900,
+      "precio_oferta": 1264900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "133407713",
+      "nombre": "Aspiradora 12 Galones 5 Hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1170900,
+      "precio_oferta": 1113900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Shop-Vac",
       "sku": "119417623",
       "nombre": "Aspiradora 6 Galones 3hp",
@@ -7858,6 +9717,61 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Variedades Rausang",
+      "marca": "Kalley",
+      "sku": "129112163",
+      "nombre": "Aspiradora Ciclónica K-vcc12 1200w",
+      "capacidad": 1200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 260900,
+      "precio_oferta": 260900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Karcher",
+      "marca": "Karcher",
+      "sku": "157407818",
+      "nombre": "Aspiradora Inalámbrica Kva2. 230 Watts",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1199900,
+      "precio_oferta": 899900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Marcopolo Tools",
+      "marca": "Black & White",
+      "sku": "122747683",
+      "nombre": "Aspiradora Inalámbrica Recargable 6L 18V 200W",
+      "capacidad": 200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 699900,
+      "precio_oferta": 349900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Ubermann",
+      "sku": "133909008",
+      "nombre": "Aspiradora 30 Lt 1400w Pro",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 599900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7871,6 +9785,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7949,6 +9864,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7975,6 +9892,48 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Eureka",
+      "sku": "138004754",
+      "nombre": "Aspiradora Whirlwind Compacta con Gran Potencia para Todo Tipo de Piso",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 579900,
+      "precio_oferta": 579900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Eureka",
+      "sku": "138004996",
+      "nombre": "Aspiradora de Trineo con Bolsa y Gran Potencia para Múltiples Superficies",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 589900,
+      "precio_oferta": 589900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Ego",
+      "sku": "138004852",
+      "nombre": "Aspiradora Portátil Power+ para Auto y Taller con Alta Capacidad",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 2519900,
+      "precio_oferta": 2519900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -7991,6 +9950,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Eureka",
       "sku": "138004996",
       "nombre": "Aspiradora de Trineo con Bolsa y Gran Potencia para Múltiples Superficies",
@@ -8040,6 +10000,18 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+      "marca": "Black+Decker",
+      "sku": "133252683",
+      "nombre": "Aspiradora Inalambrica Black+Decker Con Bateria de Litio HLVA325J10-B3",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 319900,
+      "precio_oferta": 242900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -8053,6 +10025,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Marcopolo Tools",
+      "marca": "Black & White",
+      "sku": "123421379",
+      "nombre": "Aspiradora Inalambrica Recargable 15L SecoHumedo 18V 300W",
+      "capacidad": 300,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 849900,
+      "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -8066,6 +10054,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Ferreteria Electroventas",
@@ -8274,32 +10263,209 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
-      "marca": "Truper",
-      "sku": "154098398",
-      "nombre": "Aspiradora Inalámbrica 20V 7.5l Pro Batería Cargador",
-      "capacidad": 1,
+      "marca": "Fujita",
+      "sku": "157233562",
+      "nombre": "Aspiradora Multiusos para Húmedo y Seco 1.200w Fja402d",
+      "capacidad": 200,
       "tecnologia": "Aspiradora",
-      "precio_lista": 802900,
-      "precio_oferta": 802900
+      "precio_lista": 469900,
+      "precio_oferta": 411900
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Markemstore",
+      "marca": "Ingco",
+      "sku": "122232808",
+      "nombre": "Aspiradora Hogar 110v 60hz 1400w Uvc14301",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 521644,
+      "precio_oferta": 521644
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Ferreteria Electroventas",
+      "marca": "Emtop",
+      "sku": "143174423",
+      "nombre": "ASPIRADORA 800W120V 12LTS SECOHUMEDO+ACCESORIOS SUPER",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 334600,
+      "precio_oferta": 334600
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Marcopolo Tools",
+      "marca": "Black & White",
+      "sku": "123364676",
+      "nombre": "Aspiradora Inalambrica Recargable 75L SecoHumedo 18V 150W",
+      "capacidad": 150,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 799900,
+      "precio_oferta": 399900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Dapac",
-      "sku": "118658887",
-      "nombre": "Aspiradora Ultra Silenciosa Seco 15lts 8 Amperios D1000",
+      "sku": "128190677",
+      "nombre": "Aspiradora Industrial 3 Motores Seco-Húmedo 60l",
       "capacidad": 1,
       "tecnologia": "Aspiradora",
-      "precio_lista": 1249900,
-      "precio_oferta": 1249900
+      "precio_lista": 3469900,
+      "precio_oferta": 3469900
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Uyustools",
+      "sku": "146734903",
+      "nombre": "Aspiradora Polvo y Agua 20 Litros 1200w",
+      "capacidad": 1200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 472900,
+      "precio_oferta": 360900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "119412576",
+      "nombre": "Aspiradora Seco/húmedo 18 Lts 1200w",
+      "capacidad": 1200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 499900,
+      "precio_oferta": 479900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "129753882",
+      "nombre": "Aspiradora Sin Bolsa de Varios Ciclos para Pisos y Alfombras",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1089900,
+      "precio_oferta": 1089900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Autostyle",
+      "sku": "125176573",
+      "nombre": "Aspiradora Autos 12v Luz Led 450ml R6613",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 64900,
+      "precio_oferta": 64900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Domoticol",
+      "sku": "133413334",
+      "nombre": "Aspiradora Robot Inteligente Premium Aspira y Trapea WiFi",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1199900,
+      "precio_oferta": 599000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Karcher",
+      "marca": "Karcher",
+      "sku": "128595088",
+      "nombre": "Aspiradora profesional agua y polvo automotriz NT 48/1 CUL",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 2615000,
+      "precio_oferta": 2615000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "138004990",
+      "nombre": "Aspiradora Vertical Giratoria Sin Bolsa",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1329900,
+      "precio_oferta": 1329900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "129753877",
+      "nombre": "Aspiradora Inalámbrica Ligera de 200 W",
+      "capacidad": 200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1279900,
+      "precio_oferta": 1279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tg Electronics Solutions",
+      "marca": "Xiaomi",
+      "sku": "155970773",
+      "nombre": "Robot Aspirador H40 10000Pa Aspirado Trapeado Navegacion LDS + Cepillo Volumnizador de Regalo",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1599900,
+      "precio_oferta": 1179900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Dreame",
+      "sku": "73785326",
+      "nombre": "Robot Aspirador X50 Ultra Complete",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 7999900,
+      "precio_oferta": 4899900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Maquitodo Sas",
@@ -8313,6 +10479,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -8388,11 +10555,24 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 726300,
       "precio_oferta": 631695
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Dapac",
+      "sku": "118658887",
+      "nombre": "Aspiradora Ultra Silenciosa Seco 15lts 8 Amperios D1000",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1249900,
+      "precio_oferta": 1249900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Ultra En Linea",
       "marca": "Truper",
       "sku": "157151785",
@@ -8401,6 +10581,16 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 419400,
       "precio_oferta": 364796
+=======
+      "vendedor": "Variedades Rausang",
+      "marca": "Kalley",
+      "sku": "155854671",
+      "nombre": "Aspiradora K-VC21N MagicDuo 2 en 1 Negro",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 130900,
+      "precio_oferta": 130900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -8417,6 +10607,87 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "160829135",
+      "nombre": "Aspiradora Inalámbrica 20V 7.5l Pro Sin Batería",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 539900,
+      "precio_oferta": 539900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "118655859",
+      "nombre": "Aspiradora Sopladora con Cepillo 45 Litros Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1802900,
+      "precio_oferta": 903900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "154098398",
+      "nombre": "Aspiradora Inalámbrica 20V 7.5l Pro Batería Cargador",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 802900,
+      "precio_oferta": 802900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "118645041",
+      "nombre": "Aspiradora Sopladora con Cepillo 19 Litros Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1220900,
+      "precio_oferta": 610900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "118646481",
+      "nombre": "Aspiradora Seco Húmedo 17 Litros 1000 Watts WD3",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 819900,
+      "precio_oferta": 749900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "122411180",
+      "nombre": "Aspiradora Profesional Seco-húmedo 70 Litros NT70/2 ME",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 3454900,
+      "precio_oferta": 3454900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
@@ -8498,6 +10769,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
+<<<<<<< HEAD
+=======
+      "marca": "T-Fal",
+      "sku": "17680907",
+      "nombre": "Plancha a Vapor Easy Steam Cerámica",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 146900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Oster",
       "sku": "73542380",
       "nombre": "Vapor uso horizontal Plancha de Vapor, AeroGlide Max S7800 Antiadherente",
@@ -8664,6 +10951,178 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Gseb Andean S.a.",
+      "marca": "T-Fal",
+      "sku": "155529656",
+      "nombre": "Plancha a vapor vertical Origin Travel, Plegable, 1100W, Lista en 25 segundos",
+      "capacidad": 1100,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 256900,
+      "precio_oferta": 139900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Salav",
+      "sku": "122389837",
+      "nombre": "Plancha a Vapor 1800 W Blanco",
+      "capacidad": 1800,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 1369900,
+      "precio_oferta": 1369900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Multitienda Express",
+      "marca": "Oster",
+      "sku": "152042503",
+      "nombre": "PLANCHA A VAPOR",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 139900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mi Tata",
+      "marca": "Oster",
+      "sku": "130687102",
+      "nombre": "PLANCHA A VAPOR",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 130000,
+      "precio_oferta": 112000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mi Tata",
+      "marca": "Oster",
+      "sku": "130687013",
+      "nombre": "PLANCHA DE VAPOR LIGERA",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 110000,
+      "precio_oferta": 90000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Togi",
+      "marca": "Oster",
+      "sku": "154353360",
+      "nombre": "Plancha de vapor ligera GCSTBS3803",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 134900,
+      "precio_oferta": 84900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Aquishopco",
+      "marca": "Oster",
+      "sku": "158559967",
+      "nombre": "Plancha De Vapor Ligera Oster, Antiadherente, Gcstbs3803",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 169900,
+      "precio_oferta": 89900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Todo Todo",
+      "marca": "Black+Decker",
+      "sku": "147391982",
+      "nombre": "Plancha de Vapor Black + Decker Golpe de Vapor Azul",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 273790,
+      "precio_oferta": 273790
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Insanto Tec",
+      "marca": "Black+Decker",
+      "sku": "124704554",
+      "nombre": "Plancha De Vapor Black Decker Golpe De Vapor Azul Irbd300",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 139000,
+      "precio_oferta": 139000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "La Máxima",
+      "marca": "Black+Decker",
+      "sku": "150504039",
+      "nombre": "Plancha de vapor cable retractil",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 244950,
+      "precio_oferta": 244950
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "La Máxima",
+      "marca": "Black+Decker",
+      "sku": "150495248",
+      "nombre": "Plancha de vapor Trueglide I",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 232800,
+      "precio_oferta": 232800
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Variedades Rausang",
+      "marca": "Oster",
+      "sku": "152557256",
+      "nombre": "Plancha A Vapor Verde",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 70900,
+      "precio_oferta": 70900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mi Tata",
+      "marca": "Oster",
+      "sku": "151573047",
+      "nombre": "Plancha de Vapor AeroGlide",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 225000,
+      "precio_oferta": 178000
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
@@ -8679,6 +11138,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Maquinas Dreamtex Sas",
       "marca": "Silver Star",
       "sku": "160662280",
@@ -8874,6 +11334,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "La Máxima",
       "marca": "Oster",
       "sku": "155174627",
@@ -9002,6 +11464,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jesucristo Electro",
+      "marca": "Sankey",
+      "sku": "158196883",
+      "nombre": "Plancha a Vapor Verde 1200W PV‑107",
+      "capacidad": 1200,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 299900,
+      "precio_oferta": 119900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "La Máxima",
@@ -9199,6 +11677,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Jesucristo Electro",
       "marca": "Sankey",
       "sku": "158196883",
@@ -9212,6 +11691,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Variedades Rausang",
       "marca": "Home Elements",
       "sku": "151499343",
@@ -9340,6 +11821,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Home Elements",
@@ -9366,6 +11848,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -9379,6 +11863,35 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Home Elements",
+      "marca": "Home Elements",
+      "sku": "143090278",
+      "nombre": "PLANCHA A VAPOR CANTIADHERENTE HEPV277AT",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 99900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Two Home",
+      "marca": "Universal",
+      "sku": "145564249",
+      "nombre": "Plancha a vapor Esencial",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 190000,
+      "precio_oferta": 190000
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -9487,12 +12000,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Salav",
+<<<<<<< HEAD
       "sku": "122400425",
       "nombre": "Plancha a Vapor 1800 W Azul",
       "capacidad": 1800,
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 1349900,
       "precio_oferta": 1349900
+=======
+      "sku": "128211405",
+      "nombre": "Plancha a Vapor Retro Is900 Esmeralda",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 489900,
+      "precio_oferta": 489900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -9509,6 +12031,8 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -9522,6 +12046,47 @@
     },
     {
       "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Salav",
+      "sku": "122400425",
+      "nombre": "Plancha a Vapor 1800 W Azul",
+      "capacidad": 1800,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 1349900,
+      "precio_oferta": 1349900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Salav",
+      "sku": "119412154",
+      "nombre": "Plancha a Vapor 1500 W Dorado",
+      "capacidad": 1500,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 1439900,
+      "precio_oferta": 1439900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Salav",
+      "sku": "128223181",
+      "nombre": "Plancha a Vapor Retro Is900 Titanium",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 519900,
+      "precio_oferta": 519900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -9548,6 +12113,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Variedades Rausang",
@@ -9561,6 +12128,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Triple Clean Sas",
@@ -9574,6 +12142,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Magic Hogar",
@@ -9681,6 +12251,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrimotos",
+<<<<<<< HEAD
       "marca": "Home Elements",
       "sku": "160254670",
       "nombre": "Plancha a Vapor con Antiadherente",
@@ -9688,12 +12259,7 @@
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 106100,
       "precio_oferta": 82000
-    },
-    {
-      "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Electrimotos",
+=======
       "marca": "Fly",
       "sku": "160254659",
       "nombre": "Plancha de Vapor PL-10 1800W",
@@ -9701,6 +12267,30 @@
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 81900,
       "precio_oferta": 69400
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrimotos",
+<<<<<<< HEAD
+      "marca": "Fly",
+      "sku": "160254659",
+      "nombre": "Plancha de Vapor PL-10 1800W",
+      "capacidad": 1800,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 81900,
+      "precio_oferta": 69400
+=======
+      "marca": "Home Elements",
+      "sku": "160254670",
+      "nombre": "Plancha a Vapor con Antiadherente",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 106100,
+      "precio_oferta": 82000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -9758,14 +12348,14 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Electrimotos",
-      "marca": "Home Elements",
-      "sku": "160254672",
-      "nombre": "Plancha a Vapor y Seco Antiadherente",
-      "capacidad": 1,
+      "vendedor": "Maquinas Dreamtex Sas",
+      "marca": "Silver Star",
+      "sku": "160662280",
+      "nombre": "Plancha A Vapor Es-85af 1000w",
+      "capacidad": 1000,
       "tecnologia": "Planchado / Vapor",
-      "precio_lista": 145900,
-      "precio_oferta": 118200
+      "precio_lista": 899000,
+      "precio_oferta": 709000
     },
     {
       "fecha": "2026-12-17",
@@ -9782,6 +12372,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Electrimotos",
+      "marca": "Home Elements",
+      "sku": "160254672",
+      "nombre": "Plancha a Vapor y Seco Antiadherente",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 145900,
+      "precio_oferta": 118200
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Home Elements",
@@ -10520,6 +13126,22 @@
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 272990,
       "precio_oferta": 149990
+<<<<<<< HEAD
+=======
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Lz Importaciones",
+      "marca": "Tecnohogar Js",
+      "sku": "152602011",
+      "nombre": "Plancha Vertical De Vapor Para Ropa Viajera Portátil",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 199899,
+      "precio_oferta": 138899
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     }
   ],
   "historico": [
@@ -21514,6 +24136,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "electroluxco",
       "marca": "Electrolux",
+<<<<<<< HEAD
       "sku": "20061686",
       "nombre": "Aspiradora Vertical con Cable Electrolux 1000W 2 en 1 Filtro HEPA Negra STK12",
       "capacidad": 1000,
@@ -21566,6 +24189,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "electroluxco",
       "marca": "Electrolux",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "20061691",
       "nombre": "Aspiradora Sin Bolsa Electrolux 1500W 1,8L Boquilla 2 en 1 Azul ABS05",
       "capacidad": 1500,
@@ -21681,6 +24306,61 @@
       "fecha": "2026-12-17",
       "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061686",
+      "nombre": "Aspiradora Vertical con Cable Electrolux 1000W 2 en 1 Filtro HEPA Negra STK12",
+      "capacidad": 1000,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 249900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061843",
+      "nombre": "Aspiradora Vertical Inalámbrica Electrolux 2 en 1 Cyclonic Hasta 30 min Azul ERG019",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 599900,
+      "precio_oferta": 299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061841",
+      "nombre": "Aspiradora con Bolsa Electrolux 1600W 3L Compacto Filtro Hepa Blanco EQP30",
+      "capacidad": 1600,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 549900,
+      "precio_oferta": 359900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "electroluxco",
+      "marca": "Electrolux",
+      "sku": "20061732",
+      "nombre": "Aspiradora Vertical con Cable Electrolux 1300W 3 en 1 Filtro HEPA Azul PTE10",
+      "capacidad": 1300,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 349900,
+      "precio_oferta": 209900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "moreproducts",
       "marca": "Ferrenovo",
       "sku": "20056289",
@@ -21809,6 +24489,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Exito",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "3 tiendas",
@@ -25319,6 +28000,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -25361,6 +28044,7 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+<<<<<<< HEAD
       "marca": "Xiaomi",
       "sku": "6932554464295",
       "nombre": "Aspiradora Robótica Trapeadora XIAOMI Robot Vacuum H50 Pro US Blanco",
@@ -25374,6 +28058,8 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Electrolux",
       "sku": "7707305818776",
       "nombre": "Aspiradora Barredora ELECTROLUX STK14 Power Speed Plus Gris + Filtro de respuesto FES15",
@@ -25387,6 +28073,22 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+<<<<<<< HEAD
+=======
+      "marca": "Xiaomi",
+      "sku": "6932554464295",
+      "nombre": "Aspiradora Robótica Trapeadora XIAOMI Robot Vacuum H50 Pro US Blanco",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 2299900,
+      "precio_oferta": 2299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "T-Fal",
       "sku": "3221616185302",
       "nombre": "Aspiradora Inalámbrica T-FAL X-FORCE FLEX 10.80 Verde",
@@ -25569,6 +28271,7 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+<<<<<<< HEAD
       "marca": "Otra",
       "sku": "622356313636",
       "nombre": "Aspiradora inalámbrica SHARK® IZ142LAA vertical  Pet Pro Naranja",
@@ -25582,6 +28285,8 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Xiaomi",
       "sku": "6932554440923",
       "nombre": "Aspiradora Robótica Trapeadora XIAOMI Robot Vacuum S40 US Blanca",
@@ -25595,6 +28300,22 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+<<<<<<< HEAD
+=======
+      "marca": "Otra",
+      "sku": "622356313636",
+      "nombre": "Aspiradora inalámbrica SHARK® IZ142LAA vertical  Pet Pro Naranja",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 899900,
+      "precio_oferta": 899900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Samsung",
       "sku": "8806095452272",
       "nombre": "Aspiradora Robótica Trapeadora SAMSUNG 2 en 1 VR3MB77312K/CO Negro",
@@ -26363,12 +29084,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
+<<<<<<< HEAD
       "sku": "147848201",
       "nombre": "Aspiradora robot 4 en 1 Laser Gris ERB62",
       "capacidad": 1,
       "tecnologia": "Robot Aspirador",
       "precio_lista": 1149900,
       "precio_oferta": 749900
+=======
+      "sku": "147848026",
+      "nombre": "Aspiradora robot 4 en 1 Azul Oscuro ERB44",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 899900,
+      "precio_oferta": 549900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -26402,6 +29132,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
+<<<<<<< HEAD
       "sku": "147848026",
       "nombre": "Aspiradora robot 4 en 1 Azul Oscuro ERB44",
       "capacidad": 1,
@@ -26415,6 +29146,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "153412166",
       "nombre": "Aspiradora Sin Bolsa 2200W 2L Boquilla Para Mascotas Gris EAS41",
       "capacidad": 2200,
@@ -26777,6 +29510,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "147848201",
+      "nombre": "Aspiradora robot 4 en 1 Laser Gris ERB62",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1149900,
+      "precio_oferta": 749900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "One Pixel Co",
       "marca": "One Pixel",
       "sku": "157564996",
@@ -26948,6 +29697,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
+<<<<<<< HEAD
       "sku": "147023158",
       "nombre": "Aspiradora Vertical Inalámbrica 3 en 1 Ciclónica Hasta 30min Gris PTEC100",
       "capacidad": 1,
@@ -26961,6 +29711,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "120423217",
       "nombre": "Aspiradora tanque 1800W Rojo EAS31",
       "capacidad": 1800,
@@ -27089,6 +29841,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "147023158",
+      "nombre": "Aspiradora Vertical Inalámbrica 3 en 1 Ciclónica Hasta 30min Gris PTEC100",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 749900,
+      "precio_oferta": 399900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tulocompras.com",
       "marca": "Electrolux",
       "sku": "151321007",
@@ -27179,6 +29947,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Black+Decker",
@@ -27192,6 +29961,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Smartbuy",
       "marca": "Xiaomi",
@@ -27348,6 +30119,22 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
+=======
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Black+Decker",
+      "sku": "3607131",
+      "nombre": "Aspiradora con Filtro HEPA, y Bolsa de Tela Lavable, VCBD603",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 409900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "52 Bits",
       "marca": "One Pixel",
@@ -27401,6 +30188,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Jd Market Sas",
       "marca": "Xiaomi",
       "sku": "155202713",
@@ -27414,6 +30202,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Homecenter",
       "marca": "Elite",
       "sku": "119401553",
@@ -27440,6 +30230,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Jesucristo Electro",
+      "marca": "Sankey",
+      "sku": "129011547",
+      "nombre": "Aspiradora Profesional Seco y Húmedo con Soplador 20 Litros",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 999900,
+      "precio_oferta": 419900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Landers Y Cia S.a.s",
       "marca": "Universal",
       "sku": "150476479",
@@ -27506,6 +30312,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Bissell",
       "sku": "129754099",
       "nombre": "Aspiradora de Deposito Zing",
@@ -27519,6 +30326,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Truper",
       "sku": "133407711",
       "nombre": "Aspiradora de 6 Galones",
@@ -27531,6 +30340,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "129754099",
+      "nombre": "Aspiradora de Deposito Zing",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 659900,
+      "precio_oferta": 659900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Jd Market Sas",
       "marca": "Xiaomi",
       "sku": "150053677",
@@ -27559,12 +30384,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Atrial Sas",
       "marca": "Truper",
+<<<<<<< HEAD
       "sku": "126284987",
       "nombre": "Aspiradora de sólidos y líquidos de 12 gal, plástica,",
       "capacidad": 1,
       "tecnologia": "Aspiradora",
       "precio_lista": 800003,
       "precio_oferta": 800003
+=======
+      "sku": "126283906",
+      "nombre": "Aspiradora de sólidos y líquidos de 6 gal, plástica,",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 420000,
+      "precio_oferta": 420000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -27572,12 +30406,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Atrial Sas",
       "marca": "Truper",
+<<<<<<< HEAD
       "sku": "126283906",
       "nombre": "Aspiradora de sólidos y líquidos de 6 gal, plástica,",
       "capacidad": 1,
       "tecnologia": "Aspiradora",
       "precio_lista": 420000,
       "precio_oferta": 420000
+=======
+      "sku": "126284987",
+      "nombre": "Aspiradora de sólidos y líquidos de 12 gal, plástica,",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 800003,
+      "precio_oferta": 800003
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -27728,6 +30571,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Jrp Distribuciones",
       "marca": "Electrolux",
+<<<<<<< HEAD
       "sku": "159519885",
       "nombre": "Aspiradora Agua y Polvo 1800W 20L Función Soplado Acero Inoxidable GT20I",
       "capacidad": 1800,
@@ -27741,6 +30585,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Jrp Distribuciones",
       "marca": "Electrolux",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "159518153",
       "nombre": "Aspiradora Sin Bolsa 1500W 1,8L Boquilla 2 en 1 Azul ABS05",
       "capacidad": 1500,
@@ -27752,6 +30598,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Homecenter",
       "marca": "Otra",
       "sku": "122433986",
@@ -27760,6 +30607,16 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 449900,
       "precio_oferta": 449900
+=======
+      "vendedor": "Jrp Distribuciones",
+      "marca": "Electrolux",
+      "sku": "159519885",
+      "nombre": "Aspiradora Agua y Polvo 1800W 20L Función Soplado Acero Inoxidable GT20I",
+      "capacidad": 1800,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 520000,
+      "precio_oferta": 520000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -27780,6 +30637,22 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Otra",
+<<<<<<< HEAD
+=======
+      "sku": "122433986",
+      "nombre": "Aspiradora de Secos/Húmedos 2.5 Cf 9.46 L Negra",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 449900,
+      "precio_oferta": 449900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "122445901",
       "nombre": "Aspiradora de Secos/Húmedos 5.5 Cf 45.42 L Negra",
       "capacidad": 1,
@@ -27793,12 +30666,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Truper",
+<<<<<<< HEAD
       "sku": "122457613",
       "nombre": "Aspiradora y Sopladora de 16 Galones para Sólidos y Líquidos",
       "capacidad": 1,
       "tecnologia": "Aspiradora",
       "precio_lista": 1112900,
       "precio_oferta": 1112900
+=======
+      "sku": "119413659",
+      "nombre": "Aspiradora y Sopladora de 5 Galones Para Sólidos y Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 543900,
+      "precio_oferta": 543900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -27806,12 +30688,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Truper",
+<<<<<<< HEAD
       "sku": "119413659",
       "nombre": "Aspiradora y Sopladora de 5 Galones Para Sólidos y Líquidos",
       "capacidad": 1,
       "tecnologia": "Aspiradora",
       "precio_lista": 543900,
       "precio_oferta": 543900
+=======
+      "sku": "122457613",
+      "nombre": "Aspiradora y Sopladora de 16 Galones para Sólidos y Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1112900,
+      "precio_oferta": 1112900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -28089,6 +30980,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tienda Oficial Dreame",
       "marca": "Dreame",
@@ -28102,6 +30994,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Xiaomi",
@@ -28116,6 +31010,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "157658310",
+      "nombre": "Aspiradora Robot Vacuum D15 Succión 13.000pa",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1599900,
+      "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "River Technology Sas",
       "marca": "Xiaomi",
       "sku": "153881552",
@@ -28129,6 +31039,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Jd Market Sas",
+      "marca": "Xiaomi",
+      "sku": "155202713",
+      "nombre": "Aspiradora Robot H50 Pro 15000Pa Trapeado Brazos Extensibles Anti-Enredos Autovaciado 5200mAh.",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 2999900,
+      "precio_oferta": 2299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Homecenter",
       "marca": "Makita",
       "sku": "122446726",
@@ -28285,6 +31211,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Comprando Ando",
       "marca": "Xiaomi",
       "sku": "153191797",
@@ -28298,6 +31225,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Casa Magna",
       "marca": "Dreame",
       "sku": "155855791",
@@ -28313,6 +31242,22 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Comprando Ando",
       "marca": "Xiaomi",
+<<<<<<< HEAD
+=======
+      "sku": "153191797",
+      "nombre": "Aspiradora Robot Vacuum S40 US Blanca",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1119900,
+      "precio_oferta": 999900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Comprando Ando",
+      "marca": "Xiaomi",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "153880671",
       "nombre": "Aspiradora Inteligente Mi Robot Vacuum S20 Blanco",
       "capacidad": 1,
@@ -28389,6 +31334,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Homecenter",
       "marca": "Electrolux",
       "sku": "149034869",
@@ -28402,6 +31348,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "S & N Bienes Y Servicios Sas",
       "marca": "Xiaomi",
       "sku": "158113066",
@@ -28428,6 +31376,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "149034869",
+      "nombre": "Aspiradora Trapeadora Robot 4 en 1 ERB62 Blanco",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 1149900,
+      "precio_oferta": 849900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Karcher",
       "marca": "Karcher",
       "sku": "138421767",
@@ -28519,6 +31483,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
       "sku": "141535253",
@@ -28532,6 +31497,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Homecenter",
       "marca": "Shark",
       "sku": "149421023",
@@ -28545,6 +31512,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Electrolux Group",
+      "marca": "Electrolux",
+      "sku": "141535253",
+      "nombre": "Aspiradora con Bolsa 1600W 3L Compacto Filtro Hepa Blanco EQP30",
+      "capacidad": 1600,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 549900,
+      "precio_oferta": 319900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Comprando Ando",
       "marca": "Xiaomi",
       "sku": "161376770",
@@ -28558,6 +31541,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Tienda Oficial Dreame",
       "marca": "Dreame",
       "sku": "157658306",
@@ -28566,6 +31550,16 @@
       "tecnologia": "Robot Aspirador",
       "precio_lista": 7999900,
       "precio_oferta": 4699900
+=======
+      "vendedor": "Comprando Ando",
+      "marca": "Xiaomi",
+      "sku": "161376667",
+      "nombre": "Aspiradora Robot Robot Vacuum E5 Aspira y Trapea 2000Pa Autonomía 110 min Blanca",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 519900,
+      "precio_oferta": 399900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -28584,6 +31578,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "157658306",
+      "nombre": "Combo Aspiradora Robot X50 Ultra Complete Succión 20.000pa mas Secador Glory Mix",
+      "capacidad": 1,
+      "tecnologia": "Robot Aspirador",
+      "precio_lista": 7999900,
+      "precio_oferta": 4699900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
       "sku": "160192655",
@@ -28610,6 +31620,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Homecenter",
       "marca": "T-Fal",
       "sku": "149454080",
@@ -28623,6 +31634,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Electrolux Group",
       "marca": "Electrolux",
       "sku": "160193014",
@@ -28637,6 +31650,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "T-Fal",
+      "sku": "149454080",
+      "nombre": "Aspiradora Trapeadora X-clean 4 Inalámbrica Función 2 En 1 para Suelos Duros",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1999900,
+      "precio_oferta": 1699900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "North",
       "sku": "138197896",
       "nombre": "Aspiradora Húmedo/Seco 24.948L",
@@ -28741,6 +31770,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Emtop",
       "sku": "140601526",
       "nombre": "Aspiradora Sopladora Acero 1400W 30 L",
@@ -28780,6 +31810,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Eureka",
       "sku": "138004822",
       "nombre": "Aspiradora WhirlWind de Gran Capacidad para Pisos y Alfombras",
@@ -28793,6 +31825,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "Emtop",
+      "sku": "140601526",
+      "nombre": "Aspiradora Sopladora Acero 1400W 30 L",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 749900,
+      "precio_oferta": 627900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Ranger",
       "sku": "140556865",
       "nombre": "Aspiradora 6 Galones Voltaje 110v y Frecuencia 60hz",
@@ -28818,6 +31866,35 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Eureka",
+      "sku": "138004942",
+      "nombre": "Aspiradora 3670M Compacta y Potente para Todo Tipo de Piso",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 539900,
+      "precio_oferta": 539900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Bissell",
+      "sku": "122423900",
+      "nombre": "Aspiradora Inalámbrica 2 en 1 14.4 V",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 879900,
+      "precio_oferta": 879900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Triple Clean Sas",
       "marca": "Triple Clean",
       "sku": "146345122",
@@ -28845,6 +31922,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Truper",
       "sku": "119402234",
       "nombre": "Aspiradora Sopladora 23LT Sólidos Líquidos",
@@ -28871,6 +31949,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Karcher",
       "sku": "118639244",
       "nombre": "Aspiradora Pro 30Lts 1400W",
@@ -28897,6 +31977,48 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "Truper",
+      "sku": "119417944",
+      "nombre": "Aspiradora Sopladora 11LT Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 369900,
+      "precio_oferta": 369900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "119402234",
+      "nombre": "Aspiradora Sopladora 23LT Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 519900,
+      "precio_oferta": 519900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Einhell",
+      "sku": "137954062",
+      "nombre": "Aspiradora Eléctrica 20 L Inox Seco - Húmedo",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 546900,
+      "precio_oferta": 389900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Eureka",
       "sku": "138004720",
       "nombre": "Aspiradora Compacta Whirlwind sin Bolsa para Pisos y Alfombras",
@@ -28923,6 +32045,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Einhell",
       "sku": "137954062",
       "nombre": "Aspiradora Eléctrica 20 L Inox Seco - Húmedo",
@@ -28936,6 +32059,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Ubermann",
       "sku": "133909059",
       "nombre": "Aspiradora 60 Litros 1800w Pro",
@@ -28949,6 +32074,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Shop-Vac",
       "sku": "119417623",
       "nombre": "Aspiradora 6 Galones 3hp",
@@ -28969,6 +32095,15 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 449900,
       "precio_oferta": 449900
+=======
+      "marca": "Toolcraft",
+      "sku": "128174052",
+      "nombre": "Aspiradora 12 Galones Líquidos y Sólidos 5.5Hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 776900,
+      "precio_oferta": 628900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -28987,6 +32122,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Marcopolo Tools",
       "marca": "Black & White",
       "sku": "122747683",
@@ -29026,6 +32162,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Homecenter",
       "marca": "Truper",
       "sku": "133407713",
@@ -29040,6 +32178,61 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "Shop-Vac",
+      "sku": "119417623",
+      "nombre": "Aspiradora 6 Galones 3hp",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 499900,
+      "precio_oferta": 369900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Variedades Rausang",
+      "marca": "Kalley",
+      "sku": "129112163",
+      "nombre": "Aspiradora Ciclónica K-vcc12 1200w",
+      "capacidad": 1200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 260900,
+      "precio_oferta": 260900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Karcher",
+      "marca": "Karcher",
+      "sku": "157407818",
+      "nombre": "Aspiradora Inalámbrica Kva2. 230 Watts",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1199900,
+      "precio_oferta": 899900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Marcopolo Tools",
+      "marca": "Black & White",
+      "sku": "122747683",
+      "nombre": "Aspiradora Inalámbrica Recargable 6L 18V 200W",
+      "capacidad": 200,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 699900,
+      "precio_oferta": 349900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Ubermann",
       "sku": "133909008",
       "nombre": "Aspiradora 30 Lt 1400w Pro",
@@ -29053,6 +32246,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "Bauker",
+      "sku": "133908920",
+      "nombre": "Aspiradora 20 Litros 1000w Pro",
+      "capacidad": 1000,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 449900,
+      "precio_oferta": 449900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Wurden",
       "sku": "134249862",
       "nombre": "Aspiradora Vertical Wvc-v12",
@@ -29079,6 +32288,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Surtek",
       "sku": "140594064",
       "nombre": "Aspiradora Sopladora 6 Gal 4 Hp Sólidos y Líquidos",
@@ -29086,6 +32296,15 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 636900,
       "precio_oferta": 636900
+=======
+      "marca": "Eureka",
+      "sku": "138004754",
+      "nombre": "Aspiradora Whirlwind Compacta con Gran Potencia para Todo Tipo de Piso",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 579900,
+      "precio_oferta": 579900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -29105,6 +32324,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Eureka",
       "sku": "138004754",
       "nombre": "Aspiradora Whirlwind Compacta con Gran Potencia para Todo Tipo de Piso",
@@ -29118,6 +32338,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Ego",
       "sku": "138004852",
       "nombre": "Aspiradora Portátil Power+ para Auto y Taller con Alta Capacidad",
@@ -29131,6 +32353,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "Surtek",
+      "sku": "140594064",
+      "nombre": "Aspiradora Sopladora 6 Gal 4 Hp Sólidos y Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 636900,
+      "precio_oferta": 636900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Black+Decker",
       "sku": "133252683",
       "nombre": "Aspiradora Inalambrica Black+Decker Con Bateria de Litio HLVA325J10-B3",
@@ -29156,6 +32394,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Marcopolo Tools",
+      "marca": "Black & White",
+      "sku": "123421379",
+      "nombre": "Aspiradora Inalambrica Recargable 15L SecoHumedo 18V 300W",
+      "capacidad": 300,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 849900,
+      "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Homecenter",
       "marca": "Bissell",
       "sku": "119416088",
@@ -29169,27 +32423,16 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Ferreteria Electroventas",
-      "marca": "Emtop",
-      "sku": "143174423",
-      "nombre": "ASPIRADORA 800W120V 12LTS SECOHUMEDO+ACCESORIOS SUPER",
-      "capacidad": 1,
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Fujita",
+      "sku": "157233562",
+      "nombre": "Aspiradora Multiusos para Húmedo y Seco 1.200w Fja402d",
+      "capacidad": 200,
       "tecnologia": "Aspiradora",
-      "precio_lista": 334600,
-      "precio_oferta": 334600
-    },
-    {
-      "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Marcopolo Tools",
-      "marca": "Black & White",
-      "sku": "123421379",
-      "nombre": "Aspiradora Inalambrica Recargable 15L SecoHumedo 18V 300W",
-      "capacidad": 300,
-      "tecnologia": "Aspiradora",
-      "precio_lista": 849900,
-      "precio_oferta": 499900
+      "precio_lista": 469900,
+      "precio_oferta": 411900
     },
     {
       "fecha": "2026-12-17",
@@ -29208,6 +32451,66 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "vendedor": "Ferreteria Electroventas",
+      "marca": "Emtop",
+      "sku": "143174423",
+      "nombre": "ASPIRADORA 800W120V 12LTS SECOHUMEDO+ACCESORIOS SUPER",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 334600,
+      "precio_oferta": 334600
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Marcopolo Tools",
+      "marca": "Black & White",
+<<<<<<< HEAD
+      "sku": "123421379",
+      "nombre": "Aspiradora Inalambrica Recargable 15L SecoHumedo 18V 300W",
+      "capacidad": 300,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 849900,
+      "precio_oferta": 499900
+=======
+      "sku": "123364676",
+      "nombre": "Aspiradora Inalambrica Recargable 75L SecoHumedo 18V 150W",
+      "capacidad": 150,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 799900,
+      "precio_oferta": 399900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Markemstore",
+      "marca": "Ingco",
+      "sku": "122232808",
+      "nombre": "Aspiradora Hogar 110v 60hz 1400w Uvc14301",
+      "capacidad": 1400,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 521644,
+      "precio_oferta": 521644
+=======
+      "vendedor": "Homecenter",
+      "marca": "Dapac",
+      "sku": "128190677",
+      "nombre": "Aspiradora Industrial 3 Motores Seco-Húmedo 60l",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 3469900,
+      "precio_oferta": 3469900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Uyustools",
       "sku": "146734903",
@@ -29221,6 +32524,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Marcopolo Tools",
       "marca": "Black & White",
       "sku": "123364676",
@@ -29234,6 +32538,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Homecenter",
       "marca": "Karcher",
       "sku": "119412576",
@@ -29261,6 +32567,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Dapac",
       "sku": "128190677",
       "nombre": "Aspiradora Industrial 3 Motores Seco-Húmedo 60l",
@@ -29287,6 +32594,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Autostyle",
       "sku": "125176573",
       "nombre": "Aspiradora Autos 12v Luz Led 450ml R6613",
@@ -29377,6 +32686,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Homecenter",
       "marca": "Truper",
       "sku": "154098398",
@@ -29403,6 +32713,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Maquitodo Sas",
       "marca": "Elite",
       "sku": "158223689",
@@ -29417,6 +32729,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Karcher",
       "sku": "122411180",
       "nombre": "Aspiradora Profesional Seco-húmedo 70 Litros NT70/2 ME",
@@ -29424,6 +32737,15 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 3454900,
       "precio_oferta": 3454900
+=======
+      "marca": "Dapac",
+      "sku": "118658887",
+      "nombre": "Aspiradora Ultra Silenciosa Seco 15lts 8 Amperios D1000",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1249900,
+      "precio_oferta": 1249900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -29444,18 +32766,28 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Truper",
+<<<<<<< HEAD
       "sku": "118657370",
       "nombre": "Aspiradora Sopladora con Cepillo 60 Litros Sólidos Líquidos",
       "capacidad": 1,
       "tecnologia": "Aspiradora",
       "precio_lista": 2535900,
       "precio_oferta": 1271900
+=======
+      "sku": "153392464",
+      "nombre": "Aspiradora Eléctrica Canister 1.6hp 2l Filtro Hepa",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 445900,
+      "precio_oferta": 445900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "Black And White",
       "sku": "118877024",
       "nombre": "Aspiradora Inalámbrica Recargable 6L 18V 200W Black&White",
@@ -29489,11 +32821,21 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 726300,
       "precio_oferta": 631695
+=======
+      "marca": "Truper",
+      "sku": "160829135",
+      "nombre": "Aspiradora Inalámbrica 20V 7.5l Pro Sin Batería",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 539900,
+      "precio_oferta": 539900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Ultra En Linea",
       "marca": "Truper",
       "sku": "157151785",
@@ -29502,6 +32844,29 @@
       "tecnologia": "Aspiradora",
       "precio_lista": 419400,
       "precio_oferta": 364796
+=======
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "118655859",
+      "nombre": "Aspiradora Sopladora con Cepillo 45 Litros Sólidos Líquidos",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 1802900,
+      "precio_oferta": 903900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Truper",
+      "sku": "154098398",
+      "nombre": "Aspiradora Inalámbrica 20V 7.5l Pro Batería Cargador",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 802900,
+      "precio_oferta": 802900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -29519,6 +32884,35 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
+=======
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "118646481",
+      "nombre": "Aspiradora Seco Húmedo 17 Litros 1000 Watts WD3",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 819900,
+      "precio_oferta": 749900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Karcher",
+      "sku": "122411180",
+      "nombre": "Aspiradora Profesional Seco-húmedo 70 Litros NT70/2 ME",
+      "capacidad": 1,
+      "tecnologia": "Aspiradora",
+      "precio_lista": 3454900,
+      "precio_oferta": 3454900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "T-Fal",
@@ -29599,6 +32993,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
+<<<<<<< HEAD
+=======
+      "marca": "T-Fal",
+      "sku": "17680907",
+      "nombre": "Plancha a Vapor Easy Steam Cerámica",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 146900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Oster",
       "sku": "73542380",
       "nombre": "Vapor uso horizontal Plancha de Vapor, AeroGlide Max S7800 Antiadherente",
@@ -29766,6 +33176,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "T-Fal",
@@ -29792,6 +33203,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Gseb Andean S.a.",
       "marca": "T-Fal",
@@ -30105,6 +33518,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Jesucristo Electro",
+      "marca": "Sankey",
+      "sku": "158196883",
+      "nombre": "Plancha a Vapor Verde 1200W PV‑107",
+      "capacidad": 1200,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 299900,
+      "precio_oferta": 119900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "La Máxima",
       "marca": "Oster",
       "sku": "155512328",
@@ -30300,6 +33729,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Jesucristo Electro",
       "marca": "Sankey",
       "sku": "158196883",
@@ -30313,6 +33743,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Variedades Rausang",
       "marca": "Home Elements",
       "sku": "151499343",
@@ -30443,6 +33875,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "T-Fal",
+      "sku": "146750017",
+      "nombre": "Plancha a Vapor 1500 Watts con cable Retráctil Suela Cerámica",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 179900,
+      "precio_oferta": 139900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Home Elements",
       "marca": "Home Elements",
       "sku": "143090278",
@@ -30470,6 +33918,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
       "marca": "T-Fal",
       "sku": "146750017",
       "nombre": "Plancha a Vapor 1500 Watts con cable Retráctil Suela Cerámica",
@@ -30483,6 +33932,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Home Elements",
       "sku": "133956844",
       "nombre": "Plancha a Vapor y Seco Antiadherente",
@@ -30588,12 +34039,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Salav",
+<<<<<<< HEAD
       "sku": "122400425",
       "nombre": "Plancha a Vapor 1800 W Azul",
       "capacidad": 1800,
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 1349900,
       "precio_oferta": 1349900
+=======
+      "sku": "128211405",
+      "nombre": "Plancha a Vapor Retro Is900 Esmeralda",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 489900,
+      "precio_oferta": 489900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -30627,12 +34087,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Salav",
+<<<<<<< HEAD
       "sku": "128211405",
       "nombre": "Plancha a Vapor Retro Is900 Esmeralda",
       "capacidad": 1,
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 489900,
       "precio_oferta": 489900
+=======
+      "sku": "122400425",
+      "nombre": "Plancha a Vapor 1800 W Azul",
+      "capacidad": 1800,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 1349900,
+      "precio_oferta": 1349900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -30651,6 +34120,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Variedades Rausang",
       "marca": "Universal",
       "sku": "152776420",
@@ -30664,6 +34134,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Triple Clean Sas",
       "marca": "Sokany",
       "sku": "155682471",
@@ -30677,6 +34149,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Variedades Rausang",
+      "marca": "Universal",
+      "sku": "152776420",
+      "nombre": "Plancha A Vapor Gris L95600",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 99900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Magic Hogar",
       "marca": "American Generics",
       "sku": "157627505",
@@ -30782,6 +34270,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrimotos",
+<<<<<<< HEAD
       "marca": "Home Elements",
       "sku": "160254670",
       "nombre": "Plancha a Vapor con Antiadherente",
@@ -30795,6 +34284,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Electrimotos",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Fly",
       "sku": "160254659",
       "nombre": "Plancha de Vapor PL-10 1800W",
@@ -30807,6 +34298,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Electrimotos",
+      "marca": "Home Elements",
+      "sku": "160254670",
+      "nombre": "Plancha a Vapor con Antiadherente",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 106100,
+      "precio_oferta": 82000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Shopping Online Colombia Sas",
       "marca": "Renahouse",
       "sku": "118314729",
@@ -30859,6 +34366,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Electrimotos",
       "marca": "Home Elements",
       "sku": "160254672",
@@ -30867,6 +34375,16 @@
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 145900,
       "precio_oferta": 118200
+=======
+      "vendedor": "Maquinas Dreamtex Sas",
+      "marca": "Silver Star",
+      "sku": "160662280",
+      "nombre": "Plancha A Vapor Es-85af 1000w",
+      "capacidad": 1000,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 899000,
+      "precio_oferta": 709000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -30885,6 +34403,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Electrimotos",
+      "marca": "Home Elements",
+      "sku": "160254672",
+      "nombre": "Plancha a Vapor y Seco Antiadherente",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 145900,
+      "precio_oferta": 118200
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Home Elements",
       "marca": "Home Elements",
       "sku": "142351000",
@@ -31621,6 +35155,22 @@
       "tecnologia": "Planchado / Vapor",
       "precio_lista": 272990,
       "precio_oferta": 149990
+<<<<<<< HEAD
+=======
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Lz Importaciones",
+      "marca": "Tecnohogar Js",
+      "sku": "152602011",
+      "nombre": "Plancha Vertical De Vapor Para Ropa Viajera Portátil",
+      "capacidad": 1,
+      "tecnologia": "Planchado / Vapor",
+      "precio_lista": 199899,
+      "precio_oferta": 138899
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     }
   ]
 }

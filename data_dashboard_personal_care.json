@@ -1,7 +1,11 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
+<<<<<<< HEAD
   "ultima_actualizacion": "2026-12-17 09:28:02 COT",
+=======
+  "ultima_actualizacion": "2026-12-17 08:36:20 COT",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
   "fecha_corte": "2026-12-17",
   "precios_hoy": [
     {
@@ -487,6 +491,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Exito",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Oportunidades",
@@ -6649,6 +6654,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -6896,19 +6903,8 @@
     },
     {
       "fecha": "2026-12-17",
-      "retailer": "Alkosto",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Alkosto",
-      "marca": "Gama",
-      "sku": "8023277149618",
-      "nombre": "Depiladora GAMA Oasis Gold Blanco",
-      "capacidad": 1,
-      "tecnologia": "Depilación",
-      "precio_lista": 99900,
-      "precio_oferta": 99900
-    },
-    {
-      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -6922,6 +6918,36 @@
     },
     {
       "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Gama",
+      "sku": "8023277149618",
+      "nombre": "Depiladora GAMA Oasis Gold Blanco",
+      "capacidad": 1,
+      "tecnologia": "Depilación",
+      "precio_lista": 99900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Philips",
+      "sku": "8720689033077",
+      "nombre": "Depiladora PHILIPS inalámbrica BRE709/00 set todo en 1, en seco y húmedo, con luz led Azul",
+      "capacidad": 1,
+      "tecnologia": "Depilación",
+      "precio_lista": 549900,
+      "precio_oferta": 549900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -7195,6 +7221,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Remington",
+      "sku": "074590524017",
+      "nombre": "Plancha de Cabello REMINGTON S8500 Azul",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 185030,
+      "precio_oferta": 185030
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -7221,6 +7263,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Remington",
+      "sku": "074590552133",
+      "nombre": "Plancha de Cabello REMINGTON S8607 Verde",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 300030,
+      "precio_oferta": 300030
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -7494,6 +7552,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -7520,6 +7579,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -7585,19 +7646,8 @@
     },
     {
       "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Tvnovedadestv",
-      "marca": "Tv Novedades",
-      "sku": "128673259",
-      "nombre": "Afeitadora Inalámbrica Cara Cuerpo Y Cabello Microtouch Titanium Trim",
-      "capacidad": 1,
-      "tecnologia": "Afeitado / Corte",
-      "precio_lista": 299900,
-      "precio_oferta": 99900
-    },
-    {
-      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
@@ -7717,6 +7767,19 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Oral-B",
+      "sku": "151780257",
+      "nombre": "Afeitadora Norelco Corporal Bodygroomer",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 449000,
+      "precio_oferta": 449000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tu Hogar Boreal",
       "marca": "Vgr",
       "sku": "141024547",
@@ -7764,19 +7827,6 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 280098,
       "precio_oferta": 280098
-    },
-    {
-      "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Grupo Epdracol Sas",
-      "marca": "Wahl",
-      "sku": "116584579",
-      "nombre": "Recortadora Depiladora de Precisión para Mujer Clean & Confident 5640-2708",
-      "capacidad": 1,
-      "tecnologia": "Afeitado / Corte",
-      "precio_lista": 80000,
-      "precio_oferta": 80000
     },
     {
       "fecha": "2026-12-17",
@@ -7847,19 +7897,6 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Konnen",
-      "marca": "Gemei Geemy",
-      "sku": "119647103",
-      "nombre": "Maquina afeitadora y recortadora 3 en 1 gm-566",
-      "capacidad": 1,
-      "tecnologia": "Afeitado / Corte",
-      "precio_lista": 50000,
-      "precio_oferta": 50000
-    },
-    {
-      "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Seller Group",
       "marca": "Kemei",
       "sku": "161360256",
@@ -7868,6 +7905,19 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 500000,
       "precio_oferta": 329000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Konnen",
+      "marca": "Gemei Geemy",
+      "sku": "119647103",
+      "nombre": "Maquina afeitadora y recortadora 3 en 1 gm-566",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 50000,
+      "precio_oferta": 50000
     },
     {
       "fecha": "2026-12-17",
@@ -7899,6 +7949,32 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tvnovedadestv",
+      "marca": "Tv Novedades",
+      "sku": "149628425",
+      "nombre": "Afeitadora Eléctrica Triple Hoja Seco Húmedo Cabezal Flotante Power Touch",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 199900,
+      "precio_oferta": 149900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tvnovedadestv",
+      "marca": "Tv Novedades",
+      "sku": "148304698",
+      "nombre": "Afeitadora Corporal Afeitado Suave Preciso Corpo Liscio",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 199900,
+      "precio_oferta": 119900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Seller Group",
       "marca": "Philips",
       "sku": "131602654",
@@ -7910,6 +7986,1045 @@
     },
     {
       "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "122297274",
+      "nombre": "Afeitadora Multiusos Recargable",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 209900,
+      "precio_oferta": 209900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Aquishop",
+      "marca": "Vgr",
+      "sku": "158270175",
+      "nombre": "Máquina Afeitadora Y Cortadora De Pelo V-175 Negra",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 139900,
+      "precio_oferta": 84900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Gama.",
+      "marca": "Gama",
+      "sku": "119399322",
+      "nombre": "Afeitadora ga.ma gsh 1525 sport",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 249900,
+      "precio_oferta": 249900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "116584541",
+      "nombre": "Máquina Rasuradora Cabello De Peluquería Easy Cut Negro Negro 110/220v 9314-3208",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 76715,
+      "precio_oferta": 71499
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "147542140",
+      "nombre": "Afeitadora Inalámbrica Seco Humedo",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 279900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Gama.",
+      "marca": "Gama",
+      "sku": "148166841",
+      "nombre": "Afeitadora Shaver Barber Style",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 259900,
+      "precio_oferta": 89900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "156864356",
+      "nombre": "Afeitadora Micro Power Shaver Inalámbrica Usb-c",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 220000,
+      "precio_oferta": 186237
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "156186022",
+      "nombre": "Afeitadora Corporal Unisex Lavable Recargable",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 289900,
+      "precio_oferta": 289900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "140638332",
+      "nombre": "AFEITADORA SKIN IQ SERIES 5000",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 749900,
+      "precio_oferta": 749900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "72714458",
+      "nombre": "Afeitadora Inalámbrica Recargable G-BLADE",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 229900,
+      "precio_oferta": 229900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "147752888",
+      "nombre": "Afeitadora Para Cabeza Hombres Mujeres Lavable",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 649900,
+      "precio_oferta": 649900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Seller Group",
+      "marca": "Philips",
+      "sku": "140338242",
+      "nombre": "Afeitadora Electrica Serie 1000 Wet & Dry S1151/00",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 230000,
+      "precio_oferta": 184900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Philips",
+      "sku": "72963762",
+      "nombre": "Afeitadora Inalámbrica Recargable Seco/Mojado S3144",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 489900,
+      "precio_oferta": 489900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "122297272",
+      "nombre": "Afeitadora Norelco Recargable Lavable Skin Protect",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 909900,
+      "precio_oferta": 909900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Philips",
+      "sku": "72963771",
+      "nombre": "Afeitadora Eléctrica Skiniq Serie 5000 S5880/20",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 779900,
+      "precio_oferta": 549900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Philips",
+      "sku": "72963770",
+      "nombre": "Afeitadora Eléctrica Skiniq Serie 7000 S7886/50",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 1599900,
+      "precio_oferta": 949900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "BaBylissPRO",
+      "sku": "137626863",
+      "nombre": "Combo Patillera Fx 787 Gold Y Afeitadora Uvfoil Gold Babylisspro",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 1496000,
+      "precio_oferta": 1196800
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "122224806",
+      "nombre": "Afeitadora Corporal Lavable Pecho Axilas Ingle Ducha",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 219900,
+      "precio_oferta": 219900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "129863072",
+      "nombre": "Afeitadora One Blade Barba A raz Patillas Seco o Humedo",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 209900,
+      "precio_oferta": 179900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jl Lujo",
+      "marca": "Philips",
+      "sku": "152986170",
+      "nombre": "Afeitadora Electrica Serie 1000 Wet & Dry S1151/00",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 345900,
+      "precio_oferta": 239900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Orrohome",
+      "marca": "Enchen",
+      "sku": "154788400",
+      "nombre": "Máquina Afeitadora Eléctrica 2 en 1 Portátil 8000 RPM",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 189900,
+      "precio_oferta": 95900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tvnovedadestv",
+      "marca": "Tv Novedades",
+      "sku": "128673259",
+      "nombre": "Afeitadora Inalámbrica Cara Cuerpo Y Cabello Microtouch Titanium Trim",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 299900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Philips",
+      "sku": "73718063",
+      "nombre": "Combo Afeitadora Eléctrica Oneblade Para Rosto Qp2724/10 + Estuche De Viaje",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 239900,
+      "precio_oferta": 179900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnoventas Colombia",
+      "marca": "Vgr",
+      "sku": "139152317",
+      "nombre": "Máquina Cortadora Afeitadora De Cabello Inalámbrica Barbería Pantalla Potente Recargable VGR-689",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 80000,
+      "precio_oferta": 80000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "157259767",
+      "nombre": "Kit Afeitadora 13 Piezas TrimNinja 4 En 1 Cara Nariz Oídos y Pulidora Naranja 110v",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 245000,
+      "precio_oferta": 220499
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "Wahl",
+      "sku": "158385668",
+      "nombre": "Afeitadora Inalambrica de Viaje",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 141000,
+      "precio_oferta": 98700
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Greenforest Servicios Forestales Sas",
+      "marca": "Philips",
+      "sku": "139287976",
+      "nombre": "Afeitadora Eléctrica Portátil",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 330000,
+      "precio_oferta": 330000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Matices Cosmetics",
+      "marca": "Gama",
+      "sku": "157724782",
+      "nombre": "Maquina afeitadora inalambrica SH700",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 123000,
+      "precio_oferta": 123000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "123853258",
+      "nombre": "Máquina Trimmer Rasuradora De Cabello Groomsman T Pro Inalambrica",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 175999,
+      "precio_oferta": 147499
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "130132999",
+      "nombre": "Cortadora de Pelo Mini Detalladora y Rasuradora T_Pro Plus 3000034",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 118990,
+      "precio_oferta": 107091
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "158853842",
+      "nombre": "Máquina Rasuradora Cabello De Peluquería Chrome Cut",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 145000,
+      "precio_oferta": 137750
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Seller Group",
+      "marca": "Gama",
+      "sku": "149922833",
+      "nombre": "Nose & Trimmer Nt 600 Color Negro 110v",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 60000,
+      "precio_oferta": 60000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Continente Sas",
+      "marca": "Philips",
+      "sku": "156331541",
+      "nombre": "Afeitadora OneBlade QP282410 para Rostro y Cuerpo",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 259900,
+      "precio_oferta": 259900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Seller Group",
+      "marca": "Philips",
+      "sku": "160781219",
+      "nombre": "Afeitadora Multigroom Mg3921/15 Negro",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 300000,
+      "precio_oferta": 215000
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Remington",
+      "sku": "73095031",
+      "nombre": "Afeitadora de láminas Style Series F1, F1001A",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 124900,
+      "precio_oferta": 89900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Gama.",
+      "marca": "Gama",
+      "sku": "119478597",
+      "nombre": "Afeitadora se gbs absolute shaver 110v",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 279900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "73265352",
+      "nombre": "Afeitadora Inalámbrica Recargable MEN EGGO",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+<<<<<<< HEAD
+      "precio_lista": 159900,
+=======
+      "precio_lista": 389900,
+      "precio_oferta": 389900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Gama.",
+      "marca": "Gama",
+      "sku": "126134646",
+      "nombre": "Pack nose trimmer+ cortadora ga.ma gcs 544 110v",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 179900,
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "precio_oferta": 69900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Gaj S.a.s",
+      "marca": "Vgr",
+      "sku": "132400333",
+      "nombre": "Maquina Afeitadora Shaver V-338",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 134900,
+      "precio_oferta": 125900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Remington",
+      "sku": "73754837",
+      "nombre": "Afeitadora De Cabeza Y Barba",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 409900,
+      "precio_oferta": 349900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Philips",
+      "sku": "73325159",
+      "nombre": "Afeitadora Inalámbrica Recargable Skinprotect X5012/05 Color Negro",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 599900,
+      "precio_oferta": 349900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Comercia",
+      "marca": "Shen Huang",
+      "sku": "127787477",
+      "nombre": "Maquina Afeitadora Todo En 1 Recargable Original Inalambrica",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 133900,
+      "precio_oferta": 123900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "158869048",
+      "nombre": "Maquina Afeitadora para Hombre Travel Shaver Rasuradora Completa",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 149990,
+      "precio_oferta": 131900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnología Dtech",
+      "marca": "Sheba",
+      "sku": "150407208",
+      "nombre": "Afeitadora De Caballero 3 En 1",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 79800,
+      "precio_oferta": 49900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Angievirtualstore",
+      "marca": "Vgr",
+      "sku": "146537295",
+      "nombre": "Máquina De Afeitar Rasuradora Shaver Super Trim V-332",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 159999,
+      "precio_oferta": 74999
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tu Hogar Boreal",
+      "marca": "Vgr",
+      "sku": "141024547",
+      "nombre": "Afeitadora Eléctrica Vgr331",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 57990,
+      "precio_oferta": 52790
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Remington",
+      "sku": "73095027",
+      "nombre": "Afeitadora de Laminas Style, Afeitado en Seco y Humedo, F7001",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 449900,
+      "precio_oferta": 339900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Ac La  Montana",
+      "marca": "Vgr",
+      "sku": "158932524",
+      "nombre": "AFEITADORA PARA HOMBRE",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 79500,
+      "precio_oferta": 59850
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "159699599",
+      "nombre": "Afeitadora y Recortadora Recargable Lithium Ion Multi Groomer Corta Barba para Hombre",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 280098,
+      "precio_oferta": 280098
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "116584579",
+      "nombre": "Recortadora Depiladora de Precisión para Mujer Clean & Confident 5640-2708",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 80000,
+      "precio_oferta": 80000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Insanto Tec",
+      "marca": "Progemei",
+      "sku": "119321341",
+      "nombre": "Maquina peluquera afeitadora y depiladora 3 En 1 Recargable",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 61990,
+      "precio_oferta": 61990
+=======
+      "vendedor": "Strong Machine",
+      "marca": "BaBylissPRO",
+      "sku": "119655799",
+      "nombre": "Combo Afeitadora Fx Y Patillera 787 Chameleo Barberology Babyliss",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 1446000,
+      "precio_oferta": 1156800
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Aquishopco",
+      "marca": "Gemei Geemy",
+      "sku": "140675067",
+      "nombre": "Máquina Afeitadora Y Cortadora De Pelo Geemy Gm-6589",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 99900,
+      "precio_oferta": 59900
+=======
+      "vendedor": "Myhuevos",
+      "marca": "Myhuevos",
+      "sku": "125354791",
+      "nombre": "Kit Prime-Rasuradora Blue",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 357990,
+      "precio_oferta": 279900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Rbdiseno",
+      "marca": "Waer",
+      "sku": "150830197",
+      "nombre": "Maquina Afeitadora Para Pelo Wa 2073",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 71280,
+      "precio_oferta": 71280
+=======
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "123852406",
+      "nombre": "Máquina Cortadora Trimmer 3 en 1 Wet and Dry Inalámbrica a Pila",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 98999,
+      "precio_oferta": 71990
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Seller Group",
+      "marca": "Philips",
+      "sku": "147494707",
+      "nombre": "Afeitadora Norelco Bt3230",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 220000,
+      "precio_oferta": 220000
+=======
+      "vendedor": "Continente Sas",
+      "marca": "Philips",
+      "sku": "123937939",
+      "nombre": "Afeitadora OneBlade con 3 Peines Guía para Rostro",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 230900,
+      "precio_oferta": 230900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Continente Sas",
+      "marca": "Philips",
+      "sku": "123923889",
+      "nombre": "Afeitadora OneBlade con 2 Peines Guía para Rostro",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 179900,
+      "precio_oferta": 179900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Novapunto",
+      "marca": "Philips",
+      "sku": "129578213",
+      "nombre": "Recortadora Detalladora One Blade Cuidado Personal Afeitadora",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 489900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "160620041",
+      "nombre": "Afeitadora Eléctrica Norelco Compact Portable Negro 110v",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 399900,
+      "precio_oferta": 399900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+<<<<<<< HEAD
+      "marca": "Remington",
+      "sku": "73754835",
+      "nombre": "Afeitadora Rotativa Sensicut",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 389900,
+      "precio_oferta": 329900
+=======
+      "marca": "Gama",
+      "sku": "73434176",
+      "nombre": "Afeitadora Inalámbrico Recargable SH700 Sport USB",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 99900,
+      "precio_oferta": 54900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Konnen",
+      "marca": "Gemei Geemy",
+      "sku": "119647103",
+      "nombre": "Maquina afeitadora y recortadora 3 en 1 gm-566",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 50000,
+      "precio_oferta": 50000
+=======
+      "vendedor": "Strong Machine",
+      "marca": "BaBylissPRO",
+      "sku": "137626959",
+      "nombre": "Combo Lithiumfx Rainbow Cortadora Y Patillera",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 1338000,
+      "precio_oferta": 1070400
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Seller Group",
+      "marca": "Kemei",
+      "sku": "161360256",
+      "nombre": "Cortadora de Pelo Inalámbrica con Afeitadora y Perfiladora",
+=======
+      "vendedor": "Gama.",
+      "marca": "Gama",
+      "sku": "126145990",
+      "nombre": "Trimmer m gt 527 sport bat",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 99900,
+      "precio_oferta": 49950
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "All Original Import",
+      "marca": "Philips",
+      "sku": "138496137",
+      "nombre": "Afeitadora Eléctrica Oneblade 360 Híbrida Barba Cuerpo QP2834",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 500000,
+      "precio_oferta": 329000
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "All Original Import",
+      "marca": "Philips",
+      "sku": "158278589",
+      "nombre": "Afeitadora Eléctrica Inalámbrica Recargable Shaver 2600 Seco Mojado",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 636350,
+      "precio_oferta": 349990
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "Wahl",
+      "sku": "121836738",
+      "nombre": "Afeitadora Profesional Vanish Negra",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 710000,
+      "precio_oferta": 497000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "Wahl",
+      "sku": "138640898",
+      "nombre": "Afeitadora Finale Negra Recargable 5 Estrellas + GRATIS Clipper Moser",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 761000,
+      "precio_oferta": 532700
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Continente Sas",
+      "marca": "Philips",
+      "sku": "156332240",
+      "nombre": "Afeitadora Eléctrica Series 3000 S3144/00 para Uso en Seco y Húmedo",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 489900,
+      "precio_oferta": 489900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Remington",
+      "sku": "73754834",
+      "nombre": "Afeitadora Rotativa Duracut",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 219900,
+      "precio_oferta": 219900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+<<<<<<< HEAD
+      "marca": "Remington",
+      "sku": "73754836",
+      "nombre": "Afeitadora Rotativa Washup",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 309900,
+      "precio_oferta": 259900
+=======
+      "marca": "Gama",
+      "sku": "6141144",
+      "nombre": "Afeitadora GBS 1 pieza",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 279900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnohogarjs",
+      "marca": "Vgr",
+      "sku": "126216928",
+      "nombre": "Afeitadora Recargable Shaver331",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 145990,
+      "precio_oferta": 79990
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "3624038",
+      "nombre": "Afeitadora GSH Master 1 pieza",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 169900,
+      "precio_oferta": 169900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "9399810",
+      "nombre": "Depiladora Oasis Look",
+      "capacidad": 1,
+      "tecnologia": "Depilación",
+      "precio_lista": 199900,
+      "precio_oferta": 199900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnohogarjs",
+      "marca": "Vgr",
+      "sku": "119483834",
+      "nombre": "Afeitadora Recargable Shaver331",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 134990,
+      "precio_oferta": 73990
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Seller Group",
+      "marca": "Philips",
+      "sku": "131602654",
+      "nombre": "Maquina Afeitadora Oneblade QP-2724",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 210000,
+      "precio_oferta": 189900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
@@ -8794,6 +9909,21 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Remington",
+      "sku": "3664988",
+      "nombre": "Cortadora De Cabello con Detallador + 30 Accesorios, HC4055T",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 232900,
+      "precio_oferta": 149900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Deisy Yoleny Gomez Salazar",
@@ -8809,6 +9939,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Mechu2",
       "marca": "Turbox",
       "sku": "158263276",
@@ -8817,6 +9948,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 129900,
       "precio_oferta": 129900
+=======
+      "vendedor": "Etechy",
+      "marca": "General",
+      "sku": "122513613",
+      "nombre": "Afeitadora Inalambrica Shaver Trendy Titanium.",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 100000,
+      "precio_oferta": 100000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -8835,6 +9976,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Mechu2",
+      "marca": "Turbox",
+      "sku": "158263276",
+      "nombre": "Afeitadora Eléctrica Nt Tower Shaver",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 129900,
+      "precio_oferta": 129900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "America Store",
       "marca": "Wahl",
       "sku": "117502868",
@@ -8859,6 +10016,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "Wahl",
+      "sku": "143709362",
+      "nombre": "Patillera Inalambrica Peanut Li Cordless Azul",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 621000,
+      "precio_oferta": 434700
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
@@ -8888,6 +10061,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
+<<<<<<< HEAD
       "marca": "Wahl",
       "sku": "143709362",
       "nombre": "Patillera Inalambrica Peanut Li Cordless Azul",
@@ -8895,10 +10069,20 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 621000,
       "precio_oferta": 434700
+=======
+      "marca": "BaBylissPRO",
+      "sku": "120472138",
+      "nombre": "Patillera 787 Boost Green",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 706000,
+      "precio_oferta": 564800
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -8908,6 +10092,17 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 499900,
       "precio_oferta": 199900
+=======
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "Wahl",
+      "sku": "119405531",
+      "nombre": "Combo Cortadora - Patillera Y Depilador Nasal Home Deluxe Groom Pro 21 Piezas",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 330000,
+      "precio_oferta": 231000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -8965,6 +10160,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Tecnologia Jda",
       "marca": "Vgr",
       "sku": "158500923",
@@ -8978,6 +10174,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tecnohogarjs",
       "marca": "Vgr",
       "sku": "151052151",
@@ -8991,6 +10189,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Tecnologia Jda",
+      "marca": "Vgr",
+      "sku": "158500923",
+      "nombre": "Máquina Depilador Afeitadora V 722",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 180990,
+      "precio_oferta": 129990
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Azucena Diaz Ayala",
       "marca": "Kemei",
       "sku": "151631968",
@@ -9106,6 +10320,35 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnohogarjs",
+      "marca": "Gemei Geemy",
+      "sku": "117626171",
+      "nombre": "Afeitadora Recargable Peluquera Profesional 3 En 1 Personal",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 109990,
+      "precio_oferta": 59990
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnohogarjs",
+      "marca": "Tecnohogar Js",
+      "sku": "123460308",
+      "nombre": "Afeitadora Eléctrica 4 En 1 Recargable Shaver Para Mujer",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 109990,
+      "precio_oferta": 59990
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Ventasbogota",
@@ -9119,6 +10362,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnohogarjs",
@@ -9171,6 +10415,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnología Dtech",
@@ -9184,6 +10430,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Megatechmb",
+      "marca": "Vgr",
+      "sku": "151496176",
+      "nombre": "Afeitadora maquina vgr\tV-697",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 150000,
+      "precio_oferta": 90000
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Orrohome",
@@ -9197,6 +10459,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Cmarket",
@@ -9210,6 +10473,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Sport Hobbies Jb Sas",
@@ -9225,6 +10490,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Sport Hobbies Jb Sas",
       "marca": "Super Look",
       "sku": "130513984",
@@ -9233,6 +10499,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 400800,
       "precio_oferta": 240900
+=======
+      "vendedor": "Beurer.",
+      "marca": "Beurer",
+      "sku": "124089817",
+      "nombre": "Afeitadora femenina HL 36",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 441158,
+      "precio_oferta": 289900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -9264,6 +10540,58 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Sport Hobbies Jb Sas",
+      "marca": "Super Look",
+      "sku": "130513984",
+      "nombre": "AFEITADORA PROFESIONAL HOMBRE SLP 106",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 400800,
+      "precio_oferta": 240900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Link Game",
+      "marca": "Razor",
+      "sku": "132757109",
+      "nombre": "Mini Barbera Afeitadora Recargable Buda",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 35000,
+      "precio_oferta": 35000
+=======
+      "vendedor": "Cmarket",
+      "marca": "Turbox",
+      "sku": "126226239",
+      "nombre": "AFEITADORA MAGNETIC GONKA 7500R PM",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 119900,
+      "precio_oferta": 119900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Home Supplier Sas",
+      "marca": "Vgr",
+      "sku": "154936998",
+      "nombre": "AFEITADORA CORTADORA DE PELO TRIMMER INALAMBRICA",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 89900,
+      "precio_oferta": 59900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
       "vendedor": "Inversiones Mazugi",
       "marca": "Mazugi",
       "sku": "133225089",
@@ -9290,19 +10618,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Home Supplier Sas",
-      "marca": "Vgr",
-      "sku": "154936998",
-      "nombre": "AFEITADORA CORTADORA DE PELO TRIMMER INALAMBRICA",
-      "capacidad": 1,
-      "tecnologia": "Afeitado / Corte",
-      "precio_lista": 89900,
-      "precio_oferta": 59900
-    },
-    {
-      "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Alaskanstore",
       "marca": "Vgr",
       "sku": "125964806",
@@ -9340,19 +10656,8 @@
     },
     {
       "fecha": "2026-12-17",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Jaime Hernandez",
-      "marca": "Vgr",
-      "sku": "140923478",
-      "nombre": "Máquina Afeitadora Rasuradora Inalámbrica Profesio V-331",
-      "capacidad": 1,
-      "tecnologia": "Afeitado / Corte",
-      "precio_lista": 119900,
-      "precio_oferta": 42900
-    },
-    {
-      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Afm Colombia Sas",
@@ -9381,6 +10686,62 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnohogarjs",
+      "marca": "Htc",
+      "sku": "118069012",
+      "nombre": "Maquina Afeitadora Peluquera 10 En 1 Inalambrica Lavable",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 267990,
+      "precio_oferta": 146990
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jaime Hernandez",
+      "marca": "Vgr",
+      "sku": "140923478",
+      "nombre": "Máquina Afeitadora Rasuradora Inalámbrica Profesio V-331",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 119900,
+      "precio_oferta": 42900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Afm Colombia Sas",
+      "marca": "Afm",
+      "sku": "133625697",
+      "nombre": "Maquina De Afeitar 3 En 1 Geemy Afeitadora Patillera -595",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 45000,
+      "precio_oferta": 45000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Afm Pets Sas",
+      "marca": "Afm",
+      "sku": "133625882",
+      "nombre": "Maquina De Afeitar 3 En 1 Geemy Afeitadora Patillera -595",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 45000,
+      "precio_oferta": 45000
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "One Pixel Co",
       "marca": "Gemei Geemy",
       "sku": "146640042",
@@ -9392,6 +10753,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnohogarjs",
@@ -9431,19 +10793,50 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Alaskanstore",
+      "vendedor": "Tecnohogarjs",
       "marca": "Vgr",
-      "sku": "125964625",
-      "nombre": "Combo Maquina Cortadora De Pelo Patillera Afeitadora",
+      "sku": "130653577",
+      "nombre": "Afeitadora Eléctrica Shaver Recargable Original V-398",
       "capacidad": 1,
       "tecnologia": "Afeitado / Corte",
-      "precio_lista": 259900,
-      "precio_oferta": 259900
+      "precio_lista": 327990,
+      "precio_oferta": 179990
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "El Baratillo",
+      "marca": "Vgr",
+      "sku": "121750474",
+      "nombre": "Patillera Perfilador Afeitadora Barbera Inalámbrica V-228",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 109050,
+      "precio_oferta": 72700
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Cmarket",
+      "marca": "Turbox",
+      "sku": "133343514",
+      "nombre": "Afeitadora Inalambrica 4 En 1 Aquaplus",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 242900,
+      "precio_oferta": 242900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Televentas Colombia",
@@ -9461,17 +10854,27 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Cmarket",
       "marca": "Turbox",
+<<<<<<< HEAD
       "sku": "133343514",
       "nombre": "Afeitadora Inalambrica 4 En 1 Aquaplus",
       "capacidad": 1,
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 242900,
       "precio_oferta": 242900
+=======
+      "sku": "133377621",
+      "nombre": "Afeitadora Electrica Nt-TitaniumShaver 10000RPM",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 312900,
+      "precio_oferta": 189900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Cmarket",
       "marca": "Turbox",
       "sku": "133377621",
@@ -9480,6 +10883,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 312900,
       "precio_oferta": 189900
+=======
+      "vendedor": "Alaskanstore",
+      "marca": "Vgr",
+      "sku": "125964625",
+      "nombre": "Combo Maquina Cortadora De Pelo Patillera Afeitadora",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 259900,
+      "precio_oferta": 259900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -9509,6 +10922,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Builder Commerce",
@@ -9522,6 +10936,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Grupo Comercia",
@@ -9532,6 +10948,21 @@
       "tecnologia": "Secador Cabello",
       "precio_lista": 245900,
       "precio_oferta": 143900
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "19654587",
+      "nombre": "Secador de cabello BECHD0000002489 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 329900,
+      "precio_oferta": 139900
     },
     {
       "fecha": "2026-12-17",
@@ -9549,6 +10980,60 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "19654588",
+      "nombre": "Secador de cabello BECHD0000002461 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 199900,
+      "precio_oferta": 89900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "French Technology",
+      "marca": "Remington",
+      "sku": "158341190",
+      "nombre": "Secador De Cabello Original D3017",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 220000,
+      "precio_oferta": 165000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Remington",
+      "sku": "72896225",
+      "nombre": "Secador de cabello D31A-110F Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 289900,
+      "precio_oferta": 229900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Ula",
+      "sku": "883613028",
+      "nombre": "Cepillo Secador Multistyler Revolution 8 En 1",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 419900,
+      "precio_oferta": 419900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tienda Oficial Dreame",
       "marca": "Dreame",
@@ -9558,6 +11043,43 @@
       "tecnologia": "Secador Cabello",
       "precio_lista": 999900,
       "precio_oferta": 499900
+=======
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "73265351",
+      "nombre": "Secador de cabello Breeze | Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 139900,
+      "precio_oferta": 59900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Philips",
+      "sku": "19049362",
+      "nombre": "Secador de cabello BHC010 Número de velocidades 3",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 137900,
+      "precio_oferta": 69900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Hometec Store",
+      "marca": "Remington",
+      "sku": "117197332",
+      "nombre": "Secador de Cabello Eco Dryer D3015",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 239000,
+      "precio_oferta": 149900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -9565,16 +11087,26 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
+<<<<<<< HEAD
       "sku": "72944976",
       "nombre": "Secador de cabello BECHD0000002900 Número de velocidades 2",
       "capacidad": 1,
       "tecnologia": "Secador Cabello",
       "precio_lista": 329900,
       "precio_oferta": 169900
+=======
+      "sku": "19654589",
+      "nombre": "Secador de cabello BECHD0000002465 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 199900,
+      "precio_oferta": 89900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -9679,6 +11211,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Aquishopco",
       "marca": "Nova",
@@ -9705,6 +11239,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -9718,6 +11253,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Hometec Store",
       "marca": "Remington",
@@ -9782,7 +11319,38 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "72944981",
+      "nombre": "Secador de cabello BECHD0000002921 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 599899,
+      "precio_oferta": 299900
+    },
+    {
+      "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "9399855",
+      "nombre": "Secador de cabello BECHD0000002318 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 259900,
+      "precio_oferta": 129900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+<<<<<<< HEAD
+=======
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -9799,16 +11367,17 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
-      "sku": "9399855",
-      "nombre": "Secador de cabello BECHD0000002318 Número de velocidades 2",
+      "sku": "72944976",
+      "nombre": "Secador de cabello BECHD0000002900 Número de velocidades 2",
       "capacidad": 1,
       "tecnologia": "Secador Cabello",
-      "precio_lista": 259900,
-      "precio_oferta": 129900
+      "precio_lista": 329900,
+      "precio_oferta": 169900
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "52 Bits",
       "marca": "Nova",
@@ -10031,6 +11600,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "157732819",
+      "nombre": "Hair Glory Mix, Secador de Pelo de Alta Velocidad, 3 Boquillas Magnéticas",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 999900,
+      "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Deisy Yoleny Gomez Salazar",
       "marca": "Vgr",
       "sku": "131472417",
@@ -10224,6 +11809,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
@@ -10237,6 +11823,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Matices Cosmetics",
@@ -10254,6 +11842,22 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
+<<<<<<< HEAD
+=======
+      "sku": "72944988",
+      "nombre": "Secador de cabello BECHD0000002957 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 1699900,
+      "precio_oferta": 1699900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "72944978",
       "nombre": "Secador de cabello BECHD0000002802 Número de velocidades 2",
       "capacidad": 1,
@@ -10315,6 +11919,14 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Llevame On Line Colombia",
+      "marca": "Bopai",
+      "sku": "156969362",
+      "nombre": "Secador De Cabello Original 4000W con difusor y boquillas peine",
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Llevame On Line Colombia",
@@ -10328,6 +11940,309 @@
     },
     {
       "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Pineda Store",
+      "marca": "Sokany",
+      "sku": "157045008",
+      "nombre": "Secador de Cabello Profesional 2600W",
+      "capacidad": 2600,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 159900,
+      "precio_oferta": 107100
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Ventasbogota.",
+      "marca": "Sky",
+      "sku": "131738248",
+      "nombre": "Secador De Cabello Nova Violeta 110v",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 79990,
+      "precio_oferta": 69990
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Pineda Store",
+      "marca": "Nobelsound",
+      "sku": "157498678",
+      "nombre": "Secador de Cabello Profesional 800W",
+      "capacidad": 800,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 119900,
+      "precio_oferta": 81500
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mega Accesorios",
+      "marca": "Remington",
+      "sku": "141767367",
+      "nombre": "Secador de cabello Aguacate Macadamia 2300W Shine Terapy",
+      "capacidad": 2300,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 300000,
+      "precio_oferta": 245000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Remington",
+      "sku": "72736073",
+      "nombre": "Combo Secador, plancha y pinza rizadora para el cabello | Tricombo para el pelo en cerámica",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 329900,
+      "precio_oferta": 278900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mega Accesorios",
+      "marca": "Remington",
+      "sku": "149683067",
+      "nombre": "Secador de Cabello Power Shine Cerámica Turmalina Morado D3190",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 279900,
+      "precio_oferta": 199900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Matices Cosmetics",
+      "marca": "Gama",
+      "sku": "122839355",
+      "nombre": "Secador de cabello italy se ultra ion 2100 w negro",
+      "capacidad": 2100,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 354000,
+      "precio_oferta": 354000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Etechy",
+      "marca": "Nova",
+      "sku": "129696320",
+      "nombre": "Secador De Cabello Nv-9103 Violeta",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 70000,
+      "precio_oferta": 70000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Pineda Store",
+      "marca": "Sokany",
+      "sku": "159972714",
+      "nombre": "Secador De Cabello Eléctrico 1200W Compacto Y Ligero",
+      "capacidad": 1200,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 66000,
+      "precio_oferta": 46200
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "William Hernandez",
+      "marca": "Turbox",
+      "sku": "144153237",
+      "nombre": "Secador De Cabello Profesional Spartaco 3900W",
+      "capacidad": 3900,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 265000,
+      "precio_oferta": 265000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jl Lujo",
+      "marca": "Turbox",
+      "sku": "158868492",
+      "nombre": "Secador de cabello NT-Bravo negro",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 399900,
+      "precio_oferta": 299900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mi Tata",
+      "marca": "Gemei",
+      "sku": "130718712",
+      "nombre": "SECADOR DE CABELLO 1780",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 75000,
+      "precio_oferta": 53000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Tecnologia Jda",
+      "marca": "Vgr",
+      "sku": "159210425",
+      "nombre": "Secador de Cabello Profesional Turbo 4000W Ligero Silencioso",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "capacidad": 4000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 159000,
+      "precio_oferta": 99000
+    },
+    {
+      "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jaime Hernandez",
+      "marca": "Nova",
+      "sku": "145266235",
+      "nombre": "Secador De Cabello Pro Air Ionic 5000 Watts",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 119900,
+      "precio_oferta": 67900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Pineda Store",
+      "marca": "Sokany",
+      "sku": "160433198",
+      "nombre": "Secador De Cabello 2400w Profesional Con Boquillas",
+      "capacidad": 2400,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 139900,
+      "precio_oferta": 100700
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Azucena Diaz Ayala",
+      "marca": "Nova",
+      "sku": "155778525",
+      "nombre": "Secador de Cabello PRONOVA 6 en 1 Multifuncional",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 124900,
+      "precio_oferta": 69900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "El Baratillo",
+      "marca": "Bopai",
+      "sku": "121750358",
+      "nombre": "Secador de cabello profesional 4000W BP-5510",
+      "capacidad": 4000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 107550,
+      "precio_oferta": 71700
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Nuvitecno",
+      "marca": "Bopai",
+      "sku": "118287052",
+      "nombre": "Secador de cabello BP-8400 negro 110V",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 105900,
+      "precio_oferta": 78900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Pineda Store",
+      "marca": "Sokany",
+      "sku": "160496925",
+      "nombre": "Secador De Cabello 2000w Con Difusor Y Boquillas",
+      "capacidad": 2000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 154900,
+      "precio_oferta": 105300
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Triple Clean Sas",
+      "marca": "Sokany",
+      "sku": "161012991",
+      "nombre": "Secador de cabello HS3210 2600W",
+      "capacidad": 2600,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 40500,
+      "precio_oferta": 38500
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jl Lujo",
+      "marca": "Bopai",
+      "sku": "130611454",
+      "nombre": "Secador De Cabello + Difusor Bp 5500 Potencia 4000w",
+      "capacidad": 4000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 149990,
+      "precio_oferta": 84900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Ula",
+      "sku": "883918476",
+      "nombre": "Plancha Alisador y Secador de Cabello 2 en 1 Airline Tourmaline | 3 Niveles de Potencia | Temperatura Ajustable | Caja Edición Limitada",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 379900,
+      "precio_oferta": 379900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "52 Bits",
+      "marca": "Nova",
+      "sku": "122520288",
+      "nombre": "Secador De Cabello 9037 Mejorado 5000W_.",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 82000,
+      "precio_oferta": 49800
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Llevame On Line",
@@ -10345,6 +12260,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Pineda Store",
       "marca": "Sokany",
+<<<<<<< HEAD
       "sku": "157045008",
       "nombre": "Secador de Cabello Profesional 2600W",
       "capacidad": 2600,
@@ -10644,6 +12560,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Pineda Store",
       "marca": "Sokany",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "161508667",
       "nombre": "Cepillo Secador De Cabello 1260w Aire Caliente",
       "capacidad": 1260,
@@ -10735,12 +12653,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Ventasbogota",
       "marca": "Nova",
+<<<<<<< HEAD
       "sku": "126372243",
       "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
       "capacidad": 5000,
       "tecnologia": "Secador Cabello",
       "precio_lista": 55910,
       "precio_oferta": 55910
+=======
+      "sku": "126372257",
+      "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
+      "capacidad": 5000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 53915,
+      "precio_oferta": 53915
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -10761,12 +12688,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Ventasbogota",
       "marca": "Nova",
+<<<<<<< HEAD
       "sku": "126372257",
       "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
       "capacidad": 5000,
       "tecnologia": "Secador Cabello",
       "precio_lista": 53915,
       "precio_oferta": 53915
+=======
+      "sku": "126372243",
+      "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
+      "capacidad": 5000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 55910,
+      "precio_oferta": 55910
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -10914,6 +12850,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
@@ -10927,6 +12864,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -10941,6 +12880,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Strong Machine",
+      "marca": "BaBylissPRO",
+      "sku": "151124964",
+      "nombre": "Plancha De Cabello Profesional BabylissPro Nano Titanium XL Optima 9000 1 ¼\" Azul Cobalto",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 706000,
+      "precio_oferta": 564800
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Hometec Store",
       "marca": "Remington",
       "sku": "117197334",
@@ -10995,12 +12950,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
       "sku": "122256415",
       "nombre": "Plancha De Cabello Profesional BabylissPro Optima 3000 Negra 1¼\"",
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 669000,
       "precio_oferta": 535200
+=======
+      "sku": "122359277",
+      "nombre": "Plancha De Cabello Profesional BabylissPro Titanio 3300 1 ½\" Azul",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 744000,
+      "precio_oferta": 595200
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -11227,6 +13191,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
       "sku": "151124964",
@@ -11240,6 +13205,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Gama.",
       "marca": "Gama",
       "sku": "119399295",
@@ -11511,6 +13478,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "BaBylissPRO",
+      "sku": "122256415",
+      "nombre": "Plancha De Cabello Profesional BabylissPro Optima 3000 Negra 1¼\"",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 669000,
+      "precio_oferta": 535200
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
@@ -11720,6 +13703,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Otra",
@@ -11733,6 +13717,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -11747,6 +13733,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "152560405",
+      "nombre": "Plancha de Cabello Alta Tecnología Max 230°c",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 116900,
+      "precio_oferta": 116900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Glam Distribution",
       "marca": "Revlon",
       "sku": "155870437",
@@ -11905,6 +13907,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Hometec Store",
       "marca": "Remington",
+<<<<<<< HEAD
       "sku": "159136614",
       "nombre": "Plancha de Cabello Gloss Turmalina S9350-110F",
       "capacidad": 1,
@@ -11918,6 +13921,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Hometec Store",
       "marca": "Remington",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "117197359",
       "nombre": "Plancha de Cabello Alisadora Argan Azul S8500A",
       "capacidad": 1,
@@ -11927,6 +13932,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Hometec Store",
+      "marca": "Remington",
+      "sku": "159136614",
+      "nombre": "Plancha de Cabello Gloss Turmalina S9350-110F",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 339900,
+      "precio_oferta": 232900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Matices Cosmetics",
@@ -11979,6 +14000,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Matices Cosmetics",
@@ -11992,16 +14014,18 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Dayoshop",
-      "marca": "Waer",
-      "sku": "145964425",
-      "nombre": "Plancha Para Cabello Ceramica Turmalina Sirena Wa-1954",
+      "vendedor": "Matices Cosmetics",
+      "marca": "Gama",
+      "sku": "122850807",
+      "nombre": "Plancha de cabello italy se titanium oxy active led negra",
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
-      "precio_lista": 167800,
-      "precio_oferta": 83900
+      "precio_lista": 394000,
+      "precio_oferta": 394000
     },
     {
       "fecha": "2026-12-17",
@@ -12018,6 +14042,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Dayoshop",
+      "marca": "Waer",
+      "sku": "145964425",
+      "nombre": "Plancha Para Cabello Ceramica Turmalina Sirena Wa-1954",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 167800,
+      "precio_oferta": 83900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Ventasbogota",
@@ -12057,6 +14097,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Dayoshop",
+      "marca": "Waer",
+      "sku": "145963572",
+      "nombre": "Plancha Para Cabello Turmalina Led Control Termico Wa-1939",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 219800,
+      "precio_oferta": 109900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Dayoshop",
@@ -12073,6 +14129,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Dayoshop",
+<<<<<<< HEAD
       "marca": "Waer",
       "sku": "145963572",
       "nombre": "Plancha Para Cabello Turmalina Led Control Termico Wa-1939",
@@ -12080,6 +14137,15 @@
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 219800,
       "precio_oferta": 109900
+=======
+      "marca": "Dayoshop",
+      "sku": "122223295",
+      "nombre": "Plancha De Cabello Waer Professional Frizz Wa-2019 110v240v",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 280000,
+      "precio_oferta": 139900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -12096,6 +14162,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Dayoshop",
@@ -12109,6 +14176,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Mptechnology",
@@ -12161,16 +14230,18 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Mechu2",
-      "marca": "Revlon",
-      "sku": "160830046",
-      "nombre": "Plancha Para Cabello Smooth And Straight Roja",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "158030903",
+      "nombre": "Plancha para Cabello Negra Max Styler ghd Profesional",
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
-      "precio_lista": 149900,
-      "precio_oferta": 149900
+      "precio_lista": 1449900,
+      "precio_oferta": 1449900
     },
     {
       "fecha": "2026-12-17",
@@ -12189,6 +14260,49 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "158030675",
+      "nombre": "Plancha para Cabello Negra Chronos Max ghd Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 1809900,
+      "precio_oferta": 1809900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mechu2",
+      "marca": "Revlon",
+      "sku": "160830046",
+      "nombre": "Plancha Para Cabello Smooth And Straight Roja",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 149900,
+      "precio_oferta": 149900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "158031021",
+      "nombre": "Plancha para Cabello Negra Cerámica ghd Original Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 1239900,
+      "precio_oferta": 1239900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Glam Distribution",
       "marca": "Revlon",
       "sku": "156292508",
@@ -12204,6 +14318,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Otra",
+<<<<<<< HEAD
       "sku": "158030903",
       "nombre": "Plancha para Cabello Negra Max Styler ghd Profesional",
       "capacidad": 1,
@@ -12219,6 +14334,10 @@
       "marca": "Otra",
       "sku": "158030675",
       "nombre": "Plancha para Cabello Negra Chronos Max ghd Profesional",
+=======
+      "sku": "158030676",
+      "nombre": "Plancha para Cabello Blanca Chronos Max ghd Profesional",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 1809900,
@@ -12239,6 +14358,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -12252,6 +14372,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Glam Distribution",
@@ -12265,6 +14387,22 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "BaBylissPRO",
+      "sku": "158030475",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Mini BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 359900,
+      "precio_oferta": 359900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -12282,6 +14420,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
       "sku": "158027657",
       "nombre": "Plancha para Cabello Azul Nano Titanium Digital BaBylissPRO Profesional",
       "capacidad": 1,
@@ -12343,6 +14482,17 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+      "sku": "158031016",
+      "nombre": "Plancha para Cabello Azul Nano Titanium BaBylissPRO Ultrafina Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 1019900,
+      "precio_oferta": 1019900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -12356,6 +14506,48 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
+=======
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "158031215",
+      "nombre": "Plancha para Cabello Negra Chronos ghd Profesional con Protector Térmico",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 1679900,
+      "precio_oferta": 1679900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "BaBylissPRO",
+      "sku": "158031225",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Ultra Sleek BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 689900,
+      "precio_oferta": 689900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "BaBylissPRO",
+      "sku": "158031218",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Iónica Digital BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 909900,
+      "precio_oferta": 909900
+    },
+    {
+      "fecha": "2026-12-17",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -12382,6 +14574,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -12395,6 +14588,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
@@ -25098,6 +27293,7 @@
     },
     {
       "fecha": "2026-12-17",
+<<<<<<< HEAD
       "retailer": "Exito",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Oportunidades",
@@ -31260,6 +33456,8 @@
     },
     {
       "fecha": "2026-12-17",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
@@ -31510,6 +33708,7 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+<<<<<<< HEAD
       "marca": "Gama",
       "sku": "8023277149618",
       "nombre": "Depiladora GAMA Oasis Gold Blanco",
@@ -31523,6 +33722,8 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Philips",
       "sku": "8720689033077",
       "nombre": "Depiladora PHILIPS inalámbrica BRE709/00 set todo en 1, en seco y húmedo, con luz led Azul",
@@ -31536,6 +33737,22 @@
       "retailer": "Alkosto",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
+<<<<<<< HEAD
+=======
+      "marca": "Gama",
+      "sku": "8023277149618",
+      "nombre": "Depiladora GAMA Oasis Gold Blanco",
+      "capacidad": 1,
+      "tecnologia": "Depilación",
+      "precio_lista": 99900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Philips",
       "sku": "8720689031929",
       "nombre": "Depiladora PHILIPS con cable BRE237/00 Morado",
@@ -31810,6 +34027,22 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
       "marca": "Remington",
+<<<<<<< HEAD
+=======
+      "sku": "074590524017",
+      "nombre": "Plancha de Cabello REMINGTON S8500 Azul",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 185030,
+      "precio_oferta": 185030
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Remington",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "074590544541",
       "nombre": "Plancha de Cabello REMINGTON Protherma Rosado",
       "capacidad": 1,
@@ -31836,6 +34069,22 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
       "marca": "Remington",
+<<<<<<< HEAD
+=======
+      "sku": "074590552133",
+      "nombre": "Plancha de Cabello REMINGTON S8607 Verde",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 300030,
+      "precio_oferta": 300030
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "Remington",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "074590560237",
       "nombre": "Plancha de cabello Almond All REMINGTON S4807 Rosada",
       "capacidad": 1,
@@ -32109,6 +34358,7 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
       "marca": "Remington",
+<<<<<<< HEAD
       "sku": "074590552133",
       "nombre": "Plancha de Cabello REMINGTON S8607 Verde",
       "capacidad": 1,
@@ -32135,6 +34385,8 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
       "marca": "Remington",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "074590557015",
       "nombre": "Combo REMINGTON Alisadora+Secador+Ondulador S5520-D3015",
       "capacidad": 1,
@@ -32197,6 +34449,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tvnovedadestv",
       "marca": "Tv Novedades",
@@ -32210,6 +34463,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Remington",
@@ -32328,6 +34583,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Mistioventas",
+      "marca": "Oral-B",
+      "sku": "151780257",
+      "nombre": "Afeitadora Norelco Corporal Bodygroomer",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 449000,
+      "precio_oferta": 449000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tu Hogar Boreal",
       "marca": "Vgr",
       "sku": "141024547",
@@ -32380,6 +34651,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Grupo Epdracol Sas",
       "marca": "Wahl",
       "sku": "116584579",
@@ -32393,6 +34665,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Insanto Tec",
       "marca": "Progemei",
       "sku": "119321341",
@@ -32458,6 +34732,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Konnen",
       "marca": "Gemei Geemy",
       "sku": "119647103",
@@ -32471,6 +34746,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Seller Group",
       "marca": "Kemei",
       "sku": "161360256",
@@ -32483,6 +34760,22 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
+=======
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Konnen",
+      "marca": "Gemei Geemy",
+      "sku": "119647103",
+      "nombre": "Maquina afeitadora y recortadora 3 en 1 gm-566",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 50000,
+      "precio_oferta": 50000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Remington",
@@ -32510,6 +34803,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Seller Group",
       "marca": "Philips",
       "sku": "131602654",
@@ -32531,6 +34825,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 330000,
       "precio_oferta": 231000
+=======
+      "vendedor": "Tvnovedadestv",
+      "marca": "Tv Novedades",
+      "sku": "149628425",
+      "nombre": "Afeitadora Eléctrica Triple Hoja Seco Húmedo Cabezal Flotante Power Touch",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 199900,
+      "precio_oferta": 149900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -32549,6 +34853,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Seller Group",
+      "marca": "Philips",
+      "sku": "131602654",
+      "nombre": "Maquina Afeitadora Oneblade QP-2724",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 210000,
+      "precio_oferta": 189900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Mistioventas",
       "marca": "Philips",
       "sku": "122297274",
@@ -32588,6 +34908,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Mistioventas",
       "marca": "Philips",
       "sku": "147542140",
@@ -32601,6 +34922,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Grupo Epdracol Sas",
       "marca": "Wahl",
       "sku": "116584541",
@@ -32614,6 +34937,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Tvnovedadestv",
       "marca": "Tv Novedades",
       "sku": "149628425",
@@ -32622,6 +34946,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 199900,
       "precio_oferta": 149900
+=======
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "147542140",
+      "nombre": "Afeitadora Inalámbrica Seco Humedo",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 279900,
+      "precio_oferta": 279900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -32655,12 +34989,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Mistioventas",
       "marca": "Philips",
+<<<<<<< HEAD
       "sku": "140638332",
       "nombre": "AFEITADORA SKIN IQ SERIES 5000",
       "capacidad": 1,
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 749900,
       "precio_oferta": 749900
+=======
+      "sku": "156186022",
+      "nombre": "Afeitadora Corporal Unisex Lavable Recargable",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 289900,
+      "precio_oferta": 289900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -32668,12 +35011,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Mistioventas",
       "marca": "Philips",
+<<<<<<< HEAD
       "sku": "156186022",
       "nombre": "Afeitadora Corporal Unisex Lavable Recargable",
       "capacidad": 1,
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 289900,
       "precio_oferta": 289900
+=======
+      "sku": "140638332",
+      "nombre": "AFEITADORA SKIN IQ SERIES 5000",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 749900,
+      "precio_oferta": 749900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -32746,12 +35098,21 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Philips",
+<<<<<<< HEAD
       "sku": "72963770",
       "nombre": "Afeitadora Eléctrica Skiniq Serie 7000 S7886/50",
       "capacidad": 1,
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 1599900,
       "precio_oferta": 949900
+=======
+      "sku": "72963771",
+      "nombre": "Afeitadora Eléctrica Skiniq Serie 5000 S5880/20",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 779900,
+      "precio_oferta": 549900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -32759,12 +35120,21 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Philips",
+<<<<<<< HEAD
       "sku": "72963771",
       "nombre": "Afeitadora Eléctrica Skiniq Serie 5000 S5880/20",
       "capacidad": 1,
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 779900,
       "precio_oferta": 549900
+=======
+      "sku": "72963770",
+      "nombre": "Afeitadora Eléctrica Skiniq Serie 7000 S7886/50",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 1599900,
+      "precio_oferta": 949900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -32821,6 +35191,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Philips",
@@ -32834,6 +35205,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Orrohome",
       "marca": "Enchen",
@@ -32848,6 +35221,35 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Tvnovedadestv",
+      "marca": "Tv Novedades",
+      "sku": "128673259",
+      "nombre": "Afeitadora Inalámbrica Cara Cuerpo Y Cabello Microtouch Titanium Trim",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 299900,
+      "precio_oferta": 99900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Philips",
+      "sku": "73718063",
+      "nombre": "Combo Afeitadora Eléctrica Oneblade Para Rosto Qp2724/10 + Estuche De Viaje",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 239900,
+      "precio_oferta": 179900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tecnoventas Colombia",
       "marca": "Vgr",
       "sku": "139152317",
@@ -32926,6 +35328,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Seller Group",
       "marca": "Gama",
       "sku": "149922833",
@@ -32939,6 +35342,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Grupo Epdracol Sas",
       "marca": "Wahl",
       "sku": "130132999",
@@ -32965,6 +35370,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Seller Group",
+      "marca": "Gama",
+      "sku": "149922833",
+      "nombre": "Nose & Trimmer Nt 600 Color Negro 110v",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 60000,
+      "precio_oferta": 60000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Continente Sas",
       "marca": "Philips",
       "sku": "156331541",
@@ -33003,6 +35424,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Llevame On Line",
       "marca": "Vgr",
@@ -33016,6 +35438,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -33030,6 +35454,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Continente Sas",
       "marca": "Philips",
       "sku": "123923889",
@@ -33108,6 +35533,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Gama.",
       "marca": "Gama",
       "sku": "126134646",
@@ -33121,6 +35548,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Grupo Gaj S.a.s",
+      "marca": "Vgr",
+      "sku": "132400333",
+      "nombre": "Maquina Afeitadora Shaver V-338",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 134900,
+      "precio_oferta": 125900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Gama.",
       "marca": "Gama",
       "sku": "141332505",
@@ -33134,6 +35577,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "116584579",
+      "nombre": "Recortadora Depiladora de Precisión para Mujer Clean & Confident 5640-2708",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 80000,
+      "precio_oferta": 80000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
       "sku": "119655799",
@@ -33147,6 +35606,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Grupo Epdracol Sas",
       "marca": "Wahl",
       "sku": "123852406",
@@ -33160,6 +35620,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Myhuevos",
       "marca": "Myhuevos",
       "sku": "125354791",
@@ -33173,6 +35635,87 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Grupo Epdracol Sas",
+      "marca": "Wahl",
+      "sku": "123852406",
+      "nombre": "Máquina Cortadora Trimmer 3 en 1 Wet and Dry Inalámbrica a Pila",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 98999,
+      "precio_oferta": 71990
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Continente Sas",
+      "marca": "Philips",
+      "sku": "123937939",
+      "nombre": "Afeitadora OneBlade con 3 Peines Guía para Rostro",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 230900,
+      "precio_oferta": 230900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Continente Sas",
+      "marca": "Philips",
+      "sku": "123923889",
+      "nombre": "Afeitadora OneBlade con 2 Peines Guía para Rostro",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 179900,
+      "precio_oferta": 179900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Novapunto",
+      "marca": "Philips",
+      "sku": "129578213",
+      "nombre": "Recortadora Detalladora One Blade Cuidado Personal Afeitadora",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 489900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mistioventas",
+      "marca": "Philips",
+      "sku": "160620041",
+      "nombre": "Afeitadora Eléctrica Norelco Compact Portable Negro 110v",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 399900,
+      "precio_oferta": 399900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+      "sku": "73434176",
+      "nombre": "Afeitadora Inalámbrico Recargable SH700 Sport USB",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 99900,
+      "precio_oferta": 54900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
       "sku": "137626959",
@@ -33186,6 +35729,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
       "sku": "155858480",
@@ -33199,6 +35743,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Gama.",
       "marca": "Gama",
       "sku": "126145990",
@@ -33381,6 +35927,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Etechy",
       "marca": "General",
       "sku": "122513613",
@@ -33407,6 +35954,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Deisy Yoleny Gomez Salazar",
       "marca": "Kemei",
       "sku": "142036977",
@@ -33420,6 +35969,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Mechu2",
       "marca": "Turbox",
       "sku": "158263276",
@@ -33428,6 +35978,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 129900,
       "precio_oferta": 129900
+=======
+      "vendedor": "Etechy",
+      "marca": "General",
+      "sku": "122513613",
+      "nombre": "Afeitadora Inalambrica Shaver Trendy Titanium.",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 100000,
+      "precio_oferta": 100000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -33446,6 +36006,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Mechu2",
+      "marca": "Turbox",
+      "sku": "158263276",
+      "nombre": "Afeitadora Eléctrica Nt Tower Shaver",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 129900,
+      "precio_oferta": 129900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "America Store",
       "marca": "Wahl",
       "sku": "117502868",
@@ -33474,6 +36050,22 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
       "marca": "Wahl",
+<<<<<<< HEAD
+=======
+      "sku": "143709362",
+      "nombre": "Patillera Inalambrica Peanut Li Cordless Azul",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 621000,
+      "precio_oferta": 434700
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "Wahl",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "138102314",
       "nombre": "Patillera Inalámbrica A-Lign Batería Recargable + GRATIS Clipper Moser",
       "capacidad": 1,
@@ -33499,6 +36091,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
+<<<<<<< HEAD
       "marca": "Wahl",
       "sku": "143709362",
       "nombre": "Patillera Inalambrica Peanut Li Cordless Azul",
@@ -33506,10 +36099,20 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 621000,
       "precio_oferta": 434700
+=======
+      "marca": "BaBylissPRO",
+      "sku": "120472138",
+      "nombre": "Patillera 787 Boost Green",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 706000,
+      "precio_oferta": 564800
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -33519,6 +36122,17 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 499900,
       "precio_oferta": 199900
+=======
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "Wahl",
+      "sku": "119405531",
+      "nombre": "Combo Cortadora - Patillera Y Depilador Nasal Home Deluxe Groom Pro 21 Piezas",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 330000,
+      "precio_oferta": 231000
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -33576,6 +36190,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Tecnologia Jda",
       "marca": "Vgr",
       "sku": "158500923",
@@ -33589,6 +36204,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tecnohogarjs",
       "marca": "Vgr",
       "sku": "151052151",
@@ -33602,6 +36219,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Tecnologia Jda",
+      "marca": "Vgr",
+      "sku": "158500923",
+      "nombre": "Máquina Depilador Afeitadora V 722",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 180990,
+      "precio_oferta": 129990
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Azucena Diaz Ayala",
       "marca": "Kemei",
       "sku": "151631968",
@@ -33719,6 +36352,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Ventasbogota",
       "marca": "Sky",
       "sku": "145109981",
@@ -33727,6 +36361,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 66910,
       "precio_oferta": 56910
+=======
+      "vendedor": "Tecnohogarjs",
+      "marca": "Gemei Geemy",
+      "sku": "117626171",
+      "nombre": "Afeitadora Recargable Peluquera Profesional 3 En 1 Personal",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 109990,
+      "precio_oferta": 59990
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -33745,6 +36389,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Tecnohogarjs",
       "marca": "Gemei Geemy",
       "sku": "117626171",
@@ -33779,6 +36424,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 150000,
       "precio_oferta": 90000
+=======
+      "vendedor": "Ventasbogota",
+      "marca": "Sky",
+      "sku": "145109981",
+      "nombre": "Maquinas De Afeitar Kit Para Barba Eléctrica Afeitadora 3en1",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 66910,
+      "precio_oferta": 56910
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -33797,6 +36452,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Megatechmb",
+      "marca": "Vgr",
+      "sku": "151496176",
+      "nombre": "Afeitadora maquina vgr\tV-697",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 150000,
+      "precio_oferta": 90000
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Orrohome",
       "marca": "Enchen",
       "sku": "154788394",
@@ -33810,6 +36481,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Cmarket",
       "marca": "Turbox",
       "sku": "126226239",
@@ -33823,6 +36495,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Sport Hobbies Jb Sas",
       "marca": "Super Look",
       "sku": "130489224",
@@ -33836,6 +36510,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Sport Hobbies Jb Sas",
       "marca": "Super Look",
       "sku": "130513984",
@@ -33844,6 +36519,16 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 400800,
       "precio_oferta": 240900
+=======
+      "vendedor": "Beurer.",
+      "marca": "Beurer",
+      "sku": "124089817",
+      "nombre": "Afeitadora femenina HL 36",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 441158,
+      "precio_oferta": 289900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -33875,6 +36560,48 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Sport Hobbies Jb Sas",
+      "marca": "Super Look",
+      "sku": "130513984",
+      "nombre": "AFEITADORA PROFESIONAL HOMBRE SLP 106",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 400800,
+      "precio_oferta": 240900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Cmarket",
+      "marca": "Turbox",
+      "sku": "126226239",
+      "nombre": "AFEITADORA MAGNETIC GONKA 7500R PM",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 119900,
+      "precio_oferta": 119900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Home Supplier Sas",
+      "marca": "Vgr",
+      "sku": "154936998",
+      "nombre": "AFEITADORA CORTADORA DE PELO TRIMMER INALAMBRICA",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 89900,
+      "precio_oferta": 59900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Inversiones Mazugi",
       "marca": "Mazugi",
       "sku": "133225089",
@@ -33901,6 +36628,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Home Supplier Sas",
       "marca": "Vgr",
       "sku": "154936998",
@@ -33914,6 +36642,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Alaskanstore",
       "marca": "Vgr",
       "sku": "125964806",
@@ -33953,6 +36683,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Jaime Hernandez",
       "marca": "Vgr",
       "sku": "140923478",
@@ -33966,6 +36697,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Afm Colombia Sas",
       "marca": "Afm",
       "sku": "133625697",
@@ -33992,6 +36725,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "One Pixel Co",
       "marca": "Gemei Geemy",
       "sku": "146640042",
@@ -34005,6 +36739,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Tecnohogarjs",
       "marca": "Htc",
       "sku": "118069012",
@@ -34018,6 +36754,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "El Baratillo",
       "marca": "Vgr",
       "sku": "121750474",
@@ -34026,6 +36763,29 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 109050,
       "precio_oferta": 72700
+=======
+      "vendedor": "Jaime Hernandez",
+      "marca": "Vgr",
+      "sku": "140923478",
+      "nombre": "Máquina Afeitadora Rasuradora Inalámbrica Profesio V-331",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 119900,
+      "precio_oferta": 42900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "One Pixel Co",
+      "marca": "Gemei Geemy",
+      "sku": "146640042",
+      "nombre": "Maquina Afeitadora Patillera Nariz Oidos Recargable 2 en 1",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 79900,
+      "precio_oferta": 49900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -34044,6 +36804,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Alaskanstore",
       "marca": "Vgr",
       "sku": "125964625",
@@ -34052,6 +36813,29 @@
       "tecnologia": "Afeitado / Corte",
       "precio_lista": 259900,
       "precio_oferta": 259900
+=======
+      "vendedor": "El Baratillo",
+      "marca": "Vgr",
+      "sku": "121750474",
+      "nombre": "Patillera Perfilador Afeitadora Barbera Inalámbrica V-228",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 109050,
+      "precio_oferta": 72700
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Cmarket",
+      "marca": "Turbox",
+      "sku": "133343514",
+      "nombre": "Afeitadora Inalambrica 4 En 1 Aquaplus",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 242900,
+      "precio_oferta": 242900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -34072,6 +36856,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Cmarket",
       "marca": "Turbox",
+<<<<<<< HEAD
       "sku": "133343514",
       "nombre": "Afeitadora Inalambrica 4 En 1 Aquaplus",
       "capacidad": 1,
@@ -34085,6 +36870,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Cmarket",
       "marca": "Turbox",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "133377621",
       "nombre": "Afeitadora Electrica Nt-TitaniumShaver 10000RPM",
       "capacidad": 1,
@@ -34096,6 +36883,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Alaskanstore",
+      "marca": "Vgr",
+      "sku": "125964625",
+      "nombre": "Combo Maquina Cortadora De Pelo Patillera Afeitadora",
+      "capacidad": 1,
+      "tecnologia": "Afeitado / Corte",
+      "precio_lista": 259900,
+      "precio_oferta": 259900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Lanzury Importaciones Sas",
       "marca": "Lanzury Importaciones",
       "sku": "128513158",
@@ -34122,6 +36925,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Builder Commerce",
       "marca": "Briton Barber",
       "sku": "119399334",
@@ -34135,6 +36939,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Grupo Comercia",
       "marca": "Innova",
       "sku": "143278932",
@@ -34149,6 +36955,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
+<<<<<<< HEAD
+=======
+      "marca": "Gama",
+      "sku": "19654587",
+      "nombre": "Secador de cabello BECHD0000002489 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 329900,
+      "precio_oferta": 139900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Ula",
       "sku": "883613028",
       "nombre": "Cepillo Secador Multistyler Revolution 8 En 1",
@@ -34160,6 +36982,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tienda Oficial Dreame",
       "marca": "Dreame",
@@ -34186,6 +37009,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -34316,6 +37141,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -34329,6 +37155,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Hometec Store",
       "marca": "Remington",
@@ -34397,6 +37225,22 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
+<<<<<<< HEAD
+=======
+      "sku": "9399855",
+      "nombre": "Secador de cabello BECHD0000002318 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 259900,
+      "precio_oferta": 129900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "72944981",
       "nombre": "Secador de cabello BECHD0000002921 Número de velocidades 2",
       "capacidad": 1,
@@ -34410,12 +37254,21 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
+<<<<<<< HEAD
       "sku": "9399855",
       "nombre": "Secador de cabello BECHD0000002318 Número de velocidades 2",
       "capacidad": 1,
       "tecnologia": "Secador Cabello",
       "precio_lista": 259900,
       "precio_oferta": 129900
+=======
+      "sku": "72944976",
+      "nombre": "Secador de cabello BECHD0000002900 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 329900,
+      "precio_oferta": 169900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -34642,6 +37495,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Tienda Oficial Dreame",
+      "marca": "Dreame",
+      "sku": "157732819",
+      "nombre": "Hair Glory Mix, Secador de Pelo de Alta Velocidad, 3 Boquillas Magnéticas",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 999900,
+      "precio_oferta": 499900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Deisy Yoleny Gomez Salazar",
       "marca": "Vgr",
       "sku": "131472417",
@@ -34836,6 +37705,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -34849,6 +37719,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Matices Cosmetics",
       "marca": "Gama",
@@ -34865,6 +37737,22 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
+<<<<<<< HEAD
+=======
+      "sku": "72944988",
+      "nombre": "Secador de cabello BECHD0000002957 Número de velocidades 2",
+      "capacidad": 1,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 1699900,
+      "precio_oferta": 1699900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Falabella",
+      "marca": "Gama",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "72944978",
       "nombre": "Secador de cabello BECHD0000002802 Número de velocidades 2",
       "capacidad": 1,
@@ -34941,6 +37829,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Llevame On Line",
       "marca": "China",
       "sku": "156969649",
@@ -34954,6 +37843,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Pineda Store",
       "marca": "Sokany",
       "sku": "157045008",
@@ -35253,6 +38144,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Llevame On Line",
+      "marca": "China",
+      "sku": "156969649",
+      "nombre": "Secador De Cabello Original Bopai 4000W con difusor y boquillas peine",
+      "capacidad": 4000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 159000,
+      "precio_oferta": 93900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Pineda Store",
       "marca": "Sokany",
       "sku": "161508667",
@@ -35346,12 +38253,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Ventasbogota",
       "marca": "Nova",
+<<<<<<< HEAD
       "sku": "126372243",
       "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
       "capacidad": 5000,
       "tecnologia": "Secador Cabello",
       "precio_lista": 55910,
       "precio_oferta": 55910
+=======
+      "sku": "126372257",
+      "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
+      "capacidad": 5000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 53915,
+      "precio_oferta": 53915
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -35372,12 +38288,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Ventasbogota",
       "marca": "Nova",
+<<<<<<< HEAD
       "sku": "126372257",
       "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
       "capacidad": 5000,
       "tecnologia": "Secador Cabello",
       "precio_lista": 53915,
       "precio_oferta": 53915
+=======
+      "sku": "126372243",
+      "nombre": "Secador de pelo 9105 caliente frió 5000w cabello",
+      "capacidad": 5000,
+      "tecnologia": "Secador Cabello",
+      "precio_lista": 55910,
+      "precio_oferta": 55910
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -35525,6 +38450,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
@@ -35538,6 +38464,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -35552,6 +38480,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Strong Machine",
+      "marca": "BaBylissPRO",
+      "sku": "151124964",
+      "nombre": "Plancha De Cabello Profesional BabylissPro Nano Titanium XL Optima 9000 1 ¼\" Azul Cobalto",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 706000,
+      "precio_oferta": 564800
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Hometec Store",
       "marca": "Remington",
       "sku": "117197334",
@@ -35606,12 +38550,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
       "sku": "122256415",
       "nombre": "Plancha De Cabello Profesional BabylissPro Optima 3000 Negra 1¼\"",
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 669000,
       "precio_oferta": 535200
+=======
+      "sku": "122359277",
+      "nombre": "Plancha De Cabello Profesional BabylissPro Titanio 3300 1 ½\" Azul",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 744000,
+      "precio_oferta": 595200
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -35838,6 +38791,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
       "sku": "151124964",
@@ -35851,6 +38805,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Gama.",
       "marca": "Gama",
       "sku": "119399295",
@@ -36126,6 +39082,22 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Strong Machine",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
+=======
+      "sku": "122256415",
+      "nombre": "Plancha De Cabello Profesional BabylissPro Optima 3000 Negra 1¼\"",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 669000,
+      "precio_oferta": 535200
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Strong Machine",
+      "marca": "BaBylissPRO",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "142327814",
       "nombre": "Combo Plancha Profesional Xl 1 ¼\" Azul Y Rizador Automatico De Cabello Xl Azul 1\"",
       "capacidad": 1,
@@ -36331,6 +39303,7 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+<<<<<<< HEAD
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Otra",
@@ -36344,6 +39317,8 @@
     {
       "fecha": "2026-12-17",
       "retailer": "Falabella",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "Gama",
@@ -36358,6 +39333,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "152560405",
+      "nombre": "Plancha de Cabello Alta Tecnología Max 230°c",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 116900,
+      "precio_oferta": 116900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Glam Distribution",
       "marca": "Revlon",
       "sku": "155870437",
@@ -36516,12 +39507,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Hometec Store",
       "marca": "Remington",
+<<<<<<< HEAD
       "sku": "159136614",
       "nombre": "Plancha de Cabello Gloss Turmalina S9350-110F",
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 339900,
       "precio_oferta": 232900
+=======
+      "sku": "117197359",
+      "nombre": "Plancha de Cabello Alisadora Argan Azul S8500A",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 221000,
+      "precio_oferta": 169900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -36529,12 +39529,21 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Hometec Store",
       "marca": "Remington",
+<<<<<<< HEAD
       "sku": "117197359",
       "nombre": "Plancha de Cabello Alisadora Argan Azul S8500A",
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 221000,
       "precio_oferta": 169900
+=======
+      "sku": "159136614",
+      "nombre": "Plancha de Cabello Gloss Turmalina S9350-110F",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 339900,
+      "precio_oferta": 232900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -36605,6 +39614,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Dayoshop",
       "marca": "Waer",
       "sku": "145964425",
@@ -36618,6 +39628,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Ventasbogota.",
       "marca": "Sky",
       "sku": "146085265",
@@ -36631,6 +39643,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Dayoshop",
+      "marca": "Waer",
+      "sku": "145964425",
+      "nombre": "Plancha Para Cabello Ceramica Turmalina Sirena Wa-1954",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 167800,
+      "precio_oferta": 83900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Ventasbogota",
       "marca": "Sky",
       "sku": "146083396",
@@ -36671,6 +39699,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Dayoshop",
+<<<<<<< HEAD
       "marca": "Dayoshop",
       "sku": "122223329",
       "nombre": "Plancha De Cabello Waer Professional Frizz Wa-2021 110v240v",
@@ -36684,6 +39713,8 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Dayoshop",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Waer",
       "sku": "145963572",
       "nombre": "Plancha Para Cabello Turmalina Led Control Termico Wa-1939",
@@ -36697,6 +39728,7 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Dayoshop",
+<<<<<<< HEAD
       "marca": "Waer",
       "sku": "145963411",
       "nombre": "Plancha Para Cabello Ceramica Termica Delgada Led Wa-2136",
@@ -36704,6 +39736,15 @@
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 299800,
       "precio_oferta": 149900
+=======
+      "marca": "Dayoshop",
+      "sku": "122223329",
+      "nombre": "Plancha De Cabello Waer Professional Frizz Wa-2021 110v240v",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 280000,
+      "precio_oferta": 139900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -36722,6 +39763,22 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Dayoshop",
+      "marca": "Waer",
+      "sku": "145963411",
+      "nombre": "Plancha Para Cabello Ceramica Termica Delgada Led Wa-2136",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 299800,
+      "precio_oferta": 149900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Mptechnology",
       "marca": "American Generics",
       "sku": "141427741",
@@ -36774,6 +39831,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Mechu2",
       "marca": "Revlon",
       "sku": "160830046",
@@ -36782,6 +39840,16 @@
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 149900,
       "precio_oferta": 149900
+=======
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "158030903",
+      "nombre": "Plancha para Cabello Negra Max Styler ghd Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 1449900,
+      "precio_oferta": 1449900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -36800,6 +39868,35 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
+=======
+      "vendedor": "Homecenter",
+      "marca": "Otra",
+      "sku": "158030675",
+      "nombre": "Plancha para Cabello Negra Chronos Max ghd Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 1809900,
+      "precio_oferta": 1809900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Mechu2",
+      "marca": "Revlon",
+      "sku": "160830046",
+      "nombre": "Plancha Para Cabello Smooth And Straight Roja",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 149900,
+      "precio_oferta": 149900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Glam Distribution",
       "marca": "Revlon",
       "sku": "156292508",
@@ -36815,6 +39912,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "Otra",
+<<<<<<< HEAD
       "sku": "158030903",
       "nombre": "Plancha para Cabello Negra Max Styler ghd Profesional",
       "capacidad": 1,
@@ -36830,6 +39928,10 @@
       "marca": "Otra",
       "sku": "158030675",
       "nombre": "Plancha para Cabello Negra Chronos Max ghd Profesional",
+=======
+      "sku": "158030676",
+      "nombre": "Plancha para Cabello Blanca Chronos Max ghd Profesional",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 1809900,
@@ -36852,6 +39954,7 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+<<<<<<< HEAD
       "vendedor": "Homecenter",
       "marca": "Otra",
       "sku": "158030676",
@@ -36865,6 +39968,8 @@
       "fecha": "2026-12-17",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "vendedor": "Glam Distribution",
       "marca": "Revlon",
       "sku": "156292510",
@@ -36879,6 +39984,22 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+<<<<<<< HEAD
+=======
+      "marca": "BaBylissPRO",
+      "sku": "158030475",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Mini BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 359900,
+      "precio_oferta": 359900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "marca": "Otra",
       "sku": "158031001",
       "nombre": "Plancha para Cabello Blanca Platinum con Styler ghd Profesional",
@@ -36893,6 +40014,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
       "sku": "158027657",
       "nombre": "Plancha para Cabello Azul Nano Titanium Digital BaBylissPRO Profesional",
       "capacidad": 1,
@@ -36906,6 +40028,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "BaBylissPRO",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "158031016",
       "nombre": "Plancha para Cabello Azul Nano Titanium BaBylissPRO Ultrafina Profesional",
       "capacidad": 1,
@@ -36919,6 +40043,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
       "sku": "155772455",
       "nombre": "Plancha para Cabello Azul Nano Titanium Compacta BaBylissPRO Profesional",
       "capacidad": 1,
@@ -36958,6 +40083,8 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "BaBylissPRO",
+=======
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "158031221",
       "nombre": "Plancha para Cabello Azul Nano Titanium U-Styler BaBylissPRO Profesional",
       "capacidad": 1,
@@ -36984,12 +40111,34 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
       "sku": "158030967",
       "nombre": "Plancha para Cabello Azul Nano Titanium Prima Ionic BaBylissPRO Profesional",
       "capacidad": 1,
       "tecnologia": "Alisado / Moldeado",
       "precio_lista": 1479900,
       "precio_oferta": 1479900
+=======
+      "sku": "158031225",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Ultra Sleek BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 689900,
+      "precio_oferta": 689900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "BaBylissPRO",
+      "sku": "158031218",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Iónica Digital BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 909900,
+      "precio_oferta": 909900
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
     },
     {
       "fecha": "2026-12-17",
@@ -37010,6 +40159,22 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "BaBylissPRO",
+<<<<<<< HEAD
+=======
+      "sku": "158030967",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Prima Ionic BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Alisado / Moldeado",
+      "precio_lista": 1479900,
+      "precio_oferta": 1479900
+    },
+    {
+      "fecha": "2026-12-17",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "BaBylissPRO",
+>>>>>>> 890c1ed6ad6a5f1fdbe231641ec610eb4b6a9b23
       "sku": "158030985",
       "nombre": "Plancha para Cabello Azul Nano Titanium Ultra Sleek BaBylissPRO Profesional",
       "capacidad": 1,
