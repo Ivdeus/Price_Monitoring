@@ -39,9 +39,10 @@ jobs:
         run: |
           python scraper_homecenter_easy.py || echo "scraper_homecenter_easy.py finalizó con advertencias"
 
-      - name: Run Mercado Libre scraper (Pro)
-        run: |
-          python scraper_meli.py || echo "scraper_meli.py finalizó con advertencias"
+      # MELI pausado temporalmente por bloqueo anti-bot (CAPTCHA) y HTTP 403 en API pública
+      # - name: Run Mercado Libre scraper (Pro)
+      #   run: |
+      #     python scraper_meli.py || echo "scraper_meli.py finalizó con advertencias"
 
       - name: Commit and push updated data
         run: |
@@ -52,6 +53,6 @@ jobs:
             echo "Sin cambios nuevos para subir."
             exit 0
           fi
-          git commit -m "Actualización automática diaria por categoría (Core + Easy/Homecenter + MELI) [skip ci]"
+          git commit -m "Actualización automática diaria por categoría (Core + Easy/Homecenter) [skip ci]"
           git pull --rebase -X theirs origin main
           git push origin main
