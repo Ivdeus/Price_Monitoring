@@ -47,7 +47,11 @@ jobs:
         run: |
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git pull --no-rebase origin main
           git add historico_*.csv data_dashboard*.json
-          git diff --staged --quiet || git commit -m "Actualización automática diaria por categoría (Core + Easy/Homecenter + MELI) [skip ci]"
+          if git diff --staged --quiet; then
+            echo "Sin cambios nuevos para subir."
+            exit 0
+          fi
+          git commit -m "Actualización automática diaria por categoría (Core + Easy/Homecenter + MELI) [skip ci]"
+          git pull --rebase -X theirs origin main
           git push origin main
