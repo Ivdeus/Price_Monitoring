@@ -76,7 +76,7 @@
 
     <!-- Panel de Filtros -->
     <section class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-3">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-8 gap-3">
         <div>
           <label data-i18n="filter_brand" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Marca</label>
           <select id="filtro-marca" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
@@ -103,6 +103,18 @@
             <option data-i18n="opt_all_sellers" value="TODOS">Directo + Marketplace</option>
             <option data-i18n="opt_seller_1p" value="Directo (1P)">Solo Directo (1P)</option>
             <option data-i18n="opt_seller_3p" value="Marketplace (3P)">Solo Marketplace (3P)</option>
+          </select>
+        </div>
+
+        <!-- Nuevo filtro exclusivo para REF: Tipo de Equipo -->
+        <div id="wrap-filtro-ref-tipo">
+          <label id="label-filter-ref-tipo" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Tipo de Equipo</label>
+          <select id="filtro-ref-tipo" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
+            <option value="TODOS">Todos</option>
+            <option value="Nevera">Nevera</option>
+            <option value="Nevecón">Nevecón</option>
+            <option value="Congelador">Congelador</option>
+            <option value="Minibar / Cava / Mininevera">Minibar / Cava / Mininevera</option>
           </select>
         </div>
 
@@ -271,12 +283,19 @@
           pageTitle: 'Monitor de Precios Neveras Colombia | Retail Analytics',
           headerTitle: 'RetailPrice IQ · Neveras Colombia',
           techLabel: 'Tecnología',
-          techHeader: 'Tecnología',
+          techHeader: 'Tipo / Tecnología',
           techOptions: [
             { value: 'TODAS', label: 'Todas' },
             { value: 'No Frost', label: 'No Frost' },
+            { value: 'Frost', label: 'Frost' }
+          ],
+          refTipoLabel: 'Tipo de Equipo',
+          refTipoOptions: [
+            { value: 'TODOS', label: 'Todos' },
+            { value: 'Nevera', label: 'Nevera' },
             { value: 'Nevecón', label: 'Nevecón' },
-            { value: 'Convencional', label: 'Convencional' }
+            { value: 'Congelador', label: 'Congelador' },
+            { value: 'Minibar / Cava / Mininevera', label: 'Minibar / Cava / Mininevera' }
           ],
           minLabel: 'Capacidad Mín (L)',
           maxLabel: 'Capacidad Máx (L)',
@@ -303,12 +322,19 @@
           pageTitle: 'Colombia Refrigerators Price Monitor | Retail Analytics',
           headerTitle: 'RetailPrice IQ · Colombia Refrigerators',
           techLabel: 'Technology',
-          techHeader: 'Technology',
+          techHeader: 'Type / Technology',
           techOptions: [
             { value: 'TODAS', label: 'All' },
             { value: 'No Frost', label: 'No Frost' },
+            { value: 'Frost', label: 'Frost' }
+          ],
+          refTipoLabel: 'Appliance Type',
+          refTipoOptions: [
+            { value: 'TODOS', label: 'All' },
+            { value: 'Nevera', label: 'Refrigerator' },
             { value: 'Nevecón', label: 'Side-by-Side' },
-            { value: 'Convencional', label: 'Conventional' }
+            { value: 'Congelador', label: 'Freezer' },
+            { value: 'Minibar / Cava / Mininevera', label: 'Minibar / Wine Cooler / Mini Fridge' }
           ],
           minLabel: 'Min Capacity (L)',
           maxLabel: 'Max Capacity (L)',
@@ -337,7 +363,7 @@
         jsonFile: 'data_dashboard_wm.json',
         csvFile: 'historico_lavadoras.csv',
         csvColCap: 'kg',
-        minDefault: 1,
+        minDefault: 2,
         maxDefault: 35,
         unitShort: 'kg',
         es: {
@@ -359,7 +385,7 @@
           maxLabel: 'Capacidad Máx (kg)',
           placeholder: 'Ej. 18kg, Inverter, TurboDrum...',
           presets: [
-            { label: 'Todas (1-35 kg)', min: 1, max: 35 },
+            { label: 'Todas (2-35 kg)', min: 2, max: 35 },
             { label: 'Compactas (7-12 kg)', min: 7, max: 12 },
             { label: 'Medianas (13-17 kg)', min: 13, max: 17 },
             { label: 'Familiares (18-21 kg)', min: 18, max: 21 },
@@ -394,7 +420,7 @@
           maxLabel: 'Max Capacity (kg)',
           placeholder: 'E.g. 18kg, Inverter, Front Load...',
           presets: [
-            { label: 'All (1-35 kg)', min: 1, max: 35 },
+            { label: 'All (2-35 kg)', min: 2, max: 35 },
             { label: 'Compact (7-12 kg)', min: 7, max: 12 },
             { label: 'Medium (13-17 kg)', min: 13, max: 17 },
             { label: 'Family (18-21 kg)', min: 18, max: 21 },
@@ -506,7 +532,7 @@
             { value: 'TODAS', label: 'Todas' },
             { value: 'Freidora de Aire', label: 'Freidora de Aire' },
             { value: 'Licuadora / Extractor', label: 'Licuadora / Extractor' },
-            { value: 'Cafetera', label: 'Cafetera' },
+            { value: 'Cafetera', label: 'Cafetera / Tetera' },
             { value: 'Microondas', label: 'Microondas' },
             { value: 'Horno / Tostado', label: 'Horno / Tostado' },
             { value: 'Batidora / Procesador', label: 'Batidora / Procesador' },
@@ -540,7 +566,7 @@
             { value: 'TODAS', label: 'All' },
             { value: 'Freidora de Aire', label: 'Air Fryer' },
             { value: 'Licuadora / Extractor', label: 'Blender / Juicer' },
-            { value: 'Cafetera', label: 'Coffee Maker' },
+            { value: 'Cafetera', label: 'Coffee Maker / Kettle' },
             { value: 'Microondas', label: 'Microwave' },
             { value: 'Horno / Tostado', label: 'Oven / Toaster' },
             { value: 'Batidora / Procesador', label: 'Mixer / Food Processor' },
@@ -900,6 +926,135 @@
     let currentCat = localStorage.getItem('pm_cat') || 'REF';
     if (!CATEGORIES[currentCat]) currentCat = 'REF';
 
+    /* ============================================================
+       CLASIFICACIÓN Y EXCLUSIÓN POR CATEGORÍA (FRONTEND)
+       ============================================================ */
+    function normText(s) {
+      return String(s || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .trim();
+    }
+
+    function shouldExcludeItem(cat, item) {
+      const txt = normText(`${item.nombre || ''} ${item.tecnologia || ''} ${item.marca || ''}`);
+
+      if (cat === 'WM') {
+        if (/\b(hidrolavadora|hidrolav|lavavajillas|lava vajillas|granizadora)\b/.test(txt)) return true;
+        if (Number(item.cap) <= 1) return true;
+      }
+
+      if (cat === 'TV') {
+        if (/\bmonitor(es)?\b/.test(txt) && !/\b(tv|televisor|smart tv)\b/.test(txt)) return true;
+      }
+
+      if (cat === 'HOME_CARE') {
+        if (/\b(accesorio|accesorios|kit performance|kit de mantenimiento|repuesto|filtro|filtros|bolsa(s)? para aspiradora|boquilla|cepillo de repuesto|mopa|trapeador repuesto)\b/.test(txt)) {
+          return true;
+        }
+      }
+
+      if (cat === 'KITCHEN') {
+        if (/\b(canastilla|canastillas|set de juego|set juegos|vaso|vasos|termo|termos|jarra|jarras|esterilizador|esterilizadores|filtro de grasa|filtros de grasa|envase.*palomita|palomita(s)?|bowl|tapa|repuesto|accesorio)\b/.test(txt)) {
+          return true;
+        }
+      }
+
+      return false;
+    }
+
+    function classifyRefFields(nombre, techRaw) {
+      const txt = normText(`${nombre} ${techRaw}`);
+
+      // 1. Frost vs No Frost
+      const frostTech = /\b(no\s*frost|nofrost|total no frost|frost free|sin escarcha|inverter)\b/.test(txt)
+        ? 'No Frost'
+        : 'Frost';
+
+      // 2. Tipo de equipo REF
+      let tipoEquipo = 'Nevera';
+      if (/\b(minibar|mini bar|mininevera|mini nevera|cava|vinera|enfriador de vinos|frigobar)\b/.test(txt)) {
+        tipoEquipo = 'Minibar / Cava / Mininevera';
+      } else if (/\b(congelador|freezer|arc[oó]n|horizontal)\b/.test(txt)) {
+        tipoEquipo = 'Congelador';
+      } else if (/\b(nevec[oó]n|side by side|french door|european|multi door|multidoor)\b/.test(txt)) {
+        tipoEquipo = 'Nevecón';
+      }
+
+      return { frostTech, tipoEquipo };
+    }
+
+    function classifyCategoryTech(cat, nombre, techRaw) {
+      const txt = normText(`${nombre} ${techRaw}`);
+
+      if (cat === 'REF') {
+        return classifyRefFields(nombre, techRaw).frostTech;
+      }
+
+      if (cat === 'HOME_CARE') {
+        if (/\b(hidrolavadora|hidrolav|lavadora a presion|alta presion|karcher|lavor|soplador|podadora|desbrozadora|exterior|jardin)\b/.test(txt)) {
+          return 'Hidrolavadora / Exterior';
+        }
+        if (/\b(robot|roomba|roborock|aspiradora robot)\b/.test(txt)) return 'Robot Aspirador';
+        if (/\b(aspiradora|vacuum|inalambrica|vertical|cicl[oó]nica|barredora)\b/.test(txt)) return 'Aspiradora';
+        if (/\b(plancha|vapor|steamer|centro de planchado)\b/.test(txt)) return 'Planchado / Vapor';
+        if (/\b(purificador|deshumidificador|humidificador|aire|ventilador)\b/.test(txt)) return 'Calidad de Aire';
+        return 'Cuidado del Hogar';
+      }
+
+      if (cat === 'KITCHEN') {
+        // Prioridad: Cafeteras / Teteras antes que Freidoras
+        if (/\b(cafetera|tetera|hervidor|kettle|espresso|expreso|capuchino|greca|prensa francesa|french press|molino de cafe|cafe)\b/.test(txt)) {
+          return 'Cafetera';
+        }
+        // Prioridad: Batidoras / Procesadores antes que Licuadoras
+        if (/\b(batidora|amasadora|mixer|procesador de alimentos|picatodo|picador|espumador)\b/.test(txt)) {
+          return 'Batidora / Procesador';
+        }
+        if (/\b(freidora|air fryer|airfryer)\b/.test(txt)) return 'Freidora de Aire';
+        if (/\b(licuadora|extractor|jugos|nutribullet|blender)\b/.test(txt)) return 'Licuadora / Extractor';
+        if (/\b(microondas|microwave)\b/.test(txt)) return 'Microondas';
+        if (/\b(horno|tostadora|tostador|sandwichera|wafflera|waflera|parrilla|grill)\b/.test(txt)) return 'Horno / Tostado';
+        if (/\b(olla|arrocera|multiusos|multicooker|presion|sarten electrico)\b/.test(txt)) return 'Ollas / Hervidor';
+        return techRaw || 'Cocina';
+      }
+
+      if (cat === 'PERSONAL_CARE') {
+        if (/\b(bucal|dental|cepillo.*electrico|irrigador|oral-b|oral b|waterpik|blanqueador|dientes)\b/.test(txt)) {
+          return 'Salud Bucal';
+        }
+        if (/\b(afeitadora|maquina de afeitar|trimmer|cortapelo|corta pelo|barber|barba|rasuradora|shaver|patillera)\b/.test(txt)) {
+          return 'Afeitado / Corte';
+        }
+        if (/\b(depiladora|ipl|luz pulsada|epil)\b/.test(txt)) return 'Depilación';
+        if (/\b(secador|hair dryer)\b/.test(txt)) return 'Secador Cabello';
+        if (/\b(plancha de cabello|alisador|rizador|tenaza|cepillo secador|moldeador|airwrap|ondulador)\b/.test(txt)) {
+          return 'Alisado / Moldeado';
+        }
+        return techRaw || 'Cuidado Personal';
+      }
+
+      if (cat === 'AUDIO') {
+        if (/\b(soundbar|barra de sonido|barra sonido)\b/.test(txt)) return 'Soundbar / Barra';
+        if (/\b(partybox|party box|torre de sonido|torre sonido|torre|cabin[a]? activa|cabina|amplificador)\b/.test(txt)) {
+          return 'Torre / PartyBox';
+        }
+        if (/\b(minicomponente|home theater|teatro en casa|sistema de sonido|microcomponente|equipo de sonido)\b/.test(txt)) {
+          return 'Minicomponente / Home Theater';
+        }
+        if (/\b(audifono|audifonos|auricular|auriculares|headphone|headphones|earbud|earbuds|tws|diadema|in-ear|airpods|freebuds|buds)\b/.test(txt)) {
+          return 'Audífonos';
+        }
+        if (/\b(parlante|altavoz|speaker|bluetooth|bocina|portatil|boombox|flip|charge|go 3|go 4)\b/.test(txt)) {
+          return 'Parlante Portátil';
+        }
+        return techRaw || 'Audio';
+      }
+
+      return techRaw || '—';
+    }
+
     function isRetailerAllowedInPlan(retailer) {
       const r = String(retailer || '').trim();
       if (currentPlan === 'pro') return true;
@@ -908,8 +1063,8 @@
     }
 
     function syncPlanDatasets() {
-      DATA_HOY = DATA_HOY_RAW.filter(d => isRetailerAllowedInPlan(d.retailer));
-      DATA_HISTORICO = DATA_HISTORICO_RAW.filter(d => isRetailerAllowedInPlan(d.retailer));
+      DATA_HOY = DATA_HOY_RAW.filter(d => isRetailerAllowedInPlan(d.retailer) && !shouldExcludeItem(currentCat, d));
+      DATA_HISTORICO = DATA_HISTORICO_RAW.filter(d => isRetailerAllowedInPlan(d.retailer) && !shouldExcludeItem(currentCat, d));
 
       const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
       const badge = document.getElementById('status-badge');
@@ -957,13 +1112,8 @@
       return typeof val === 'function' ? val(...args) : val;
     }
 
-    function catCfg() {
-      return CATEGORIES[currentCat];
-    }
-
-    function catText() {
-      return CATEGORIES[currentCat][currentLang] || CATEGORIES[currentCat].es;
-    }
+    function catCfg() { return CATEGORIES[currentCat]; }
+    function catText() { return CATEGORIES[currentCat][currentLang] || CATEGORIES[currentCat].es; }
 
     function getUnitForItem(item) {
       if (currentCat === 'TV') {
@@ -980,7 +1130,6 @@
         const label = cfg[currentLang].catBtn;
         const isMain = Boolean(cfg.principal);
         const isActive = currentCat === catKey;
-
         btn.textContent = label;
 
         if (isActive) {
@@ -1003,6 +1152,19 @@
       document.getElementById('header-title-el').textContent = ct.headerTitle;
       renderCategoryButtons();
 
+      // Mostrar/ocultar filtro de Tipo de Equipo exclusivo para REF
+      const wrapRefTipo = document.getElementById('wrap-filtro-ref-tipo');
+      if (wrapRefTipo) {
+        wrapRefTipo.classList.toggle('hidden', currentCat !== 'REF');
+        if (currentCat === 'REF' && ct.refTipoOptions) {
+          document.getElementById('label-filter-ref-tipo').textContent = ct.refTipoLabel;
+          const refSel = document.getElementById('filtro-ref-tipo');
+          const prevRef = refSel.value;
+          refSel.innerHTML = ct.refTipoOptions.map(o => `<option value="${o.value}">${o.label}</option>`).join('');
+          if (ct.refTipoOptions.some(o => o.value === prevRef)) refSel.value = prevRef;
+        }
+      }
+
       document.getElementById('label-filter-tech').textContent = ct.techLabel;
       document.getElementById('th-tech-el').textContent = ct.techHeader;
       const techSel = document.getElementById('filtro-tech');
@@ -1019,6 +1181,8 @@
         document.getElementById('filtro-max-l').value = cfg.maxDefault;
         document.getElementById('filtro-texto').value = '';
         document.getElementById('filtro-tech').value = 'TODAS';
+        const refSel = document.getElementById('filtro-ref-tipo');
+        if (refSel) refSel.value = 'TODOS';
       }
 
       const presetsHtml = `<span class="text-slate-500 font-medium">${t('quick_segments')}</span>` +
@@ -1061,21 +1225,16 @@
         : 'px-2.5 py-1 text-xs font-bold rounded-md text-slate-300 hover:text-white transition';
 
       document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        el.textContent = t(key);
+        el.textContent = t(el.getAttribute('data-i18n'));
       });
 
       syncCategoryUI(false);
 
       const badge = document.getElementById('status-badge');
       const fechasUnicas = new Set(DATA_HISTORICO.map(d => d.fecha).filter(Boolean)).size;
-      if (LAST_META.error) {
-        badge.textContent = t('status_error');
-      } else if (LAST_META.loaded) {
-        badge.textContent = t('status_live', LAST_META.fecha, fechasUnicas);
-      } else {
-        badge.textContent = t('status_loading');
-      }
+      if (LAST_META.error) badge.textContent = t('status_error');
+      else if (LAST_META.loaded) badge.textContent = t('status_live', LAST_META.fecha, fechasUnicas);
+      else badge.textContent = t('status_loading');
 
       if (DATA_HOY.length > 0) {
         poblarFiltroMarcas();
@@ -1126,9 +1285,12 @@
       const vend = cleanRaw.vendedor && String(cleanRaw.vendedor).trim()
         ? String(cleanRaw.vendedor).trim()
         : (cleanRaw.retailer || '');
-      const techVal = cleanRaw.tecnologia && String(cleanRaw.tecnologia).trim()
+      const rawTech = cleanRaw.tecnologia && String(cleanRaw.tecnologia).trim()
         ? String(cleanRaw.tecnologia).trim()
-        : (cleanRaw.carga && String(cleanRaw.carga).trim() ? String(cleanRaw.carga).trim() : '—');
+        : (cleanRaw.carga && String(cleanRaw.carga).trim() ? String(cleanRaw.carga).trim() : '');
+
+      const refMeta = currentCat === 'REF' ? classifyRefFields(cleanRaw.nombre, rawTech) : { frostTech: '', tipoEquipo: '' };
+      const finalTech = classifyCategoryTech(currentCat, cleanRaw.nombre, rawTech);
 
       return {
         ...cleanRaw,
@@ -1136,7 +1298,8 @@
         retailer: String(cleanRaw.retailer || '').trim(),
         sku: String(cleanRaw.sku || '').trim(),
         cap,
-        tecnologia: techVal,
+        tecnologia: finalTech,
+        tipo_equipo: refMeta.tipoEquipo,
         tipo_vendedor: tipoV,
         vendedor: vend,
         precio_oferta: pOf,
@@ -1156,14 +1319,9 @@
         let cur = '';
         let inQuotes = false;
         for (let ch of lines[i]) {
-          if (ch === '"') {
-            inQuotes = !inQuotes;
-          } else if (ch === ',' && !inQuotes) {
-            values.push(cur);
-            cur = '';
-          } else {
-            cur += ch;
-          }
+          if (ch === '"') inQuotes = !inQuotes;
+          else if (ch === ',' && !inQuotes) { values.push(cur); cur = ''; }
+          else cur += ch;
         }
         values.push(cur);
 
@@ -1195,8 +1353,7 @@
         if (!resJson.ok) throw new Error(`HTTP ${resJson.status} al leer ${cfg.jsonFile}`);
 
         const rawText = await resJson.text();
-        const cleanText = rawText.replace(/:\s*NaN\b/g, ': null');
-        const json = JSON.parse(cleanText);
+        const json = JSON.parse(rawText.replace(/:\s*NaN\b/g, ': null'));
 
         DATA_HOY_RAW = (Array.isArray(json.precios_hoy) ? json.precios_hoy : [])
           .map(normalizeRecord)
@@ -1204,8 +1361,7 @@
 
         let histRows = [];
         if (resCsv && resCsv.ok) {
-          const csvText = await resCsv.text();
-          histRows = parseCSV(csvText);
+          histRows = parseCSV(await resCsv.text());
         }
 
         DATA_HISTORICO_RAW = histRows.length > 0
@@ -1227,10 +1383,7 @@
         LAST_META = { fecha: '', dias: 0, loaded: false, error: err.message };
         badge.className = "text-xs px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40 font-medium";
         badge.textContent = t('status_error');
-        tbody.innerHTML = `
-          <tr><td colspan="9" class="py-8 text-center text-rose-600 text-xs">
-            <b>${t('tech_detail')}</b> ${err.message}
-          </td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-rose-600 text-xs"><b>${t('tech_detail')}</b> ${err.message}</td></tr>`;
       }
     }
 
@@ -1251,10 +1404,14 @@
 
     function coincideConFiltros(item) {
       if (!isRetailerAllowedInPlan(item.retailer)) return false;
+      if (shouldExcludeItem(currentCat, item)) return false;
+
       const marca = document.getElementById('filtro-marca').value;
       const retailer = document.getElementById('filtro-retailer').value;
       const sellerType = document.getElementById('filtro-seller-type').value;
       const tech = document.getElementById('filtro-tech').value;
+      const refTipoEl = document.getElementById('filtro-ref-tipo');
+      const refTipo = (currentCat === 'REF' && refTipoEl) ? refTipoEl.value : 'TODOS';
       const minL = parseInt(document.getElementById('filtro-min-l').value) || 0;
       const maxL = parseInt(document.getElementById('filtro-max-l').value) || 99999;
       const q = document.getElementById('filtro-texto').value.toLowerCase().trim();
@@ -1262,6 +1419,7 @@
       if (marca !== 'TODAS' && item.marca !== marca) return false;
       if (retailer !== 'TODOS' && item.retailer !== retailer) return false;
       if (sellerType !== 'TODOS' && item.tipo_vendedor !== sellerType) return false;
+      if (currentCat === 'REF' && refTipo !== 'TODOS' && item.tipo_equipo !== refTipo) return false;
       if (tech !== 'TODAS' && item.tecnologia !== tech) return false;
       if (Number(item.cap) < minL || Number(item.cap) > maxL) return false;
       if (q && !(`${item.nombre} ${item.marca} ${item.sku} ${item.vendedor}`.toLowerCase().includes(q))) return false;
@@ -1301,7 +1459,6 @@
       const avg = DATA_FILTRADA.reduce((s, d) => s + Number(d.precio_oferta), 0) / n;
       const descuentos = DATA_FILTRADA.map(d => Number(d.precio_lista) > Number(d.precio_oferta) ? ((Number(d.precio_lista) - Number(d.precio_oferta)) / Number(d.precio_lista)) * 100 : 0);
       const avgDesc = descuentos.reduce((s, x) => s + x, 0) / n;
-
       const minItem = DATA_FILTRADA[0];
       const uMin = getUnitForItem(minItem);
       const avgPerUnit = DATA_FILTRADA.reduce((s, d) => s + (Number(d.precio_oferta) / Number(d.cap)), 0) / n;
@@ -1349,6 +1506,9 @@
         const dcto = pLista > pOferta ? Math.round(((pLista - pOferta) / pLista) * 100) : 0;
         const ppu = Math.round(pOferta / Number(item.cap));
         const is3P = item.tipo_vendedor === 'Marketplace (3P)';
+        const techCell = currentCat === 'REF'
+          ? `<div class="font-medium text-slate-700">${item.tipo_equipo}</div><div class="text-[11px] text-slate-500">${item.tecnologia}</div>`
+          : (item.tecnologia || '—');
 
         return `
           <tr class="hover:bg-slate-50 transition">
@@ -1371,7 +1531,7 @@
             <td class="py-3 px-4 text-center">
               <span class="px-2 py-0.5 bg-slate-100 rounded font-semibold text-slate-700">${item.cap} ${u}</span>
             </td>
-            <td class="py-3 px-4 text-xs text-slate-600">${item.tecnologia || '—'}</td>
+            <td class="py-3 px-4 text-xs text-slate-600">${techCell}</td>
             <td class="py-3 px-4 text-right text-slate-400 line-through text-xs">
               ${dcto > 0 ? fmtCOP(pLista) : '—'}
             </td>
@@ -1405,9 +1565,7 @@
         .sort((a, b) => a - b);
 
       if (capsOrdenadas.length === 0) {
-        cont.innerHTML = `<div class="col-span-2 bg-white p-6 rounded-xl border border-slate-200 text-center text-sm text-slate-500">
-          ${ct.capEmpty}
-        </div>`;
+        cont.innerHTML = `<div class="col-span-2 bg-white p-6 rounded-xl border border-slate-200 text-center text-sm text-slate-500">${ct.capEmpty}</div>`;
         return;
       }
 
@@ -1543,10 +1701,8 @@
       document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${sku} · Seller: ${ref.vendedor}${matchNote}`;
       document.getElementById('modal-historico').classList.remove('hidden');
 
-      const emptyMsg = document.getElementById('modal-empty-msg');
-      const singleNote = document.getElementById('modal-single-note');
-      emptyMsg.classList.toggle('hidden', serie.length > 0);
-      singleNote.classList.toggle('hidden', serie.length !== 1);
+      document.getElementById('modal-empty-msg').classList.toggle('hidden', serie.length > 0);
+      document.getElementById('modal-single-note').classList.toggle('hidden', serie.length !== 1);
 
       const ctx = document.getElementById('chart-sku-history').getContext('2d');
       if (skuHistoryChart) skuHistoryChart.destroy();
@@ -1578,9 +1734,7 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          scales: {
-            y: { beginAtZero: false }
-          }
+          scales: { y: { beginAtZero: false } }
         }
       });
     }
@@ -1599,10 +1753,7 @@
 
     function exportCSV(completo = false) {
       const cfg = catCfg();
-      const fuente = completo
-        ? DATA_HISTORICO
-        : DATA_HISTORICO.filter(coincideConFiltros);
-
+      const fuente = completo ? DATA_HISTORICO : DATA_HISTORICO.filter(coincideConFiltros);
       if (!fuente.length) {
         alert(t('alert_no_csv'));
         return;
@@ -1629,9 +1780,7 @@
       const hoy = new Date().toISOString().slice(0, 10);
       const baseName = cfg.csvBase || 'historico_neveras';
       a.href = url;
-      a.download = completo
-        ? `${baseName}_completo_${hoy}.csv`
-        : `${baseName}_filtrado_${hoy}.csv`;
+      a.download = completo ? `${baseName}_completo_${hoy}.csv` : `${baseName}_filtrado_${hoy}.csv`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
