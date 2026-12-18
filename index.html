@@ -94,7 +94,6 @@
             <option value="Falabella">Falabella</option>
             <option value="Homecenter">Homecenter</option>
             <option value="Easy">Easy</option>
-            <option value="Mercado Libre">Mercado Libre</option>
           </select>
         </div>
 
@@ -252,7 +251,7 @@
     let skuHistoryChart = null;
 
     const CORE_RETAILERS = new Set(['Exito', 'Jumbo', 'Alkosto', 'Falabella']);
-    const PRO_ONLY_RETAILERS = new Set(['Homecenter', 'Easy', 'Mercado Libre']);
+    const PRO_ONLY_RETAILERS = new Set(['Homecenter', 'Easy']);
     const urlParams = new URLSearchParams(window.location.search);
     let currentPlan = (urlParams.get('plan') || localStorage.getItem('pm_plan') || 'starter').toLowerCase();
     if (currentPlan !== 'starter' && currentPlan !== 'pro') currentPlan = 'starter';
@@ -1340,8 +1339,7 @@
         'Alkosto': 'bg-orange-100 text-orange-800',
         'Falabella': 'bg-lime-100 text-lime-800',
         'Homecenter': 'bg-sky-100 text-sky-800',
-        'Easy': 'bg-red-100 text-red-800',
-        'Mercado Libre': 'bg-amber-100 text-amber-900'
+        'Easy': 'bg-red-100 text-red-800'
       };
 
       tbody.innerHTML = DATA_FILTRADA.map(item => {
@@ -1456,10 +1454,9 @@
         'Alkosto': '#f97316',
         'Falabella': '#84cc16',
         'Homecenter': '#0284c7',
-        'Easy': '#dc2626',
-        'Mercado Libre': '#f59e0b'
+        'Easy': '#dc2626'
       };
-      const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella', 'Homecenter', 'Easy', 'Mercado Libre'].filter(isRetailerAllowedInPlan);
+      const stores = ['Exito', 'Jumbo', 'Alkosto', 'Falabella', 'Homecenter', 'Easy'].filter(isRetailerAllowedInPlan);
       const datasets = stores.map(st => ({
         label: st,
         data: DATA_FILTRADA.filter(d => d.retailer === st).map(d => ({
