@@ -5,10 +5,12 @@ import re
 import time
 from datetime import datetime
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 from curl_cffi import requests
 
-HOY = datetime.now().strftime("%Y-%m-%d")
+AHORA_BOG = datetime.now(ZoneInfo("America/Bogota"))
+HOY = AHORA_BOG.strftime("%Y-%m-%d")
 
 CATEGORIES_CONFIG = {
     "REF": {
@@ -16,7 +18,10 @@ CATEGORIES_CONFIG = {
         "json": "data_dashboard.json",
         "cap_col": "litros",
         "easy_queries": ["nevera", "nevecon"],
-        "homecenter_queries": ["nevera", "nevecon"],
+        "homecenter_urls": [
+            "https://www.homecenter.com.co/homecenter-co/category/cat10850/neveras-y-nevecones"
+        ],
+        "homecenter_queries": [],
         "default_tech": "No Frost",
         "min_price": 450000,
     },
@@ -25,15 +30,20 @@ CATEGORIES_CONFIG = {
         "json": "data_dashboard_wm.json",
         "cap_col": "kg",
         "easy_queries": ["lavadora", "secadora ropa"],
-        "homecenter_queries": ["lavadora", "secadora de ropa"],
+        "homecenter_urls": [
+            "https://www.homecenter.com.co/homecenter-co/category/cat40494643/lavado-secado-y-planchado/"
+        ],
+        "homecenter_queries": [],
         "default_tech": "Carga Superior",
         "min_price": 350000,
+        "exclude_words": ["plancha", "vaporizador", "mesa de planchar", "tendedero", "canasta", "funda", "repuesto"],
     },
     "HOME_CARE": {
         "csv": "historico_home_care.csv",
         "json": "data_dashboard_home_care.json",
         "cap_col": "capacidad",
         "easy_queries": ["aspiradora", "hidrolavadora", "plancha vapor"],
+        "homecenter_urls": [],
         "homecenter_queries": ["aspiradora", "hidrolavadora", "robot aspirador"],
         "default_tech": "Cuidado del Hogar",
         "min_price": 60000,
@@ -43,6 +53,7 @@ CATEGORIES_CONFIG = {
         "json": "data_dashboard_kitchen.json",
         "cap_col": "capacidad",
         "easy_queries": ["freidora aire", "licuadora", "cafetera", "microondas"],
+        "homecenter_urls": [],
         "homecenter_queries": ["freidora de aire", "licuadora", "cafetera", "microondas"],
         "default_tech": "Freidora de Aire",
         "min_price": 50000,
@@ -52,6 +63,7 @@ CATEGORIES_CONFIG = {
         "json": "data_dashboard_personal_care.json",
         "cap_col": "capacidad",
         "easy_queries": ["secador cabello", "plancha cabello", "afeitadora"],
+        "homecenter_urls": [],
         "homecenter_queries": ["secador cabello", "afeitadora"],
         "default_tech": "Cuidado Personal",
         "min_price": 40000,
@@ -71,6 +83,14 @@ def limpiar_numero(val):
         return int(round(val)) if val > 0 else 0
     s = re.sub(r"[^\d]", "", str(val).strip())
     return int(s) if s else 0
+
+
+def es_excluido(nombre, cfg):
+    excl = cfg.get("exclude_words") or []
+    if not excl:
+        return False
+    nl = str(nombre or "").lower()
+    return any(w in nl for w in excl)
 
 
 def extraer_capacidad(nombre, cat):
@@ -130,6 +150,25 @@ def inferir_tecnologia(nombre, cat, default_tech):
     return default_tech
 
 
+def buscar_resultados_next_data(obj):
+    """Busca recursivamente la lista de productos dentro de __NEXT_DATA__."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k == "results" and isinstance(v, list) and v and isinstance(v[0], dict):
+                if any(x in v[0] for x in ("skuId", "productId", "displayName", "prices")):
+                    return v
+        for v in obj.values():
+            found = buscar_resultados_next_data(v)
+            if found:
+                return found
+    elif isinstance(obj, list):
+        for item in obj:
+            found = buscar_resultados_next_data(item)
+            if found:
+                return found
+    return []
+
+
 def scrape_easy(session, cat, cfg):
     rows = []
     seen = set()
@@ -150,6 +189,8 @@ def scrape_easy(session, cat, cfg):
                     if not sku or sku in seen:
                         continue
                     nombre = str(prod.get("productName", "")).strip()
+                    if es_excluido(nombre, cfg):
+                        continue
                     marca = str(prod.get("brand", "Generica")).strip() or "Generica"
                     items = prod.get("items") or []
                     if not items:
@@ -185,27 +226,34 @@ def scrape_easy(session, cat, cfg):
     return rows
 
 
-def scrape_homecenter(session, cat, cfg, max_pages=12):
-    """Homecenter Colombia (Next.js __NEXT_DATA__ con paginación)."""
+def scrape_homecenter(session, cat, cfg, max_pages=15):
+    """Homecenter Colombia (Next.js __NEXT_DATA__ con búsqueda recursiva)."""
     rows = []
     seen = set()
-    for q in cfg["homecenter_queries"]:
+
+    base_urls = list(cfg.get("homecenter_urls") or [])
+    for q in cfg.get("homecenter_queries") or []:
+        base_urls.append(f"https://www.homecenter.com.co/homecenter-co/search?Ntt={quote(q)}")
+
+    for base_url in base_urls:
+        sep = "&" if "?" in base_url else "?"
         for page in range(1, max_pages + 1):
-            url = f"https://www.homecenter.com.co/homecenter-co/search?Ntt={quote(q)}&currentPage={page}"
+            url = f"{base_url}{sep}currentpage={page}"
             try:
                 resp = session.get(url, impersonate="chrome124", timeout=25)
                 if resp.status_code != 200:
-                    print(f"[Homecenter][{cat}] HTTP {resp.status_code} para '{q}' (pág {page})")
+                    print(f"[Homecenter][{cat}] HTTP {resp.status_code} en pág {page} ({base_url})")
                     break
                 m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', resp.text, re.DOTALL)
                 if not m:
-                    print(f"[Homecenter][{cat}] Sin __NEXT_DATA__ para '{q}' (pág {page})")
+                    print(f"[Homecenter][{cat}] Sin __NEXT_DATA__ en pág {page}")
                     break
                 nd = json.loads(m.group(1))
                 props = nd.get("props", {}).get("pageProps", {})
                 search_data = props.get("searchProps", {}).get("searchData", {})
-                results = search_data.get("results") or props.get("results") or []
+                results = search_data.get("results") or props.get("results") or buscar_resultados_next_data(nd)
                 if not results:
+                    print(f"[Homecenter][{cat}] Sin resultados en pág {page}")
                     break
 
                 nuevos_en_pagina = 0
@@ -214,6 +262,8 @@ def scrape_homecenter(session, cat, cfg, max_pages=12):
                     if not sku or sku in seen:
                         continue
                     nombre = str(item.get("displayName") or item.get("name") or "").strip()
+                    if es_excluido(nombre, cfg):
+                        continue
                     marca = str(item.get("brand") or "Generica").strip() or "Generica"
                     prices = item.get("prices") or []
                     p_oferta, p_lista = 0, 0
@@ -251,9 +301,9 @@ def scrape_homecenter(session, cat, cfg, max_pages=12):
 
                 if nuevos_en_pagina == 0:
                     break
-                time.sleep(0.7)
+                time.sleep(0.6)
             except Exception as e:
-                print(f"[Homecenter][{cat}] Error en '{q}' (pág {page}): {e}")
+                print(f"[Homecenter][{cat}] Error en pág {page}: {e}")
                 break
     return rows
 
@@ -349,7 +399,7 @@ def merge_into_json(json_path, cap_col, new_rows):
         index[(item["retailer"], item["sku"])] = item
 
     data["precios_hoy"] = list(index.values())
-    data["ultima_actualizacion"] = HOY
+    data["ultima_actualizacion"] = datetime.now(ZoneInfo("America/Bogota")).strftime("%Y-%m-%d %H:%M")
 
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
