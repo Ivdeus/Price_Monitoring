@@ -106,7 +106,7 @@
           </select>
         </div>
 
-        <!-- Nuevo filtro exclusivo para REF: Tipo de Equipo -->
+        <!-- Filtro exclusivo para REF: Tipo de Equipo -->
         <div id="wrap-filtro-ref-tipo">
           <label id="label-filter-ref-tipo" class="block text-xs font-semibold text-slate-500 uppercase mb-1">Tipo de Equipo</label>
           <select id="filtro-ref-tipo" onchange="aplicarFiltros()" class="w-full rounded-lg border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-blue-500 outline-none">
@@ -302,9 +302,9 @@
           techLabel: 'Technology', techHeader: 'Type / Technology',
           techOptions: [{ value: 'TODAS', label: 'All' }, { value: 'No Frost', label: 'No Frost' }, { value: 'Frost', label: 'Frost' }],
           refTipoLabel: 'Appliance Type',
-          refTipoOptions: [{ value: 'TODOS', label: 'All' }, { value: 'Nevera', label: 'Refrigerator' }, { value: 'Nevecón', label: 'Side-by-Side' }, { value: 'Congelador', label: 'Freezer' }, { value: 'Minibar / Cava / Mininevera', label: 'Minibar / Wine Cooler / Mini Fridge' }],
+          refTipoOptions: [{ value: 'TODOS', label: 'All' }, { value: 'Nevera', label: 'Refrigerator' }, { value: 'Nevecón', label: 'SBS/FDR' }, { value: 'Congelador', label: 'Freezer' }, { value: 'Minibar / Cava / Mininevera', label: 'Minibar / Wine Cooler / Mini Fridge' }],
           minLabel: 'Min Capacity (L)', maxLabel: 'Max Capacity (L)', placeholder: 'E.g. 404, Inverter, RT32...',
-          presets: [{ label: 'All (80-850L)', min: 80, max: 850 }, { label: 'Compact (150-260L)', min: 150, max: 260 }, { label: 'Medium (261-380L)', min: 261, max: 380 }, { label: 'Family (381-480L)', min: 381, max: 480 }, { label: 'Side-by-Side (+480L)', min: 481, max: 850 }],
+          presets: [{ label: 'All (80-850L)', min: 80, max: 850 }, { label: 'Compact (150-260L)', min: 150, max: 260 }, { label: 'Medium (261-380L)', min: 261, max: 380 }, { label: 'Family (381-480L)', min: 381, max: 480 }, { label: 'SBS/FDR (+480L)', min: 481, max: 850 }],
           kpiUnitTitle: 'Avg. Cost / Liter', kpiUnitSub: 'Volumetric efficiency', kpiLeaderEmpty: 'Lowest avg. $/L', thUnitPrice: '$/Liter',
           capBanner: '<strong>Intra-Capacity Comparator:</strong> Groups refrigerators with the exact same liter volume to compare what each brand and retailer offers for the same size.',
           capEmpty: 'Widen the filter range to display groups with multiple models of the same liter capacity.',
@@ -343,7 +343,14 @@
         es: {
           catBtn: 'Home Care', pageTitle: 'Monitor Home Care Colombia | Retail Analytics', headerTitle: 'RetailPrice IQ · Home Care Colombia',
           techLabel: 'Subcategoría', techHeader: 'Subcategoría',
-          techOptions: [{ value: 'TODAS', label: 'Todas' }, { value: 'Robot Aspirador', label: 'Robot Aspirador' }, { value: 'Aspiradora', label: 'Aspiradora' }, { value: 'Hidrolavadora / Exterior', label: 'Hidrolavadora / Exterior' }, { value: 'Planchado / Vapor', label: 'Planchado / Vapor' }, { value: 'Calidad de Aire', label: 'Calidad de Aire' }, { value: 'Cuidado del Hogar', label: 'Cuidado del Hogar' }],
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'Robot Aspirador', label: 'Robot Aspirador' },
+            { value: 'Aspiradora', label: 'Aspiradora' },
+            { value: 'Hidrolavadora / Exterior', label: 'Hidrolavadora / Exterior' },
+            { value: 'Planchado / Vapor', label: 'Planchado / Vapor' },
+            { value: 'Calidad de Aire', label: 'Calidad de Aire' }
+          ],
           minLabel: 'Valor / Potencia Mín', maxLabel: 'Valor / Potencia Máx', placeholder: 'Ej. Aspiradora, Robot, Karcher...',
           presets: [{ label: 'Todos (1-5000)', min: 1, max: 5000 }, { label: 'Estándar (1-100)', min: 1, max: 100 }, { label: 'Presión / Potencia (+100)', min: 101, max: 5000 }],
           kpiUnitTitle: 'Precio Promedio / Unidad', kpiUnitSub: 'Referencia de categoría', kpiLeaderEmpty: 'Menor promedio canal', thUnitPrice: '$/Unidad',
@@ -354,7 +361,14 @@
         en: {
           catBtn: 'Home Care', pageTitle: 'Colombia Home Care Price Monitor | Retail Analytics', headerTitle: 'RetailPrice IQ · Colombia Home Care',
           techLabel: 'Subcategory', techHeader: 'Subcategory',
-          techOptions: [{ value: 'TODAS', label: 'All' }, { value: 'Robot Aspirador', label: 'Robot Vacuum' }, { value: 'Aspiradora', label: 'Vacuum' }, { value: 'Hidrolavadora / Exterior', label: 'Pressure Washer / Outdoor' }, { value: 'Planchado / Vapor', label: 'Garment Care / Steam' }, { value: 'Calidad de Aire', label: 'Air Quality' }, { value: 'Cuidado del Hogar', label: 'Home Care' }],
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Robot Aspirador', label: 'Robot Vacuum' },
+            { value: 'Aspiradora', label: 'Vacuum' },
+            { value: 'Hidrolavadora / Exterior', label: 'Pressure Washer / Outdoor' },
+            { value: 'Planchado / Vapor', label: 'Garment Care / Steam' },
+            { value: 'Calidad de Aire', label: 'Air Quality' }
+          ],
           minLabel: 'Min Value / Power', maxLabel: 'Max Value / Power', placeholder: 'E.g. Vacuum, Robot, Karcher...',
           presets: [{ label: 'All (1-5000)', min: 1, max: 5000 }, { label: 'Standard (1-100)', min: 1, max: 100 }, { label: 'Power / Bar (+100)', min: 101, max: 5000 }],
           kpiUnitTitle: 'Avg. Price / Unit', kpiUnitSub: 'Category benchmark', kpiLeaderEmpty: 'Lowest channel avg.', thUnitPrice: '$/Unit',
@@ -369,7 +383,16 @@
         es: {
           catBtn: 'Kitchen', pageTitle: 'Monitor Kitchen & Cooking Colombia | Retail Analytics', headerTitle: 'RetailPrice IQ · Kitchen & Cooking Colombia',
           techLabel: 'Subcategoría', techHeader: 'Subcategoría',
-          techOptions: [{ value: 'TODAS', label: 'Todas' }, { value: 'Freidora de Aire', label: 'Freidora de Aire' }, { value: 'Licuadora / Extractor', label: 'Licuadora / Extractor' }, { value: 'Cafetera', label: 'Cafetera' }, { value: 'Microondas', label: 'Microondas' }, { value: 'Horno / Tostado', label: 'Horno / Tostado' }, { value: 'Batidora / Procesador', label: 'Batidora / Procesador' }, { value: 'Ollas / Hervidor', label: 'Ollas / Hervidor' }],
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'Freidora de Aire', label: 'Freidora de Aire' },
+            { value: 'Licuadora / Extractor', label: 'Licuadora / Extractor' },
+            { value: 'Cafetera', label: 'Cafetera' },
+            { value: 'Microondas', label: 'Microondas' },
+            { value: 'Horno / Tostado', label: 'Horno / Tostado' },
+            { value: 'Batidora / Procesador', label: 'Batidora / Procesador' },
+            { value: 'Ollas / Hervidor', label: 'Ollas / Hervidor' }
+          ],
           minLabel: 'Litros / Ref. Mín', maxLabel: 'Litros / Ref. Máx', placeholder: 'Ej. Air Fryer, Oster, Cafetera...',
           presets: [{ label: 'Todos (1-120)', min: 1, max: 120 }, { label: 'Sin litros (1)', min: 1, max: 1 }, { label: 'Con litros (+2)', min: 2, max: 120 }],
           kpiUnitTitle: 'Precio Promedio / Unidad', kpiUnitSub: 'Referencia de categoría', kpiLeaderEmpty: 'Menor promedio canal', thUnitPrice: '$/Unidad',
@@ -380,7 +403,16 @@
         en: {
           catBtn: 'Kitchen & Cooking', pageTitle: 'Colombia Kitchen & Cooking Monitor | Retail Analytics', headerTitle: 'RetailPrice IQ · Colombia Kitchen & Cooking',
           techLabel: 'Subcategory', techHeader: 'Subcategory',
-          techOptions: [{ value: 'TODAS', label: 'All' }, { value: 'Freidora de Aire', label: 'Air Fryer' }, { value: 'Licuadora / Extractor', label: 'Blender / Juicer' }, { value: 'Cafetera', label: 'Coffee Maker' }, { value: 'Microondas', label: 'Microwave' }, { value: 'Horno / Tostado', label: 'Oven / Toaster' }, { value: 'Batidora / Procesador', label: 'Mixer / Food Processor' }, { value: 'Ollas / Hervidor', label: 'Cookers / Kettle' }],
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Freidora de Aire', label: 'Air Fryer' },
+            { value: 'Licuadora / Extractor', label: 'Blender / Juicer' },
+            { value: 'Cafetera', label: 'Coffee Maker' },
+            { value: 'Microondas', label: 'Microwave' },
+            { value: 'Horno / Tostado', label: 'Oven / Toaster' },
+            { value: 'Batidora / Procesador', label: 'Mixer / Food Processor' },
+            { value: 'Ollas / Hervidor', label: 'Cookers / Kettle' }
+          ],
           minLabel: 'Min Liters / Ref', maxLabel: 'Max Liters / Ref', placeholder: 'E.g. Air Fryer, Oster, Coffee...',
           presets: [{ label: 'All (1-120)', min: 1, max: 120 }, { label: 'Unit ref (1)', min: 1, max: 1 }, { label: 'With liters (+2)', min: 2, max: 120 }],
           kpiUnitTitle: 'Avg. Price / Unit', kpiUnitSub: 'Category benchmark', kpiLeaderEmpty: 'Lowest channel avg.', thUnitPrice: '$/Unit',
@@ -395,7 +427,13 @@
         es: {
           catBtn: 'Personal Care', pageTitle: 'Monitor Personal Care Colombia | Retail Analytics', headerTitle: 'RetailPrice IQ · Personal Care Colombia',
           techLabel: 'Subcategoría', techHeader: 'Subcategoría',
-          techOptions: [{ value: 'TODAS', label: 'Todas' }, { value: 'Afeitado / Corte', label: 'Afeitado / Corte' }, { value: 'Depilación', label: 'Depilación' }, { value: 'Secador Cabello', label: 'Secador Cabello' }, { value: 'Alisado / Moldeado', label: 'Alisado / Moldeado' }, { value: 'Salud Bucal', label: 'Salud Bucal' }, { value: 'Cuidado Personal', label: 'Cuidado Personal' }],
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'Afeitado / Corte', label: 'Afeitado / Corte' },
+            { value: 'Depilación', label: 'Depilación' },
+            { value: 'Secador Cabello', label: 'Secador Cabello' },
+            { value: 'Alisado / Moldeado', label: 'Alisado / Moldeado' }
+          ],
           minLabel: 'Watts / Ref. Mín', maxLabel: 'Watts / Ref. Máx', placeholder: 'Ej. Philips, Secador, Trimmer...',
           presets: [{ label: 'Todos (1-5000)', min: 1, max: 5000 }, { label: 'Estándar (1-100)', min: 1, max: 100 }, { label: 'Watts (+101W)', min: 101, max: 5000 }],
           kpiUnitTitle: 'Precio Promedio / Unidad', kpiUnitSub: 'Referencia de categoría', kpiLeaderEmpty: 'Menor promedio canal', thUnitPrice: '$/Unidad',
@@ -406,7 +444,13 @@
         en: {
           catBtn: 'Personal Care', pageTitle: 'Colombia Personal Care Monitor | Retail Analytics', headerTitle: 'RetailPrice IQ · Colombia Personal Care',
           techLabel: 'Subcategory', techHeader: 'Subcategory',
-          techOptions: [{ value: 'TODAS', label: 'All' }, { value: 'Afeitado / Corte', label: 'Shaving & Trimming' }, { value: 'Depilación', label: 'Hair Removal' }, { value: 'Secador Cabello', label: 'Hair Dryer' }, { value: 'Alisado / Moldeado', label: 'Straighteners & Styling' }, { value: 'Salud Bucal', label: 'Oral Care' }, { value: 'Cuidado Personal', label: 'Personal Care' }],
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Afeitado / Corte', label: 'Shaving & Trimming' },
+            { value: 'Depilación', label: 'Hair Removal' },
+            { value: 'Secador Cabello', label: 'Hair Dryer' },
+            { value: 'Alisado / Moldeado', label: 'Straighteners & Styling' }
+          ],
           minLabel: 'Min Watts / Ref', maxLabel: 'Max Watts / Ref', placeholder: 'E.g. Philips, Dryer, Trimmer...',
           presets: [{ label: 'All (1-5000)', min: 1, max: 5000 }, { label: 'Standard (1-100)', min: 1, max: 100 }, { label: 'Watts (+101W)', min: 101, max: 5000 }],
           kpiUnitTitle: 'Avg. Price / Unit', kpiUnitSub: 'Category benchmark', kpiLeaderEmpty: 'Lowest channel avg.', thUnitPrice: '$/Unit',
@@ -447,7 +491,13 @@
         es: {
           catBtn: 'Audio', pageTitle: 'Monitor Audio Colombia | Retail Analytics', headerTitle: 'RetailPrice IQ · Audio Colombia',
           techLabel: 'Tipo de Audio', techHeader: 'Tipo / Sistema',
-          techOptions: [{ value: 'TODAS', label: 'Todos' }, { value: 'Soundbar / Barra', label: 'Soundbar / Barra' }, { value: 'Torre / PartyBox', label: 'Torre / PartyBox' }, { value: 'Minicomponente / Home Theater', label: 'Minicomponente / Home Theater' }, { value: 'Parlante Portátil', label: 'Parlante Portátil' }, { value: 'Audífonos', label: 'Audífonos' }],
+          techOptions: [
+            { value: 'TODAS', label: 'Todos' },
+            { value: 'Soundbar / Barra', label: 'Soundbar / Barra' },
+            { value: 'Torre / PartyBox', label: 'Torre / PartyBox' },
+            { value: 'Minicomponente / Home Theater', label: 'Minicomponente / Home Theater' },
+            { value: 'Parlante Portátil', label: 'Parlante Portátil' }
+          ],
           minLabel: 'Watts / Ref. Mín', maxLabel: 'Watts / Ref. Máx', placeholder: 'Ej. Soundbar, JBL, Sony, Bose...',
           presets: [{ label: 'Todos (1-5000)', min: 1, max: 5000 }, { label: 'Portátil / Ref (1-100)', min: 1, max: 100 }, { label: 'Potencia (+100W)', min: 101, max: 5000 }],
           kpiUnitTitle: 'Precio Promedio / Unidad', kpiUnitSub: 'Referencia de categoría', kpiLeaderEmpty: 'Menor promedio canal', thUnitPrice: '$/Unidad',
@@ -458,7 +508,13 @@
         en: {
           catBtn: 'Audio', pageTitle: 'Colombia Audio Price Monitor | Retail Analytics', headerTitle: 'RetailPrice IQ · Colombia Audio',
           techLabel: 'Audio Type', techHeader: 'Type / System',
-          techOptions: [{ value: 'TODAS', label: 'All' }, { value: 'Soundbar / Barra', label: 'Soundbar' }, { value: 'Torre / PartyBox', label: 'Party Tower' }, { value: 'Minicomponente / Home Theater', label: 'Mini System / Home Theater' }, { value: 'Parlante Portátil', label: 'Portable Speaker' }, { value: 'Audífonos', label: 'Headphones' }],
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Soundbar / Barra', label: 'Soundbar' },
+            { value: 'Torre / PartyBox', label: 'Party Tower' },
+            { value: 'Minicomponente / Home Theater', label: 'Mini System / Home Theater' },
+            { value: 'Parlante Portátil', label: 'Portable Speaker' }
+          ],
           minLabel: 'Min Watts / Ref', maxLabel: 'Max Watts / Ref', placeholder: 'E.g. Soundbar, JBL, Sony, Bose...',
           presets: [{ label: 'All (1-5000)', min: 1, max: 5000 }, { label: 'Portable / Ref (1-100)', min: 1, max: 100 }, { label: 'High Power (+100W)', min: 101, max: 5000 }],
           kpiUnitTitle: 'Avg. Price / Unit', kpiUnitSub: 'Category benchmark', kpiLeaderEmpty: 'Lowest channel avg.', thUnitPrice: '$/Unit',
@@ -554,17 +610,13 @@
       }
 
       if (cat === 'KITCHEN') {
-        // Accesorios de freidora, vajilla, envases, esterilizadores, platos, peluches y muebles
-        if (/\b(papel antiadherente|cesta para freidora|canastilla|canastillas|set de juego|set juegos|pitcher|dripper|vaso|vasos|termo|termos|jarra|jarras|esterilizador|esterilizadores|filtro de grasa|filtros de grasa|envase.*palomita|palomita(s)?|bowl|tapa|repuesto|accesorio)\b/.test(txt)) {
+        if (/\b(suiche|switch|interruptor|cuchilla|empaque|acople|papel antiadherente|cesta para freidora|canastilla|canastillas|set de juego|set juegos|pitcher|dripper|plato|platos|vaso|vasos|termo|termos|jarra|jarras|esterilizador|esterilizadores|filtro de grasa|filtros de grasa|envase.*palomita|palomita(s)?|bowl|tapa|repuesto|accesorio)\b/.test(txt)) {
           return true;
         }
-        // Microondas: platos, peluches, módulos y muebles
-        if (/\b(plato para microondas|plato giratorio|peluche(s)?|modulo para microondas|mueble para microondas|base para microondas|soporte para microondas|organizador.*microondas)\b/.test(txt)) {
+        if (/\b(peluche(s)?|modulo para microondas|mueble para microondas|base para microondas|soporte para microondas|organizador.*microondas)\b/.test(txt)) {
           return true;
         }
-        // Café consumible (grano, molido, cápsulas) — no cafeteras
-        const isMachine = /\b(cafetera|maquina de cafe|espresso|expreso|prensa francesa|french press|greca|moka|molino)\b/.test(txt);
-        if (!isMachine && /\b(cafe en grano|cafe molido|cafe tostado|cafe liofilizado|capsula(s)? de cafe|capsulas nespresso|capsulas dolce|cafe instantaneo|cafe especial)\b/.test(txt)) {
+        if (/\b(molido|en grano|tostado|liofilizado|capsula(s)?|instantaneo)\b/.test(txt) && /\b\d+\s*(g|gr|grs|gramos|kg|lb|oz)\b/.test(txt)) {
           return true;
         }
       }
@@ -573,8 +625,6 @@
     }
 
     function classifyRefFields(txt) {
-      const frostTech = /\b(no\s*frost|nofrost|total no frost|frost free|sin escarcha|inverter)\b/.test(txt)
-        ? 'No Frost' : 'Frost';
       let tipoEquipo = 'Nevera';
       if (/\b(minibar|mini bar|mininevera|mini nevera|cava|vinera|enfriador de vinos|frigobar)\b/.test(txt)) {
         tipoEquipo = 'Minibar / Cava / Mininevera';
@@ -583,6 +633,14 @@
       } else if (/\b(nevecon|side by side|french door|european|multi door|multidoor)\b/.test(txt)) {
         tipoEquipo = 'Nevecón';
       }
+
+      let frostTech = 'Frost';
+      if (/\b(no\s*frost|nofrost|total no frost|frost free|sin escarcha|inverter)\b/.test(txt)) {
+        frostTech = 'No Frost';
+      } else if (tipoEquipo === 'Nevecón') {
+        frostTech = 'No Frost';
+      }
+
       return { frostTech, tipoEquipo };
     }
 
@@ -590,61 +648,47 @@
       if (cat === 'REF') return classifyRefFields(txt).frostTech;
 
       if (cat === 'HOME_CARE') {
-        // Planchas a vapor ANTES que aspiradoras
         if (/\b(plancha|vapor|steamer|centro de planchado)\b/.test(txt)) return 'Planchado / Vapor';
         if (/\b(hidrolavadora|hidrolav|lavadora a presion|alta presion|karcher|lavor|soplador|podadora|desbrozadora|exterior|jardin)\b/.test(txt)) return 'Hidrolavadora / Exterior';
         if (/\b(robot|roomba|roborock|aspiradora robot)\b/.test(txt)) return 'Robot Aspirador';
         if (/\b(aspiradora|vacuum|inalambrica|vertical|ciclonica|barredora)\b/.test(txt)) return 'Aspiradora';
         if (/\b(purificador|deshumidificador|humidificador|aire|ventilador)\b/.test(txt)) return 'Calidad de Aire';
-        return 'Cuidado del Hogar';
+        return rawTech || 'Hogar';
       }
 
       if (cat === 'KITCHEN') {
-        // 1. Ollas y hervidores primero (para que tetera/hervidor no caigan en Cafetera)
         if (/\b(hervidor|tetera|kettle|olla|arrocera|multiusos|multicooker|olla a presion|olla presion|sarten electrico)\b/.test(txt)) {
           return 'Ollas / Hervidor';
         }
-        // 2. Cafeteras (sin "cafe" suelto)
         if (/\b(cafetera|maquina de cafe|espresso|expreso|capuchino|greca|prensa francesa|french press|molino de cafe|moka)\b/.test(txt)) {
           return 'Cafetera';
         }
-        // 3. Batidoras / Procesadores antes que Licuadoras
         if (/\b(batidora|amasadora|mixer|procesador de alimentos|picatodo|picador|espumador)\b/.test(txt)) {
           return 'Batidora / Procesador';
         }
-        // 4. Licuadoras antes que Freidoras
         if (/\b(licuadora|extractor|jugos|nutribullet|blender)\b/.test(txt)) return 'Licuadora / Extractor';
         if (/\b(microondas|microwave)\b/.test(txt)) return 'Microondas';
-        if (/\b(horno|tostadora|tostador|sandwichera|wafflera|waflera|parrilla|grill)\b/.test(txt)) return 'Horno / Tostado';
         if (/\b(freidora|air fryer|airfryer)\b/.test(txt)) return 'Freidora de Aire';
+        if (/\b(horno|tostadora|tostador|sandwichera|wafflera|waflera|parrilla|grill)\b/.test(txt)) return 'Horno / Tostado';
         return rawTech || 'Cocina';
       }
 
       if (cat === 'PERSONAL_CARE') {
-        if (/\b(bucal|dental|cepillo.*electrico|irrigador|oral-b|oral b|waterpik|blanqueador|dientes)\b/.test(txt)) return 'Salud Bucal';
         if (/\b(afeitadora|maquina de afeitar|trimmer|cortapelo|corta pelo|barber|barba|rasuradora|shaver|patillera)\b/.test(txt)) return 'Afeitado / Corte';
         if (/\b(depiladora|ipl|luz pulsada|epil)\b/.test(txt)) return 'Depilación';
         if (/\b(secador|hair dryer)\b/.test(txt)) return 'Secador Cabello';
         if (/\b(plancha de cabello|alisador|rizador|tenaza|cepillo secador|moldeador|airwrap|ondulador)\b/.test(txt)) return 'Alisado / Moldeado';
-        return rawTech || 'Cuidado Personal';
+        return rawTech || 'Personal Care';
       }
 
       if (cat === 'AUDIO') {
-        // 1. Audífonos (sin "\btws\b" para no atrapar parlantes Bluetooth TWS)
-        if (/\b(audifono|audifonos|auricular|auriculares|headphone|headphones|earbud|earbuds|diadema|in-ear|airpods|freebuds|buds|over-ear|on-ear)\b/.test(txt) && !/\b(parlante|boombox|torre|cabina|soundbar)\b/.test(txt)) {
-          return 'Audífonos';
-        }
-        // 2. Minicomponente / Home Theater / Amplificador ANTES que Torre
         if (/\b(minicomponente|home theater|teatro en casa|sistema de sonido|microcomponente|equipo de sonido|amplificador|receptor)\b/.test(txt)) {
           return 'Minicomponente / Home Theater';
         }
-        // 3. Soundbar
         if (/\b(soundbar|barra de sonido|barra sonido)\b/.test(txt)) return 'Soundbar / Barra';
-        // 4. Torre / PartyBox
-        if (/\b(partybox|party box|torre de sonido|torre sonido|torre|cabina activa|cabina|xboom)\b/.test(txt)) {
+        if (/\b(partybox|party box|torre de sonido|torre sonido|cabina activa|xboom)\b/.test(txt)) {
           return 'Torre / PartyBox';
         }
-        // 5. Parlante Portátil
         if (/\b(parlante|altavoz|speaker|bluetooth|bocina|portatil|boombox|flip|charge|go 3|go 4)\b/.test(txt)) {
           return 'Parlante Portátil';
         }
