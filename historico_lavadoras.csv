@@ -3840,8 +3840,10 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-18,Homecenter,Whirlpool,3104504,Lavadora Whirlpool 22 Kg Carga Superior con Xpert System 8MWTW2244WSG,22,Carga Superior,3269900,2299899,Directo (1P),Homecenter,22,Carga Superior
 2026-12-18,Homecenter,Mabe,3111369,"Lavadora Automática Mabe .Con Panel Digital, 17 Kg Tecinverter Diamond Gray-Lma7120wdgab0",17,Carga Superior,1727350,1549900,Directo (1P),Homecenter,17,Carga Superior
 2026-12-18,Homecenter,Mabe,3111370,Lavadora Automática Mabe Tecinverter 19 Kg Diamond Gray - Lma9120wdgab0,19,Carga Superior,2260900,1799900,Directo (1P),Homecenter,19,Carga Superior
+2026-12-18,Homecenter,Mabe,3112329,Lavadora Automática  Mabe 18 kg Tecinverter Dark Silver - Lma812twbgab0,18,Carga Superior,2260900,1849900,Directo (1P),Homecenter,18,Carga Superior
 2026-12-18,Homecenter,Whirlpool,3116795,"Lavavajillas Whirlpool Compacto En Acero Inoxidable- 8 Servicios,Con Panel Digital  WDPS5118PM",1,Carga Superior,3549900,2499900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-18,Homecenter,Indurama,3117672,Lavadora Carga Superior Indurama Lri-18dgri Capacidad 18 Kilos,18,Carga Superior,2629900,1384900,Directo (1P),Homecenter,18,Carga Superior
+2026-12-18,Homecenter,Empero,3125127,Lavavajillas Bajo Mostrador Mecánico 59x66x83 Cm,1,Carga Superior,18649900,18649900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-18,Homecenter,Swan,3125233,Lavadora Swan Revolution Doble Tina 15 kg Gris Xn | Sw150-8116,15,Semiautomática,1429900,1429900,Directo (1P),Homecenter,15,Semiautomática
 2026-12-18,Homecenter,LG,3127407,Lavavajillas de Empotrar Lg 16 Servicios 75 Piezas Gris Ldnph654s,1,Carga Superior,3499900,3244900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-18,Homecenter,LG,3127409,Lavavajillas de Empotrar Lg 16 Servicios 70 Piezas Gris Ldnfc33ls,1,Carga Superior,2399900,2279900,Directo (1P),Homecenter,1,Carga Superior
@@ -3906,6 +3908,8 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-18,Homecenter,Samsung,698547,Torre de Lavado y Secado Samsung Bespoke Laundry Hub™ 22 Kg WH22DBH570GVCO Negro con Dispensador de Automático de Jabón-Suavizante y Wi-Fi,22,Torre / Centro Lavado,10699900,7199900,Directo (1P),Homecenter,22,Torre / Centro Lavado
 2026-12-18,Homecenter,LG,701412,Lavadora Semiautomática Carga Superior 8 Kg Doble Tina Wp8wmr,8,Semiautomática,949900,799900,Directo (1P),Homecenter,8,Semiautomática
 2026-12-18,Homecenter,LG,701413,Lavadora Carga Superior 15 Kg Doble Tina Wind Jet Dry Wp15bar,15,Semiautomática,1449900,1249900,Directo (1P),Homecenter,15,Semiautomática
+2026-12-18,Homecenter,LG,707054,Lavadora Carga Superior Automática 18 Kilos Lg Wt18dvtb,18,Carga Superior,2758900,2758900,Directo (1P),Homecenter,18,Carga Superior
+2026-12-18,Homecenter,LG,707383,Lavadora Carga Superior Automática 9 Kilos Lg Wt9elr,9,Carga Superior,2114900,2114900,Directo (1P),Homecenter,9,Carga Superior
 2026-12-18,Homecenter,LG,707385,Lavadora Carga Superior Semiautomática 8 Kilos Lg Wpwmr,8,Semiautomática,1489900,759900,Directo (1P),Homecenter,8,Semiautomática
 2026-12-18,Homecenter,Mabe,712273,Nevecón Side By Side 631 Litros Black Glass Msl631lklng0,1,Carga Superior,5354900,3449900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-18,Homecenter,Haceb,718834,Nevera No frost 448 litros Manija Integrada Panel Digital Dispensador de Agua Negro Cósmico,1,Carga Superior,3626900,2149900,Directo (1P),Homecenter,1,Carga Superior

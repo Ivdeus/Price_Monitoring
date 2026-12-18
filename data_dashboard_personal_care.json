@@ -1,7 +1,7 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-18 11:17",
+  "ultima_actualizacion": "2026-12-18 11:56",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
@@ -27782,6 +27782,19 @@
       "tecnologia": "Cuidado Personal",
       "precio_lista": 216900,
       "precio_oferta": 216900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "52 Bits",
+      "sku": "744244",
+      "nombre": "Secador de Cabello Nove Negro Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 158900,
+      "precio_oferta": 158900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

@@ -1,7 +1,7 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-18 11:13",
+  "ultima_actualizacion": "2026-12-18 11:52",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
@@ -18959,6 +18959,62 @@
       "tecnologia": "Carga Superior",
       "precio_lista": 1908900,
       "precio_oferta": 999900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "LG",
+      "sku": "707383",
+      "nombre": "Lavadora Carga Superior Automática 9 Kilos Lg Wt9elr",
+      "kg": 9,
+      "capacidad": 9,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 2114900,
+      "precio_oferta": 2114900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "Mabe",
+      "sku": "3112329",
+      "nombre": "Lavadora Automática  Mabe 18 kg Tecinverter Dark Silver - Lma812twbgab0",
+      "kg": 18,
+      "capacidad": 18,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 2260900,
+      "precio_oferta": 1849900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "LG",
+      "sku": "707054",
+      "nombre": "Lavadora Carga Superior Automática 18 Kilos Lg Wt18dvtb",
+      "kg": 18,
+      "capacidad": 18,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 2758900,
+      "precio_oferta": 2758900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "Empero",
+      "sku": "3125127",
+      "nombre": "Lavavajillas Bajo Mostrador Mecánico 59x66x83 Cm",
+      "kg": 1,
+      "capacidad": 1,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 18649900,
+      "precio_oferta": 18649900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
