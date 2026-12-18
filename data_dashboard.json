@@ -1,7 +1,7 @@
 {
   "categoria": "REF",
   "unidad": "L",
-  "ultima_actualizacion": "2026-12-18",
+  "ultima_actualizacion": "2026-12-18 11:13",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
@@ -23171,6 +23171,34 @@
       "tecnologia": "Convencional",
       "precio_lista": 2889900,
       "precio_oferta": 2244900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "Generica",
+      "sku": "CA3367",
+      "nombre": "Combo Horno Microondas Challenger Hm 8008 Negro + Nevera No Frost Challenger 420 Litros Cra 420",
+      "litros": 420,
+      "capacidad": 420,
+      "tecnologia": "No Frost",
+      "precio_lista": 2649800,
+      "precio_oferta": 2649800,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "Swan",
+      "sku": "3137441",
+      "nombre": "Vitrina Refrigerada Swan 390 L Circulacion Forzada | Xls 407 W",
+      "litros": 390,
+      "capacidad": 390,
+      "tecnologia": "Convencional",
+      "precio_lista": 4449900,
+      "precio_oferta": 4449900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

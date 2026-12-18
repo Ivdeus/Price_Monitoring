@@ -1,7 +1,7 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-18",
+  "ultima_actualizacion": "2026-12-18 11:17",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
@@ -27769,6 +27769,19 @@
       "tecnologia": "Cuidado Personal",
       "precio_lista": 114900,
       "precio_oferta": 114900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3026333",
+      "nombre": "Pulidor de Uñas Drill para Uñas Con Pedal",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 216900,
+      "precio_oferta": 216900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

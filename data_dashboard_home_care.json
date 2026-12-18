@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-18",
+  "ultima_actualizacion": "2026-12-18 11:15",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
@@ -23154,6 +23154,19 @@
       "tecnologia": "Cuidado del Hogar",
       "precio_lista": 199900,
       "precio_oferta": 199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-18",
+      "retailer": "Homecenter",
+      "marca": "Ferton",
+      "sku": "679298",
+      "nombre": "Lavadora Espumadora Neumática de 80 L para Autolavado Ferton",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 844900,
+      "precio_oferta": 473900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
