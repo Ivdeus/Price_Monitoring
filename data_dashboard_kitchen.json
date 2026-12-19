@@ -1,11 +1,11 @@
 {
   "categoria": "KITCHEN",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-18 11:54",
+  "ultima_actualizacion": "2026-12-19 08:32",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NEX",
       "sku": "1133975",
@@ -18,7 +18,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1149395",
@@ -31,7 +31,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1179451",
@@ -44,7 +44,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1179603",
@@ -57,7 +57,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "RTA",
       "sku": "1217124",
@@ -70,7 +70,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NEX",
       "sku": "1250010",
@@ -83,7 +83,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MODUOFI",
       "sku": "1255467",
@@ -96,7 +96,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MADESA",
       "sku": "1259109",
@@ -109,7 +109,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MADESA",
       "sku": "1259110",
@@ -122,7 +122,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MADESA",
       "sku": "1259111",
@@ -135,7 +135,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MADESA",
       "sku": "1259112",
@@ -148,7 +148,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NEX",
       "sku": "1268302",
@@ -161,7 +161,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1271886",
@@ -174,7 +174,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1271887",
@@ -187,7 +187,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882378",
@@ -200,7 +200,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1274882570",
@@ -213,7 +213,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1274882571",
@@ -226,20 +226,20 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274882574",
       "nombre": "Cafetera Oster 12 tz Filtro Reutilizable",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 129900,
-      "precio_oferta": 129900,
+      "precio_lista": 159900,
+      "precio_oferta": 119900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274882797",
@@ -247,12 +247,12 @@
       "capacidad": 4.0,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 298900,
-      "precio_oferta": 259900,
+      "precio_oferta": 224900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1274882807",
@@ -260,12 +260,12 @@
       "capacidad": 5.5,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 599900,
-      "precio_oferta": 339900,
+      "precio_oferta": 329900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1274882820",
@@ -278,7 +278,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274882830",
@@ -291,7 +291,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1274882832",
@@ -304,7 +304,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1274882833",
@@ -317,7 +317,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1274882835",
@@ -330,7 +330,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1274882841",
@@ -343,7 +343,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1274882844",
@@ -356,7 +356,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CUISINART",
       "sku": "1274883238",
@@ -369,7 +369,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "POWER XL",
       "sku": "1274883241",
@@ -382,7 +382,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274883242",
@@ -395,7 +395,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274883342",
@@ -403,12 +403,12 @@
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 279900,
-      "precio_oferta": 278900,
+      "precio_oferta": 209900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274883343",
@@ -416,12 +416,12 @@
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 279900,
-      "precio_oferta": 278900,
+      "precio_oferta": 209900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NINJA",
       "sku": "1274883344",
@@ -434,7 +434,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1274883347",
@@ -447,7 +447,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274883356",
@@ -455,12 +455,12 @@
       "capacidad": 4.0,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 359900,
-      "precio_oferta": 309900,
+      "precio_oferta": 269900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883475",
@@ -473,7 +473,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1274883952",
@@ -486,7 +486,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1274883955",
@@ -499,7 +499,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1274883990",
@@ -512,7 +512,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1274884008",
@@ -525,7 +525,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884511",
@@ -538,7 +538,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1274884512",
@@ -551,7 +551,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NINJA",
       "sku": "1274884515",
@@ -564,7 +564,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884516",
@@ -577,7 +577,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274884631",
@@ -585,12 +585,12 @@
       "capacidad": 6.0,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 478900,
-      "precio_oferta": 389900,
+      "precio_oferta": 359900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274884646",
@@ -598,12 +598,12 @@
       "capacidad": 2.2,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 499900,
-      "precio_oferta": 399900,
+      "precio_oferta": 374900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1274884720",
@@ -611,12 +611,12 @@
       "capacidad": 1.6,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 412900,
-      "precio_oferta": 329900,
+      "precio_oferta": 314900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884748",
@@ -629,7 +629,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HAMILTON BEACH",
       "sku": "1274885056",
@@ -642,7 +642,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "SAMURAI",
       "sku": "1287614",
@@ -655,7 +655,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1287627",
@@ -668,7 +668,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1287759",
@@ -681,7 +681,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1287760",
@@ -694,7 +694,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1287761",
@@ -707,7 +707,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1287762",
@@ -720,7 +720,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1288337",
@@ -733,7 +733,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1288338",
@@ -746,7 +746,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1288339",
@@ -759,7 +759,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1288340",
@@ -772,7 +772,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1288341",
@@ -785,7 +785,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1288343",
@@ -798,7 +798,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HOLSTEIN",
       "sku": "1297500",
@@ -811,7 +811,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HOLSTEIN",
       "sku": "1297501",
@@ -824,7 +824,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HOLSTEIN",
       "sku": "1297502",
@@ -837,7 +837,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HOLSTEIN",
       "sku": "1297507",
@@ -850,7 +850,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "TUHOME",
       "sku": "1298208",
@@ -863,7 +863,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1298599",
@@ -876,7 +876,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299700",
@@ -889,7 +889,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299701",
@@ -902,7 +902,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1299928",
@@ -915,7 +915,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "SAMURAI",
       "sku": "1300303",
@@ -928,7 +928,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1309067",
@@ -941,7 +941,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1311414",
@@ -954,7 +954,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BERTOLINI",
       "sku": "1317052",
@@ -967,7 +967,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1317191",
@@ -980,7 +980,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "LUMINARC",
       "sku": "1317854",
@@ -993,7 +993,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1320011",
@@ -1006,7 +1006,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1320012",
@@ -1019,7 +1019,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BORMIOLI",
       "sku": "1322319",
@@ -1032,7 +1032,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "EASY",
       "sku": "1326315",
@@ -1045,7 +1045,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1327675",
@@ -1058,7 +1058,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1327862",
@@ -1071,7 +1071,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "REGGIO",
       "sku": "1328036",
@@ -1084,7 +1084,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1328038",
@@ -1097,7 +1097,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1330730",
@@ -1110,7 +1110,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1331117",
@@ -1123,7 +1123,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1331118",
@@ -1136,7 +1136,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1331123",
@@ -1149,7 +1149,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1331124",
@@ -1162,7 +1162,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "REGGIO",
       "sku": "1336054",
@@ -1175,7 +1175,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1336680",
@@ -1188,7 +1188,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1336681",
@@ -1201,7 +1201,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1336682",
@@ -1214,7 +1214,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "TUHOME",
       "sku": "1337960",
@@ -1227,7 +1227,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BERGNER",
       "sku": "1338017",
@@ -1240,7 +1240,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1339166",
@@ -1253,7 +1253,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1339644",
@@ -1266,7 +1266,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1339645",
@@ -1279,7 +1279,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1341999",
@@ -1292,7 +1292,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1344943",
@@ -1305,7 +1305,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BERGNER",
       "sku": "1346014",
@@ -1318,7 +1318,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BERGNER",
       "sku": "1346015",
@@ -1331,7 +1331,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1350779",
@@ -1344,7 +1344,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1350780",
@@ -1357,7 +1357,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1350781",
@@ -1370,7 +1370,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1350782",
@@ -1383,7 +1383,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1359307",
@@ -1396,7 +1396,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359383",
@@ -1409,7 +1409,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1371429",
@@ -1422,7 +1422,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1371430",
@@ -1435,7 +1435,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "RTA",
       "sku": "1379655",
@@ -1448,7 +1448,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "RTA",
       "sku": "1379678",
@@ -1461,7 +1461,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "RTA",
       "sku": "1379679",
@@ -1474,7 +1474,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "RTA",
       "sku": "1379680",
@@ -1487,7 +1487,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "ELECTROLUX",
       "sku": "1396621",
@@ -1500,7 +1500,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "ELECTROLUX",
       "sku": "1396622",
@@ -1513,7 +1513,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "ELECTROLUX",
       "sku": "1396623",
@@ -1526,7 +1526,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "ELECTROLUX",
       "sku": "1396624",
@@ -1539,7 +1539,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1399232",
@@ -1552,7 +1552,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1399233",
@@ -1565,7 +1565,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1399763",
@@ -1578,7 +1578,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1399764",
@@ -1591,7 +1591,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "Klauben",
       "sku": "1404889",
@@ -1604,7 +1604,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NEX",
       "sku": "1404890",
@@ -1617,7 +1617,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1411522",
@@ -1630,7 +1630,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1411525",
@@ -1643,7 +1643,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1418623",
@@ -1656,7 +1656,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "GE",
       "sku": "1418921",
@@ -1669,7 +1669,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1418934",
@@ -1682,7 +1682,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1420147",
@@ -1695,7 +1695,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1420548",
@@ -1708,7 +1708,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "UNIVERSAL",
       "sku": "1420552",
@@ -1721,7 +1721,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1420933",
@@ -1734,7 +1734,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "LaFerretteri",
       "sku": "1421591",
@@ -1747,7 +1747,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "Krups",
       "sku": "1428330",
@@ -1760,7 +1760,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1428600",
@@ -1773,7 +1773,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "IMUSA",
       "sku": "1428601",
@@ -1786,7 +1786,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1431827",
@@ -1799,7 +1799,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BERTOLINI",
       "sku": "1444707",
@@ -1812,7 +1812,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BERTOLINI",
       "sku": "1444708",
@@ -1825,7 +1825,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1447385",
@@ -1838,7 +1838,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1447386",
@@ -1851,7 +1851,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1447388",
@@ -1864,7 +1864,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "COLEMPAQUES",
       "sku": "1448410",
@@ -1877,7 +1877,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1454686",
@@ -1890,7 +1890,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1454687",
@@ -1903,7 +1903,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "1454688",
@@ -1916,7 +1916,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BERTOLINI",
       "sku": "1457203",
@@ -1929,7 +1929,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1465321",
@@ -1942,7 +1942,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1465323",
@@ -1955,7 +1955,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1465327",
@@ -1968,7 +1968,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1488240",
@@ -1981,7 +1981,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1488244",
@@ -1994,7 +1994,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1488245",
@@ -2007,7 +2007,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1510432",
@@ -2020,7 +2020,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1512313",
@@ -2033,7 +2033,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1513377",
@@ -2046,7 +2046,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1513381",
@@ -2059,7 +2059,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1513647",
@@ -2072,7 +2072,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1517775",
@@ -2085,7 +2085,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NEX",
       "sku": "1519774",
@@ -2098,7 +2098,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1519858",
@@ -2111,7 +2111,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1520740",
@@ -2124,7 +2124,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "NINJA",
       "sku": "1526050",
@@ -2137,7 +2137,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1531618",
@@ -2150,7 +2150,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1532232",
@@ -2163,7 +2163,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1532434",
@@ -2176,7 +2176,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "2179555",
@@ -2189,7 +2189,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "2179556",
@@ -2202,7 +2202,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "2185521",
@@ -2215,7 +2215,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "OSTER",
       "sku": "2254568",
@@ -2228,7 +2228,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "2255894",
@@ -2241,7 +2241,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "2257611",
@@ -2254,7 +2254,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bialetti",
       "sku": "203383",
@@ -2280,7 +2280,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bialetti",
       "sku": "214248",
@@ -2293,7 +2293,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "215431",
@@ -2306,7 +2306,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Recco",
       "sku": "242748",
@@ -2319,7 +2319,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pedrini",
       "sku": "271992",
@@ -2332,7 +2332,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pedrini",
       "sku": "282172",
@@ -2358,7 +2358,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "282638",
@@ -2371,7 +2371,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Swisshome",
       "sku": "3000318",
@@ -2384,7 +2384,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "3000881",
@@ -2397,7 +2397,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3000882",
@@ -2436,7 +2436,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3003861",
@@ -2449,7 +2449,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mta",
       "sku": "3005082",
@@ -2462,7 +2462,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mta",
       "sku": "3005083",
@@ -2475,7 +2475,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3005084",
@@ -2514,7 +2514,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Corona",
       "sku": "3005571",
@@ -2527,7 +2527,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3006288",
@@ -2553,7 +2553,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mta",
       "sku": "3008888",
@@ -2566,7 +2566,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3013760",
@@ -2657,7 +2657,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3014498",
@@ -2709,7 +2709,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "KitchenAid",
       "sku": "3017314",
@@ -2722,7 +2722,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3017320",
@@ -2735,7 +2735,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3017322",
@@ -2748,7 +2748,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3017651",
@@ -2761,46 +2761,46 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tastyle",
       "sku": "3017991",
       "nombre": "Cafetera Tastyle para Café Caliente y Frío con Organizador Magnético",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 449900,
-      "precio_oferta": 449900,
+      "precio_lista": 479900,
+      "precio_oferta": 479900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3018090",
       "nombre": "Cafetera Ninja de Goteo con Preparación Fría y Caliente y Jarra Térmica",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 2029900,
-      "precio_oferta": 2029900,
+      "precio_lista": 2119900,
+      "precio_oferta": 2119900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tastyle",
       "sku": "3018197",
       "nombre": "Cafetera Tastyle Individual con Espumador Desmontable y Tanque de Gran Capacidad",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 509900,
-      "precio_oferta": 509900,
+      "precio_lista": 529900,
+      "precio_oferta": 529900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "301828",
@@ -2813,7 +2813,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generic",
       "sku": "3018425",
@@ -2826,20 +2826,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Lavazza",
       "sku": "3018754",
       "nombre": "Cafetera Espresso Lavazza Classy Plus con Vaporizador y Cápsulas Incluidas",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 2309900,
-      "precio_oferta": 2309900,
+      "precio_lista": 2609900,
+      "precio_oferta": 2609900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3018979",
@@ -2847,25 +2847,25 @@
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 349900,
-      "precio_oferta": 269900,
+      "precio_oferta": 239900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3020386",
       "nombre": "Cafetera Black and Decker de Goteo Individual Compacta CM618",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 259900,
-      "precio_oferta": 259900,
+      "precio_lista": 299900,
+      "precio_oferta": 299900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "On Off",
       "sku": "3021374",
@@ -2878,7 +2878,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "On Off",
       "sku": "3021448",
@@ -2891,7 +2891,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "ENERGY PLUS",
       "sku": "3021870",
@@ -2904,7 +2904,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "ENERGY PLUS",
       "sku": "3021872",
@@ -2917,7 +2917,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "ENERGY PLUS",
       "sku": "3021874",
@@ -2930,7 +2930,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3022205",
@@ -2943,7 +2943,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "3025500",
@@ -2956,7 +2956,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3025501",
@@ -2969,7 +2969,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3028239",
@@ -2982,7 +2982,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "PowerXL",
       "sku": "3028243",
@@ -2995,7 +2995,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3028244",
@@ -3008,7 +3008,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3029144",
@@ -3021,7 +3021,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "3029700",
@@ -3034,7 +3034,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "3029703",
@@ -3047,7 +3047,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3030391",
@@ -3060,7 +3060,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3030529",
@@ -3073,7 +3073,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Decocar",
       "sku": "3032973",
@@ -3086,7 +3086,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3037953",
@@ -3099,7 +3099,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3037954",
@@ -3112,7 +3112,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3037957",
@@ -3125,7 +3125,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3039050",
@@ -3138,7 +3138,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3039051",
@@ -3151,7 +3151,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3040452",
@@ -3164,7 +3164,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3040511",
@@ -3177,7 +3177,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3041274",
@@ -3203,7 +3203,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3041279",
@@ -3216,7 +3216,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3041280",
@@ -3229,7 +3229,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3041286",
@@ -3242,7 +3242,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Alumar",
       "sku": "3041287",
@@ -3255,7 +3255,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Alumar",
       "sku": "3041288",
@@ -3268,7 +3268,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Alumar",
       "sku": "3041289",
@@ -3281,7 +3281,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3043451",
@@ -3294,7 +3294,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3043466",
@@ -3307,7 +3307,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3043927",
@@ -3320,7 +3320,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "PowerXL",
       "sku": "3043928",
@@ -3333,7 +3333,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "3044138",
@@ -3346,7 +3346,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "304614",
@@ -3359,7 +3359,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "PHILIPS",
       "sku": "3048195",
@@ -3372,7 +3372,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3048548",
@@ -3398,7 +3398,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050552",
@@ -3424,7 +3424,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050582",
@@ -3437,7 +3437,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050618",
@@ -3463,7 +3463,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051782",
@@ -3502,7 +3502,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051798",
@@ -3567,7 +3567,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Baristico",
       "sku": "3051809",
@@ -3606,7 +3606,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "3052096",
@@ -3619,7 +3619,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3052211",
@@ -3632,7 +3632,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3052662",
@@ -3645,7 +3645,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3052663",
@@ -3658,7 +3658,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3054337",
@@ -3671,7 +3671,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3055624",
@@ -3749,7 +3749,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oggi",
       "sku": "3059390",
@@ -3762,7 +3762,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bivo",
       "sku": "3059396",
@@ -3814,7 +3814,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Volhoply",
       "sku": "3059433",
@@ -3827,7 +3827,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Volhoply",
       "sku": "3059434",
@@ -3840,7 +3840,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "M Yescustom",
       "sku": "3059457",
@@ -3879,7 +3879,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059507",
@@ -3905,7 +3905,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Custom",
       "sku": "3059522",
@@ -3918,7 +3918,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059535",
@@ -3931,7 +3931,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bokon",
       "sku": "3059622",
@@ -3944,7 +3944,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3059797",
@@ -3957,7 +3957,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3060568",
@@ -3970,7 +3970,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3060569",
@@ -3983,7 +3983,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3060570",
@@ -3996,7 +3996,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3061346",
@@ -4009,7 +4009,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Stanley",
       "sku": "3061826",
@@ -4022,15 +4022,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Contigo",
       "sku": "3061833",
       "nombre": "Taza Térmica Inox de Acero Inoxidable con Agarradero y Tapa Hermética",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 169900,
-      "precio_oferta": 169900,
+      "precio_lista": 219900,
+      "precio_oferta": 219900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4100,7 +4100,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Zojirushi",
       "sku": "3061872",
@@ -4126,7 +4126,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ello",
       "sku": "3061882",
@@ -4139,15 +4139,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "3061887",
       "nombre": "Taza de Viaje de Acero Inoxidable Keurig para Café y Bebidas Calientes",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 189900,
-      "precio_oferta": 189900,
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4178,7 +4178,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chillout Life",
       "sku": "3061933",
@@ -4230,7 +4230,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wacaco",
       "sku": "3061947",
@@ -4243,7 +4243,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Zojirushi",
       "sku": "3061952",
@@ -4269,15 +4269,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Stanley",
       "sku": "3061956",
       "nombre": "Taza Térmica de Acero Inoxidable Stanley para Bebidas Calientes y Frías",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 229900,
-      "precio_oferta": 229900,
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4295,20 +4295,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ello",
       "sku": "3061969",
       "nombre": "Taza Térmica de Acero Inoxidable Ello con Tapa Deslizante a Prueba de Fugas",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 179900,
-      "precio_oferta": 179900,
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ello",
       "sku": "3061974",
@@ -4334,7 +4334,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bjpkpk",
       "sku": "3061977",
@@ -4386,20 +4386,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nextmug By Nextboom",
       "sku": "3062010",
       "nombre": "Taza de Viaje Autocalentante Nextmug Ultra Color Gris Medidas 10 oz",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 869900,
-      "precio_oferta": 869900,
+      "precio_lista": 939900,
+      "precio_oferta": 939900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Reduce",
       "sku": "3062016",
@@ -4451,15 +4451,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Corkcicle",
       "sku": "3062065",
       "nombre": "Termo para Líquidos Corkcicle de Acero Inoxidable 470 ml Triple Aislamiento",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 229900,
-      "precio_oferta": 229900,
+      "precio_lista": 349900,
+      "precio_oferta": 349900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4490,7 +4490,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kxiaochen",
       "sku": "3062070",
@@ -4516,7 +4516,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Swig Life",
       "sku": "3062072",
@@ -4529,7 +4529,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Qemauua",
       "sku": "3062073",
@@ -4555,7 +4555,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mnzz",
       "sku": "3062090",
@@ -4568,7 +4568,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Onebttl",
       "sku": "3062091",
@@ -4594,7 +4594,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Qemauua",
       "sku": "3062093",
@@ -4607,7 +4607,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tervis",
       "sku": "3062094",
@@ -4646,28 +4646,28 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Vegond",
       "sku": "3062103",
       "nombre": "Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Segura",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 149900,
-      "precio_oferta": 149900,
+      "precio_lista": 169900,
+      "precio_oferta": 169900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Domicare",
       "sku": "3062105",
       "nombre": "Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Deslizante",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 179900,
-      "precio_oferta": 179900,
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4698,7 +4698,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Volcarock",
       "sku": "3062111",
@@ -4711,20 +4711,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Baodaadan",
       "sku": "3062113",
       "nombre": "Termo para Líquidos Baodaadan de Acero Inoxidable 355 ml",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 139900,
-      "precio_oferta": 139900,
+      "precio_lista": 149900,
+      "precio_oferta": 149900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chillout Life",
       "sku": "3062114",
@@ -4750,7 +4750,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Onebttl",
       "sku": "3062121",
@@ -4789,7 +4789,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Madflow",
       "sku": "3062129",
@@ -4828,7 +4828,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nymphfable",
       "sku": "3062133",
@@ -4854,7 +4854,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nymphfable",
       "sku": "3062136",
@@ -4867,7 +4867,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chillout Life",
       "sku": "3062141",
@@ -4880,7 +4880,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Yawbay",
       "sku": "3062142",
@@ -4945,7 +4945,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wacaco",
       "sku": "3062154",
@@ -4958,20 +4958,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Raymylo",
       "sku": "3062159",
       "nombre": "Vaso Térmico de Acero Inoxidable para Café con Tapa Deslizante Desmontable",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 149900,
-      "precio_oferta": 149900,
+      "precio_lista": 169900,
+      "precio_oferta": 169900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Yawbay",
       "sku": "3062160",
@@ -4984,7 +4984,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Locknlock",
       "sku": "3062161",
@@ -4997,7 +4997,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3062411",
@@ -5010,7 +5010,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3062412",
@@ -5023,7 +5023,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "PowerXL",
       "sku": "3062415",
@@ -5036,7 +5036,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3063154",
@@ -5049,7 +5049,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Customgiftsnow",
       "sku": "3064534",
@@ -5062,7 +5062,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Amazing Items",
       "sku": "3064536",
@@ -5075,7 +5075,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Amazing Items",
       "sku": "3064537",
@@ -5088,7 +5088,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "The Crafty Engineer",
       "sku": "3064539",
@@ -5101,20 +5101,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Suds2Go",
       "sku": "3064540",
       "nombre": "Botella de Agua con Sistema Portátil para Lavado de Manos y Aislamiento Térmico",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 229900,
-      "precio_oferta": 229900,
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bettersub",
       "sku": "3064542",
@@ -5127,7 +5127,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Amazing Items",
       "sku": "3064543",
@@ -5140,20 +5140,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Koodee",
       "sku": "3064546",
       "nombre": "Botella de Agua Deportiva de Acero Inoxidable con Aislamiento al Vacío",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 169900,
-      "precio_oferta": 169900,
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Amazing Items",
       "sku": "3064547",
@@ -5166,7 +5166,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Amazing Items",
       "sku": "3064548",
@@ -5179,7 +5179,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "The Crafty Engineer",
       "sku": "3064550",
@@ -5192,7 +5192,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Military Gift Shop",
       "sku": "3064551",
@@ -5205,7 +5205,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "The Crafty Engineer",
       "sku": "3064552",
@@ -5218,7 +5218,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "The Crafty Engineer",
       "sku": "3064553",
@@ -5231,7 +5231,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "The Crafty Engineer",
       "sku": "3064554",
@@ -5257,7 +5257,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Dewoofly",
       "sku": "3064556",
@@ -5270,7 +5270,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Grupo Erik",
       "sku": "3064561",
@@ -5283,20 +5283,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Trek Leaf",
       "sku": "3064562",
       "nombre": "Botella Deportiva Aislada con Pitillo Color Agua Profunda",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 229900,
-      "precio_oferta": 229900,
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "The Crafty Engineer",
       "sku": "3064563",
@@ -5309,33 +5309,33 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ztar",
       "sku": "3064566",
       "nombre": "Botella Deportiva Aislada con Soporte Magnético Color Rosa Rubor",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 259900,
-      "precio_oferta": 259900,
+      "precio_lista": 309900,
+      "precio_oferta": 309900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ztar",
       "sku": "3064567",
       "nombre": "Botella Deportiva Aislada con Soporte Magnético Color Brillante Rosa",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 259900,
-      "precio_oferta": 259900,
+      "precio_lista": 309900,
+      "precio_oferta": 309900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Discount Promos",
       "sku": "3064569",
@@ -5348,7 +5348,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Magvortex",
       "sku": "3064570",
@@ -5361,7 +5361,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pcscer",
       "sku": "3064572",
@@ -5374,7 +5374,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Magvortex",
       "sku": "3064575",
@@ -5387,7 +5387,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Magvortex",
       "sku": "3064576",
@@ -5400,46 +5400,46 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ztar",
       "sku": "3064577",
       "nombre": "Botella Deportiva Aislada con Soporte Magnético en Color Gris",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 259900,
-      "precio_oferta": 259900,
+      "precio_lista": 309900,
+      "precio_oferta": 309900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ztar",
       "sku": "3064578",
       "nombre": "Botella Deportiva Aislada con Soporte Magnético en Color Turquesa Oscuro",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 259900,
-      "precio_oferta": 259900,
+      "precio_lista": 309900,
+      "precio_oferta": 309900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ztar",
       "sku": "3064579",
       "nombre": "Botella Deportiva Aislada con Soporte Magnético en Color Negro",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 259900,
-      "precio_oferta": 259900,
+      "precio_lista": 309900,
+      "precio_oferta": 309900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Sandjest",
       "sku": "3064584",
@@ -5452,20 +5452,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Asobu",
       "sku": "3064585",
       "nombre": "Botella Deportiva Aislada con Pitillo en Color Negro",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 219900,
-      "precio_oferta": 219900,
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wnnns",
       "sku": "3064586",
@@ -5478,7 +5478,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Trek Leaf",
       "sku": "3064587",
@@ -5491,7 +5491,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Decorvo",
       "sku": "3064590",
@@ -5504,37 +5504,24 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Sandjest",
       "sku": "3064591",
       "nombre": "Botella Infantil Aislada con Pitillo Diseño Mariposa",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 179900,
-      "precio_oferta": 179900,
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "The Memory Company",
       "sku": "3064592",
       "nombre": "Botella Deportiva Aislada con Diseño de Equipo en Colores del Equipo",
-      "capacidad": 1,
-      "tecnologia": "Freidora de Aire",
-      "precio_lista": 209900,
-      "precio_oferta": 209900,
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter"
-    },
-    {
-      "fecha": "2026-12-18",
-      "retailer": "Homecenter",
-      "marca": "Asobu",
-      "sku": "3064593",
-      "nombre": "Botella Deportiva Aislada con Pitillo en Color Blanco",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 219900,
@@ -5543,7 +5530,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Asobu",
+      "sku": "3064593",
+      "nombre": "Botella Deportiva Aislada con Pitillo en Color Blanco",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Interestprint",
       "sku": "3064595",
@@ -5556,7 +5556,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Interestprint",
       "sku": "3064596",
@@ -5569,7 +5569,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Zylsic",
       "sku": "3064598",
@@ -5582,7 +5582,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nurdewn",
       "sku": "3064599",
@@ -5595,7 +5595,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Discount Promos",
       "sku": "3064600",
@@ -5608,20 +5608,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Logo Brands",
       "sku": "3064602",
       "nombre": "Botella Infantil Aislada con Boquilla de Silicona en Color Rojo",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 239900,
-      "precio_oferta": 239900,
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Selerdon",
       "sku": "3064604",
@@ -5634,7 +5634,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kawagebo Kamp",
       "sku": "3064605",
@@ -5660,7 +5660,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kearscupra",
       "sku": "3064608",
@@ -5673,7 +5673,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Sandjest",
       "sku": "3064609",
@@ -5686,7 +5686,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kimitimi",
       "sku": "3064610",
@@ -5699,7 +5699,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kimitimi",
       "sku": "3064612",
@@ -5712,7 +5712,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Sabobo",
       "sku": "3064614",
@@ -5725,7 +5725,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Meway",
       "sku": "3064617",
@@ -5738,7 +5738,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Meway",
       "sku": "3064618",
@@ -5751,7 +5751,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Meway",
       "sku": "3064619",
@@ -5764,28 +5764,28 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Koodee",
       "sku": "3064620",
       "nombre": "Botella Deportiva Aislada con Pitillo Color Rojo",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 149900,
-      "precio_oferta": 149900,
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Asobu",
       "sku": "3064622",
       "nombre": "Botella Deportiva Aislada con Pitillo en Color Verde",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 229900,
-      "precio_oferta": 229900,
+      "precio_lista": 299900,
+      "precio_oferta": 299900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -5803,7 +5803,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kimitimi",
       "sku": "3064624",
@@ -5816,7 +5816,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Selerdon",
       "sku": "3064625",
@@ -5933,7 +5933,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Liquid Hardware",
       "sku": "3065523",
@@ -5959,7 +5959,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chugjug",
       "sku": "3065725",
@@ -5985,7 +5985,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3067141",
@@ -5998,7 +5998,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "MR. COFFEE",
       "sku": "3067413",
@@ -6011,7 +6011,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Cuisinart",
       "sku": "3067424",
@@ -6024,7 +6024,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Us Stove",
       "sku": "3067432",
@@ -6037,7 +6037,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3067433",
@@ -6050,7 +6050,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Primula",
       "sku": "3067434",
@@ -6063,7 +6063,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3068893",
@@ -6076,7 +6076,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3068897",
@@ -6089,7 +6089,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3069447",
@@ -6102,7 +6102,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3069771",
@@ -6115,7 +6115,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3070671",
@@ -6180,7 +6180,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bergner",
       "sku": "3070876",
@@ -6193,7 +6193,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3071238",
@@ -6206,7 +6206,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3071241",
@@ -6232,7 +6232,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Inox De Colombia",
       "sku": "307275",
@@ -6245,7 +6245,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "3074899",
@@ -6258,7 +6258,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "3074900",
@@ -6271,7 +6271,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "3076203",
@@ -6284,7 +6284,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3076237",
@@ -6323,7 +6323,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3077459",
@@ -6336,20 +6336,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Rancilio",
       "sku": "3077650",
       "nombre": "Cafetera Rancilio Espresso 0.3 Litros para Café Molido Silvia Acero Inoxidable",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 6909900,
-      "precio_oferta": 6909900,
+      "precio_lista": 6509900,
+      "precio_oferta": 6509900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Urintells Cuising",
       "sku": "3077776",
@@ -6362,7 +6362,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mixpresso",
       "sku": "3077781",
@@ -6375,20 +6375,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077788",
       "nombre": "Cafetera Breville Espresso 2 Litros para Café Molido con Molino Barista Pro",
       "capacidad": 2.0,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 4409900,
-      "precio_oferta": 4409900,
+      "precio_lista": 5779900,
+      "precio_oferta": 5779900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077790",
@@ -6401,33 +6401,33 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077795",
       "nombre": "Cafetera Breville Espresso para Café en Grano con Espumador Barista Express",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 3779900,
-      "precio_oferta": 3779900,
+      "precio_lista": 4189900,
+      "precio_oferta": 4189900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Outin",
       "sku": "3077813",
       "nombre": "Cafetera OutIn Espresso Portátil 70 ml Compatible con Cápsulas Mino",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 1029900,
-      "precio_oferta": 1029900,
+      "precio_lista": 1409900,
+      "precio_oferta": 1409900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gaggia",
       "sku": "3077815",
@@ -6453,7 +6453,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077818",
@@ -6466,20 +6466,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077824",
       "nombre": "Cafetera Breville Espresso 2 Litros para Café Molido con Molino Barista Express",
       "capacidad": 2.0,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 3579900,
-      "precio_oferta": 3579900,
+      "precio_lista": 3989900,
+      "precio_oferta": 3989900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gaggia",
       "sku": "3077828",
@@ -6492,7 +6492,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077832",
@@ -6505,7 +6505,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077844",
@@ -6518,20 +6518,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gaggia",
       "sku": "3077850",
       "nombre": "Cafetera Gaggia Espresso Evolution 1.2 Litros con Molido de Café Lava Red",
       "capacidad": 1.2,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 1299900,
-      "precio_oferta": 1299900,
+      "precio_lista": 1489900,
+      "precio_oferta": 1489900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Newdehanm",
       "sku": "3077853",
@@ -6544,7 +6544,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gaggia",
       "sku": "3077855",
@@ -6557,7 +6557,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gaggia",
       "sku": "3077869",
@@ -6570,7 +6570,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Rancilio",
       "sku": "3077870",
@@ -6583,20 +6583,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Outin",
       "sku": "3077872",
       "nombre": "Cafetera OutIn Nano Espresso Portátil Compatible con Cápsulas y Café Molido",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 739900,
-      "precio_oferta": 739900,
+      "precio_lista": 989900,
+      "precio_oferta": 989900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077891",
@@ -6609,7 +6609,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Breville",
       "sku": "3077892",
@@ -6622,7 +6622,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gaggia",
       "sku": "3077894",
@@ -6635,7 +6635,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Rancilio",
       "sku": "3077937",
@@ -6648,7 +6648,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Rancilio",
       "sku": "3077943",
@@ -6661,20 +6661,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gaggia",
       "sku": "3077944",
       "nombre": "Cafetera Gaggia Superautomática 1,8 L Molinillo Integrado y Espumador Automático de Leche Con 12 Bebidas Personalizables Magenta Prestige",
       "capacidad": 1.8,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 3529900,
-      "precio_oferta": 3529900,
+      "precio_lista": 5859900,
+      "precio_oferta": 5859900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3078384",
@@ -6687,7 +6687,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3080908",
@@ -6700,7 +6700,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bravetto",
       "sku": "3087335",
@@ -6713,7 +6713,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3089112",
@@ -6726,7 +6726,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "KitchenAid",
       "sku": "3090822",
@@ -6739,7 +6739,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3091674",
@@ -6752,7 +6752,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3091677",
@@ -6765,7 +6765,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3092588",
@@ -6778,7 +6778,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Panasonic",
       "sku": "3092590",
@@ -6791,7 +6791,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tecnohogarjs",
       "sku": "3094599",
@@ -6804,7 +6804,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Renahouse",
       "sku": "3094600",
@@ -6817,7 +6817,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "3094730",
@@ -6830,7 +6830,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3095159",
@@ -6843,7 +6843,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3095160",
@@ -6856,7 +6856,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3095161",
@@ -6869,7 +6869,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bravetto",
       "sku": "3097884",
@@ -6882,7 +6882,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3097893",
@@ -6895,7 +6895,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "3097895",
@@ -6908,7 +6908,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "3098773",
@@ -6921,7 +6921,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Multilaser",
       "sku": "3099109",
@@ -6934,7 +6934,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "3099110",
@@ -6947,7 +6947,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "3099111",
@@ -6960,7 +6960,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3099567",
@@ -6973,7 +6973,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3099572",
@@ -7012,7 +7012,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chef Master",
       "sku": "3102559",
@@ -7025,7 +7025,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chef Master",
       "sku": "3102560",
@@ -7038,7 +7038,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chef Master",
       "sku": "3102562",
@@ -7051,7 +7051,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chef Master",
       "sku": "3102567",
@@ -7064,7 +7064,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bergner",
       "sku": "3102598",
@@ -7077,7 +7077,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ghidini",
       "sku": "3102756",
@@ -7090,7 +7090,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3104188",
@@ -7103,7 +7103,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3104190",
@@ -7116,7 +7116,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3104192",
@@ -7129,7 +7129,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3104199",
@@ -7142,7 +7142,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3104200",
@@ -7194,7 +7194,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tech Coffee",
       "sku": "3106060",
@@ -7259,7 +7259,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tecnohogarjs",
       "sku": "3109603",
@@ -7285,7 +7285,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3111000",
@@ -7293,12 +7293,12 @@
       "capacidad": 5.7,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 1299900,
-      "precio_oferta": 1099900,
+      "precio_oferta": 1039900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3111366",
@@ -7311,7 +7311,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "3111458",
@@ -7324,7 +7324,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "3111461",
@@ -7337,7 +7337,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "3111466",
@@ -7350,7 +7350,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Cuisinart",
       "sku": "3113185",
@@ -7376,7 +7376,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Cuisinart",
       "sku": "3113187",
@@ -7389,7 +7389,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3113193",
@@ -7402,7 +7402,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3117277",
@@ -7428,7 +7428,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "On Off",
       "sku": "3117662",
@@ -7441,7 +7441,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kw",
       "sku": "3119327",
@@ -7454,7 +7454,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Sokany",
       "sku": "3119804",
@@ -7467,7 +7467,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3119906",
@@ -7480,7 +7480,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "3119907",
@@ -7493,7 +7493,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3120290",
@@ -7506,7 +7506,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3120496",
@@ -7519,7 +7519,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Sokany",
       "sku": "3122540",
@@ -7532,7 +7532,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3122683",
@@ -7545,7 +7545,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3122684",
@@ -7558,7 +7558,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3122685",
@@ -7584,7 +7584,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Universal",
       "sku": "3122749",
@@ -7597,7 +7597,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Universal",
       "sku": "3124039",
@@ -7610,7 +7610,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Universal",
       "sku": "3124449",
@@ -7623,7 +7623,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Black & Decker House",
       "sku": "3125319",
@@ -7636,7 +7636,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Delonghi",
       "sku": "3128354",
@@ -7649,7 +7649,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Delonghi",
       "sku": "3128355",
@@ -7675,7 +7675,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Delonghi",
       "sku": "3130838",
@@ -7688,7 +7688,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Delonghi",
       "sku": "3130843",
@@ -7701,7 +7701,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keykel",
       "sku": "3132400",
@@ -7714,7 +7714,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3133647",
@@ -7727,7 +7727,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3137445",
@@ -7740,7 +7740,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "319919",
@@ -7753,7 +7753,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pedrini",
       "sku": "320793",
@@ -7766,7 +7766,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pedrini",
       "sku": "320794",
@@ -7779,7 +7779,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "322087",
@@ -7792,7 +7792,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "324563",
@@ -7818,7 +7818,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "328218",
@@ -7831,7 +7831,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "340699",
@@ -7844,7 +7844,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tornado Tools",
       "sku": "348466",
@@ -7857,7 +7857,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "378987",
@@ -7870,7 +7870,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "439932",
@@ -7883,7 +7883,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "446608",
@@ -7896,7 +7896,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "448745",
@@ -7909,7 +7909,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "451194",
@@ -7922,7 +7922,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Recco",
       "sku": "451312",
@@ -7935,7 +7935,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "456353",
@@ -7974,7 +7974,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "473478",
@@ -7987,7 +7987,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "476974",
@@ -8000,7 +8000,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "476997",
@@ -8013,7 +8013,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "477449",
@@ -8026,7 +8026,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "478025",
@@ -8039,7 +8039,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "488768",
@@ -8052,7 +8052,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "488769",
@@ -8065,7 +8065,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "488887",
@@ -8073,12 +8073,12 @@
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 529900,
-      "precio_oferta": 299900,
+      "precio_oferta": 259900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "488888",
@@ -8086,12 +8086,12 @@
       "capacidad": 20.0,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 529900,
-      "precio_oferta": 299900,
+      "precio_oferta": 259900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pedrini",
       "sku": "493329",
@@ -8104,7 +8104,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "495757",
@@ -8117,7 +8117,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "511434",
@@ -8130,7 +8130,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "517132",
@@ -8169,7 +8169,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "526648",
@@ -8182,7 +8182,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "526649",
@@ -8195,7 +8195,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "526650",
@@ -8208,7 +8208,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "544024",
@@ -8221,7 +8221,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "545392",
@@ -8234,7 +8234,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "550780",
@@ -8247,7 +8247,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "KitchenAid",
       "sku": "550787",
@@ -8260,7 +8260,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "554888",
@@ -8273,7 +8273,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "557676",
@@ -8286,7 +8286,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "563379",
@@ -8299,7 +8299,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "563381",
@@ -8312,7 +8312,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "584180",
@@ -8325,7 +8325,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "588254",
@@ -8364,7 +8364,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Coghlan'S",
       "sku": "600686",
@@ -8377,7 +8377,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "604487",
@@ -8390,7 +8390,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "604488",
@@ -8403,7 +8403,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "619078",
@@ -8416,7 +8416,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "623252",
@@ -8429,7 +8429,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "631304",
@@ -8442,7 +8442,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "631305",
@@ -8455,7 +8455,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "632339",
@@ -8468,7 +8468,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "637908",
@@ -8533,7 +8533,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "654352",
@@ -8546,7 +8546,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "654382",
@@ -8559,7 +8559,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ghidini",
       "sku": "657804",
@@ -8572,7 +8572,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "659186",
@@ -8585,7 +8585,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "679085",
@@ -8598,7 +8598,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "679807",
@@ -8611,7 +8611,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mertec",
       "sku": "679821",
@@ -8624,7 +8624,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "688179",
@@ -8637,7 +8637,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "688182",
@@ -8650,7 +8650,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "688183",
@@ -8689,7 +8689,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688395",
@@ -8702,7 +8702,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688396",
@@ -8715,7 +8715,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "688405",
@@ -8728,7 +8728,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688416",
@@ -8741,7 +8741,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688417",
@@ -8754,7 +8754,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Elite",
       "sku": "688509",
@@ -8767,7 +8767,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Chefman",
       "sku": "688520",
@@ -8780,7 +8780,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688589",
@@ -8793,7 +8793,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688594",
@@ -8806,7 +8806,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688597",
@@ -8819,7 +8819,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688598",
@@ -8832,7 +8832,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688601",
@@ -8845,20 +8845,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688603",
       "nombre": "Cafetera de Capsulas K-cup de Servicio Único Keurig",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 469900,
-      "precio_oferta": 469900,
+      "precio_lista": 539900,
+      "precio_oferta": 539900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688604",
@@ -8871,15 +8871,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688610",
       "nombre": "Cafetera y Espumador de Una Sola Porción Keurig",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 689900,
-      "precio_oferta": 689900,
+      "precio_lista": 739900,
+      "precio_oferta": 739900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -8897,7 +8897,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688616",
@@ -8910,7 +8910,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "689491",
@@ -8923,7 +8923,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "689747",
@@ -8936,7 +8936,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "690412",
@@ -8944,12 +8944,12 @@
       "capacidad": 20.0,
       "tecnologia": "Freidora de Aire",
       "precio_lista": 799900,
-      "precio_oferta": 399900,
+      "precio_oferta": 447900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "696136",
@@ -8962,7 +8962,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "696137",
@@ -8975,7 +8975,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "696138",
@@ -8988,7 +8988,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "696413",
@@ -9014,7 +9014,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "699134",
@@ -9027,7 +9027,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "700004",
@@ -9053,7 +9053,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "700351",
@@ -9066,7 +9066,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Novum",
       "sku": "700384",
@@ -9079,7 +9079,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Novum",
       "sku": "700405",
@@ -9092,7 +9092,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "700413",
@@ -9105,7 +9105,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "700419",
@@ -9118,7 +9118,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "700420",
@@ -9131,7 +9131,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "700421",
@@ -9144,7 +9144,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "703791",
@@ -9157,7 +9157,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gsi Outdoors",
       "sku": "704384",
@@ -9170,7 +9170,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "706840",
@@ -9183,7 +9183,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "712918",
@@ -9196,7 +9196,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "713410",
@@ -9222,7 +9222,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "719516",
@@ -9235,7 +9235,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "722253",
@@ -9248,7 +9248,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Aeropress",
       "sku": "727027",
@@ -9261,7 +9261,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gsi Outdoors",
       "sku": "727432",
@@ -9274,7 +9274,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Stanley",
       "sku": "731063",
@@ -9287,7 +9287,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "733181",
@@ -9313,7 +9313,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "733183",
@@ -9326,7 +9326,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "733184",
@@ -9339,7 +9339,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "734217",
@@ -9352,7 +9352,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "KitchenAid",
       "sku": "735734",
@@ -9365,7 +9365,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "736686",
@@ -9378,7 +9378,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Cuisinart",
       "sku": "736687",
@@ -9391,7 +9391,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "736919",
@@ -9404,7 +9404,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "PowerXL",
       "sku": "739175",
@@ -9417,7 +9417,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "739176",
@@ -9430,7 +9430,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "739293",
@@ -9456,7 +9456,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "745611",
@@ -9469,7 +9469,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "745628",
@@ -9482,7 +9482,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "745629",
@@ -9495,7 +9495,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "West Bend",
       "sku": "746859",
@@ -9508,7 +9508,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "AMANA",
       "sku": "746902",
@@ -9521,7 +9521,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "MEISON",
       "sku": "746928",
@@ -9534,7 +9534,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Stariver",
       "sku": "746930",
@@ -9547,7 +9547,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "West Bend",
       "sku": "746932",
@@ -9560,7 +9560,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Commercial CHEF",
       "sku": "746951",
@@ -9573,7 +9573,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Aiheal",
       "sku": "746956",
@@ -9586,7 +9586,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "West Bend",
       "sku": "746996",
@@ -9599,7 +9599,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Commercial CHEF",
       "sku": "747015",
@@ -9612,7 +9612,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "HaBitz",
       "sku": "747062",
@@ -9625,7 +9625,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Cuisinart",
       "sku": "747078",
@@ -9651,7 +9651,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "TOSHIBA",
       "sku": "747187",
@@ -9664,7 +9664,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Cosmo",
       "sku": "747201",
@@ -9677,7 +9677,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "747204",
@@ -9690,20 +9690,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "thermomate",
       "sku": "764591",
       "nombre": "Horno Microondas Sobre Estufa Thermomate",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 2389900,
-      "precio_oferta": 2389900,
+      "precio_lista": 3039900,
+      "precio_oferta": 3039900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Farberware",
       "sku": "765095",
@@ -9716,7 +9716,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "768882",
@@ -9729,7 +9729,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "769889",
@@ -9742,15 +9742,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "GE",
       "sku": "771880",
       "nombre": "Horno Microondas GE 39.6 Litros 1100W con Bloqueo Infantil y 7 Ajustes de Cocción",
       "capacidad": 39.6,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 1339900,
-      "precio_oferta": 1339900,
+      "precio_lista": 1289900,
+      "precio_oferta": 1289900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -9768,7 +9768,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "774009",
@@ -9781,7 +9781,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bergner",
       "sku": "774639",
@@ -9794,7 +9794,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bergner",
       "sku": "774640",
@@ -9807,7 +9807,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pedrini",
       "sku": "778082",
@@ -9820,7 +9820,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "780354",
@@ -9833,7 +9833,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Stilocafe",
       "sku": "781354",
@@ -9846,7 +9846,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "782466",
@@ -9859,7 +9859,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "782469",
@@ -9872,7 +9872,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "782477",
@@ -9885,7 +9885,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "782876",
@@ -9898,7 +9898,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "789487",
@@ -9911,7 +9911,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Home Elements",
       "sku": "790434",
@@ -9924,7 +9924,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "791323",
@@ -9937,7 +9937,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "793028",
@@ -9950,7 +9950,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "PowerXL",
       "sku": "793031",
@@ -9963,7 +9963,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "794168",
@@ -9976,7 +9976,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "795129",
@@ -9989,7 +9989,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "BLACK+DECKER",
       "sku": "795444",
@@ -10002,7 +10002,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "799349",
@@ -10015,7 +10015,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Krups",
       "sku": "799645",
@@ -10028,7 +10028,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nespresso",
       "sku": "800324",
@@ -10041,7 +10041,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tecnohogarjs",
       "sku": "801558",
@@ -10054,7 +10054,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "871849",
@@ -10067,7 +10067,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Recco",
       "sku": "900426",
@@ -10080,7 +10080,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Recco",
       "sku": "900481",
@@ -10093,7 +10093,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Recco",
       "sku": "900482",
@@ -10106,7 +10106,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "900483",
@@ -10119,7 +10119,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "900484",
@@ -10132,7 +10132,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "900611",
@@ -10145,7 +10145,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Recco",
       "sku": "905083",
@@ -10158,7 +10158,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "905085",
@@ -10171,7 +10171,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "905086",
@@ -10184,7 +10184,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "905087",
@@ -10197,7 +10197,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "908635",
@@ -10210,7 +10210,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Wurden",
       "sku": "908756",
@@ -10223,7 +10223,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "909249",
@@ -10236,7 +10236,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "909252",
@@ -10249,7 +10249,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Recco",
       "sku": "916391",
@@ -10262,7 +10262,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3320",
@@ -10275,7 +10275,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3322",
@@ -10288,7 +10288,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3396",
@@ -10301,7 +10301,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3397",
@@ -10314,7 +10314,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3398",
@@ -10327,7 +10327,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3438",
@@ -10340,7 +10340,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3439",
@@ -10353,7 +10353,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3453",
@@ -10366,7 +10366,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3454",
@@ -10379,7 +10379,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3459",
@@ -10392,7 +10392,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3461",
@@ -37874,7 +37874,7 @@
       "precio_oferta": 126900.0
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3070816",
@@ -37913,7 +37913,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "699999",
@@ -37926,7 +37926,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3025499",
@@ -37939,7 +37939,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "732522",
@@ -37952,7 +37952,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3086181",
@@ -37991,7 +37991,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Universal",
       "sku": "3124466",
@@ -38017,7 +38017,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Keurig",
       "sku": "688593",
@@ -38030,7 +38030,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "734218",
@@ -38043,7 +38043,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Pateyney",
       "sku": "746856",
@@ -38056,7 +38056,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "RONGBEST",
       "sku": "747006",
@@ -38069,7 +38069,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Rae Dunn",
       "sku": "747058",
@@ -38082,7 +38082,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oxo",
       "sku": "731240",
@@ -38121,7 +38121,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Fahrmosis",
       "sku": "3059427",
@@ -38173,20 +38173,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Hydraful",
       "sku": "3059410",
       "nombre": "Jarra Deportiva de Acero Inoxidable de Gran Capacidad",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 359900,
-      "precio_oferta": 359900,
+      "precio_lista": 399900,
+      "precio_oferta": 399900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Campus Colors",
       "sku": "3059384",
@@ -38199,20 +38199,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Contigo",
       "sku": "3065957",
       "nombre": "Botella Térmica de Acero Inoxidable Color Negro Regaliz con Tapa Autoseal",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 279900,
-      "precio_oferta": 279900,
+      "precio_lista": 369900,
+      "precio_oferta": 369900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059531",
@@ -38225,7 +38225,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059340",
@@ -38290,7 +38290,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050583",
@@ -38316,7 +38316,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3070759",
@@ -38355,7 +38355,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050612",
@@ -38368,7 +38368,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051721",
@@ -38407,7 +38407,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051760",
@@ -38459,7 +38459,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3055292",
@@ -38472,7 +38472,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051801",
@@ -38485,7 +38485,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3048530",
@@ -38498,7 +38498,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bokon",
       "sku": "3059488",
@@ -38576,15 +38576,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Powcan",
       "sku": "3059476",
       "nombre": "Botella Aislada de Gran Capacidad para Hidratación Prolongada",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 269900,
-      "precio_oferta": 269900,
+      "precio_lista": 289900,
+      "precio_oferta": 289900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -38641,7 +38641,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Purefly",
       "sku": "3059419",
@@ -38680,20 +38680,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bjpkpk",
       "sku": "3065891",
       "nombre": "Botella Térmica de Acero Inoxidable Color Rosa Vibrante con Agarradero",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 209900,
-      "precio_oferta": 209900,
+      "precio_lista": 259900,
+      "precio_oferta": 259900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Outsider",
       "sku": "3065875",
@@ -38732,7 +38732,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Amvra",
       "sku": "3065818",
@@ -38758,7 +38758,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Fafaxoxo",
       "sku": "3066112",
@@ -38771,7 +38771,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Fafaxoxo",
       "sku": "3066109",
@@ -38797,7 +38797,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Outsider",
       "sku": "3066117",
@@ -38823,7 +38823,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Elemental",
       "sku": "3066174",
@@ -38875,7 +38875,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068051",
@@ -38888,7 +38888,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068055",
@@ -38901,7 +38901,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068044",
@@ -38914,7 +38914,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068060",
@@ -38927,7 +38927,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068054",
@@ -38966,7 +38966,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ideus",
       "sku": "3062128",
@@ -39096,7 +39096,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bottle Bottle",
       "sku": "3059398",
@@ -39226,7 +39226,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3055282",
@@ -39304,7 +39304,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Volhoply",
       "sku": "3059371",
@@ -39317,15 +39317,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bjpkpk",
       "sku": "3059624",
       "nombre": "Botella Deportiva Aislada para Agua en Color Anaranjado Atardecer",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 149900,
-      "precio_oferta": 149900,
+      "precio_lista": 139900,
+      "precio_oferta": 139900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -39343,15 +39343,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Lars Nysom",
       "sku": "3066741",
       "nombre": "Botella Térmica de Acero Inoxidable Color Rosa Rubor",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 249900,
-      "precio_oferta": 249900,
+      "precio_lista": 289900,
+      "precio_oferta": 289900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -39395,20 +39395,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Dewoofly",
       "sku": "3064557",
       "nombre": "Botella Deportiva Aislada con Pitillo Diseño Bandera de Estados Unidos",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 209900,
-      "precio_oferta": 209900,
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "M Yescustom",
       "sku": "3059456",
@@ -39421,7 +39421,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "234156",
@@ -39642,7 +39642,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Oggi",
       "sku": "3059344",
@@ -39668,7 +39668,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Zak Designs",
       "sku": "3059326",
@@ -39824,7 +39824,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ghidini",
       "sku": "3102755",
@@ -39837,7 +39837,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3017897",
@@ -39889,7 +39889,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Thermos",
       "sku": "166033",
@@ -39902,7 +39902,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kxiaochen",
       "sku": "3061903",
@@ -39915,15 +39915,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Nextmug By Nextboom",
       "sku": "3061905",
       "nombre": "Vaso Térmico Nextmug con Control de Temperatura Ultra",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 869900,
-      "precio_oferta": 869900,
+      "precio_lista": 939900,
+      "precio_oferta": 939900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -39941,7 +39941,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gemful",
       "sku": "3061926",
@@ -39954,15 +39954,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Elemental",
       "sku": "3061941",
       "nombre": "Taza Térmica Libre  con Agarradero y Aislamiento de Triple Pared",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 209900,
-      "precio_oferta": 209900,
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -39980,28 +39980,28 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Mnzz",
       "sku": "3062150",
       "nombre": "Taza Térmica de Acero Inoxidable con Agitación Magnética y Agarradero",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 189900,
-      "precio_oferta": 189900,
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bjpkpk",
       "sku": "3061885",
       "nombre": "Termo para Líquidos BJPKPK de Acero Inoxidable 740 ml con Asa",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 169900,
-      "precio_oferta": 169900,
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -40058,7 +40058,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Gemful",
       "sku": "3061939",
@@ -40071,7 +40071,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Copco",
       "sku": "3061840",
@@ -40084,7 +40084,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Kxiaochen",
       "sku": "3062001",
@@ -40097,15 +40097,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Cafezi",
       "sku": "3062119",
       "nombre": "Termo para Líquidos Cafezi de Acero Inoxidable con Cerámica 180 ml Pack de 2 con Asa",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 189900,
-      "precio_oferta": 189900,
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -40136,7 +40136,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Twbdmkc",
       "sku": "3059506",
@@ -40175,7 +40175,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Lyyguanyoo",
       "sku": "3059515",
@@ -40227,7 +40227,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3043453",
@@ -40253,7 +40253,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bjpkpk",
       "sku": "3059603",
@@ -40266,7 +40266,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Fahrmosis",
       "sku": "3059407",
@@ -40279,7 +40279,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bokon",
       "sku": "3059498",
@@ -40357,7 +40357,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Onebttl",
       "sku": "3062158",
@@ -40370,7 +40370,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Zojirushi",
       "sku": "3061873",
@@ -40383,7 +40383,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Swig Life",
       "sku": "3061866",
@@ -40396,7 +40396,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Ello",
       "sku": "3061925",
@@ -40422,7 +40422,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Paladone",
       "sku": "3062005",
@@ -40448,7 +40448,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Madflow",
       "sku": "3062145",
@@ -40474,7 +40474,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Onebttl",
       "sku": "3062049",
@@ -40487,7 +40487,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Iflask",
       "sku": "3059447",
@@ -40513,7 +40513,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bloomhouse",
       "sku": "3065867",
@@ -40643,7 +40643,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "700326",
@@ -40656,33 +40656,33 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Silver Buffalo",
       "sku": "3059440",
       "nombre": "Botella de Agua de Acero Inoxidable Hello Kitty Piñas y Limonada",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 159900,
-      "precio_oferta": 159900,
+      "precio_lista": 179900,
+      "precio_oferta": 179900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Twbdmkc",
       "sku": "3059322",
       "nombre": "Botella Aislada de Acero Inoxidable con Diseño Moderno",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 189900,
-      "precio_oferta": 189900,
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051729",
@@ -40695,7 +40695,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050586",
@@ -40734,7 +40734,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Aiivow",
       "sku": "3059490",
@@ -40760,20 +40760,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Volhoply",
       "sku": "3059418",
       "nombre": "Botella de Agua Deportiva de Acero Inoxidable con Popote y Agarradera",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 149900,
-      "precio_oferta": 149900,
+      "precio_lista": 179900,
+      "precio_oferta": 179900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059355",
@@ -40786,7 +40786,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bambaw",
       "sku": "3059405",
@@ -40799,15 +40799,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Grandties",
       "sku": "3059387",
       "nombre": "Botella Térmica de Boca Ancha con Doble Pared y Tapas Intercambiables",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 229900,
-      "precio_oferta": 229900,
+      "precio_lista": 259900,
+      "precio_oferta": 259900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -40825,7 +40825,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Puma",
       "sku": "3059479",
@@ -40864,7 +40864,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051784",
@@ -40981,7 +40981,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068052",
@@ -41033,7 +41033,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Decorvo",
       "sku": "3064646",
@@ -41124,7 +41124,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Sursip",
       "sku": "3059346",
@@ -41150,15 +41150,405 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Powcan",
       "sku": "3059453",
       "nombre": "Botella de Agua Térmica con Pitillo y Boquilla Color Caballero Oscuro",
       "capacidad": 1,
       "tecnologia": "Freidora de Aire",
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Easy",
+      "marca": "BLACK+DECKER",
+      "sku": "1274882803",
+      "nombre": "Freidora de Aire Digital Black+Decker 4.4 Litros",
+      "capacidad": 4.4,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 489900,
+      "precio_oferta": 269900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Easy",
+      "marca": "BLACK+DECKER",
+      "sku": "1274882756",
+      "nombre": "Freidora de Aire Black+Decker Doble 9 Litros PURIFRY AFBD92-1BDLA",
+      "capacidad": 9.0,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 719900,
+      "precio_oferta": 649900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Cuisinart",
+      "sku": "3113188",
+      "nombre": "Freidora de Aire Cuisinart 4.26 L 1600 W Negra",
+      "capacidad": 26.0,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 729900,
+      "precio_oferta": 729900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "BLACK+DECKER",
+      "sku": "282921",
+      "nombre": "Licuadora Digital Black+Decker FusionBlade 1100W 1.9 Litros BL6010",
+      "capacidad": 1.9,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 699900,
+      "precio_oferta": 399900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Oster",
+      "sku": "626296",
+      "nombre": "Licuadora con Vaso de vidrio 1.5 Litros Oster 6 Velocidades + Pulso, Color Negro",
+      "capacidad": 1.5,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 239900,
+      "precio_oferta": 191900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "BLACK+DECKER",
+      "sku": "3000336",
+      "nombre": "Licuadora Silenciosa  Black+Decker 1000 Watts 1.5 Litros BL1516-2MDLA",
+      "capacidad": 1.5,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 419900,
+      "precio_oferta": 259900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Oster",
+      "sku": "625451",
+      "nombre": "Licuadora con Vaso de vidrio 1.5 Litros Oster 6 Velocidades + Pulso Color Gris",
+      "capacidad": 1.5,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 239900,
+      "precio_oferta": 191900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Imusa",
+      "sku": "3061592",
+      "nombre": "Licuadora Ultraforce + 2.2 Litros 2 Velocidades Negro/Plata Imusa",
+      "capacidad": 2.2,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 349900,
+      "precio_oferta": 209900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "BLACK+DECKER",
+      "sku": "3015176",
+      "nombre": "Licuadora Tricuadora Black+Decker 800 Watts Vidrio BL1686-0SDLA",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 349900,
+      "precio_oferta": 274900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Imusa",
+      "sku": "3071598",
+      "nombre": "Licuadora de Mano Ultraforce Go",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 319900,
+      "precio_oferta": 219900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Imusa",
+      "sku": "508485",
+      "nombre": "Licuadora 2 Velocidades Vaso Vidrio Powermix Glass Blanco",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 119900,
+      "precio_oferta": 119900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Garvee",
+      "sku": "3077789",
+      "nombre": "Cafetera Garvee Espresso con Molino Integrado y Espumador Digital",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 2179900,
+      "precio_oferta": 2179900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Universal",
+      "sku": "3125090",
+      "nombre": "Cafetera Expresso Universal 1.2 Litros Negro L66760 1100 W",
+      "capacidad": 1.2,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 449900,
+      "precio_oferta": 449900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Breville",
+      "sku": "3077796",
+      "nombre": "Cafetera Breville Espresso 1.8 Litros para Café Molido con Sistema Impress Puck",
+      "capacidad": 1.8,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 4599900,
+      "precio_oferta": 4599900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Breville",
+      "sku": "3077798",
+      "nombre": "Cafetera Breville Espresso 1.9 Litros para Café Molido con Espumador Bambino Plus",
+      "capacidad": 1.9,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 2809900,
+      "precio_oferta": 2809900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3055288",
+      "nombre": "Mug Vaso Termo para Agua Café 700ml Buffer en Acero Inoxidable + Tapas Ice Leopard",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 89900,
+      "precio_oferta": 79900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Takeya",
+      "sku": "3059336",
+      "nombre": "Botella de Agua Aislada de Acero Inoxidable con Triple Pared Color Almendra",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 359900,
+      "precio_oferta": 359900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Travel Kuppe",
+      "sku": "3059360",
+      "nombre": "Botella de Agua Aislada de Acero Inoxidable para Ciclismo Color Negro",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 299900,
+      "precio_oferta": 299900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Universal",
+      "sku": "3124030",
+      "nombre": "Termo Bomba Multibebidas Acero 3.0 L",
+      "capacidad": 3.0,
+      "tecnologia": "Freidora de Aire",
       "precio_lista": 159900,
-      "precio_oferta": 159900,
+      "precio_oferta": 139900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Bottle Bottle",
+      "sku": "3059619",
+      "nombre": "Botella Deportiva Aislada Reforzada con Agarradero y Doble Tapa Verde",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 289900,
+      "precio_oferta": 289900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Twbdmkc",
+      "sku": "3059505",
+      "nombre": "Botella de Agua Aislada Estilo Mecánico con Pitillo Antiderrames",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051730",
+      "nombre": "Termo Vaso Térmico con Pitillo 1.2 Lt Buffer Acero Inox",
+      "capacidad": 1.2,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 159900,
+      "precio_oferta": 94900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Locknlock",
+      "sku": "3062104",
+      "nombre": "Termo para Líquidos LocknLock Metro de Acero Inoxidable 590 ml Caliente 5 h Frío 27 h",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Soumaa",
+      "sku": "3059473",
+      "nombre": "Botella de Acero Inoxidable Azul con Triple Aislamiento y Popote Intercambiable",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 169900,
+      "precio_oferta": 169900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "M Yescustom",
+      "sku": "3059468",
+      "nombre": "Botella Infantil Personalizada Aislada con Pitillo y Agarradero de Animales",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 239900,
+      "precio_oferta": 239900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Arslo",
+      "sku": "3059501",
+      "nombre": "Jarra Deportiva Aislada de Gran Capacidad con Agarradero Negro Rojo",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 389900,
+      "precio_oferta": 389900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051768",
+      "nombre": "Termo Botella Agua Térmica Acero Inoxidable Buffer + 4 Tapas Set X2",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 219900,
+      "precio_oferta": 149900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Mypupsocks",
+      "sku": "3059438",
+      "nombre": "Botella de Agua Aislada Personalizada con Purpurina para Niños",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 169900,
+      "precio_oferta": 169900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Commercial CHEF",
+      "sku": "777581",
+      "nombre": "Horno Microondas Portátil Commercial CHEF con Panel Táctil y 10 Niveles de Potencia",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 989900,
+      "precio_oferta": 989900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Sharp",
+      "sku": "747182",
+      "nombre": "Microondas Sharp ZSMC1464KS",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 1849900,
+      "precio_oferta": 1849900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
