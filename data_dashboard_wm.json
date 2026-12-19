@@ -1,7 +1,7 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-19 08:31",
+  "ultima_actualizacion": "2026-12-19 10:58",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
@@ -17619,7 +17619,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "733322",
@@ -17913,7 +17913,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Tramontina",
       "sku": "3021109",
@@ -17941,7 +17941,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "736899",
@@ -18053,7 +18053,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Induham",
       "sku": "746591",
@@ -18207,7 +18207,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "356001",
@@ -18235,7 +18235,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "WESTINGHOUSE",
       "sku": "3104197",
@@ -18249,7 +18249,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3104196",
@@ -19183,6 +19183,48 @@
       "tecnologia": "Carga Superior",
       "precio_lista": 1636900,
       "precio_oferta": 1519900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Haceb",
+      "sku": "3083226",
+      "nombre": "Lavadora Carga Superior Haceb 12.5 Kg Digital Gris LA12.5EVI16A-CC1I",
+      "kg": 12,
+      "capacidad": 12,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 2727900,
+      "precio_oferta": 1219900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Challenger",
+      "sku": "3137947",
+      "nombre": "Lavadora Challenger Semiautomática 7 kg Carga Superior Tecnología Convencional,con Filtro Atrapa Pelusas y Doble Motor Cw 4707 Blsa L3",
+      "kg": 7,
+      "capacidad": 7,
+      "tecnologia": "Semiautomática",
+      "precio_lista": 509900,
+      "precio_oferta": 509900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "LG",
+      "sku": "734577",
+      "nombre": "Lavadora Automatica Carga Superior Lg 18kg Turbo Drum Negro Wt18mvtb",
+      "kg": 18,
+      "capacidad": 18,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 2079900,
+      "precio_oferta": 1299900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

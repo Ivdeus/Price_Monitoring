@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-19 08:32",
+  "ultima_actualizacion": "2026-12-19 10:59",
   "fecha_corte": "2026-12-18",
   "precios_hoy": [
     {
@@ -1812,7 +1812,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "ENERGY PLUS",
       "sku": "3003592",
@@ -2059,7 +2059,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Black&White",
       "sku": "3015103",
@@ -2605,7 +2605,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bissell",
       "sku": "3041603",
@@ -2696,15 +2696,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bissell",
       "sku": "3043700",
       "nombre": "Limpiador De Alfombras Bissell Revolution HydroSteam Con Tecnología De Vapor Profundo",
       "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 1999900,
-      "precio_oferta": 1999900,
+      "precio_lista": 2029900,
+      "precio_oferta": 2029900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -2852,7 +2852,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3052952",
@@ -3411,7 +3411,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Dyson",
       "sku": "3077908",
@@ -3814,15 +3814,15 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Honeywell",
       "sku": "3092012",
       "nombre": "Aspiradora Honeywell VC6 Inalámbrica 250W 2 Modos Alfombra y Suelo Duro Cepillo V Antienredos Filtración 5 Etapas 45 min",
       "capacidad": 250,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 749900,
-      "precio_oferta": 749900,
+      "precio_lista": 1469900,
+      "precio_oferta": 1469900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -5166,7 +5166,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Makita",
       "sku": "3108166",
@@ -5426,7 +5426,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Einhell",
       "sku": "3120326",
@@ -6895,7 +6895,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "DAPAC",
       "sku": "496545",
@@ -8455,7 +8455,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "MI-T-M",
       "sku": "621523",
@@ -9807,7 +9807,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Eureka",
       "sku": "702744",
@@ -10990,7 +10990,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Maquiequipos",
       "sku": "787178",
@@ -22781,7 +22781,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-19",
       "retailer": "Homecenter",
       "marca": "Bissell",
       "sku": "736655",
@@ -23531,6 +23531,97 @@
       "tecnologia": "Cuidado del Hogar",
       "precio_lista": 549900,
       "precio_oferta": 549900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Easy",
+      "marca": "BLACK+DECKER",
+      "sku": "1274884642",
+      "nombre": "Aspiradora Ciclónica VCBD8530 Black+Decker",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 534900,
+      "precio_oferta": 379900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Easy",
+      "marca": "BLACK+DECKER",
+      "sku": "1274883252",
+      "nombre": "Plancha de Ropa Vaporizador 2 en 1 Black+Decker HGS500 Black+Decker",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 244900,
+      "precio_oferta": 199900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "DAPAC",
+      "sku": "441224",
+      "nombre": "Pad Para Piso 17 Pulgadas 3m Color Negro X5",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 144900,
+      "precio_oferta": 144900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773926",
+      "nombre": "Pad Xpink Hi Performance 17\" 4# - 430mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 349900,
+      "precio_oferta": 349900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "DAPAC",
+      "sku": "441195",
+      "nombre": "Pad Para Piso 17 Pulgadas 3m Color Rojo X 5",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 144900,
+      "precio_oferta": 144900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "DAPAC",
+      "sku": "441221",
+      "nombre": "Pad para Piso 20 Pulgadas 3m Color Rojo X 5 Und",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-19",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773907",
+      "nombre": "Pad Diamantado Estándar Blanco 17\" 2# - 430 Mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 239900,
+      "precio_oferta": 239900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
