@@ -937,15 +937,26 @@
       const rows = [];
 
       for (let i = 1; i < lines.length; i++) {
-        if (!lines[i].trim()) continue;
+        const line = lines[i];
+        if (!line.trim() || line.startsWith('<<<<<<<') || line.startsWith('=======') || line.startsWith('>>>>>>>')) continue;
+
         const values = [];
         let cur = '', inQuotes = false;
-        for (const ch of lines[i]) {
-          if (ch === '"') inQuotes = !inQuotes;
-          else if (ch === ',' && !inQuotes) { values.push(cur); cur = ''; }
-          else cur += ch;
+        for (let k = 0; k < line.length; k++) {
+          const ch = line[k];
+          if (ch === '"') {
+            if (inQuotes && line[k + 1] === '"') { cur += '"'; k++; }
+            else inQuotes = !inQuotes;
+          } else if (ch === ',' && !inQuotes) {
+            values.push(cur);
+            cur = '';
+          } else {
+            cur += ch;
+          }
         }
         values.push(cur);
+
+        if (values.length < headers.length) continue;
 
         const obj = {};
         for (let j = 0; j < headers.length; j++) {
