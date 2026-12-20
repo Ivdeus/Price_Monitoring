@@ -7507,6 +7507,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-20,Homecenter,Directo (1P),Homecenter,DAPAC,441213,Cepillo Brilladora Ind Porta Pad 20 Pulgadas,1,Cuidado del Hogar,145900,145900
 2026-12-20,Homecenter,Directo (1P),Homecenter,DAPAC,441215,Pad para piso 20 pulgadas 3m color cafe x 5,1,Cuidado del Hogar,199900,199900
 2026-12-20,Homecenter,Directo (1P),Homecenter,DAPAC,441217,Pad Para Piso 20 Pulgadas 3m Color Negro 5 U,1,Cuidado del Hogar,199900,199900
+2026-12-20,Homecenter,Directo (1P),Homecenter,DAPAC,441219,Pad Para Piso 20 Pulgadas 3m Color Blanco X5,1,Cuidado del Hogar,199900,199900
 2026-12-20,Homecenter,Directo (1P),Homecenter,DAPAC,441223,Cepillo Brilladora Ind Cerda Dura 17 Pulgadas,1,Cuidado del Hogar,135900,135900
 2026-12-20,Homecenter,Directo (1P),Homecenter,DAPAC,441224,Pad Para Piso 17 Pulgadas 3m Color Negro X5,1,Cuidado del Hogar,144900,144900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Discover,448321,Aspiradora Especial Para Carros Cordón 3Mts 12V,1,Cuidado del Hogar,70900,60900
@@ -7810,6 +7811,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-20,Homecenter,Directo (1P),Homecenter,Bissell,764869,Aspiradora y Mopa a Vapor Bissell PowerFresh 2 en 1,1,Cuidado del Hogar,1509900,1509900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Ferton,769073,Sopladora/Aspiradora Eléctrica Profesional Ferton 500W 13000 RPM 6 Velocidades,500,Cuidado del Hogar,158900,126900
 2026-12-20,Homecenter,Directo (1P),Homecenter,52 Bits,771238,Hidrolavadora Inalámbrica Pistola de Lavado Alta Presión Color Negro 52 Bits,1,Cuidado del Hogar,189900,94900
+2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773908,"Pad Diamantado Estándar Blanco 7"" 2# - 180 Mm",1,Cuidado del Hogar,63900,63900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773909,"Pad Diamantado Estándar Rojo 17"" 1# - 430 Mm",1,Cuidado del Hogar,239900,239900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773910,"Pad Diamantado Estándar Rojo 9"" 1# - 230 Mm",1,Cuidado del Hogar,92900,92900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773911,"Pad Hi Performance Gris 20"" 6# - 500mm",1,Cuidado del Hogar,439900,439900
@@ -7820,10 +7822,12 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773923,"Pad Xblu Hi Performance 7"" 3# - 180mm",1,Cuidado del Hogar,92900,92900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773924,"Pad Xnaranja Hi Performance 20"" 2# - 500mm",1,Cuidado del Hogar,439900,439900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773925,"Pad Hi Performance Gris 17"" 6# -430mm",1,Cuidado del Hogar,349900,349900
+2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773926,"Pad Xpink Hi Performance 17"" 4# - 430mm",1,Cuidado del Hogar,349900,349900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773928,"Pad Xblu Hi Performance 9"" 3# - 230mm",1,Cuidado del Hogar,130900,130900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773929,"Pad Xnaranja Hi Performance 7"" 2# - 180mm",1,Cuidado del Hogar,92900,92900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773931,"Pad Vinotinto 20"" 0# - 500mm",1,Cuidado del Hogar,439900,439900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773932,"Pad Vinotinto 17"" 0# - 430mm",1,Cuidado del Hogar,349900,349900
+2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773934,"Pad Xnaranja Hi Performance 17"" 2# - 430mm",1,Cuidado del Hogar,349900,349900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773935,"Pad Xnaranja Hi Performance 9"" 2# - 230mm",1,Cuidado del Hogar,130900,130900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773936,"Pad Xred Hi Performance 17"" 1# - 430mm",1,Cuidado del Hogar,349900,349900
 2026-12-20,Homecenter,Directo (1P),Homecenter,Tecnovap,773937,"Pad Xred Hi Performance 9"" 1# - 230mm",1,Cuidado del Hogar,130900,130900

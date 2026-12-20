@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-20 08:31",
+  "ultima_actualizacion": "2026-12-20 11:17",
   "fecha_corte": "2026-12-20",
   "precios_hoy": [
     {
@@ -23284,6 +23284,58 @@
       "tecnologia": "Cuidado del Hogar",
       "precio_lista": 3289900,
       "precio_oferta": 3289900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-20",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773934",
+      "nombre": "Pad Xnaranja Hi Performance 17\" 2# - 430mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 349900,
+      "precio_oferta": 349900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-20",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773908",
+      "nombre": "Pad Diamantado Estándar Blanco 7\" 2# - 180 Mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 63900,
+      "precio_oferta": 63900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-20",
+      "retailer": "Homecenter",
+      "marca": "DAPAC",
+      "sku": "441219",
+      "nombre": "Pad Para Piso 20 Pulgadas 3m Color Blanco X5",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-20",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773926",
+      "nombre": "Pad Xpink Hi Performance 17\" 4# - 430mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 349900,
+      "precio_oferta": 349900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
