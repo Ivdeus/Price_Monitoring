@@ -596,6 +596,7 @@
     function checkExcluded(cat, txt, cap) {
       if (cat === 'WM') {
         if (/\b(hidrolavadora|hidrolav|lavavajillas|lava vajillas|granizadora)\b/.test(txt)) return true;
+        if (/\b(secadora.*portatil|portatil.*secadora|secadora.*plegable|plegable.*secadora|estructura de acero|de viaje|colgante)\b/.test(txt)) return true;
         if (cap <= 1) return true;
       }
 
@@ -686,9 +687,7 @@
           return 'Minicomponente / Home Theater';
         }
         if (/\b(soundbar|barra de sonido|barra sonido)\b/.test(txt)) return 'Soundbar / Barra';
-        if (/\b(partybox|party box|torre de sonido|torre sonido|cabina activa|xboom)\b/.test(txt)) {
-          return 'Torre / PartyBox';
-        }
+        if (/\b(partybox|party box|torre de sonido|torre sonido|cabina activa|xboom)\b/.test(txt)) return 'Torre / PartyBox';
         if (/\b(parlante|altavoz|speaker|bluetooth|bocina|portatil|boombox|flip|charge|go 3|go 4)\b/.test(txt)) {
           return 'Parlante Portátil';
         }
@@ -1272,6 +1271,14 @@
         serie = DATA_HISTORICO.filter(d => d.retailer === retailer && normalizeName(d.nombre) === targetNorm)
           .sort((a, b) => a.fecha.localeCompare(b.fecha));
         if (serie.length > 0) matchedByName = true;
+      }
+
+      if (serie.length === 0 && ref) {
+        serie = [{
+          fecha: ref.fecha || LAST_META.fecha || 'Hoy',
+          precio_oferta: ref.precio_oferta,
+          precio_lista: ref.precio_lista || ref.precio_oferta
+        }];
       }
 
       const u = getUnitForItem(ref);
