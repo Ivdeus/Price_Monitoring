@@ -113,11 +113,17 @@ CATEGORIES_CONFIG = {
         "min_price": 50000,
         "exclude_words": [
             "funda", "forro", "estuche", "case ", "carcasa", "skin", "sticker",
-            "protector de pantalla", "vidrio templado", "cable ", "adaptador", "cargador",
+            "protector de pantalla", "vidrio templado", "cable ", "adaptador",
             "soporte", "stand ", "brazo ", "silla", "escritorio", "mesa ",
             "control remoto", "control para tv", "control universal", "alfombrilla",
             "mousepad", "teclado", "mouse ", "webcam", "micrófono", "microfono",
-            "televisor", "smart tv", "repuesto"
+            "televisor", "smart tv", "repuesto",
+            "banana boat", "sun pro", "protector solar", "bloqueador", "locion", "loción",
+            "fps50", "fps 50", "control brillo", "citofono", "citófono", "tripode", "trípode",
+            "multitoma", "supresor de picos", "powerbank", "power bank", "bateria extraible",
+            "batería extraíble", "bateria externa", "batería externa", "videojuego ",
+            "far cry", "immortals fenyx", "paw patrol", "big buck hunter", "brick games",
+            "400 juegos", "900 juegos", "parlante", "parlantes"
         ],
     },
 }
@@ -248,13 +254,15 @@ def inferir_tecnologia(nombre, cat, default_tech):
             return "Teatro / Minicomponente"
         return "Parlante / Altavoz"
     if cat == "GAMING":
-        if "monitor" in txt and "consola" not in txt:
-            return "Monitores"
+        if any(k in txt for k in ["estacion de carga", "estación de carga", "base de carga", "base cargadora", "dock de carga"]):
+            return "Estaciones de Carga"
         if any(k in txt for k in ["audifono", "audífono", "diadema", "headset", "auricular"]):
             return "Audífonos"
         if any(k in txt for k in ["control ", "mando ", "gamepad", "dualsense", "dualshock", "joy con", "joy-con", "joystick"]):
             if not any(c in txt for c in ["consola ", "ps5 slim", "xbox series"]):
                 return "Controles"
+        if "monitor" in txt and "consola" not in txt:
+            return "Monitores"
         return "Consolas"
     return default_tech
 
