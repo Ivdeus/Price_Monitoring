@@ -102,6 +102,24 @@ CATEGORIES_CONFIG = {
             "adaptador", "radio reloj"
         ],
     },
+    "GAMING": {
+        "csv": "historico_gaming.csv",
+        "json": "data_dashboard_gaming.json",
+        "cap_col": "capacidad",
+        "easy_queries": ["consola", "playstation", "xbox", "monitor gamer", "audifonos gamer", "control gamer"],
+        "homecenter_urls": [],
+        "homecenter_queries": ["consola", "monitor gamer", "audifonos gamer", "control ps5"],
+        "default_tech": "Consolas",
+        "min_price": 50000,
+        "exclude_words": [
+            "funda", "forro", "estuche", "case ", "carcasa", "skin", "sticker",
+            "protector de pantalla", "vidrio templado", "cable ", "adaptador", "cargador",
+            "soporte", "stand ", "brazo ", "silla", "escritorio", "mesa ",
+            "control remoto", "control para tv", "control universal", "alfombrilla",
+            "mousepad", "teclado", "mouse ", "webcam", "micrófono", "microfono",
+            "televisor", "smart tv", "repuesto"
+        ],
+    },
 }
 
 HEADERS_DEFAULT = {
@@ -174,6 +192,14 @@ def extraer_capacidad(nombre, cat):
             v = int(m_w.group(1))
             if 40 <= v <= 3500:
                 return v
+    elif cat == "GAMING":
+        if "monitor" in txt:
+            m_in = re.search(r'(\d{2})(?:[.,]\d)?\s*(?:"|\'\'|″|pulgadas\b|pulg\b|in\b)', txt)
+            if m_in:
+                v = int(m_in.group(1))
+                if 21 <= v <= 49:
+                    return v
+        return 1
     else:
         m = re.search(r"(\d{3,4})\s*(?:w|watts?)\b", txt)
         if m:
@@ -221,11 +247,19 @@ def inferir_tecnologia(nombre, cat, default_tech):
         if any(k in txt for k in ["teatro en casa", "minicomponente", "equipo de sonido", "subwoofer"]):
             return "Teatro / Minicomponente"
         return "Parlante / Altavoz"
+    if cat == "GAMING":
+        if "monitor" in txt and "consola" not in txt:
+            return "Monitores"
+        if any(k in txt for k in ["audifono", "audífono", "diadema", "headset", "auricular"]):
+            return "Audífonos"
+        if any(k in txt for k in ["control ", "mando ", "gamepad", "dualsense", "dualshock", "joy con", "joy-con", "joystick"]):
+            if not any(c in txt for c in ["consola ", "ps5 slim", "xbox series"]):
+                return "Controles"
+        return "Consolas"
     return default_tech
 
 
 def buscar_resultados_next_data(obj):
-    """Busca recursivamente la lista de productos dentro de __NEXT_DATA__."""
     if isinstance(obj, dict):
         for k, v in obj.items():
             if k == "results" and isinstance(v, list) and v and isinstance(v[0], dict):
@@ -301,7 +335,6 @@ def scrape_easy(session, cat, cfg):
 
 
 def scrape_homecenter(session, cat, cfg, max_pages=15):
-    """Homecenter Colombia (Next.js __NEXT_DATA__ con búsqueda recursiva)."""
     rows = []
     seen = set()
 
