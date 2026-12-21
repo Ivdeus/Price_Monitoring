@@ -627,11 +627,19 @@
     let currentCat = localStorage.getItem('pm_cat') || 'REF';
     if (!CATEGORIES[currentCat]) currentCat = 'REF';
 
-    /* ============================================================
-       CLASIFICACIÓN Y EXCLUSIÓN POR CATEGORÍA (PRECALCULADA 1 VEZ)
-       ============================================================ */
     function normText(s) {
       return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    }
+
+    function esConsolaPrincipalJS(txt) {
+      if (/\b(consola|steam deck|rog ally|legion go)\b/.test(txt) && !/\b(para|compatible con)\s+(la\s+)?consola\b/.test(txt)) {
+        return true;
+      }
+      if (/\b(ps5 slim|ps5 digital|ps5 pro|playstation 5|xbox series x|xbox series s|nintendo switch oled|nintendo switch lite|nintendo switch 2)\b/.test(txt) &&
+          !/\b(para|compatible con)\s+(ps5|playstation|xbox|nintendo|switch)\b/.test(txt)) {
+        return true;
+      }
+      return false;
     }
 
     function checkExcluded(cat, txt, cap) {
@@ -664,9 +672,17 @@
       }
 
       if (cat === 'GAMING') {
-        if (/\b(banana boat|sun pro|protector solar|bloqueador|locion|fps50|fps 50|control brillo|citofono|tripode|multitoma|supresor de picos|powerbank|power bank|bateria extraible|bateria externa|videojuego|far cry|immortals fenyx|paw patrol|big buck hunter|brick games|400 juegos|900 juegos|parlante|parlantes)\b/.test(txt)) {
+        if (/\b(banana boat|sun pro|protector solar|bloqueador|locion|fps50|fps 50|control brillo|citofono|tripode|multitoma|supresor de picos|powerbank|power bank|bateria extraible|bateria externa|videojuego|remastered|far cry|immortals fenyx|paw patrol|big buck hunter|brick games|juegos clasicos|mini consola|miniconsola|protectores? de pantalla|parlante|parlantes)\b/.test(txt)) {
           return true;
         }
+        if (/\b\d{2,4}\s*juegos\b/.test(txt)) return true;
+        if (/\bpara\s+(consola|nintendo|switch|ps5|ps4|xbox)\b/.test(txt) &&
+            !/\b(base cargador|base cargadora|base de carga|estacion de carga|dock de carga|charging station|charging dock|audifono|diadema|headset|control|mando|gamepad|dualsense|joy con|joy-con)\b/.test(txt)) {
+          return true;
+        }
+        const esConsola = esConsolaPrincipalJS(txt);
+        const esOtro = /\b(audifono|diadema|headset|auricular|estacion de carga|base de carga|base cargadora|base cargador|dock de carga|charging station|charging dock|control|mando|gamepad|dualsense|dualshock|joy con|joy-con|joystick|monitor)\b/.test(txt);
+        if (!esConsola && !esOtro) return true;
       }
 
       return false;
@@ -714,10 +730,18 @@
         if (/\b(batidora|amasadora|mixer|procesador de alimentos|picatodo|picador|espumador)\b/.test(txt)) {
           return 'Batidora / Procesador';
         }
-        if (/\b(licuadora|extractor|jugos|nutribullet|blender)\b/.test(txt)) return 'Licuadora / Extractor';
-        if (/\b(microondas|microwave)\b/.test(txt)) return 'Microondas';
-        if (/\b(freidora|air fryer|airfryer)\b/.test(txt)) return 'Freidora de Aire';
-        if (/\b(horno|tostadora|tostador|sandwichera|wafflera|waflera|parrilla|grill)\b/.test(txt)) return 'Horno / Tostado';
+        if (/\b(licuadora|extractor|jugos|nutribullet|blender)\b/.test(txt)) {
+          return 'Licuadora / Extractor';
+        }
+        if (/\b(microondas|microwave)\b/.test(txt)) {
+          return 'Microondas';
+        }
+        if (/\b(freidora|air fryer|airfryer)\b/.test(txt)) {
+          return 'Freidora de Aire';
+        }
+        if (/\b(horno|tostadora|tostador|sandwichera|wafflera|waflera|parrilla|grill)\b/.test(txt)) {
+          return 'Horno / Tostado';
+        }
         return rawTech || 'Cocina';
       }
 
@@ -742,12 +766,17 @@
       }
 
       if (cat === 'GAMING') {
-        if (/\b(estacion de carga|base de carga|base cargadora|dock de carga|charging station|charging dock)\b/.test(txt)) return 'Estaciones de Carga';
+        // 1. Consolas primero (incluye combos "Consola + Estación de Carga")
+        if (esConsolaPrincipalJS(txt)) return 'Consolas';
+        // 2. Audífonos
         if (/\b(audifono|diadema|headset|auricular)\b/.test(txt)) return 'Audífonos';
-        if (/\b(control|mando|gamepad|dualsense|dualshock|joy con|joy-con|joystick)\b/.test(txt) && !/\b(consola|ps5 slim|xbox series)\b/.test(txt)) return 'Controles';
-        if (/\bmonitor\b/.test(txt) && !/\bconsola\b/.test(txt)) return 'Monitores';
-        if (rawTech && ['Consolas', 'Monitores', 'Audífonos', 'Controles', 'Estaciones de Carga'].includes(rawTech)) return rawTech;
-        return 'Consolas';
+        // 3. Estaciones de Carga (solo cuando NO es consola)
+        if (/\b(estacion de carga|base de carga|base cargadora|base cargador|dock de carga|charging station|charging dock)\b/.test(txt)) return 'Estaciones de Carga';
+        // 4. Controles
+        if (/\b(control|mando|gamepad|dualsense|dualshock|joy con|joy-con|joystick)\b/.test(txt)) return 'Controles';
+        // 5. Monitores
+        if (/\bmonitor\b/.test(txt)) return 'Monitores';
+        return '';
       }
 
       return rawTech || '—';
