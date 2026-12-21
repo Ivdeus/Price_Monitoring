@@ -1,4 +1,5 @@
 fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,014633382990,Juego PS5 Star Wars Zero Company,1,Consolas,259900,259900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,014633385908,Juego PS5 EA Sports FC 27,1,Consolas,199900,199900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Xbox,014633386004,Juego XBOX EA Sports FC 27,1,Consolas,199900,199900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Sony,027242923546,Audífonos de Diadema Sony Alámbricos Over Ear Gaming MDR-G300 Blanco|Negro,1,Audífonos,249900,249900
@@ -15,6 +16,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496886981,Consola NINTENDO SWITCH 2 + EA SPORTS FC™ 27 (Digital),1,Consolas,2425900,2425900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,053891138352,Licuadora OSTER BLSTKAGBRD Control de perilla Negro,1,Controles,180030,180030
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,083717203605,Juego PS5 Metal Gear Snake Eater,1,Consolas,179900,179900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,083717203674,Juego PS5 Metal Gear Solid Master Collection Vol 2,1,Consolas,229900,229900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,083717203681,Juego PS5 Silent Hill: Townfall,1,Consolas,239900,239900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Logitech,097855112774,"Timón + Pedales LOGITECH G PC, PS3, PS4 y PS5 Gaming G29",1,Consolas,1309900,1309900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Logitech,097855146687,"Timón + Pedales LOGITECH G PC, PS4 Y PS5 Gaming G923",1,Consolas,1399900,1399900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,097855165459,"Audífonos de Diadema LOGITECH G Alámbrica Gaming Negra para PC, Xbox One|Series X|S, PS4|PS5, Nintendo Switch y Celulares G335",1,Audífonos,189900,189900
@@ -65,11 +68,15 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,4711474125347,"Monitor ACER NITRO Gamer 27"" Pulgadas KG273 FHD Plano Negro",27,Monitores,699000,699000
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,4711474854384,"Monitor ACER NITRO Gamer 27"" Pulgadas VG270 FHD Plano Negro",27,Monitores,699000,699000
 2026-12-21,Alkosto,Directo (1P),Alkosto,Asus,4711636118699,"Monitor ASUS ROG Gamer Strix 27"" Pulgadas XG27ACMES QHD Plano Negro",27,Monitores,1262900,1262900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,617885028526,Base de Carga de Mando POWER A para Nintendo Switch Negro,1,Estaciones de Carga,164000,164000
 2026-12-21,Alkosto,Directo (1P),Alkosto,JBL,6925281986505,Audífonos de Diadema JBL Inalámbricos 2.4 GH Over Ear Gaming Quantum Q350 Cancelación de Ruido Negro,1,Audífonos,379900,379900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,6937574806650,"Monitor TCL Gamer 25"" Pulgadas G64 FHD MiniLED Plano Negro",25,Monitores,749900,749900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,6937574874383,"Monitor TCL Gamer 27"" Pulgadas P2A PRO QHD MiniLED Plano Gris",27,Monitores,1199900,1199900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,6937574883262,"Monitor TCL Gamer 25"" Pulgadas P1AD FHD Plano Blanco",25,Monitores,579900,579900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,6937574883286,"Monitor TCL Gamer 27"" Pulgadas P1AD FHD Plano Blanco",27,Monitores,699900,699900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,710425578687,Juego PS5 Grand Theft Auto V,1,Consolas,109900,109900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,710425674792,Juego PS5 Red Dead Redemption,1,Consolas,139900,139900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,710425674907,Juego PS5 NBA 2K27,1,Consolas,279900,279900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,710425676314,Juego PS5 Grand Theft Auto VI GTA 6 voucher,1,Consolas,369900,369900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719021612,Control PLAYSTATION para PS5 Dualsense HYPERPOP Techno (Rojo),1,Controles,279900,279900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719021636,Control PLAYSTATION para PS5 Dualsense HYPERPOP Rhytm (Azul),1,Controles,279900,279900
@@ -80,13 +87,18 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719023197,Control PLAYSTATION PS5 Dualsense Blanco,1,Controles,249900,249900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719023227,Control PLAYSTATION PS5 Negro Medianoche,1,Controles,249900,249900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719023401,Control PLAYSTATION PS5 Cromado Perla,1,Controles,269900,269900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Astro,711719023760,Consola PS5 Digital 825 GB HW 2115 + 1 Control inalámbrico + Juego PS5 Gran Turismo 7 Completo (Voucher) + Juego PS5 Astro Bot (Voucher),1,Consolas,2999000,2999000
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719024231,Control PLAYSTATION PS5 Azul Estelar,1,Controles,249900,249900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719024422,Control PLAYSTATION PS5 Rojo Cósmico,1,Controles,249900,249900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719025986,Control PLAYSTATION para PC|MAC Dualsense Ready (Negro),1,Controles,249900,249900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719028048,Juego PS5 Marvel Tokon - Fighting Souls,1,Consolas,99900,99900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719028093,Juego PS5 God of War Laufey,1,Consolas,299900,299900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719028307,Juego PS5 Wolverine,1,Consolas,169900,169900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719070702,Juego PS5 Ghost of Yotei Edición Completa,1,Consolas,329900,329900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719072546,Control PLAYSTATION PS5 Dualsense Gran Turismo Edición Limitada (Blanco|Negro),1,Controles,359900,359900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719541400,Juego PS5 Gran Turismo 7,1,Consolas,149900,149900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Hori,711719541455,Juego PS5 Horizon Zero Dawn Remastered,1,Consolas,99900,99900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719542162,Cargador de Control PLAYSTATION PS5 Blanco y Negro,1,Controles,99900,99900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719542285,Juego PS5 Spider-Man: Miles Morales,1,Consolas,99900,99900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719547013,Juego PS5 God Of War Ragnarok,1,Consolas,149900,149900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719553427,Juego PS5 The Last Of Us: Parte 1,1,Consolas,119900,119900
@@ -96,6 +108,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719572701,Control PLAYSTATION PS5 Dualsense Plateado,1,Controles,269900,269900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,711719578918,Base Vertical PS5 Consola Slim Negro|Plateado,1,Consolas,99900,99900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,711719579106,Unidad de Disco PLAYSTATION para Consola PS5 Digital Slim Blanco,1,Consolas,349900,349900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Astro,711719589051,Juego PS5 Astro Bot,1,Consolas,119900,119900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Xbox,731855007011,Control TURTLE BEACH Alámbrico para XBOX|PC Recon Negro,1,Controles,119900,119900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Xbox,731855021031,Audífonos de Diadema TURTLE BEACH Inalámbricos Over Ear Gaming Xbox Stealth 600 Gen 3 Blanco,1,Audífonos,349900,349900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Xbox,731855021086,Audífonos de Diadema TURTLE BEACH Inalámbricos Over Ear Gaming Stealth 600 para XBOX|PC Gen 3 Púrpura,1,Audífonos,349900,349900
@@ -107,11 +120,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Alkosto,Directo (1P),Alkosto,Turtle Beach,731855064557,Audífonos de Diadema TURTLE BEACH Alámbricos Over Ear Recon 70P Gaming Multiplataforma Gaming Camo Verde,1,Audífonos,89900,89900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Turtle Beach,731855065554,Audífonos de Diadema TURTLE BEACH Alámbricos Over Ear Recon 70P Gaming Multiplataforma Camo Azul,1,Audífonos,89900,89900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,7702073030382,Olla a Presión IMUSA 6 Litros Secury Control Cierre interno,1,Controles,142900,142900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,7702271827371,Aro de Luz VTA Regulable de 45 cm con trípode para 3 Dispositivos y Control Infrarrojo,1,Controles,119900,119900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,7702271848673,"Arenero Inteligente VTA+ Qitt Con Autolimpieza , Desodorizante y control desde App",1,Controles,1349900,1349900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,7705946475501,"Monitor KALLEY Gamer 32"" Pulgadas M32QG QHD Curvo Negro",32,Monitores,909900,909900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Hori,7705946480383,Congelador Horizontal KALLEY Dual 194 Litros INVERTER K-CH194LI P Control Digital y puerta deslizante de Vidrio Blanco,1,Controles,929900,929900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,7705946481755,"Monitor KALLEY Gamer 27"" Pulgadas M27FG20 FHD Plano Negro",27,Monitores,599900,599900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,7705946893664,Audífonos de Diadema KALLEY Alámbricos Over Ear Gaming K-KGA1 Negros,1,Audífonos,54900,54900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,798302225176,Control PRIMUS Inalámbrico para Dispositivos Móviles Negro,1,Controles,199900,199900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,798302225329,Audífonos de Diadema PRIMUS Inalámbricos Gaming Arcus 360 Negro,1,Audífonos,179900,179900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Xbox,810050910187,Volante de Carreras + Pedales HORI XBOX|PC Negro,1,Consolas,549900,549900
@@ -119,7 +132,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Alkosto,Directo (1P),Alkosto,Hori,810050911702,Timon + Pedales HORI Inalámbrico para PS4|PS5|PC Apex,1,Consolas,769900,769900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,810228715996,"Consola - Sistema de juegos de movimiento para niños, para TV Blackview Play Pop 8",1,Consolas,999900,999900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,839928007149,Batería Recargable SURGE para Control PlayStation PS5 DualSense,1,Controles,109900,109900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,839928007453,Base de Carga SURGE Multifunción para PlayStation PS5 con Enfriamiento Negro,1,Consolas,229900,229900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Playstation,839928007453,Base de Carga SURGE Multifunción para PlayStation PS5 con Enfriamiento Negro,1,Estaciones de Carga,229900,229900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,839928008085,Kit de 2 Protectores de Pantalla Transparentes para Consola Nintendo Switch 2,1,Consolas,69900,69900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Xbox,840454400069,Control TURTLE BEACH Alambrico para XBOX|PC Afterglow Wave RGB (Negro),1,Controles,129900,129900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Turtle Beach,840454400205,Control TURTLE BEACH Inalámbrico para SWITCH Rematch Mario Invencible Blanco|Morado|Verde,1,Controles,169900,169900
@@ -139,16 +152,14 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,8806096629369,"Monitor LG Gamer 27"" Pulgadas UltraGear 27G610A QHD Plano Negro",27,Monitores,949900,949900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,8806096816738,"Monitor LG Gamer 25"" Pulgadas 25G523B FHD Plano Negro",25,Monitores,499900,499900
 2026-12-21,Alkosto,Directo (1P),Alkosto,LG,8806096827185,"Monitor LG Gamer 27"" Pulgadas 27G523B FHD Plano Negro",27,Monitores,599900,599900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,884095225049,Juego PS5 007 First Light,1,Consolas,359990,359990
 2026-12-21,Alkosto,Directo (1P),Alkosto,Samsung,887276939162,"Monitor SAMSUNG Gamer 27"" Pulgadas Odyssey G900 3D 4K-UHD Plano Gris",27,Monitores,4799930,4799930
-2026-12-21,Easy,Marketplace (3P),CENCOSUD COLOMBIA S.A.,INTEC,1154494,Citofono Para Consola A 2 Hilos,1,Consolas,56990,56990
 2026-12-21,Easy,Marketplace (3P),Supermercados Jumbo,NINTENDO,1274882521,"Consola NINTENDO Switch 2 - Rojo / Negro - 7,9""",1,Consolas,2949900,2335900
 2026-12-21,Easy,Marketplace (3P),Supermercados Jumbo,NINTENDO,1274884260,Consola Nintendo Switch Oled + Juego Super Mario Bros Wonder + 3 Meses de Nintendo Switch Online - Blanca,1,Consolas,1799900,1499900
 2026-12-21,Easy,Marketplace (3P),Supermercados Jumbo,NINTENDO,1274884484,Consola Nintendo Switch + Juego Super Mario Bros Wonder Descargable + 3 Meses De Nintendo Switch Online,1,Consolas,1599900,1299900
 2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Xbox,100019788,Consola Xbox One S 1 Tb,1,Consolas,1799900,1499900
-2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Xbox,100022605,Consola Xbox One S 500 Gb,1,Consolas,1599900,1399900
-2026-12-21,Exito,Marketplace (3P),yaxa,Nintendo,100029345,Consola Nintendo New 3Ds Xl Edición New Galaxy Style,1,Consolas,3157990,3065990
-2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,100030240,Videojuego Octopath Traveler Nintendo Switch,1,Consolas,350000,229990
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,100030246,Videojuego Minecraft Nintendo Switch,1,Consolas,329800,199800
+2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Playstation,100026609,Consola Playstation 4 Pro 1Tb 4K Ps4 Pro,1,Consolas,2199900,1699900
+2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Xbox,100055639,Consola Xbox One S 1Tb Blanca,1,Consolas,1799900,1499900
 2026-12-21,Exito,Marketplace (3P),jd market,Genius,100060801,Diadema Genius Gx Gaming Lychas Hs G680 / Sonido 7.1 Canales,1,Audífonos,309900,159900
 2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Xbox,100062943,Consola Xbox One S 1Tb Blanco,1,Consolas,1799900,1499900
 2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Playstation,100093566,Consola Ps4 Pro 1Tb + Control Negro,1,Consolas,2199900,1699900
@@ -156,25 +167,15 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,100095735,Juego Super Mario Odyssey Nintendo Switch,1,Consolas,269800,239800
 2026-12-21,Exito,Marketplace (3P),market shop,Nintendo,100097512,Control Pro Negro - Nintendo Switch,1,Controles,319900,149800
 2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,100120044,Mario Kart Deluxe 8 Nintendo Switch,1,Consolas,339800,229900
-2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Playstation,100120480,Consola Playstation Ps4 Slim 1Tb,1,Consolas,1899900,1499900
-2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,100122011,Videojuego Kirby Star Allies Nintendo Switch,1,Consolas,299000,239990
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Nintendo,100124296,Control Nintendo Switch Neon Red Neon Blue,1,Controles,566334,419506
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,100128062,Videojuego Mario Kart 8 Deluxe Nintendo Switch,1,Consolas,299800,239800
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,100128088,Videojuego Dragon Ball Xenoverse 2 Nintendo Switch,1,Consolas,239800,169899
 2026-12-21,Exito,Marketplace (3P),distribuidora dyf,Xbox,100129257,Consola Xbox One S 500 Gb Refurbished + Control Blanco,1,Consolas,1129990,1039990
-2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Xbox,100147494,Consola Xbox One S 500 Gb Blanca,1,Consolas,1699900,1399900
+2026-12-21,Exito,Marketplace (3P),comercializadora fd,Xbox,100140797,Consola Xbox One 1 Tb Reacondicionada,1,Consolas,999990,998990
 2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Playstation,100157110,Consola Ps4 Slim 1Tb Reacondicionada,1,Consolas,1899900,1489900
-2026-12-21,Exito,Marketplace (3P),comercializadora fd,Xbox,100162255,Consola Xbox One S 500Gb Blanco Reacondicionada,1,Consolas,1249990,857928
 2026-12-21,Exito,Marketplace (3P),zona smart,Xbox,100162361,Diadema Gamer Trust Gxt 322C 3.5Mm Pc Laptop Ps4 Xbox One,1,Audífonos,239400,119700
-2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,100162540,Videojuego Pokémon Lets Go Pikachu Nintendo Switch,1,Consolas,249990,192990
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,100163135,Videojuego Super Mario Odyssey Nintendo Switch,1,Consolas,299800,239800
 2026-12-21,Exito,Marketplace (3P),blackweekeng shop,Xbox,100329154,Consola Xbox One S 1Tb,1,Consolas,1799900,1499900
-2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,100355471,Videojuego Luigis Mansion 3 Nintendo Switch,1,Consolas,249990,192990
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,100398913,Videojuego Luigis Mansion 3 Nintendo Switch,1,Consolas,289800,249800
 2026-12-21,Exito,Marketplace (3P),ygj importaciones,Dhoal,100613706,Consola De Video Juegos Clasicos De Color Azul,1,Consolas,123000,78900
 2026-12-21,Exito,Marketplace (3P),multiplace colombia,Dhoal,100613738,Consola De Video Juegos Clasicos De Color Negro,1,Consolas,129900,75900
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Xbox,100618785,Audifonos Diadema Gamer Onikuma 50Mm Xbox One Ps4 Pc Switch,1,Audífonos,341772,341772
-2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,100622236,Videojuego Animal Crossing New Horizons Nintendo Switch,1,Consolas,299000,197990
 2026-12-21,Exito,Marketplace (3P),isi shop,Razer,100640974,Diadema Gamer Razer Nari Ultimade,1,Audífonos,1200000,599900
 2026-12-21,Exito,Marketplace (3P),hard conexion computer,Xbox,100665901,"Audífonos Gamer Profesionales Logitech G Pro, Pc, Ps4, Xbox Negro",1,Audífonos,590000,450000
 2026-12-21,Exito,Marketplace (3P),isi shop,Razer,100711622,Audifonos Gamer Razer Thresher Tournament Edition Boom Negro,1,Audífonos,600000,299990
@@ -185,27 +186,19 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Lightbek,100870502,Mini Consola Portatil De 620 Juegos Clasicos,1,Consolas,66349,66349
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Nintendo,100870503,Control Pro Controller Splatoon Nintendo Switch Oem,1,Controles,119101,119101
 2026-12-21,Exito,Marketplace (3P),zona smart,Lightbek,100882659,Consola Ultra Retro 620 Juegos Incluidos,1,Consolas,181632,90816
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Playstation,100963373,Videojuego Devil May Cry 5 Special Edition Playstation 5,1,Consolas,349800,259800
-2026-12-21,Exito,Marketplace (3P),ygj importaciones,Varias,100972742,Consola Portátil Sup 900 Juegos Retro,1,Consolas,99870,71200
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Xbox,101059114,"Audífonos Gamer G2600 Auriculares Con Mic Para Ps4, Xbox, Pc Verde Claro",1,Audífonos,91193,91193
-2026-12-21,Exito,Marketplace (3P),webcaster,Sony,101112640,Consola Playstation 5 Ps5 Digital Edition 825Gb Sony,1,Consolas,4142714,2744900
-2026-12-21,Exito,Marketplace (3P),yaxa,Nintendo,101139613,Videojuego Gear Club Unlimited 2 Nintendo Switch,1,Consolas,231990,224990
-2026-12-21,Exito,Marketplace (3P),yaxa,Nintendo,101139693,Videojuego Gal Gun 2 Nintendo Switch,1,Consolas,317990,307990
+2026-12-21,Exito,Marketplace (3P),3 tiendas,Dobe,101093401,Base Cargador Dual Dock Estacion De Carga Control Ps4,1,Estaciones de Carga,103592,103592
+2026-12-21,Exito,Marketplace (3P),Mastronics Colombia,Sony,101112640,Consola Playstation 5 Ps5 Digital Edition 825Gb Sony,1,Consolas,3923900,3923900
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Kidshop,101153251,Consola Portatil Mp5 Juegos X7 8Gb Interna,1,Consolas,94614,94614
 2026-12-21,Exito,Marketplace (3P),caroshop,Xbox,101194877,Control Xbox Robot White Xbox One Series X,1,Controles,443700,295800
 2026-12-21,Exito,Marketplace (3P),innovation zone1,Xbox,101198296,Diadema Gamer Ipega Camuflada Para Ps4 / Xbox One / Switch,1,Audífonos,134999,79747
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,101203557,Control Inalámbrico Dualsense - Playstation 5,1,Controles,529572,392275
 2026-12-21,Exito,Marketplace (3P),innovation zone1,Xbox,101294499,Audífonos Diadema Gamer Ps4 Y Xbox One Ipega R005 Camuflado,1,Audífonos,129999,83546
 2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,101303120,Sonic Forces Nintendo Switch,1,Consolas,192544,159800
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,101313753,Videojuego Overcooked All You Can Eat Xbox Series X,1,Consolas,199999,129999
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,101314718,Videojuego Immortals Fenyx Rising Xbox One,1,Consolas,99999,59999
 2026-12-21,Exito,Marketplace (3P),multitintas ink,Redragon,101363555,Audífonos Diadema Redragon Lamia 2 H230 Gaming Negro,1,Audífonos,160000,139000
 2026-12-21,Exito,Marketplace (3P),novamix tech,Xbox,101390134,Audifonos Gamer Orejas De Gato Rosa Rgb Pc Ps4 Xbox Switch Celular,1,Audífonos,180000,148900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,101408853,Consola Ps5 Sony Play Station Con Lector De Disco,1,Consolas,5780575,4281907
-2026-12-21,Exito,Marketplace (3P),pipe games,Sony,101428620,Videojuego Returnal Playstation 5,1,Consolas,220000,154990
-2026-12-21,Exito,Marketplace (3P),films storecol,Playstation,101428687,Videojuego Watch Dogs Legion Playstation 5,1,Consolas,139999,109999
 2026-12-21,Exito,Marketplace (3P),variedades y electrónica de consumo,Lenovo,101452810,Audifonos Gamer Bluetooth Lenovo Livepods Lp6 Tws Inalámbricos,1,Audífonos,140000,113000
-2026-12-21,Exito,Marketplace (3P),colventech,Playstation,101462279,Videojuego Resident Evil Village Playstation 5,1,Consolas,199900,134900
 2026-12-21,Exito,Marketplace (3P),3 tiendas,LG,101513335,Consola De Juegos Portátil Retro Clásica 4.3 Pulgadas,1,Consolas,132993,132993
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Nintendo,101516559,Audifonos Gamer Jbl Quantum 400 3.5Mm Usb Pc Ps Xbox Nintendo,1,Audífonos,795906,589560
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,101540601,Control Playstation 5 Dualsense Wireless Negro,1,Controles,520542,385586
@@ -230,7 +223,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Xbox,101962226,Consola Xbox Series X 1Tb Ssd Negro,1,Consolas,6479973,4799980
 2026-12-21,Exito,Marketplace (3P),"p,n compustar",Redragon,101986286,Audífonos Diadema Gamer Redragon H320w Lamia 2 Blanco Usb,1,Audífonos,176001,147900
 2026-12-21,Exito,Marketplace (3P),"p,n compustar",T Dagger,102008132,Control Gamer T Dagger T Tgp500 Aries Para Pc Ps3 Switch Usb,1,Controles,77231,64900
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,102012913,Videojuego Guardians Of The Galaxy Xbox Series X/Xbox One,1,Consolas,169999,99999
 2026-12-21,Exito,Marketplace (3P),tech store,Sony,102024652,Control Sony Ps5 Dualsense Color Starlight Azul Future,1,Controles,399900,245900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,102027422,Control Sony Ps5 Dualsense Color Rosa Supernova Pink Future,1,Controles,744501,551482
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,102027426,Control Sony Ps5 Dualsense Color Morado Galáctico Future,1,Controles,613693,454587
@@ -239,8 +231,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),jd market,Logitech,102066843,Audífonos Diadema Gamer Logitech G335 Menta,1,Audífonos,399900,209900
 2026-12-21,Exito,Marketplace (3P),ramtek,Fantech,102071763,Diadema Auriculares Audífonos Gamer Fantech Hg22,1,Audífonos,400000,348900
 2026-12-21,Exito,Marketplace (3P),yaxa,Viewsonic,102084885,Monitor Gamer Curvo Viewsonic Vx2718 2Kpc Mhd Led 27 Negro,1,Monitores,1000990,970990
-2026-12-21,Exito,Marketplace (3P),yaxa,Playstation,102101332,Videojuego Back 4 Blood Playstation 5,1,Consolas,190990,184990
-2026-12-21,Exito,Marketplace (3P),pipe games,Sony,102101335,Videojuego Kena: Bridge Of Spirits Playstation 5,1,Consolas,149990,119990
 2026-12-21,Exito,Marketplace (3P),octechnology colombia,Samsung,102116024,Monitor Samsung Odyssey G5 34 Curvo 165Hz 1Ms,1,Monitores,3499900,1629900
 2026-12-21,Exito,Marketplace (3P),refashionclothescol,Lenovo,102151057,Audifonos Gamer Pc Inalambricos Lenovo Xg01 Dual Original Negro,1,Audífonos,255000,188680
 2026-12-21,Exito,Marketplace (3P),refashionclothescol,Lenovo,102151066,Audifonos Gamer Inalambricos Lenovo Xg01 Dual Original Pc Color Blanco,1,Audífonos,255000,189371
@@ -252,44 +242,34 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),yaxa,Viewsonic,102333912,Monitor Full Hd De 22 Va2256 Mhd Altavoces Integrados Viewsonic,1,Monitores,718990,697990
 2026-12-21,Exito,Marketplace (3P),comercial la cabrera,Lenovo,102336612,Audifonos Diadema Bluetooth Thinkplus Auriculares Lenovo Th10 Negro,1,Audífonos,119900,84900
 2026-12-21,Exito,Marketplace (3P),yaxa,Samsung,102354531,Monitor Gamer Curvo Samsung Odyssey G5 C32g55t Lcd 32 1Ms 144Ghz,1,Monitores,2485990,2412990
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Playstation,102363674,Videojuego God Of War Ragnarok Ps5 Físico Juego Playstation 5,1,Consolas,349800,265700
 2026-12-21,Exito,Marketplace (3P),magic marketplace,JBL,102381620,"Audífonos Gamer Inalámbricos Jbl Quantum 350 Usb 2,4 Ghz",1,Audífonos,704255,521670
 2026-12-21,Exito,Marketplace (3P),magic marketplace,JBL,102381627,"Audífonos Gamer Jbl Quantum 400 Rgb Usb Jack 3,5 Mm",1,Audífonos,2290964,1697010
 2026-12-21,Exito,Marketplace (3P),harol import technology gaming,Nintendo,102390066,Audifonos Turtle Beach Recon 500 Alambrico Xbox Ps5 Nintendo Negro,1,Audífonos,250000,139000
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Kotion Each,102393720,Audifonos Diadema Gamer Kotion Each G2600,1,Audífonos,91192,91192
+2026-12-21,Exito,Marketplace (3P),yaxa,Nintendo,102409472,Ben 10 Nintendo Switch,1,Consolas,213990,206990
 2026-12-21,Exito,Marketplace (3P),refashionclothescol,Lenovo,102410186,Audífonos Lenovo Thinkplus Live Pods Xt85 Originales Negro,1,Audífonos,214811,148131
 2026-12-21,Exito,Marketplace (3P),distribuidora dyf,Playstation,102430346,Consola Ps4 Slim 1 Tb Reacondicionada,1,Consolas,1399990,1060990
 2026-12-21,Exito,Marketplace (3P),evolutech tbh,Xbox,102437215,Audifonos Gamer G9000 Kotion Each Con Luces Led Play Pc Xbox,1,Audífonos,69500,69499
-2026-12-21,Exito,Marketplace (3P),zona smart,Dobe,102438531,Estación De Carga Compatible Con Ps5 Dualsense Indicador Led Ps5,1,Controles,160508,80254
+2026-12-21,Exito,Marketplace (3P),zona smart,Dobe,102438531,Estación De Carga Compatible Con Ps5 Dualsense Indicador Led Ps5,1,Estaciones de Carga,160508,80254
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Kotion,102438665,Audífonos Gamer Con Luces Led Kotion Each,1,Audífonos,91184,91184
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Kotion,102439709,Audífonos Gamer Con Luces Led Kotion Each,1,Audífonos,94722,94722
-2026-12-21,Exito,Marketplace (3P),pipe games,Sony,102441953,Videojuego God Of War Ragnarök Playstation 5,1,Consolas,245000,189990
-2026-12-21,Exito,Marketplace (3P),caroshop,Playstation,102445120,Consola Ps4 Slim 1Tb Reacondicionada Control Original,1,Consolas,2249846,1499897
 2026-12-21,Exito,Marketplace (3P),tech store,Sony,102482598,Control Inalámbrico Dualsense Ps5 Gris Camuflado New Future,1,Controles,399900,259900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Logitech,102503843,Audífonos Gamer Inalámbricos Logitech G Series G733 Lila Con Luz Rgb Led,1,Audífonos,1145178,848280
 2026-12-21,Exito,Marketplace (3P),comercializadora fd,Xbox,102541516,Control Inalámbrico Xbox Series X/S Blanco (Original),1,Consolas,339990,279990
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Xbox,102541521,Control Inalámbrico Xbox Series X/S Negro (Original),1,Consolas,449800,322467
 2026-12-21,Exito,Marketplace (3P),innovation zone1,Ipega,102548307,Audifonos Diadema Ipega Gamer Gaming,1,Audífonos,123999,69756
-2026-12-21,Exito,Marketplace (3P),ygj importaciones,M3,102561385,Consola Retro Sup M3 900 Juegos Incluidos,1,Consolas,122000,64900
 2026-12-21,Exito,Marketplace (3P),gamushop,Tureloj,102565658,Audifonos Gamer Gm 002 Sonido Y Vibraciòn 360 Grados,1,Audífonos,120000,59900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,102567058,Control Inalámbrico Dualsense Edge,1,Controles,1321598,978961
 2026-12-21,Exito,Marketplace (3P),cambiossystems,Redragon,102580167,Audífonos Gamer Redragon Zeus X H510 Rgb Negro Con Luz Rgb Rosa,1,Audífonos,345000,281126
 2026-12-21,Exito,Marketplace (3P),novamix tech,Xbox,102588319,"Diadema Gamer Bluetooth Onikuma B20 Orejas De Gato Para Pc, Xbox, Ps4, Ps5,",1,Audífonos,315000,149899
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,102728321,Videojuego Resident Evil 4 Remake Playstation 5,1,Consolas,445121,329719
-2026-12-21,Exito,Marketplace (3P),films storecol,Playstation,102753193,Videojuego Dying Light 2 Stay Human Playstation 5,1,Consolas,189999,109999
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,102758822,Videojuego Splatoon 3 Nintendo Switch,1,Consolas,299800,249800
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,102768228,Videojuego Street Fighter 6 Xbox Series X,1,Consolas,199999,149999
-2026-12-21,Exito,Marketplace (3P),3 tiendas,General,102786221,Consola De Minijuegos De Videojuegos Portátil Brick Games,1,Consolas,59389,59389
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,102821859,Consola Nintendo Switch Modelo Oled (Blanco) Nueva,1,Consolas,2000000,1529990
 2026-12-21,Exito,Marketplace (3P),29com,Redragon,102823237,Diadema Gamer Inalambrica Redragon Ire H848 Negro,1,Audífonos,250000,185800
 2026-12-21,Exito,Marketplace (3P),janus,Janus,102825414,Monitor Janus Led 32 Xtreme Gamer Curvo 2K,1,Monitores,5972000,1413470
 2026-12-21,Exito,Marketplace (3P),janus,LG,102825416,Monitor Gamer Janus 24.5 Pulgadas Ips 180Hz Full Hd,24,Monitores,2296000,493000
-2026-12-21,Exito,Marketplace (3P),janus,LG,102825417,Monitor Janus 27 Pulgadas Ips 144Hz Full Hd Con Parlantes Integrados,27,Monitores,2044000,511000
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,102827392,Consola Ps5 Lector De Disco 825 Gb Blanca + Fc 24 Ps5 + 2 Controles + Gta V Ps5 + Cargador,1,Consolas,6071218,4497198
 2026-12-21,Exito,Marketplace (3P),comercial la cabrera,Lenovo,102830958,Audífonos Lenovo Hd200 Diadema Bluetooth Gamer,1,Audífonos,129900,89900
-2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,102832150,Videojuego Super Mario Bros Wonder Nintendo Switch,1,Consolas,259800,225699
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,102840537,Crash Bandicoot N. Sane Trilogy Nintendo Switch,1,Consolas,215990,159990
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,102843225,Consola Playstation 5 Slim Lector Disco Ps5 Spiderman Digital,1,Consolas,6003718,4447198
-2026-12-21,Exito,Marketplace (3P),alz market,LG,102850052,Monitor Acer Nitro Fhd 24 Pulgadas Kg240y 180Hz 1Ms,24,Monitores,1002000,474800
+2026-12-21,Exito,Marketplace (3P),team work,LG,102850052,Monitor Acer Nitro Fhd 24 Pulgadas Kg240y 180Hz 1Ms,24,Monitores,790900,465900
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,102852870,Pc Gamer Ryzen 7 5700G/32Gb /512Gb M.2/Board A520/ Monitor Acer Kg270 27 Pulgadas 180Hz,27,Monitores,8900000,3989400
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,102853788,Consola Playstation 5 Slim De Disco 1Tb,1,Consolas,5366230,3974985
 2026-12-21,Exito,Marketplace (3P),kuyteco,General,102854020,Consola De Juegos Android Tv Box Game,1,Consolas,204990,122320
@@ -327,7 +307,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),inglobal tech,Nintendo,103230110,Mario Vs. Donkey Kong Nintendo Switch,1,Consolas,259900,179900
 2026-12-21,Exito,Marketplace (3P),29com,LG,103230135,Pc Gamer Ryzen 7 5700G/ Monitor Cmax 24 Pulgadas Fhd/ Ram 16Gb/ Ssd 1Tb/ Combo Gamer,24,Monitores,3780900,2810990
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,103230163,Princess Peach: ¡Showtime! Nintendo Switch,1,Consolas,249990,192990
-2026-12-21,Exito,Marketplace (3P),pipe games,Playstation,103230224,Tekken 8 Playstation 5 Ps5 Latam,1,Consolas,250000,146990
 2026-12-21,Exito,Marketplace (3P),comercializadora fd,Microsoft,103231819,Control Inalámbrico Microsoft Xbox Series X|S Robot White,1,Consolas,349990,339990
 2026-12-21,Exito,Marketplace (3P),topo avarus,Nintendo,103249555,Super Mario Rpg Nintendo Switch,1,Consolas,200000,140000
 2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Nintendo,103249572,Super Mario Bros Wonder Nintendo Switch,1,Consolas,264898,249800
@@ -338,7 +317,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),compra online,Razer,103249885,Audífonos Diadema Gamer Razer Blackshark V2 X Sonido 7.1 Wht,1,Audífonos,399900,399900
 2026-12-21,Exito,Marketplace (3P),films storecol,Microsoft,103249951,Starfield Xbox Series X,1,Consolas,229999,199999
 2026-12-21,Exito,Marketplace (3P),shop to go,Phoinikas,103253280,Audífonos Gamer Bluetooth Inalámbricos G2000 Pro Phoinikas Rojo,1,Audífonos,110000,75000
-2026-12-21,Exito,Marketplace (3P),films storecol,Microsoft,103253356,Control Xbox Series Core Wireless Controller Rojo,1,Controles,299999,239999
 2026-12-21,Exito,Marketplace (3P),harol import technology gaming,Xbox,103254223,"Audífonos Diadema Gamer, Astro A10 Gen 2, Pc, Ps5/Ps4, Xbox, Negro",1,Audífonos,350000,249000
 2026-12-21,Exito,Marketplace (3P),yaxa,Xbox,103254227,"Audífonos Diadema Gamer, Astro A10 Gen 2, Pc, Xbox, Ps5/Ps4, Gris",1,Audífonos,303990,294990
 2026-12-21,Exito,Marketplace (3P),harol import technology gaming,Xbox,103254358,Diadema Gamer Inalámbrica Astro A30 Pcmac Ps5 4 Xbox X S Tipo Xbox,1,Audífonos,700000,649000
@@ -356,12 +334,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),tecnotienda24,Samsung,103274747,"Monitor Gamer Samsung Odyssey G8 34 Oled Ips Uwqhd 175Hz 0,1Ms",1,Monitores,6789900,5769900
 2026-12-21,Exito,Marketplace (3P),yaxa,Samsung,103283236,Monitor Samsung 25 S25bg402en 1Ms Ips 240Hz,1,Monitores,2207990,2142990
 2026-12-21,Exito,Marketplace (3P),giftronic04,Sennheiser,103293253,Audífonos De Diadema Sennheiser Inalámbricos Bluetooth Over Ear Rs 195 Negros,1,Audífonos,1899900,799899
-2026-12-21,Exito,Marketplace (3P),zona smart,Dobe,103295241,Base De Carga Para Controles De Ps5 Dualsense Con Indicador Led (Dobe),1,Controles,143528,71764
+2026-12-21,Exito,Marketplace (3P),zona smart,Dobe,103295241,Base De Carga Para Controles De Ps5 Dualsense Con Indicador Led (Dobe),1,Estaciones de Carga,143528,71764
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,103296702,Control Ps5 Morado Dualsense Wireless Controller Galactic Purple,1,Controles,527292,390586
 2026-12-21,Exito,Marketplace (3P),jkassem marketplace,Sony,103362815,Control Inalámbrico Sony Playstation Controles Video Juegos Negro,1,Controles,130000,97000
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,103363930,Luigis Mansion 2 Hd Nintendo Switch Fisico,1,Consolas,249990,192990
 2026-12-21,Exito,Marketplace (3P),films storecol,Microsoft,103432000,Control Microsoft Xbox Series S|X Inalambrico Azul Color Shock Blue,1,Consolas,339999,249999
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Microsoft,103432002,Control Xbox Inalámbrico Elite Series2 Para Xbox One | S | X Color Blanco,1,Controles,1053592,780438
+2026-12-21,Exito,Marketplace (3P),3 tiendas,Voges,103458933,Base Refrigerante Ps5 Con Indicador Led De Carga Y Temperatura (Blanca),1,Consolas,379486,379486
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Nintendo,103479515,Consola Nintendo Switch Oled Mario Rojo Edición,1,Consolas,2799000,2399900
 2026-12-21,Exito,Marketplace (3P),teloimporto shop,Sony,103497426,Bluey The Videogame Playstation 5,1,Consolas,350000,201500
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,Compumax,103507719,Monitor Compumax Infinity 27'' Panel Ips Fhd 165 Hz Amd Freesync Display Port Hdmi,27,Monitores,1400000,669900
@@ -378,12 +357,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),exonica,Nintendo,103649926,Diadema Gamer Havit Led Rgb Pc Ps4 Xbox Nintendo,1,Audífonos,164900,77900
 2026-12-21,Exito,Marketplace (3P),a4a,Xiaomi,103651025,Monitor Gamer Curvo 34 Xiaomi G34wqi Ultrawide 1Ms 180Hz,1,Monitores,1800000,1139800
 2026-12-21,Exito,Marketplace (3P),jbl popayan,Xbox,103664600,Audifonos Gamer Manos Libres Jbl Quantum 50 Ps4 Ps5 Xbox Pc,1,Audífonos,155000,95000
-2026-12-21,Exito,Marketplace (3P),novamix tech,Xbox,103675031,Audifonos Balaca Gamer Ps4 Y Xbox One Ipega Camuflado,1,Audífonos,250000,129179
+2026-12-21,Exito,Marketplace (3P),jkassem marketplace,Xbox,103675031,Audifonos Balaca Gamer Ps4 Y Xbox One Ipega Camuflado,1,Audífonos,155016,129180
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,103689378,Control Ps5 Playstation Dualsense Astro Bot Edición Limitada,1,Controles,1617076,1197834
 2026-12-21,Exito,Marketplace (3P),castor data,Trust,103690375,Control Alambrico Trust Gxt 541 Muta Para Pc Negro,1,Controles,149100,93200
 2026-12-21,Exito,Marketplace (3P),jkassem marketplace,JBL,103717467,Audífonos Gamer Jbl Quantum 100 Negro,1,Audífonos,381929,318274
 2026-12-21,Exito,Marketplace (3P),yaxa,Xbox,103724233,Auriculares Para Juegos Con Alimentación Recon 200 2Da Generación Para: Xbox One Y Xbox Series X|S Ps4 Ps 5 Y,1,Audífonos,388990,376990
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,103724575,Videojuego Astro Bot Ps5 Playstation 5,1,Consolas,336947,249590
 2026-12-21,Exito,Marketplace (3P),intelcom negocios integrales,Xiaomi,103724593,Audífonos In Ear Gamer Inalámbricos Xiaomi Redmi Buds 3 Lite,1,Audífonos,200004,140003
 2026-12-21,Exito,Marketplace (3P),clic clac tech,Havit,103727117,Audifonos Gamer Bluetooth Havit Tw970 Blanco,1,Audífonos,170000,124899
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,103728506,Control Ps5 Playstation Dualsense Edición Spider Man 2,1,Controles,1887071,1397830
@@ -393,6 +371,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Xbox,103733312,Ea Sports Fc 25 2025 Xbox Series X Xbox One,1,Consolas,399999,259510
 2026-12-21,Exito,Marketplace (3P),films storecol,Sony,103733352,Dragon Age The Veilguard Playstation 5,1,Consolas,289999,189999
 2026-12-21,Exito,Marketplace (3P),videojuegos jj online,Xbox,103733356,Ea Sports Fc 25 ::.. 2025 Xbox Series X Xbox One,1,Consolas,399999,259510
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Nintendo,103747281,Super Mario Maker 2 Nintendo Switch,1,Consolas,740089,422908
 2026-12-21,Exito,Marketplace (3P),movilplay importaciones,Skullcandy,103752441,Audífonos Gamer Slyr Skullcandy Negro Fucsia,1,Audífonos,399900,279800
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,103814559,Mario Luigi Brothership Nintendo Switch Fisico,1,Consolas,299990,208990
 2026-12-21,Exito,Marketplace (3P),films storecol,Sony,103814608,Lego Horizon Adventures Playstation 5,1,Consolas,219999,109999
@@ -405,7 +384,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),janus,LG,103910161,Pc Gamer Amd Ryzen 5 5600Gt Ram 16Gb Ddr4 Ssd 512Gb Monitor 22 Pulgadas 100Hz,22,Monitores,9744000,2544460
 2026-12-21,Exito,Marketplace (3P),29com,LG,103910166,Pc Gamer Amd Ryzen 5 5600Gt Ram 16Gb Rgb Ddr4 Ssd 512Gb Monitor 22 Pulgadas 100Hz,22,Monitores,3120900,2287000
 2026-12-21,Exito,Marketplace (3P),idagizi,Xbox,103934082,Xbox Series X: Edición Digital De 1 Tb (Blanco),1,Consolas,5999999,4348000
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,103934093,Far Cry 6 Xbox Series Xs Xbox One Fisico Nuevo,1,Consolas,144999,59999
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,103937921,Miraculous: Paris Under Siege Nintendo Switch Gamemill,1,Consolas,269550,233550
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,103937936,Dragon Age: The Veilguard Deluxe Xbox Series X Electronic,1,Consolas,203550,176550
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,103941698,Undisputed Xbox Series X Plaion,1,Consolas,244550,212550
@@ -424,7 +402,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,103941850,Sonic X Shadow Generations Nintendo Switch Sega,1,Consolas,244550,212550
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,103941889,Demon Slayer Kimetsu No Yaiba Sweep The Board! Xbox Series X,1,Consolas,461550,400550
 2026-12-21,Exito,Marketplace (3P),multitintas ink,Redragon,103946666,Diadema Gamer Redragon Lamia 2 H320w Rgb Negra,1,Audífonos,210000,132700
-2026-12-21,Exito,Marketplace (3P),global ventas,LG,103954979,Monitor Magnux 32 Pulgadas Curvo Gamer Pc Led,32,Monitores,699900,569900
+2026-12-21,Exito,Marketplace (3P),global ventas,LG,103954978,Monitor Curvo 24 Pulgadas Magnux Gamer Monitor Pc Led,24,Monitores,499900,369900
+2026-12-21,Exito,Marketplace (3P),global ventas,LG,103954981,Monitor Magnux 22 Pulgadas Plano Gamer Monitor Pc Led,22,Monitores,434900,219900
+2026-12-21,Exito,Marketplace (3P),global ventas,LG,103954982,Monitor Magnux 24 Pulgadas Plano Gamer Led Full Hd 1920 X 1080,24,Monitores,569900,313900
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,103964483,Pc Gamer Amd Ryzen 7 5700G Ram 32Gb Ssd 1Tb Monitor Fhd 165Hz Led Ips 27 Pulgadas + Combo Gamer,27,Monitores,6700000,3979799
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,103964488,Pc Gamer Amd Ryzen 7 5700G Ram 32Gb Ssd 1Tb Monitor Fhd 24 Pulgadas + Combo Gamer,24,Monitores,5999900,4119400
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,103964490,Pc Gamer Amd Ryzen 7 5700G Ram 16Gb Ssd 1Tb Monitor Fhd 22 Pulgadas + Combo Gamer,22,Monitores,5899900,3339799
@@ -435,6 +415,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Logitech,103975261,"Diadema Gamer Logitech Astro A50 Gen 5 Lightspeed + Base, Blk",1,Audífonos,2285901,1693260
 2026-12-21,Exito,Marketplace (3P),giftronic04,HP,104054487,Monitor Gamer Hp Omen 27 Pivoteable Base Ajustable,1,Monitores,2099999,799999
 2026-12-21,Exito,Marketplace (3P),merqueclick,Onikuma,104057500,Audifonos Onikuma Diadema Gamer X16 Rosados,1,Audífonos,115000,89900
+2026-12-21,Exito,Marketplace (3P),j9 distribuciones|,Importado,104057522,Diadema Gamer Usb Vibradora,1,Audífonos,189900,123900
 2026-12-21,Exito,Marketplace (3P),jkassem marketplace,LG,104113170,Monitor Gamer Lg 20Mk400h Led 19.5 100V/240V Negro,1,Monitores,791995,659996
 2026-12-21,Exito,Marketplace (3P),janus,Janus,104127486,Computador Gamer Ryzen 5 8600G Ssd 512Gb Ram 16Gb Monitor 22 121632,1,Monitores,14704000,4061720
 2026-12-21,Exito,Marketplace (3P),janus,LG,104127489,Pc Gamer Intel Core I7 12700 Ram 16Gb Ddr4 Ssd 1Tb Monitor 22 Pulgadas 100Hz,22,Monitores,15504000,3988960
@@ -445,12 +426,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),pipe games,Playstation,104127621,The Walking Dead The Telltale Definitive Series Ps4 Fisico,1,Consolas,195000,97990
 2026-12-21,Exito,Marketplace (3P),laptop partes,Corsair,104129353,Diadema Corsair Hs65 Surround Negra,1,Audífonos,390000,309900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,104141016,Control Inalámbrico Dualsense Playstation 5 Azul Estelar,1,Controles,565078,418576
+2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104143138,Assassins Creed Ezio Collection Nintendo Switch Fisico,1,Consolas,149990,119990
 2026-12-21,Exito,Marketplace (3P),films storecol,Nintendo,104143140,Detective Pikachu Returns Nintendo Switch,1,Consolas,209999,169999
-2026-12-21,Exito,Marketplace (3P),topo avarus,Nintendo,104143162,Videojuego Bayonetta 3 Nintendo Switch,1,Consolas,190000,190000
-2026-12-21,Exito,Marketplace (3P),janus,LG,104148873,Monitor Gamer Janus 24.5 Pulgadas Ips 200Hz 1Ms Full | Parlantes,24,Monitores,2296000,527000
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104149247,Mario Party Superstars Nintendo Switch Fisico,1,Consolas,249990,192990
 2026-12-21,Exito,Marketplace (3P),janus,Janus,104152202,Computador Gamer Ryzen 5 5600Gt Ssd 512Gb M.2 Ram 16Gb Monitor 22 121802,1,Monitores,9744000,2470630
 2026-12-21,Exito,Marketplace (3P),janus,Janus,104152236,Computador Gamer Ryzen 7 5700G Ssd 512Gb M.2 Ram 16Gb Monitor 22 121810,1,Monitores,10472000,3145051
+2026-12-21,Exito,Marketplace (3P),nuvi tecno,Yoges,104156451,Base Refrigerante Ps5 Slim Indicador Led Carga Temperatura,1,Consolas,250000,127180
+2026-12-21,Exito,Marketplace (3P),3 tiendas,Yoges,104156470,Base Refrigerante Ps5 Slim Indicador Led Carga Temperatura,1,Consolas,379939,379939
 2026-12-21,Exito,Marketplace (3P),janus,LG,104160850,Computador Gamer Ryzen 7 5700G Ssd 512Gb Ram 16Gb Rgb Monitor 22 Pulgadas 121730,22,Monitores,10472000,3145051
 2026-12-21,Exito,Marketplace (3P),janus,Janus,104160852,Computador Gamer Ryzen 5 8500G Ssd 512Gb Ram 16Gb Rgb Monitor 24G 121629,1,Monitores,15464000,3822040
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Xbox,104160885,Consola Xbox Series S 512Gb Refurbish + Carga Y Juega,1,Consolas,2949000,2449900
@@ -458,7 +440,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Xbox,104160892,Consola Xbox Series S 512 Gb Blanca Refurbish Con 2 Controles,1,Consolas,2949000,2649900
 2026-12-21,Exito,Marketplace (3P),giftronic04,AOC,104162386,Monitor Aoc 27B30h 27' Fhd Ips 100Hz Black,1,Monitores,1099999,554999
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104168001,Pokemon Scarlet Nintendo Switch Fisico,1,Consolas,255000,209990
-2026-12-21,Exito,Marketplace (3P),webcaster,Nintendo,104173115,Consola Nintendo Switch Oled Color Blanco 64 Gb,1,Consolas,2071286,1329900
 2026-12-21,Exito,Marketplace (3P),mega computer colombia,LG,104173372,Monitor Curvo Gamer Lg Ultragear 27 Pulgadas Qhd 180Hz 1Ms Freesync Hdr10 27Gs60qc B Negro,27,Monitores,959900,850000
 2026-12-21,Exito,Marketplace (3P),a4a,LG,104173399,Monitor Gamer Lg 24 Ultragear Ips 165Hz 1Ms Freesync 24Gs50f B Negro,1,Monitores,1200000,439900
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,104175552,Pc Gamer Amd Ryzen 5 5600Gt Ram 16Gb Ssd 1Tb Monitor Fhd 100Hz 22 Pulgadas + Combo Gamer,22,Monitores,5749900,2719799
@@ -481,6 +462,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),ts online,LG,104288508,Monitor Gamer Ultragear Lg 32 Pulgadas 32Gs60qc B Qhd 180Hz 1Ms,32,Monitores,1899900,1068999
 2026-12-21,Exito,Marketplace (3P),29com,LG,104289934,Pc Gamer Amd Ryzen 5 8500G Ram 16Gb Rgb Ddr5 Ssd 512Gb Monitor 22 Pulgadas 100Hz,22,Monitores,4356000,3367000
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104300437,Consola Playstation 5 Slim De Disco Refurbish Con Control Azul Celeste,1,Consolas,5090900,3599900
+2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104300440,Consola Playstation 5 Slim De Disco Refurbish Con Control Blanco,1,Consolas,5090900,3499900
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104300444,Consola Playstation 5 Slim De Disco Refurbish Con Control Blanco Y Control Rojo,1,Consolas,5090900,3849900
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104300449,Consola Playstation 5 Slim De Disco Refurbish Con Control Rojo,1,Consolas,5090900,3599900
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104300451,Consola Playstation 5 Slim De Disco Refurbish Con Dos Controles Blancos,1,Consolas,5090900,3799900
@@ -489,36 +471,30 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,104300590,Pc Gamer Amd Ryzen 5 5600Gt Rtx 3050 6Gb Ram 64 Gb Ssd 1Tb Monitor Fhd 100Hz 22 Pulgadas + Combo Gamer,22,Monitores,7490999,6129799
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302252,Consola Playstation 5 Slim De Disco Con Control Blanco Y Control Azul Celeste,1,Consolas,5669066,4199308
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104302255,Consola Playstation 5 Slim De Disco Con Control Rojo,1,Consolas,5090900,3999900
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302256,Consola Playstation 5 Slim De Disco Con Control Blanco,1,Consolas,5466150,4049000
+2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104302256,Consola Playstation 5 Slim De Disco Con Control Blanco,1,Consolas,5090900,3899900
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104302261,Consola Playstation 5 Slim De Disco Con Control Negro,1,Consolas,5090900,3999900
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104302263,Consola Playstation 5 Slim De Disco Con Control Purpura,1,Consolas,5090900,3999900
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302264,Consola Playstation 5 Slim De Disco Con Dos Controles Blancos Y Base De Carga Doble,1,Consolas,5750843,4259883
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302264,Consola Playstation 5 Slim De Disco Con Dos Controles Blancos Y Base De Carga Doble,1,Estaciones de Carga,5750843,4259883
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302265,Consola Playstation 5 Slim De Disco Con Control Blanco Y Control Purpura,1,Consolas,5669066,4199308
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104302267,Consola Playstation 5 Slim De Disco Con Control Azul Celeste,1,Consolas,5090900,3999900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302268,Consola Playstation 5 Slim De Disco Con Control Blanco Y Control Rojo,1,Consolas,5669844,4199884
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302273,Consola Playstation 5 Slim De Disco Con Dos Controles Blancos,1,Consolas,5669066,4199308
-2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104302278,Consola Playstation 5 Slim De Disco Refurbish Con Control Rojo Y Videojuego Spider Man Miles Morales,1,Consolas,5090900,3799900
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302282,Consola Playstation 5 Slim De Disco Con Control Blanco Y Base De Carga Doble,1,Consolas,6073628,4498983
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302283,Consola Playstation 5 Slim De Disco Con Control Blanco Y Control Rojo + Base De Carga Doble,1,Consolas,5750843,4259883
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302284,Consola Playstation 5 Slim De Disco Con Control Negro Y Videojuego Spider Man Miles Morales,1,Consolas,5737344,4249884
+2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104302282,Consola Playstation 5 Slim De Disco Con Control Blanco Y Base De Carga Doble,1,Estaciones de Carga,5090900,3959900
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104302283,Consola Playstation 5 Slim De Disco Con Control Blanco Y Control Rojo + Base De Carga Doble,1,Estaciones de Carga,5750843,4259883
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304507,Consola Playstation 5 Slim Digital Con Control Morado,1,Consolas,5129116,3799345
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304511,Consola Playstation 5 Slim Digital Con Control Blanco Y Control Negro + Base De Carga,1,Consolas,5465535,4048544
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304511,Consola Playstation 5 Slim Digital Con Control Blanco Y Control Negro + Base De Carga,1,Estaciones de Carga,5465535,4048544
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304515,Consola Playstation 5 Slim Digital Con Control Negro,1,Consolas,5129116,3799345
+2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304517,Consola Playstation 5 Slim Digital Con Control Azul Celeste,1,Consolas,5090900,3799900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304518,Consola Playstation 5 Slim Digital Con Dos Controles Blancos,1,Consolas,5668650,4199000
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304522,Consola Playstation 5 Slim Digital Con Dos Controles Blancos Y Base De Carga,1,Consolas,5480066,4059308
-2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304524,Consola Playstation 5 Slim Digital Refurbish Con Control Morado Y Base De Carga,1,Consolas,5090900,3559900
-2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304526,Consola Playstation 5 Slim Digital Refurbish Con Control Azul Celeste Y Base De Carga,1,Consolas,5090900,3559900
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304522,Consola Playstation 5 Slim Digital Con Dos Controles Blancos Y Base De Carga,1,Estaciones de Carga,5480066,4059308
+2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304524,Consola Playstation 5 Slim Digital Refurbish Con Control Morado Y Base De Carga,1,Estaciones de Carga,5090900,3559900
+2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304526,Consola Playstation 5 Slim Digital Refurbish Con Control Azul Celeste Y Base De Carga,1,Estaciones de Carga,5090900,3559900
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304530,Consola Playstation 5 Slim Digital Refurbish Con Control Rojo,1,Consolas,5090900,3499900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304532,Consola Playstation 5 Slim Digital Con Control Rojo,1,Consolas,5129116,3799345
-2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304536,Consola Playstation 5 Slim Digital Refurbish Con Control Negro,1,Consolas,5090900,3499900
-2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304537,Consola Playstation 5 Slim Digital Refurbish Con Control Morado,1,Consolas,5090900,3499900
-2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304539,Consola Playstation 5 Slim Digital Refurbish Con Control Rojo Y Base De Carga,1,Consolas,5090900,3559900
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104304539,Consola Playstation 5 Slim Digital Refurbish Con Control Rojo Y Base De Carga,1,Estaciones de Carga,5803650,4299000
 2026-12-21,Exito,Marketplace (3P),gamer tecnology,Playstation,104304542,Consola Playstation 5 Slim Digital Refurbish Con Dos Controles Blancos,1,Consolas,5090900,3799900
-2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104324088,Big Buck Hunter Ultimate Trophy Xbox Series X,1,Consolas,75550,65550
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104324089,Bleach Rebirth Of Souls Xbox Series,1,Consolas,169550,146550
-2026-12-21,Exito,Marketplace (3P),simaro co,Playstation,104324093,Big Buck Hunter Ultimate Trophy Playstation 5 Ps5,1,Consolas,75550,65550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104324095,Capcom Fighting Collection 2 Nintendo Switch,1,Consolas,319550,277550
-2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104324109,Doom The Dark Ages Edición Estándar Xbox Series X,1,Consolas,537550,466550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104324121,Dog Man Mission Impawsible Nintendo Switch,1,Consolas,129550,112550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104324124,Little Kitty Big City Nintendo Switch,1,Consolas,79550,68550
 2026-12-21,Exito,Marketplace (3P),simaro co,Playstation,104324132,Monster Hunter Wilds Standard Edition Playstation 5 Ps5,1,Consolas,284550,246550
@@ -528,9 +504,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104324155,Mysims Cozy Bundle Nintendo Switch Edition Nintendo Switch,1,Consolas,244550,212550
 2026-12-21,Exito,Marketplace (3P),simaro co,Playstation,104324159,Pga Tour 2K25 Playstation 5 Ps5,1,Consolas,209550,181550
 2026-12-21,Exito,Marketplace (3P),colventech,Playstation,104324161,Resident Evil 3 Playstation 5 Ps5,1,Consolas,139900,99900
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Xbox,104324164,Sid Meier's Civilization Vii Edición Estándar Xbox Series X / Xbox,1,Consolas,976395,557940
 2026-12-21,Exito,Marketplace (3P),simaro co,Playstation,104324168,Suikoden I & Ii Hd Remaster Playstation 5 Ps5,1,Consolas,284550,246550
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Xbox,104324170,Sid Meier's Civilization Vii Deluxe Edition Xbox Series X / Xbox,1,Consolas,816851,466772
 2026-12-21,Exito,Marketplace (3P),pipe games,Playstation,104324172,The First Berserker Khazan Playstation 5 Ps5,1,Consolas,250000,179990
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104324176,Tales Of Graces F Remastered Nintendo Switch,1,Consolas,75550,65550
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104324180,Split Fiction Xbox Series X,1,Consolas,284550,246550
@@ -540,7 +514,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366593,Consola Playstation 5 Fat De Disco Con Control Azul Celeste,1,Consolas,6206075,4597092
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366596,Consola Playstation 5 Fat De Disco Con Control Azul Celeste,1,Consolas,6206075,4597092
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366599,Consola Playstation 5 Fat De Disco Con Control Blanco,1,Consolas,5666361,4197304
-2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366600,Consola Playstation 5 Fat De Disco Con Control Blanco Y Control Negro + Base De Carga,1,Consolas,6206075,4597092
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366600,Consola Playstation 5 Fat De Disco Con Control Blanco Y Control Negro + Base De Carga,1,Estaciones de Carga,6206075,4597092
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366608,Consola Playstation 5 Fat De Disco Con Control Blanco,1,Consolas,5666361,4197304
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366612,Consola Playstation 5 Fat De Disco Con Control Negro,1,Consolas,5666361,4197304
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366613,Consola Playstation 5 Fat De Disco Con Control Morado,1,Consolas,5666361,4197304
@@ -549,7 +523,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366616,Consola Playstation 5 Fat De Disco Con Control Rojo,1,Consolas,5666361,4197304
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366617,Consola Playstation 5 Fat De Disco Con Dos Controles Blancos,1,Consolas,5666361,4197304
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366621,Consola Playstation 5 Fat De Disco Con Control Morado,1,Consolas,5666361,4197304
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366624,Consola Playstation 5 Fat De Disco Con Dos Controles Blancos + Base De Carga,1,Estaciones de Carga,6206075,4597092
 2026-12-21,Exito,Marketplace (3P),caroshop,Playstation,104366637,Consola Playstation 5 Fat Refurbish De Disco Con Control Blanco,1,Consolas,3999999,2999999
+2026-12-21,Exito,Marketplace (3P),hommely,Playstation,104366668,Consola Playstation 5 Fat Refurbish De Disco Con Dos Controles Blancos,1,Consolas,2975500,2975500
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104366926,Playstation 5 Pro 2Tb,1,Consolas,9313614,6898973
 2026-12-21,Exito,Marketplace (3P),alz market,LG,104435108,Monitor Gamer Acer Nitro 27 Pulgadas Curvo Full Hd 240 Hz Ed270,27,Monitores,1835000,749800
 2026-12-21,Exito,Marketplace (3P),alz market,LG,104435110,Monitor Gamer Acer Nitro 24 Pulgadas Ips Fhd 200 Hz 0.5 Ms Xv240y Pivot,24,Monitores,1159000,529800
@@ -559,14 +535,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),alz market,LG,104435123,Monitor Gamer Acer Nitro Curvo 32 Pulgadas Va Wqhd 180Hz 1Ms Xz322qu,32,Monitores,2131500,1059000
 2026-12-21,Exito,Marketplace (3P),alz market,LG,104435125,Monitor Gamer Acer Nitro 27 Pulgadas Ips Wqhd 180 Hz 0.5 Ms Kgb271u,27,Monitores,1749000,849800
 2026-12-21,Exito,Marketplace (3P),topo avarus,Xbox,104540214,Control Alambrico 8Bitdo Ultimate C Para Xbox Series X S Xbox One Pc Dark Green,1,Consolas,199000,174000
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,104541118,Assassin S Creed Shadows Edición Estándar Xbox Series,1,Consolas,289999,199999
 2026-12-21,Exito,Marketplace (3P),simaro co,Playstation,104541145,Rpg Maker With Playstation 5 Ps5,1,Consolas,311550,270550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104541149,Donkey Kong Country Returns Hd Nintendo Switch,1,Consolas,505550,439550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104541151,Gundam Breaker 4 Launch Edition Nintendo Switch,1,Consolas,300550,260550
 2026-12-21,Exito,Marketplace (3P),simaro co,Playstation,104541156,Gundam Breaker 4 Launch Edition Playstation 5 Ps5,1,Consolas,300550,260550
 2026-12-21,Exito,Marketplace (3P),simaro co,Sceptre,104541281,Monitor Curvo Gamer Sceptre De 24'' Pantalla Led Fullhd De 1080P Hdmi Displayport Vga Altavoces Integrados Color Negro,24,Monitores,1008550,876550
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,104544618,Audífono Diadema Pulse Elite Wireless Headset Playstation Ps5 (Pc/Mac/Mobile) Midnight Black,1,Audífonos,1146373,849165
-2026-12-21,Exito,Marketplace (3P),pipe games,Sony,104544747,Assassin S Creed Shadows Playstation 5,1,Consolas,149990,119990
+2026-12-21,Exito,Marketplace (3P),films storecol,Sony,104544747,Assassin S Creed Shadows Playstation 5,1,Consolas,269999,189999
 2026-12-21,Exito,Marketplace (3P),films storecol,Sony,104544769,Elden Ring Nightreign Playstation 5,1,Consolas,299999,249999
 2026-12-21,Exito,Marketplace (3P),29com,LG,104547297,Pc Gamer Amd Ryzen 7 5700G/ Ram 16Gb/ Ssd 512Gb M.2/ Monitor 22 Pulgadas Fhd,22,Monitores,3340900,2388500
 2026-12-21,Exito,Marketplace (3P),s&n bienes y servicios,Gigabyte,104547464,Monitor Gigabyte 27 Gs27qa Ss Ips Qhd 180Hz 1Ms Color Negro,1,Monitores,1399900,899900
@@ -597,6 +572,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104739258,Super Mario Bros Wonder Nintendo Switch Fisico,1,Consolas,249990,192990
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104739263,Red Dead Redemption Nintendo Switch Fisico,1,Consolas,179990,141990
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104739265,Pikmin 4 Nintendo Switch Fisico,1,Consolas,299000,226990
+2026-12-21,Exito,Marketplace (3P),one pc store,LG,104740116,Pc Gamer Ryzen 7 8700F | Rx 9060Xt 16Gb | 32Gb Ram | 512Gb Ssd | Monitor 27 pulgadas 180Hz,27,Monitores,11799990,7654990
 2026-12-21,Exito,Marketplace (3P),one pc store,LG,104740119,Pc Gamer Ryzen 7 8700F | Rx 9060Xt 16Gb | 16Gb Ram | 512Gb Ssd | Monitor 27 pulgadas 180Hz,27,Monitores,12399900,5854990
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,104740120,Pc Gamer Ryzen 7 8700F | Rx 9060Xt 16Gb | 64Gb Ram Ddr5 | 512Gb Nvme | Monitor 27 pulgadas 180Hz,27,Monitores,15490900,11399990
 2026-12-21,Exito,Marketplace (3P),ts online,LG,104743354,Monitor Lg Ips 24 Pulgadas 120Hz 5Ms 24U411a B,24,Monitores,569900,329900
@@ -625,7 +601,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),yaxa,Microsoft,104758170,Ea Sports College Football 26 Xbox Series X,1,Consolas,118990,114990
 2026-12-21,Exito,Marketplace (3P),pipe games,Sony,104758210,Borderlands 4 Playstation 5,1,Consolas,390000,189990
 2026-12-21,Exito,Marketplace (3P),films storecol,Microsoft,104758216,Borderlands 4 Xbox Series X,1,Consolas,249999,189000
-2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104764267,Videojuego Fc 26 Nintendo Switch 2,1,Consolas,250000,159990
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104765246,Consola Ps5 Slim 1 Tb Version Americana Con 2 Mandos Blancos + Fc 26 Fisico + Cob 6 + Cargador Dobe+ Balon #5,1,Consolas,6342376,4698056
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104765251,Consola Ps5 Slim 1 Tb Version Americana Con 2 Mandos Blancos+Fc 26 +Cargador Dobe+ Balon #5,1,Consolas,6204954,4596262
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104765253,Consola Ps5 Slim 1 Tb Version Americana Con 2 Mandos Blancos + Fc 26 + Gta V + Cargador Dobe+ Balon #5,1,Consolas,6206148,4597146
 2026-12-21,Exito,Marketplace (3P),topo avarus,Nintendo,104767280,Dragon Ball: Sparking! Zero Nintendo Switch,1,Consolas,170000,170000
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,104767290,Octopath Traveler 0 Nintendo Switch,1,Consolas,350000,249990
 2026-12-21,Exito,Marketplace (3P),yaxa,Sony,104767292,Octopath Traveler 0 Playstation 5,1,Consolas,452990,438990
@@ -639,15 +617,15 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),celuco tienda,Jaltech,104785210,Control Compatible Con Play 3 Jaltech Negro Alámbrico,1,Controles,69900,52425
 2026-12-21,Exito,Marketplace (3P),yaxa,LG,104785851,Monitor Lg Ultragear Curvo 27Pulg Freesync,27,Monitores,1042990,1011990
 2026-12-21,Exito,Marketplace (3P),3 tiendas,LG,104806664,Consola Portatil Video Juegos Pantalla 7 Pulgadas Emuladores Controles,1,Consolas,569988,569988
+2026-12-21,Exito,Marketplace (3P),films storecol,Nintendo,104811314,Assassin's Creed The Rebel Collection Nintendo Switch,1,Consolas,109999,89999
 2026-12-21,Exito,Marketplace (3P),yaxa,Asus,104831933,Monitor Gamer Asus Tuf 27 Pulgadas 4K Hdr 160Hz 1Ms Freesync Vg27uq1a,27,Monitores,3099990,3008990
 2026-12-21,Exito,Marketplace (3P),ts online,LG,104835802,Monitor Gigabyte 27 Pulgadas Gs27fa,27,Monitores,799900,499900
 2026-12-21,Exito,Marketplace (3P),yaxa,LG,104835803,Monitor Lg Ultragear 24Pulg Fhd 144Hz 24G411a B Negro,24,Monitores,729990,707990
 2026-12-21,Exito,Marketplace (3P),ts online,LG,104835903,Monitor Aoc 22 Pulgadas Led Full Hd 120Hz 1 Ms Hdmi Y Vga Negro,22,Monitores,599900,235900
 2026-12-21,Exito,Marketplace (3P),yaxa,AOC,104837395,Monitor Gamer Aoc Curvo Sin Marco Fhd 1080P 0.3Ms 280Hz Hdmi Negro,1,Monitores,896990,869990
-2026-12-21,Exito,Marketplace (3P),idagizi,Playstation,104838110,Consola Playstation 5 Slim Digital 825Gb,1,Consolas,4899869,4099000
+2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104838110,Consola Playstation 5 Slim Digital 825Gb,1,Consolas,5385771,3989460
 2026-12-21,Exito,Marketplace (3P),29com,Amd,104839673,Pc Gamer Amd Ryzen 7 5700G Ram 16Gb Ssd 512Gb Monitor 22'' 100Hz Fhd + Combo,22,Monitores,3999916,2417700
 2026-12-21,Exito,Marketplace (3P),29com,Amd,104839679,Pc Gamer Amd Ryzen 7 5700G Ram 32Gb Ssd 512Gb Monitor 22'' 100Hz Fhd + Combo,22,Monitores,6499916,2796800
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,104841186,Control Storm Breaker Xbox Series X S Xbox One,1,Consolas,399999,329999
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104841638,Auriculares Gamer Inalámbricos 800 Pro Hx Y Estación Base Con Dolby Atmos Para Xbox One Xbox Series X|S Color Negro,1,Audífonos,1332550,1158550
 2026-12-21,Exito,Marketplace (3P),films storecol,Rig,104841695,Auriculares Gamer Inalámbricos 800 Pro Hs Y Estación Base Para Ps4 Y Ps5 Color Negro Por,1,Audífonos,599999,399999
 2026-12-21,Exito,Marketplace (3P),mercaquick,Mercaquickempresarial,104845067,Consola R43,1,Consolas,398000,376000
@@ -655,17 +633,10 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Waer,104848107,Retro Consola Portátil R36s Videojuegos,1,Consolas,148774,148774
 2026-12-21,Exito,Marketplace (3P),proveel,Plantronics,104852243,"Audífonos Plantronics Rig 400Hs Stereo 3,5 Multi Plataforma",1,Audífonos,150000,139000
 2026-12-21,Exito,Marketplace (3P),3 tiendas,Tecnohogarjs,104852253,Consola M88 Juegos Play 2,1,Consolas,397150,397150
+2026-12-21,Exito,Marketplace (3P),3 tiendas,Dobe,104866974,Cargador Doble Compatible Control Ps5 Carga Rápida Luz Led,1,Controles,379999,379999
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104867390,Control Inalámbrico Dualsense Edge Colección Midnight Black,1,Controles,1321768,979087
 2026-12-21,Exito,Marketplace (3P),compra online,Xbox,104867542,Control Xbox One Series S/X Heart Breaker Edicion Especial,1,Controles,429900,319900
 2026-12-21,Exito,Marketplace (3P),films storecol,Nintendo,104868588,Mario Rabbids Speaks Of Hope Nintendo Switch,1,Consolas,149999,99999
-2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104872014,Videojuego Metal Gear Solid Δ: Snake Eater Tactical Edition Para Xbox Series,1,Consolas,390550,339550
-2026-12-21,Exito,Marketplace (3P),yaxa,Xbox,104872020,Videojuego Phantom Breaker Battle Grounds Ultima Edición Para Xbox Series,1,Consolas,420990,407990
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,104872032,Videojuego Tom Clancy's Rainbow Six Siege X Elite Edition Para Xbox Series,1,Consolas,129999,89999
-2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104872033,Videojuego Painkiller Para Xbox Series X,1,Consolas,127550,110550
-2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104872040,Videojuego Battle Of Rebels Para Nintendo Switch,1,Consolas,209550,181550
-2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,104872041,Videojuego Mysims Cozy Bundle Edición Estándar Para Xbox Series X,1,Consolas,209550,181550
-2026-12-21,Exito,Marketplace (3P),yaxa,Xbox,104872055,Videojuego Octopath Traveler 0 Para Xbox Series X,1,Consolas,308990,299990
-2026-12-21,Exito,Marketplace (3P),yaxa,Xbox,104872077,Videojuego Daemon X Machina Titanic Scion Limited Edition Para Xbox Series,1,Consolas,600990,582990
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104873378,Consola Nintendo Snes Edición Limitada Clásico 2017,1,Consolas,1138550,989550
 2026-12-21,Exito,Marketplace (3P),janus,LG,104874969,Computador Gamer Ryzen 5 5600Gt/ Ssd 512Gb /Ddr4 32Gb Rgb / Monitor 22 Pulgadas 100Hz,22,Monitores,14968000,3789940
 2026-12-21,Exito,Marketplace (3P),janus,LG,104874972,Computador Gamer Ryzen 5 5600Gt / Ssd 1Tb / 16 Gb Ram / Monitor 22 Pulgadas 100Hz,22,Monitores,10432000,2581910
@@ -675,10 +646,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),yaxa,Nintendo,104881678,Control Inálambrico Powera Nintendo Switch Negro,1,Controles,361990,350990
 2026-12-21,Exito,Marketplace (3P),jd market,Razer,104885385,Audífonos Gamer Razer Kraken Kitty V2 Bt Inalámbricos Rosa Rgb Bluetooth 5.2,1,Audífonos,299900,249900
 2026-12-21,Exito,Marketplace (3P),"p,n compustar",JBL,104885972,Audífonos Gamer Jbl Quantum 910 Inalámbrico Negro,1,Audífonos,1361241,1143900
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,104886257,Videojuego Battlefield 6 Standard Edition Xbox Series X,1,Consolas,319999,269999
-2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,104887654,Videojuego Dinkum Para Nintendo Switch,1,Consolas,75550,65550
 2026-12-21,Exito,Marketplace (3P),janus,LG,104889273,Computador Gamer Ryzen 5 5600Gt /B550m / Ssd 1Tb /Ddr4 16Gb Rgb / Monitor 22 Pulgadas Pulgadas,22,Monitores,14436000,3574870
-2026-12-21,Exito,Marketplace (3P),mercadazo colombia,Audioteck,104892081,Monitor Portátil Gamer 15.6 Full Hd Parlantes Hdmi Y Usb C,1,Monitores,499900,299900
 2026-12-21,Exito,Marketplace (3P),variedades y electrónica de consumo,Lenovo,104892756,Audifonos Lenovo Inalambricos Le302 Color Violeta,1,Audífonos,120000,80000
 2026-12-21,Exito,Marketplace (3P),compra online,LG,104893558,Monitor Gamer 32 Pulgadas Viewsonic Curvo Full Mhd 180Hz 1Ms Vx3218 Pc Mhd,32,Monitores,1699900,986900
 2026-12-21,Exito,Marketplace (3P),compra online,Razer,104908820,"Razer Blackshark V2 Hyperspeed Wireless Audífonos Gamer Inalámbricos Con Thx Audio Espacial, Blanco",1,Audífonos,699900,478900
@@ -707,7 +675,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),janus,LG,104914002,Computador Gamer Ryzen 5 5600Gt/Ssd 512Gb /Ddr4 16Gb/Monitor 22 Pulgadas 100Hz,22,Monitores,10112000,2581910
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Sony,104914152,Consola Playstation 5 Slim Digital 825Gb Fortnite,1,Consolas,5195543,3848550
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,104914480,Control Dualsense Edge Wireless Para Ps5 Blanco,1,Controles,1266539,938177
-2026-12-21,Exito,Marketplace (3P),dprimero,Playstation,104916223,Control Ps5 Dualsense Edición Limitada Maraton Blanco,1,Controles,359900,359900
+2026-12-21,Exito,Marketplace (3P),pipe games,Playstation,104916223,Control Ps5 Dualsense Edición Limitada Maraton Blanco,1,Controles,490000,369990
 2026-12-21,Exito,Marketplace (3P),jd market,Xbox,104920360,Audífonos Diadema Gamer Inalámbrica Logitech G325 Lightspeed Bluetooth Pc/Ps5/Switch/Xbox Lila,1,Audífonos,499900,409900
 2026-12-21,Exito,Marketplace (3P),jd market,Xbox,104920367,Audífonos Diadema Gamer Inalámbrica Logitech G325 Lightspeed Bluetooth Pc/Ps5/Switch/Xbox Negro,1,Audífonos,499900,409900
 2026-12-21,Exito,Marketplace (3P),jd market,Xbox,104920377,Audífonos Diadema Gamer Inalámbrica Logitech G325 Lightspeed Bluetooth Pc/Ps5/Switch/Xbox Blanco,1,Audífonos,499900,409900
@@ -720,7 +688,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),evolutech tbh,Lz Import,104976243,"Control Gamer Bluetooth Q101 Extensible Para Android Ios Windows Ps3 Ps4, Switch",1,Controles,117900,117899
 2026-12-21,Exito,Marketplace (3P),computronic store,Logitech,104979875,Audífonos Diadema Gamer Inalámbrica Logitech G321 Lightspeed Bluetooth Flip To Mute Pc/Ps5/Switch Negro,1,Audífonos,349990,218900
 2026-12-21,Exito,Marketplace (3P),jd market,Logitech,104979879,Audífonos Diadema Gamer Inalámbrica Logitech G321 Lightspeed Bluetooth Flip To Mute Pc/Ps5/Switch Blanco,1,Audífonos,319900,259900
-2026-12-21,Exito,Marketplace (3P),films storecol,Xbox,104991318,"Videojuego Crash Team Rumble Deluxe Xbox One, Xbox Series X",1,Consolas,129999,99999
 2026-12-21,Exito,Marketplace (3P),jd market,LG,104992371,Monitor Gaming Xiaomi G27i 2026 Panel Ips 27 pulgadas Full Hd 1080P Frecuencia 200Hz Respuesta 1Ms Hdr400,27,Monitores,999900,679900
 2026-12-21,Exito,Marketplace (3P),films storecol,Nintendo,104993796,Joy Con Derecho Rojo Nintendo Switch,1,Controles,299999,219999
 2026-12-21,Exito,Marketplace (3P),octechnology colombia,LG,104995899,Monitor Kalley Gamer 32 Pulgadas Pulgadas M32qg Qhd Curvo Negro,32,Monitores,1399900,1049900
@@ -745,7 +712,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),a4a,LG,105054811,Monitor Gamer Curvo Xiaomi 34 Pulgadas Wqhd 180Hz 1Ms G34wqi 2026,34,Monitores,1900000,1139800
 2026-12-21,Exito,Marketplace (3P),alz market,Asus,105055211,Monitor Gamer Asus Tuf Vg249qml5a 24 Pulgadas Ips Fhd 240Hz 0.3Ms Negro,24,Monitores,1249000,669900
 2026-12-21,Exito,Marketplace (3P),one pc store,Power Group,105055251,Pc Gamer Ryzen 7 8700F 3050 6G 16Gb Ddr5 Ssd 1Tb Monitor24,1,Monitores,6199990,5490990
-2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,105066808,Monitor Gamer Olimpo 27 Pulgadas Fhd 180Hz Hdr10 Sistema Pivotable 27M180g,27,Monitores,999900,529900
 2026-12-21,Exito,Marketplace (3P),comercializadora myc technology,LG,105075854,Monitor Acer Nitro Kg240y W342 Ips 24 Pulgadas Full Hd 240Hz 0.5Ms Amd Freesync Premium Hdr10,24,Monitores,950900,587680
 2026-12-21,Exito,Marketplace (3P),one pc store,LG,105075861,Monitor Gigabyte Go27q24g Oled 27 Pulgadas Qhd 240Hz 0.03Ms Freesync Premium G Sync Compatible Displayhdr,27,Monitores,3399990,2127990
 2026-12-21,Exito,Marketplace (3P),one pc store,LG,105075864,Monitor Aoc Q27g4xn Fast Va 27 Pulgadas 2K Qhd 180Hz 0.5Ms Mprt Adaptive Sync Hdr10,27,Monitores,1799990,789990
@@ -771,13 +737,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,105205502,Disgaea Mayhem Deluxe Edition Para Nintendo Switch,1,Consolas,81550,70550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,105205504,Kusan City Of Wolves Para Nintendo Switch,1,Consolas,289550,251550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,105205505,Truxton Extreme Para Nintendo Switch 2,1,Consolas,79550,68550
-2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,105205508,Paw Patrol Dino World Para Xbox Series X,1,Consolas,75550,65550
 2026-12-21,Exito,Marketplace (3P),tecnigo,Jaltech,105208321,Diadema Pro Gamer Dual Inalámbrica,1,Audífonos,189900,161415
 2026-12-21,Exito,Marketplace (3P),"p,n compustar",ROG,105208503,Panel Lateral Simulador De Manejo Gamer Pxn Cb1 Control Box Color Negro Con 30 Botones Programables,1,Controles,616301,517900
 2026-12-21,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Xbox,105208524,Volante Con Pedales Pxn V10 Ultra Pc Ps4 Xbox One Xbox Series Xs,1,Consolas,1565000,1472890
 2026-12-21,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Xbox,105208540,Volante Con Pedales Pxn V10 Pro Pc Ps4 Xbox One Xbox Series Xs Negro,1,Consolas,1395000,1240890
 2026-12-21,Exito,Marketplace (3P),simaro co,Corsair,105221832,Audífonos Gamer Corsair Hs35 V3 Alámbricos Multiplataforma Blancos,1,Audífonos,402550,349550
-2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,105222032,Videojuego Marsupilami 2 Salsa Palombia Para Nintendo Switch,1,Consolas,284550,246550
 2026-12-21,Exito,Marketplace (3P),simaro co,Nintendo,105222047,Orbitals Para Nintendo Switch 2,1,Consolas,390550,339550
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,105240613,Control Para Simulador Agrícola Thrustmaster Simtask Farmstick Para Xbox Series X|S,1,Consolas,1060550,921550
 2026-12-21,Exito,Marketplace (3P),simaro co,Xbox,105240620,Volante De Carreras Thrustmaster T128 Con Pedales Para Xbox Series X|S Xbox One,1,Consolas,1292550,1123550
@@ -790,7 +754,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),octechnology colombia,LG,105328342,Monitor Lg Utragear Oled 2K 240Hz 0.3Ms 27 Pulgadas,27,Monitores,2699900,1989900
 2026-12-21,Exito,Marketplace (3P),merkealo,LG,105329924,Monitor Portatil 15.6 Pulgadas De Viaje Fhd Pantalla Ips,1,Monitores,299900,239900
 2026-12-21,Exito,Marketplace (3P),comercial la cabrera,Xtrike Me,105364730,Audifono Gamer Pc Diadema Iluminado Rgb Xtrike Me Gh 712,1,Audífonos,99000,69900
-2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,105400694,Videojuego Xenoblade Chronicles 2 Nintendo Switch 2 Fisico,1,Consolas,299990,244990
 2026-12-21,Exito,Marketplace (3P),yangol,LG,105400775,Consola De Videojuegos Portátil Mp5 X52 Pantalla Tft 5.1 Pulgadas 3000 Juegos Memoria 8 Gb,1,Consolas,200000,144990
 2026-12-21,Exito,Marketplace (3P),yangol,Mymobile,105400782,Consola De Videojuegos Portátil Mp5 X80 Pro 20000 Juegos En 10 Emuladores Batería 3000 Mah,1,Consolas,305000,249990
 2026-12-21,Exito,Marketplace (3P),mundotex,LG,105400791,Consola De Videojuegos Portátil Mp5 X7 Pantalla Tft 4.3 Pulgadas Memoria 8 Gb 29 Idiomas,1,Consolas,184889,98989
@@ -802,26 +765,26 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),bravephone,Nintendo,105534647,Nintendo Switch 2 Nintendo Switch Sports Resort Bundle,1,Consolas,3500000,2359899
 2026-12-21,Exito,Marketplace (3P),smartbuy_co,LG,105534662,Monitor Gamer Dell 24 Pulgadas Se2426hg Full Hd Ips 240Hz 0.5Ms Freesync Negro,24,Monitores,852900,608900
 2026-12-21,Exito,Marketplace (3P),bravephone,Nintendo,105543351,Consola Nintendo Switch 2 Edición The Legend Of Zelda,1,Consolas,3999900,3169899
+2026-12-21,Exito,Marketplace (3P),kalley,LG,105549796,Monitor Kalley Gamer 27 Pulgadas M27fg20 Fhd Plano Negro,27,Monitores,1299900,599900
 2026-12-21,Exito,Marketplace (3P),smartbuy_co,LG,105564807,Monitor Gamer Aoc 24G50f2 24 Pulgadas Full Hd Ips 180Hz 0.5Ms Hdmi Displayport,24,Monitores,537900,383900
 2026-12-21,Exito,Marketplace (3P),smartbuy_co,LG,105564817,Monitor Gamer Aoc 27G50f2 27 Pulgadas Full Hd Ips 180Hz 0.5Ms Negro,27,Monitores,666900,475900
-2026-12-21,Exito,Marketplace (3P),dprimero,Xbox,105564919,Videojuego Grand Theft Auto Vi Gta 6 Xbox Series X Edición Estándar Versión Usa,1,Consolas,369900,369900
 2026-12-21,Exito,Marketplace (3P),smartbuy_co,LG,105570435,Monitor Gamer Dell 27 Pulgadas Full Hd 240Hz 0.5Ms Ips Freesync Premium Se2726hg,27,Monitores,1010900,721900
 2026-12-21,Exito,Marketplace (3P),smartbuy_co,LG,105575667,Monitor Gamer Curvo Acer Nitro Ed240q 23.6 Pulgadas Full Hd 165Hz 1Ms Um.Ue0aa.007,23,Monitores,824900,588900
 2026-12-21,Exito,Marketplace (3P),dmc distribuidora,LG,105702799,Monitor Gamer Lg Ultragear 32G600a B 32 Curvo Qhd 180Hz 1Ms Va Hdr10 Freesync,1,Monitores,1799900,1249900
 2026-12-21,Exito,Marketplace (3P),pc software soluciones integrales,Sony,105702958,Consola Playstation 5 Slim Ps5 Digital,1,Consolas,3499900,3199900
 2026-12-21,Exito,Marketplace (3P),pipe games,Nintendo,105702973,Consola Nintendo Switch 2 256Gb Bundle Nintendo Switch Sports Resort Y 3 Meses Online,1,Consolas,2999990,2375990
 2026-12-21,Exito,Marketplace (3P),webcaster,Nintendo,105712857,Nintendo Switch 2 Pokémon Pokopia,1,Consolas,3457000,2419900
-2026-12-21,Exito,Directo (1P),Exito,Nintendo,1177544,Videojuego Super Mario Odyssey  Nintendo Switch HACPAAACA,1,Consolas,279000,199900
 2026-12-21,Exito,Marketplace (3P),cambiossystems,Razer,124257016,Audífonos Gamer Razer Blackshark V2 Hyperspeed Inalámbricos Blanco,1,Audífonos,981900,697149
 2026-12-21,Exito,Marketplace (3P),Mastronics Colombia,Sony,124258537,Control Inalambrico Sony Playstation PS5 DualSense Azul Estelar,1,Controles,319900,319900
 2026-12-21,Exito,Marketplace (3P),compra online,Razer,124277081,Diadema Razer Blackshark V2 Hyperspeed Negro,1,Audífonos,699900,699900
+2026-12-21,Exito,Marketplace (3P),More Products,Vta,124282540,Base de Carga para Controles PS5 VTA RGB,1,Estaciones de Carga,109900,99900
 2026-12-21,Exito,Marketplace (3P),Mastronics Colombia,Sony,124327793,Control Playstation PS5 DualSense Morado Galactico,1,Controles,319900,319900
 2026-12-21,Exito,Marketplace (3P),Mastronics Colombia,Nintendo,124347620,Consola Nintendo Switch 2 Negro,1,Consolas,2203900,2203900
 2026-12-21,Exito,Marketplace (3P),TecnoHogarJS,Xbox,124382859,Audífonos Gamer Diadema Auricular Compatible Pc Ps5 Ps4 Xbox,1,Audífonos,189990,124990
 2026-12-21,Exito,Marketplace (3P),Mastronics Colombia,Sony,124383486,Control Inalambrico Sony Playstation PS5 DualSense Chroma Pearl,1,Controles,319900,319900
 2026-12-21,Exito,Marketplace (3P),Mastronics Colombia,Sony,124383565,Control Inalambrico Sony Playstation PS5 DualSense Plata Esterlina,1,Controles,319900,319900
 2026-12-21,Exito,Marketplace (3P),TecnoHogarJS,Tecnohogarjs,124401739,Control Gamer Bluetooth Hall Effect Mecanico Celular Pc,1,Controles,330990,209990
-2026-12-21,Exito,Marketplace (3P),cambiossystems,HP,124401943,Control Inalámbrico Redragon Wargrip G831 Ps5 Y Pc Base De Carga Efecto Hall Touchpad Y 3 D Pads,1,Controles,302900,302900
+2026-12-21,Exito,Marketplace (3P),cambiossystems,HP,124401943,Control Inalámbrico Redragon Wargrip G831 Ps5 Y Pc Base De Carga Efecto Hall Touchpad Y 3 D Pads,1,Estaciones de Carga,302900,302900
 2026-12-21,Exito,Marketplace (3P),29com,HP,124401945,Control Inalámbrico Redragon Kaiser G832 Ps5 Y Pc Joysticks Efecto Hall Luces Rgb Touchpad Y Macros,1,Controles,300000,272000
 2026-12-21,Exito,Marketplace (3P),Estilo Net,Playstation,124481211,Control PlayStation Para PS5 Dualsense Edición Limitada de Maraton Blanco - Verde,1,Controles,769900,629900
 2026-12-21,Exito,Marketplace (3P),Estilo Net,Playstation,124481212,Control Playstation Para PS5 Dualsense HYPERPOP Techno Rojo,1,Controles,659900,549900
@@ -838,21 +801,17 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Marketplace (3P),Estilo Net,Play Station,124485382,Control Inalámbrico DualSense para PS5 Rojo,1,Controles,699000,480000
 2026-12-21,Exito,Marketplace (3P),Estilo Net,A.H.Robins,124485392,Control Inalámbrico DualSense para PS5 Azul Rey,1,Controles,699000,480000
 2026-12-21,Exito,Marketplace (3P),Estilo Net,Play Station,124485393,Control Inalámbrico DualSense para PS5 Azul,1,Controles,699000,480000
-2026-12-21,Exito,Marketplace (3P),tecomarket,LG,124487590,Monitor gamer AOC 27G4H 27 pulgadas IPS Full HD 200Hz HDMI DisplayPort,27,Monitores,754243,628536
 2026-12-21,Exito,Marketplace (3P),a3mobiles,Vidvie,124492489,Audífonos Gamer VIDVIE Bluetooth Inalámbricos,1,Audífonos,232604,232604
-2026-12-21,Exito,Directo (1P),Exito,Nintendo,1445467,Videojuego Super Mario RPG  Nintendo Switch HACPADFJ,1,Consolas,269000,189900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Xbox,3002159,Consola Xbox Series S  512 GB Blanco Control Inalambrico,1,Consolas,5015677,3715316
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,3002189,Control Ps5 Inalambrico Dualsense 3005753 Blanco,1,Controles,471943,349587
 2026-12-21,Exito,Directo (1P),Exito,Xbox,3003968,Control Multi Consola Inalámbrico Qau00001 Azul,1,Consolas,352900,352900
 2026-12-21,Exito,Marketplace (3P),caroshop,Xbox,3003969,Control Series Blanco Xbox Qas00001,1,Controles,399999,340000
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Xbox,3321761,Consola Xbox Series S  512 GB,1,Consolas,4453054,3298558
 2026-12-21,Exito,Directo (1P),Exito,Xbox,3468546,Control Multi Consola Inalámbrico Qau00068 Púrpura,1,Consolas,352900,352900
-2026-12-21,Exito,Directo (1P),Exito,Nintendo,3473692,Videojuego Super Mario Bros Wonder Nintendo Switch HACPAQMXA,1,Consolas,239000,159900
-2026-12-21,Exito,Directo (1P),Exito,Playstation,3481546,Base De Carga Ps5 Dualsense Sin Ref Blanco Y Negro,1,Controles,129900,99900
+2026-12-21,Exito,Directo (1P),Exito,Playstation,3481546,Base De Carga Ps5 Dualsense Sin Ref Blanco Y Negro,1,Estaciones de Carga,129900,99900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,3525671,Control Ps5 Dualsense  SIN REF Midight Black,1,Controles,520519,385569
 2026-12-21,Exito,Marketplace (3P),films storecol,Playstation,3525673,Control Ps5 Dualsense Cfizct1w Blanco,1,Controles,349999,210000
 2026-12-21,Exito,Marketplace (3P),giftronic04,LG,3559457,Monitor gamer HP Omen 27 27 pulgadas IPS  Negro 165 Hz Omen 27,27,Monitores,1499899,796989
-2026-12-21,Exito,Directo (1P),Exito,Nintendo,3578859,Videojuego Luigis Mansion2 Nintendo Switch Hacpbanra,1,Consolas,279000,189900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Playstation,3627517,Control Ps5 Dualsense Fortnite  Dualsense Fortnite Azul,1,Controles,1290191,955697
 2026-12-21,Exito,Directo (1P),Exito,Nintendo,3688543,Juegos Super Mario Nintendo Switch HACPA7HLA,1,Consolas,279000,199900
 2026-12-21,Exito,Marketplace (3P),magic marketplace,Nintendo,3706684,Controles Nintendo Switch Pro Controller De Nintendo 2 Beeafsska Negro,1,Controles,1847046,1368182
@@ -866,7 +825,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Exito,Directo (1P),Exito,Nintendo,3756048,Video Juegos Juego Fisico Nintendo Switch Nlspalzlb,1,Consolas,359900,259900
 2026-12-21,Exito,Directo (1P),Exito,Nintendo,3756049,Video Juegos Juego Fisico Nintendo Switch HLCPALZLA,1,Consolas,279000,199900
 2026-12-21,Exito,Directo (1P),Exito,Microsoft,3757810,Control Inalambrico Microsoft Xbox Series S|X Storm Breaker Blanco,1,Consolas,461900,461900
-2026-12-21,Exito,Directo (1P),Exito,Nintendo,3772329,Videojuego De Acción Con Vehículos Nintendo Switch Beepaaaba,1,Consolas,359900,199000
 2026-12-21,Exito,Directo (1P),Exito,Nintendo,3787322,Consola Nintendo Switch  64 GB Negro,1,Consolas,1799900,1499900
 2026-12-21,Exito,Directo (1P),Exito,Asus,3806809,Monitor gamer ASUS ROG STRIX 27 pulgadas IPS Plano negro 255 Hz XG27ACMES,27,Monitores,1492900,1194320
 2026-12-21,Exito,Directo (1P),Exito,Asus,3806812,Monitor gamer ASUS TUF GAMING 27 pulgadas IPS Plano negro 240 Hz VG279QML5A,27,Monitores,1028900,740808
@@ -900,13 +858,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),P & N Compustar Ltda,Redragon,119896584,Diadema Gamer H120 Ares 3.5 Mm Pc,1,Audífonos,67425,58630
 2026-12-21,Falabella,Marketplace (3P),52 Bits,Kotion Each,119907816,Audifono Diadema Gamer Kotion G9000 Rojo,1,Audífonos,122000,79900
 2026-12-21,Falabella,Marketplace (3P),52 Bits,Kotion Each,119907876,Audifono Diadema Gamer Kotion G9000 Azul,1,Audífonos,122000,98900
-2026-12-21,Falabella,Marketplace (3P),Exonica Sas,Zer,121180256,DIADEMA GAMER RETROILUMINADA RGB PROFESIONAL 7.1 USB 360º,1,Audífonos,290302,223309
-2026-12-21,Falabella,Marketplace (3P),Exonica Sas,Zer,121180662,DIADEMA GAMER USB LED 35M CONVERTIDOR UN JACK RGB.,1,Audífonos,92625,71250
 2026-12-21,Falabella,Marketplace (3P),P & N Compustar Ltda,Redragon,121316357,Diadema Gamer H320rgb Lamia2 Rgb Negro,1,Audífonos,178654,155351
-2026-12-21,Falabella,Marketplace (3P),Proveel,Logitech,121669373,Diadema Gamer G935 Inalámbrica 7.1 Rgb Lightsync,1,Audífonos,779900,779900
 2026-12-21,Falabella,Marketplace (3P),Isi Shop,LG,122305209,MONITOR 238 IPS FHD 24MP400-B HDMI,1,Monitores,900000,705900
 2026-12-21,Falabella,Marketplace (3P),Isi Shop,Samsung,122306846,Monitor Ls22a33anhlxzl 22 Pulg Led Negro Plano,22,Monitores,700000,609900
 2026-12-21,Falabella,Marketplace (3P),Isi Shop,LG,122307715,MONITOR 27 27MP400-B - FHD - VGA - HDMI - 75HZ - 5MS,1,Monitores,1200000,909900
+2026-12-21,Falabella,Marketplace (3P),Homecenter,Monster,122381907,Audífonos Gamer 7.1 Diadema RGB USB,1,Audífonos,299900,191900
 2026-12-21,Falabella,Marketplace (3P),E-brands,Startec,122485520,Audífonos Gamer ST-G5 Negro,1,Audífonos,149900,149900
 2026-12-21,Falabella,Marketplace (3P),Tienda Dingo,Sony,123198556,Control inalámbrico dualsense - playstation 5.,1,Controles,690000,399990
 2026-12-21,Falabella,Marketplace (3P),Tienda Dingo,Microsoft,123238754,Halo the master chief collection - xbox one,1,Consolas,490360,349990
@@ -935,7 +891,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Global Ventas,Magnux Company,128337875,Monitor Gamer Monitor Pc Led,1,Monitores,399900,399900
 2026-12-21,Falabella,Marketplace (3P),Dayoshop,Dayoshop,128470410,Audífonos Earbuds Tws M41 Bt 5.3 Gamer Portable Pantalla Led,1,Audífonos,116000,57900
 2026-12-21,Falabella,Marketplace (3P),More Products,Vta,128965661,Audífonos Over Ear Diseño Plegable,1,Audífonos,109900,69900
-2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,129439383,Audífonos Deportivos Inalámbricos Xt80 Bluetooth 5.4 original,1,Audífonos,175990,139990
 2026-12-21,Falabella,Marketplace (3P),Rxggames,Sony,129502960,Control PlayStation 5 Starlight Blue Ps5.,1,Controles,399900,329900
 2026-12-21,Falabella,Marketplace (3P),Rxggames,Sony,129512317,Control PlayStation 5 Cosmic Red PS5.,1,Controles,399900,329900
 2026-12-21,Falabella,Marketplace (3P),Rxggames,Sony,129512370,Control PlayStation 5 Galactic Purple PS5.,1,Controles,399900,309900
@@ -951,7 +906,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Dprimero,Sony,131876735,Control inalámbrico DualSense PS5 Midnight Black Americano,1,Controles,299900,249900
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,Acer,132226037,MONITOR GAMER CURVE ED270 27 Full HD - VA - 280HZ - 1MS - AMD FREESYNC - HDR10,1,Monitores,1800000,899900
 2026-12-21,Falabella,Marketplace (3P),Pda Store Colombia,JBL,132270724,Diadema Quantum 100,1,Audífonos,269900,189000
-2026-12-21,Falabella,Marketplace (3P),Exonica Sas,Zer,132345369,DIADEMA GAMER USB CON ILUMINACIÓN RGB SONIDO ESTEREO 3D,1,Audífonos,249587,191990
 2026-12-21,Falabella,Marketplace (3P),Aquishopco,Microsoft,133239533,Control Joystick Xbox - Xbox 360 - Control para PC,1,Controles,134900,79900
 2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Xbox,133396922,Control Ultimate C Wired Para Xboxpc Efecto Hall,1,Controles,269900,199900
 2026-12-21,Falabella,Marketplace (3P),Isi Shop,Asus,133902896,MONITOR LED 27″ IPS FHD 1ms-100Hz SLIM,27,Monitores,1200000,856900
@@ -969,43 +923,39 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Compra Tecnología,LG,138731173,Monitor digital A27I 27 Pulgadas_.,1,Monitores,899900,449900
 2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,138822336,Audífonos inalámbricos Xt80 ia,1,Audífonos,175990,139990
 2026-12-21,Falabella,Marketplace (3P),Janus Ltda,Janus,138822766,Monitor Gamer 27 200Hz 1Ms Rgb Altura Ajustable FreesyncG-Sync,1,Monitores,1492000,587000
-2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,138822792,Audifonos de iphone combo Xt80 y X4 de conduccion osea,1,Audífonos,350000,299990
 2026-12-21,Falabella,Marketplace (3P),Castor Data,HP,138890332,Monitor gamer omen 27 pivoteable base ajustable,1,Monitores,1401961,899900
 2026-12-21,Falabella,Marketplace (3P),Tecnoplaza Colombia Sas,Logitech,138930824,Audífonos Gamer Inalámbricos G Series G733 Lila Rgb,1,Audífonos,776000,669000
 2026-12-21,Falabella,Marketplace (3P),Rxggames,Xbox,139010467,Consola Series X 1TB Digital,1,Consolas,4999900,4349900
-2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,139479477,Audifonos inalambricos xt80 con gancho en oreja,1,Audífonos,175990,139990
-2026-12-21,Falabella,Marketplace (3P),Essentia Sas,Neotek,139614270,Audífonos Gaming A60L RGB Súper Bajos y Comodidad Total,1,Audífonos,129900,70900
 2026-12-21,Falabella,Marketplace (3P),Essentia Sas,Neotek,139614305,Headset Gamer A60L con RGB y Bajos Reforzados para Gamers Pro,1,Audífonos,129900,70900
-2026-12-21,Falabella,Marketplace (3P),Essentia Sas,Neotek,139614307,Diadema Gamer A60L RGB Potencia en Sonido y Estilo,1,Audífonos,129900,70900
 2026-12-21,Falabella,Marketplace (3P),Essentia Sas,Neotek,139657497,Audífonos LY806 Sonido Envolvente y Ajuste Perfecto,1,Audífonos,89900,69900
 2026-12-21,Falabella,Marketplace (3P),Essentia Sas,Neotek,139666495,Audífonos Gamer LY806 Sonido Premium y Diseño Elegante,1,Audífonos,89900,69900
-2026-12-21,Falabella,Marketplace (3P),Essentia Sas,Neotek,139666496,Diadema Gamer LY806 Negro Sonido Súper Bajos y Comodidad,1,Audífonos,89900,69900
-2026-12-21,Falabella,Marketplace (3P),Essentia Sas,Neotek,139666506,Diadema Gamer LY806 Comodidad Estilo y Alta Calidad de Sonido,1,Audífonos,89900,69900
 2026-12-21,Falabella,Marketplace (3P),Exonica Sas,Zer,139695960,DIADEMA ROSADA HAVIT MICRO SD-RADIO FM BLUETOOTH INALÁMBRICA,1,Audífonos,162047,124651
-2026-12-21,Falabella,Marketplace (3P),Exonica Sas,Zer,139748970,AUDIFONOS DIADEMAS BLUETOOTH CONTRARUIDO 35MM 24GHZ PURPURA MORADO,1,Monitores,95188,73221
+2026-12-21,Falabella,Marketplace (3P),Exonica Sas,Zer,139748970,AUDIFONOS DIADEMAS BLUETOOTH CONTRARUIDO 35MM 24GHZ PURPURA MORADO,1,Audífonos,95188,73221
 2026-12-21,Falabella,Marketplace (3P),Janus Ltda,Janus,139923550,Monitor Gamer 24.5 IPS 200Hz 1ms,1,Monitores,1148000,399000
 2026-12-21,Falabella,Marketplace (3P),All For All,LG,140112722,Monitor Gamer Nitro 27 Pulgadas Curvo Full HD 240 Hz ED270,27,Monitores,1600000,1600000
 2026-12-21,Falabella,Marketplace (3P),Ingesoft Mn Sas,AOC,140139723,MONITOR 27B30 27 IPS 120Hz 1Ms HDMI / VGA,1,Monitores,590000,479000
 2026-12-21,Falabella,Marketplace (3P),Ingesoft Mn Sas,AOC,140142029,"MONITOR 24B30H2 23.8"" 120 Hz 1Ms FHD HDMI/VGA",23,Monitores,430000,430000
 2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,140158302,Audífonos Xt80 negros,1,Audífonos,175990,139990
-2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,140158356,Audifonos inalambricos xt80 con gancho en oreja original,1,Audífonos,175990,139990
 2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,140158904,Audifonos Xt80 Inalámbricos bluetooth 5.4,1,Audífonos,175990,139990
-2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,140158947,Audífonos inalámbricos Xt80 en combo dos unidades,1,Audífonos,350000,299990
 2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,140159378,Audífonos Inalámbricos Bluetooth combo Xt80 y X4 conduccion osea,1,Audífonos,399990,299990
 2026-12-21,Falabella,Marketplace (3P),Giftronic,AOC,140215367,Monitor FHD 215 100Hz Black,1,Monitores,649999,328900
-2026-12-21,Falabella,Marketplace (3P),Hometly,Lenovo,140218720,Audifonos Inalambricos Bluetooth Livepods xt80 NEGRO 5.4,1,Audífonos,175990,140000
 2026-12-21,Falabella,Marketplace (3P),Ts Online,AOC,140243249,Monitor 22″ Led 120Hz Full HD Freesync 22B2HM2,22,Monitores,899900,260900
-2026-12-21,Falabella,Marketplace (3P),Giftronic,AOC,140264431,Monitor 27B30H 27 FHD IPS 100Hz Black,1,Monitores,1099999,520800
 2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,140475773,Audifonos In Ear Zs10 Pro 2 Con Swtich 4 Firmas De Sonido CON MIC,1,Audífonos,269900,189900
 2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,140475901,Audifonos In Ear Zs10 Pro 2 Con Swtich 4 Firmas De Sonido SIN MIC,1,Audífonos,269900,189900
+2026-12-21,Falabella,Marketplace (3P),Homecenter,Sades,140598656,Audífonos Gamer Dpower Sa-722 Azul,1,Audífonos,85900,85900
+2026-12-21,Falabella,Marketplace (3P),Homecenter,Sades,140598658,Audífonos Gamer Mpower Sa-723 Azul,1,Audífonos,95900,95900
+2026-12-21,Falabella,Marketplace (3P),Homecenter,Sades,140598660,Audífonos Gamer Spirits Sa-721 Azul,1,Audífonos,73900,73900
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,Asus,140638235,MONITOR GAMER TUF VG249QL3A 24” - FULL HD - 180Hz - 1ms - Fast IPS - PIVOT - AMD FREESYNC,1,Monitores,1400000,648900
 2026-12-21,Falabella,Marketplace (3P),All For All,LG,140671925,Monitor 24B30H2 24 Pulgadas 120Hz Full HD Freesync 1ms,24,Monitores,599900,599900
+2026-12-21,Falabella,Marketplace (3P),Isi Shop,Asus,140678302,Monitor TUF Gaming 24 pulgadas (23.8 pulgadas visibles) FHD 180Hz,24,Monitores,1200000,999900
 2026-12-21,Falabella,Marketplace (3P),Isi Shop,Asus,140679905,"Monitor TUF Gaming 27 pulgadas Full HD (1920 x 1080), 180 Hz",27,Monitores,1500000,1200000
 2026-12-21,Falabella,Marketplace (3P),Homecenter,Bowmann,141064999,Monitor 24' Led Fhd Ips 100hz Pantalla Gamer Slim Sin Bordes,1,Monitores,499900,307900
+2026-12-21,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,141234954,"Monitor Curved Gaming G34WQi 34"" WQHD 3440x1440 180hz Para PC",34,Monitores,2450000,1220000
 2026-12-21,Falabella,Marketplace (3P),Alavista,Hyperx,141495624,Audifonos Cloud III Wireless Negro,1,Audífonos,799900,799900
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,Asus,142078187,"MONITOR TUF GAMING VG27AQZ1A – 27 pulgadas WQHD (2560 x 1440), IPS, 170Hz, 1ms MPRT, G-SYNC, HDR 10",27,Monitores,2000000,949000
 2026-12-21,Falabella,Marketplace (3P),Dprimero,Xbox,142571412,Diadema inalámbrica On Ear Series Series Negro,1,Audífonos,579900,579900
 2026-12-21,Falabella,Marketplace (3P),Tecnoplaza Colombia Sas,LG,142670292,Monitor Gamer UltraGear 32” 32GS60QC-B QHD 180Hz 1ms,1,Monitores,2000000,1129900
+2026-12-21,Falabella,Marketplace (3P),P & N Compustar Ltda,Redragon,142815461,Diadema CRONUS H211W-RGB Blanco,1,Audífonos,82700,71900
 2026-12-21,Falabella,Marketplace (3P),P & N Compustar Ltda,Redragon,142815617,Diadema Cronus H211-Rgb Negro,1,Audífonos,86900,74900
 2026-12-21,Falabella,Marketplace (3P),Dprimero,Playstation,142931576,Control inalámbrico DualSense PS5 Chroma Teal,1,Controles,319900,319900
 2026-12-21,Falabella,Marketplace (3P),Dprimero,Playstation,142931687,Control inalámbrico DualSense PS5 Chroma Indigo,1,Controles,319900,319900
@@ -1024,25 +974,21 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),All For All,LG,143828069,Monitor Gamer Nitro Curvo 32 Pulgadas VA WQHD 180Hz 1Ms XZ322QU,32,Monitores,2000000,2000000
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,Acer,143931755,"MONITOR GAMER NITRO XZ322QU V3 - 31.5"" - 2K WQHD 2560X1440 - 180HZ - 1MS - VA - CURVO 1500R",31,Monitores,3460000,1309900
 2026-12-21,Falabella,Marketplace (3P),29 Com Sas,Benq,143932196,MONITOR GAMER EX2510S 24.5 FHD 165HZ 1MS,1,Monitores,2990900,1320900
-2026-12-21,Falabella,Marketplace (3P),29 Com Sas,LG,143933722,MONITOR 26WQ500 25.7 PLANO 75HZ 5MS ULTRAWIDE,1,Monitores,1149000,1080850
 2026-12-21,Falabella,Marketplace (3P),29 Com Sas,LG,143951413,MONITOR 24GL600F-B 24.0 PLANO 144HZ 1MS,1,Monitores,1299000,1160000
 2026-12-21,Falabella,Marketplace (3P),Technology Check Sas,Razer,144034189,Audífonos Diadema Gamer Blackshark V2 X Sonido 7.1 Verde,1,Audífonos,229900,229900
 2026-12-21,Falabella,Marketplace (3P),Tecnigo,Jaltech,144062130,AUDÍFONOS GAMER DIADEMA TECH RGB -X26,1,Audífonos,125900,94425
 2026-12-21,Falabella,Marketplace (3P),Ingesoft Mn Sas,AOC,144236372,MONITOR IPS 27” 27G4H GAMING 1920x1080 0.3Ms 200HZ 1.HDM/ 1.DP FHD,1,Monitores,774000,699000
+2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,144294923,Modulo Bluetooth Az09 +audifonos Castor Con Cable,1,Audífonos,190900,167900
 2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,144294927,Modulo Bluetooth Az09 +audifonos Zsn Pro Con Cable,1,Audífonos,209900,170900
 2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,144294931,Modulo Bluetooth Az09 +audifonos Edx Pro Con Cable,1,Audífonos,175900,137900
 2026-12-21,Falabella,Marketplace (3P),Exonica Sas,Xbox,144312710,DIADEMA AUDIFONOS GAMER RGB PROFESIONAL 35MM Y USB XBOX PC PS5,1,Audífonos,155940,119953
 2026-12-21,Falabella,Marketplace (3P),Ap Computadores Sas,Primus,144530562,Audífonos Gamer ARCUS300S Inalámbricos Bluetooth,1,Audífonos,169900,141900
 2026-12-21,Falabella,Marketplace (3P),Ap Computadores Sas,Primus,144530792,Audífonos Gamer ARCUS90T,1,Audífonos,149900,90400
-2026-12-21,Falabella,Marketplace (3P),Asmtechnology,Dobe,144586531,Base De Carga Doble Compatible Con Controles Ps5,1,Consolas,84900,69900
+2026-12-21,Falabella,Marketplace (3P),Asmtechnology,Dobe,144586531,Base De Carga Doble Compatible Con Controles Ps5,1,Estaciones de Carga,84900,69900
 2026-12-21,Falabella,Marketplace (3P),Tecnohogarjs,Xbox,144610697,Audifonos Gamer G9000 Each Con Luces Led Play Pc Xbox,1,Audífonos,194990,106990
 2026-12-21,Falabella,Marketplace (3P),Ap Computadores Sas,LG,144656289,Monitor Curvo Gamer UltraGear 27GS60QC-B 27” QHD 180Hz 1ms,1,Monitores,1369900,1152900
 2026-12-21,Falabella,Marketplace (3P),Rxggames,Sony,144964113,Control PlayStation 5 Chroma Teal PS5.,1,Controles,499900,339900
-2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,145256222,Audifonos Bluetooth 5.4 Sora Con Cancelación De Ruido,1,Audífonos,149900,118900
 2026-12-21,Falabella,Marketplace (3P),Compra Tecnología,Xiaomi,145621019,Monitor Gamer Curvo G34WQi 34 UltraWide QHD 180Hz FreeSync,1,Monitores,1999900,1229900
-2026-12-21,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Fly,145674571,Audífonos Diadema Bluetooth RGB Orejas Gato,1,Audífonos,124900,89900
-2026-12-21,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Fly,145675041,Audífonos Diadema Bluetooth RGB Orejas Gato,1,Audífonos,124900,89900
-2026-12-21,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Fly,145675432,Audífonos Diadema Bluetooth RGB Orejas Gato,1,Audífonos,124900,89900
 2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,145745580,Modulo Bluetooth Az10 + Audifonos Edx Pro Con Cable,1,Audífonos,219900,159900
 2026-12-21,Falabella,Marketplace (3P),Silver Shopping,Kz,145745619,Modulo Bluetooth Az10 + Audifonos Castor Con Cable,1,Audífonos,219900,176900
 2026-12-21,Falabella,Marketplace (3P),Ingesoft Mn Sas,AOC,145802156,MONITOR IPS 215” 22B35HM 1920x1080 1Ms 120HZ HDMI FHD,1,Monitores,328000,315000
@@ -1063,7 +1009,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Proveel,Dahua,147986640,Monitor 24 lm24-a200y 100hz 4ms Full Hd hdmi-vga,1,Monitores,389900,389900
 2026-12-21,Falabella,Marketplace (3P),Dmc Distribuidora,LG,148209344,Monitor 24pulg Fhd 120ghz 24U411A-B Negro,24,Monitores,699900,519990
 2026-12-21,Falabella,Marketplace (3P),Inteco Mc Sas,Samsung,148209432,MONITOR 27 Curvo LS27D390GANXZA FHD 100Hz HDMIVGA,1,Monitores,859900,729900
-2026-12-21,Falabella,Marketplace (3P),Neobyte,AOC,148588665,"Monitor Portátil 15.6 Ips, Altavoces, Usb C, Mini Hdmi",1,Monitores,494900,289900
 2026-12-21,Falabella,Marketplace (3P),Kmsystems,LG,149093077,Monitor 22U401A-B 22 Full Hd 1ms 100hz Hdmi,1,Monitores,999999,299999
 2026-12-21,Falabella,Marketplace (3P),Magic Confort,American Generics,149451006,Audífonos Gamer G2000 Sonido Potente y Diseño Ergonómico,1,Audífonos,179900,122900
 2026-12-21,Falabella,Marketplace (3P),Lapto Partes,Asus,149740561,Monitor Ips 24.5 Va259hga,1,Monitores,690000,599900
@@ -1071,7 +1016,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Castor Data,Trust,150075392,"Audifono Diadema Gxt 415 Zirox Negra Gamer 3,5mm",1,Audífonos,106916,86900
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,Acer,150236285,"MONITOR GAMER KA242Y 24"" - FULL HD 1920×1080 - 144Hz - PANEL IPS - 1MS VRB - HDMI",24,Monitores,1050999,355900
 2026-12-21,Falabella,Marketplace (3P),Hometec Store,Xiaomi,150359968,Monitor A24i 24 Ips 100hz Color Negro Negro,1,Monitores,599900,452900
-2026-12-21,Falabella,Marketplace (3P),One Pc Gamer,Compumax,150414490,MONITOR GAMER INFINITY SERIES 24 FULL HD - 144HZ - PANEL IPS - AMD FREESYNC - PARLANTES,1,Monitores,699900,345900
 2026-12-21,Falabella,Marketplace (3P),Giftronic,AOC,150550939,Monitor 22B35HM23 Plano 215 LED Full HD 120Hz Negro,1,Monitores,649999,292999
 2026-12-21,Falabella,Marketplace (3P),One Pc Gamer,Acer,150573873,"MONITOR KA242Y 24"" 144HZ 1MS FHD - IPS VISION CARE - FREESYNC",24,Monitores,785000,354900
 2026-12-21,Falabella,Marketplace (3P),Ts Online,LG,150640576,Monitor 24 IPS 120Hz tecnología AMD FreeSync™ 24U411 Full HD,1,Monitores,799900,389900
@@ -1102,13 +1046,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,Acer,152408431,MONITOR GAMER NITRO KG240Y 24” FHD IPS 180Hz 1ms HDMI + DisplayPort,1,Monitores,1598000,547900
 2026-12-21,Falabella,Marketplace (3P),Jpl Tecnologia Sas,LG,152418879,MONITOR 23.8” 24U411A-B IPS -Full HD -HDMI -120Hz -3 AÑOS DE GARANTIA,1,Monitores,1000000,439000
 2026-12-21,Falabella,Marketplace (3P),Giftronic,Asus,152562564,Monitor VA27EHF 27 pulgadas IPS Full HD 100Hz 1ms Negro,27,Monitores,999999,503999
-2026-12-21,Falabella,Marketplace (3P),Idagizi,Microsoft,152725058,"Consola Xbox Series S 512GB SSD, Robot White (Blanco), 120 FPS, 1440p, Digital - Xbox",1,Consolas,4000000,2899999
 2026-12-21,Falabella,Marketplace (3P),Giftronic,LG,152727965,Monitor 24B35H3 24 Pulgadas Full HD - ¡Fluidez de 120Hz!,24,Monitores,699999,351999
 2026-12-21,Falabella,Marketplace (3P),Tecnoprinter De Occidente,LG,152843722,Monitor Ips 22 Fhd 100hz 22u401a Negro,1,Monitores,419000,419000
 2026-12-21,Falabella,Marketplace (3P),Alz Market,Asus,152888677,Monitor 27 2K QHD 0.3ms 210Hz VG27AQ5A,1,Monitores,1721900,1048900
 2026-12-21,Falabella,Marketplace (3P),Teratech Sas,Acer,153072482,Monitor Gamer Nitro KG270 180Hz 1ms FHD,1,Monitores,945000,945000
 2026-12-21,Falabella,Marketplace (3P),Center System,AOC,153077026,27B35H3 27 Casual Gaming Monitor,1,Monitores,448840,385900
 2026-12-21,Falabella,Marketplace (3P),Comprando Ando,LG,153091700,Monitor A27i 27” Full HD IPS 100Hz HDR10 Diseño Delgado Negro,1,Monitores,549900,419900
+2026-12-21,Falabella,Marketplace (3P),Giftronic,Samsung,153471506,Monitor LED 22″ Full HD 120Hz 22F310EAN Potencia y Fluidez.,22,Monitores,639999,315999
 2026-12-21,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Samsung,153486032,Monitor 27 LS27F320GANXZA Full HD IPS 100Hz HDMI Plano,1,Monitores,799900,549900
 2026-12-21,Falabella,Marketplace (3P),Rxggames,Sony,153487964,Control PlayStation 5 Chroma Indigo PS5.,1,Controles,499900,329900
 2026-12-21,Falabella,Marketplace (3P),Haru Group,Sony,153526737,Control PS5 DualSense - Blanco,1,Controles,499900,339900
@@ -1136,10 +1080,12 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Pixel Tech Colombia,Asus,155091090,Monitor 24 Pulgadas VA249QGS - Pivote,24,Monitores,2000000,795000
 2026-12-21,Falabella,Marketplace (3P),Ecommerce Innova,Xbox,155091266,Monitor Portatil Mb16ah Full Hd Mac Xbox Ps4 Windows,1,Consolas,1256400,998900
 2026-12-21,Falabella,Marketplace (3P),Dprimero,Playstation,155099364,"Control inalámbrico DualSense Ready para PC, Mac y PS5 Midnight Black Americano",1,Controles,299900,249900
+2026-12-21,Falabella,Marketplace (3P),Videojuegosjj Online,Sony,155148482,Consola PS5 Slim 1TB + 2 Controles + FC 26 Físico + Astro Bot Digital + Cargador DOBE,1,Consolas,4500000,4500000
 2026-12-21,Falabella,Marketplace (3P),Alz Market,Asus,155203127,Monitor Gamer TUF VG249QML5A 24 IPS FHD 240Hz 0.3ms Negro,1,Monitores,1332000,739900
 2026-12-21,Falabella,Marketplace (3P),Alz Market,Asus,155204595,Monitor Gamer TUF VG279QML5A 27 IPS FHD 240Hz 0.3ms Negro,1,Monitores,1169000,909900
 2026-12-21,Falabella,Marketplace (3P),River Technology Sas,AOC,155205683,Monitor Gamer 27G4H 27 FHD IPS 200Hz 1ms FreeSync,1,Monitores,999900,629900
 2026-12-21,Falabella,Marketplace (3P),Giftronic,Samsung,155222735,Monitor 32″ Odyssey G5 QHD IPS 180Hz 1ms FreeSync Gaming,32,Monitores,2999999,1499900
+2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,AOC,155237646,"MONITOR GAMING 32"" / VA CURVO / 240HZ / 1MS",32,Monitores,1520000,1380000
 2026-12-21,Falabella,Marketplace (3P),Profans Ai Sas,Gigabyte,155266047,"Monitor Gamer GO27Q24G 27"" WOLED QHD 240Hz 0.03ms RealBlack Glossy HDMI 2.1 DisplayHDR 400",27,Monitores,3000000,2299950
 2026-12-21,Falabella,Marketplace (3P),Trend Pc,Havit,155278067,Audifonos Gamer 2002d PS5-PC,1,Audífonos,229900,129900
 2026-12-21,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,155315476,"Monitor Gamer Curvo 34"" G34WQi 2026 Pantalla Ultra Ancha WQHD HDR 400 180Hz 1ms GTG 100% sRGB",34,Monitores,1699900,1299900
@@ -1149,9 +1095,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Asus,155394414,MONITOR SERIES VG3A TUFF GAMING 27¨180HZ IPS,1,Monitores,1230000,1150000
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Asus,155417054,MONITOR TUFF GAMING 27 2K QHD 200HZ 1MS AMD FREESYNC PREMIUM,1,Monitores,1390000,1100000
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Dahua,155423786,MONITOR 22 100HZ FHD,1,Monitores,399900,300000
-2026-12-21,Falabella,Marketplace (3P),Tecno Movil 4g,Dobe,155431712,Base De Carga Controles Ps5 Dual RGB Con Indicador,1,Consolas,135990,79500
-2026-12-21,Falabella,Marketplace (3P),Tecno Movil 4g,Ipega,155431767,Batería Externa 7400mwh Para Control Ps5 Con Pantalla Led,1,Controles,120990,79900
-2026-12-21,Falabella,Marketplace (3P),Asmtechnology,Ipega,155441242,Batería Extraíble Powerbank Control Ps5 7400mwh Pantalla Led,1,Controles,139900,74900
+2026-12-21,Falabella,Marketplace (3P),Tecno Movil 4g,Dobe,155431712,Base De Carga Controles Ps5 Dual RGB Con Indicador,1,Estaciones de Carga,135990,79500
+2026-12-21,Falabella,Marketplace (3P),Asmtechnology,Dobe,155442963,Base De Carga Rapida Dual Compatible Mando Ps5,1,Estaciones de Carga,139900,79900
+2026-12-21,Falabella,Marketplace (3P),Technology Hub,Samsung,155468017,Monitor Gaming Odyssey G65b De 32 Curvo Negro,1,Monitores,1999900,1599900
 2026-12-21,Falabella,Marketplace (3P),River Technology Sas,Xiaomi,155645642,Monitor Curvo Gaiming G34WQi 2026 180Hz 1Ms,1,Monitores,1999900,1229900
 2026-12-21,Falabella,Marketplace (3P),Asmtechnology,Gamesir,155649689,Control Joystick G7 SE Blanco,1,Controles,349900,199900
 2026-12-21,Falabella,Marketplace (3P),Comprando Ando,Xiaomi,155659962,Monitor A22i 21.5 Full HD IPS 75Hz HDMI VGA Negro,1,Monitores,329900,239900
@@ -1182,7 +1128,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Haru Group,Sony,156966854,Control PS5 Dualsense Marathon Edición Limitada,1,Controles,559900,399900
 2026-12-21,Falabella,Marketplace (3P),Nexan Soluciones Tecnolgicas,AOC,156973320,MONITOR 27B35H3 27” IPS FULL HD 120Hz,1,Monitores,490900,490900
 2026-12-21,Falabella,Marketplace (3P),Tecnoplaza Colombia Sas,LG,157044388,"Monitor 24U511SB-B 24"" Full HD IPS HDR 120Hz Smart AI",24,Monitores,1000000,599900
-2026-12-21,Falabella,Marketplace (3P),One Pc Gamer,Compumax,157068411,"MONITOR GAMER INFINITY| 24.5"" FULL HD 200HZ 2MS| PANEL IPS - AMD FREESYNC| PARLANTES",24,Monitores,899900,381900
 2026-12-21,Falabella,Marketplace (3P),Argentos Tech,Gigabyte,157086248,Monitor Gamer Profesional LED 27 SS IPS 2K QHD 1ms 180Hz GS27QA Máxima Fluidez,1,Monitores,1089900,989900
 2026-12-21,Falabella,Marketplace (3P),Argentos Tech,LG,157086615,MONITOR GAMER CURVO 34G600A-B de 34 Pulgadas VA WQHD con Respuesta de 1ms Estabilidad de 160Hz,34,Monitores,1949900,1769900
 2026-12-21,Falabella,Marketplace (3P),Tecnoplaza Colombia Sas,LG,157100211,"Monitor 32U501SB-B 32"" Full HD HDR 120Hz Smart AI",32,Monitores,2000000,919900
@@ -1209,7 +1154,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Pixel Tech Colombia,Asus,157654757,Monitor 24 Pulgadas VA249QGS - Pivote,24,Monitores,2000000,795000
 2026-12-21,Falabella,Marketplace (3P),Pixel Tech Colombia,Asus,157654969,Monitor 24 Pulgadas VA249QGS - Pivote,24,Monitores,2000000,795000
 2026-12-21,Falabella,Marketplace (3P),Ingesoft Mn Sas,LG,157784844,"MONITOR GAMER 24"" IPS FHD 24U41B-B 144Hz 1Ms HDMI/VGA NEGRO SIN BORDES",24,Monitores,490000,399000
-2026-12-21,Falabella,Marketplace (3P),Dibow,Kotion Each,157898583,Audifonos Gamer G9000 Azul PS4 y PC,1,Audífonos,99900,91900
 2026-12-21,Falabella,Marketplace (3P),Domerca,LG,157921784,Monitor PortAtil 15.6 Pulgadas 1080p IPS 170 Grados USB-C Mini HDMI,1,Monitores,298600,298600
 2026-12-21,Falabella,Marketplace (3P),Domerca,Asus,157922703,Monitor Portátil 15.6 Pulgadas FHD IPS USB-C HDMI ZenScreen MB16AHV,1,Monitores,898600,898600
 2026-12-21,Falabella,Marketplace (3P),Camcron Seguridad Electronica Sas,Dahua,157940417,Monitor 22 100hz Negro,1,Monitores,449900,449900
@@ -1231,6 +1175,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Lg Tienda Oficial,LG,158347205,Monitor Gaming 25 Pulgadas UltraGear G5 Full HD,25,Monitores,1149900,599900
 2026-12-21,Falabella,Marketplace (3P),Tecnomaxgamercol,Dahua,158353351,Monitor Gamer Gaming 24″ – Panel IPS 23.8″ Full HD (1920 x 1080) – 144Hz – 1ms,24,Monitores,798000,330000
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,MSI,158390353,"MONITOR PRO MP273L E14 27"" - FULL HD 1920×1080 - 144Hz - PANEL IPS - 1MS - HDMI - FreeSync",27,Monitores,1059900,519900
+2026-12-21,Falabella,Marketplace (3P),Tecnoplaza Colombia Sas,LG,158462508,"Monitor UltraFine 32U701SB-B VA 31.5"" UHD 4K WebOs",31,Monitores,5000000,1299900
 2026-12-21,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,158493054,"Combo Monitor A24i 2026 24"" Full HD IPS 144Hz + Base Eleva Monitor Techgo TDB 20kg Negro.",24,Monitores,599900,444900
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,AOC,158496403,"MONITOR GAMING 24"" 0.5MS 200HZ FREE SYNC PANEL IPS",24,Monitores,500000,430000
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,AOC,158496967,"MONITOR GAMING 27"" LCD FULL HD 1MS 120HZ PANEL IPS",27,Monitores,580000,480000
@@ -1241,10 +1186,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Iceberg,158502409,"MONITOR 24"" 120HZ PANEL IPS",24,Monitores,540000,425000
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Lenovo,158502680,"MONITOR THINK VISION E24-40 100HZ 4MS PANEL IPS PIVOTEABLE 24""",24,Monitores,580000,510000
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,LG,158503256,"MONITOR ULTRAWIDE WFHD 2K 100HZ 5MS 29""",29,Monitores,900000,835000
-2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,LG,158503957,"MONITOR ULTRAGEAR QHD 2K 180HZ 1MS 32""",32,Monitores,1180000,1080000
 2026-12-21,Falabella,Marketplace (3P),Camcron Seguridad Electronica Sas,LG,158506728,Monitor Industrial Full Hd 32 pulgadas,32,Monitores,929900,929900
 2026-12-21,Falabella,Marketplace (3P),Tecnologia Jda,Swisshome,158513326,Mini Consola Retro Family 620 Juegos Clásicos Videojuegos TV,1,Consolas,89990,69990
-2026-12-21,Falabella,Marketplace (3P),Pc Link.,AOC,158551299,Monitor Gaming 24G42HE / / 200Hz / Adaptive Sync / Free Sync / HD,1,Monitores,680000,680000
 2026-12-21,Falabella,Marketplace (3P),Pc Link.,AOC,158552030,"Monitor Gaming 27G4Hr/ 27"" 200Hz Adaptive Sync Free Sync HDR Mode",27,Monitores,880000,880000
 2026-12-21,Falabella,Marketplace (3P),Pc Link.,AOC,158580586,"MONITOR GAMER 24” Full HD (1920x1080) 1 ms, 165 Hz C24G2",1,Monitores,960000,960000
 2026-12-21,Falabella,Marketplace (3P),Smartbuy,AOC,158605072,"Monitor Gaming 27G50F2 plano 27"" IPS 1920 X 1080 180 Hz 0.5 ms",27,Monitores,781900,435900
@@ -1262,12 +1205,12 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Technology Hub,Samsung,159225057,Monitor Odyssey OLED G8 de 32″ 240Hz 4K Gaming Plateado,32,Monitores,6899900,5559900
 2026-12-21,Falabella,Marketplace (3P),Technology Hub,Samsung,159225958,Monitor Professional 4K ViewFinity S7 32″ UHD HDR10,32,Monitores,1729900,1499900
 2026-12-21,Falabella,Marketplace (3P),Technology Hub,Samsung,159226469,Monitor Gamer Odyssey G4 25″ IPS 300Hz 1ms.,25,Monitores,1299900,1029900
+2026-12-21,Falabella,Marketplace (3P),Idagizi,Microsoft,159258649,Consola Xbox Series X 1TB SSD Robot White Digital Edition,1,Consolas,6000000,4399999
 2026-12-21,Falabella,Marketplace (3P),Tecnomarket.ink,Lenovo,159272818,MONITOR GAMER LEGION 27'' FHD 240HZ,27,Monitores,1069900,759900
 2026-12-21,Falabella,Marketplace (3P),Tecnomarket.ink,Lenovo,159280072,MONITOR GAMER LEGION CURVO FHD 27'' 280HZ,27,Monitores,1619900,1094900
 2026-12-21,Falabella,Marketplace (3P),Idagizi,Amazon,159281636,Control de Videojuegos Luna Inalámbrico Bluetooth Negro,1,Controles,489900,360900
 2026-12-21,Falabella,Marketplace (3P),Oc Technology S.a.s.,AOC,159282639,"Monitor 24G42HE 24"" Gamer FHD 1920X1080 200HZ 1MS IPS",24,Monitores,899900,519900
 2026-12-21,Falabella,Marketplace (3P),Oc Technology S.a.s.,AOC,159283374,"Monitor 27G4H 27"" Gamer FHD 1920X1080 200HZ 1 MS Pivoteable",27,Monitores,1099900,628900
-2026-12-21,Falabella,Marketplace (3P),Hardsoft Tecnhology,Samsung,159325297,"Monitor Odyssey G5 27"" QHD 180Hz 1ms IPS Gaming",27,Monitores,1105250,1105250
 2026-12-21,Falabella,Marketplace (3P),Technology S.a.s,Compumax,159422462,"MONITOR GAMER SERIES 24.5"" – FHD 1920×1080 – IPS – 200Hz – 2MS – ADAPTIVE-SYNC – HDMI/DP",24,Monitores,769900,374900
 2026-12-21,Falabella,Marketplace (3P),Oc Technology S.a.s.,LG,159533279,"Monitor 27U411AB-B 27"" 1920X1080 FHD IPS 144HZ 1MS AMD Freesync",27,Monitores,999900,479900
 2026-12-21,Falabella,Marketplace (3P),Ash Colombia Sas,LG,159602451,Monitor Gamer KA242Y P6 24 Pulgadas IPS 144Hz 1ms Full HD Negro,24,Monitores,450000,450000
@@ -1294,6 +1237,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,160876812,Consola Videojuegos M88 Controles Recargables Juegos Play 2 HDMI 20.000 Juegos,1,Consolas,849990,399990
 2026-12-21,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,160883532,Consola Videojuegos Retro GS5 Pro 30000 Juegos HDMI 1080p 2 Controles Inalambricos Blanco,1,Consolas,466990,329990
 2026-12-21,Falabella,Marketplace (3P),Geek,Sony,160884699,Control Inalámbrico DualSense PS5 Blanco,1,Controles,340000,330000
+2026-12-21,Falabella,Marketplace (3P),Fenix Tec,Primus,160885142,Diadema Audifonos Gamer Inalambricos Trimodo Arcus360,1,Audífonos,209900,209900
 2026-12-21,Falabella,Marketplace (3P),P & N Compustar Ltda,LG,160890933,Monitor A27i 2026 US 27 pulgadas IPS Full HD 144 Hz negro,27,Monitores,521900,453900
 2026-12-21,Falabella,Marketplace (3P),Cascos Shop Colombia,Sony,160946324,Consola PlayStation 5 Slim Digital Edition 825 GB Blanca y Negra con Control DualSense,1,Consolas,5500000,5200000
 2026-12-21,Falabella,Marketplace (3P),Compuservices,LG,161102384,"86PK640S Monitor TV Signage 86"" UHD 4K - Impacto visual profesional para espacios comerciales",1,Monitores,6322376,6322376
@@ -1317,9 +1261,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,LG,161455402,"MONITOR FULL HD 120HZ 5MS 32""",32,Monitores,909500,800000
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,LG,161455651,"MONITOR GAMER ULTRAGEAR CURVO 160HZ 1MS FULL HD 34""",34,Monitores,1769900,1598900
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,LG,161456400,"MONITOR ULTRAGEAR OLED CURVO 240HZ 0.03MS 34"" WQHD",34,Monitores,5309900,4650000
+2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Samsung,161456665,"MONITOR ODYSSEY G5 34"" CURVO ULTRA WQHD 165HZ 1MS",34,Monitores,1860000,1690000
 2026-12-21,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Samsung,161457126,"MONITOR ODYSSEY G3 24"" PANEL VA FULL HD 180HZ 1MS AJUSTABLE",24,Monitores,725905,620000
 2026-12-21,Falabella,Marketplace (3P),Tecnomarket.ink,Samsung,161559972,MONITOR ESSENTIAL G3 27'' FHD IPS 144HZ NEGRO,27,Monitores,919900,529900
-2026-12-21,Falabella,Marketplace (3P),Ap Computadores Sas,LG,161649644,Monitor 22U401A-B 21.5” Full HD 100Hz 1ms MBR,1,Monitores,263000,263000
 2026-12-21,Falabella,Marketplace (3P),Tecnomarket.ink,Samsung,161654023,MONITOR 22'' 120HZ FULL HD HDMI Y VGA,22,Monitores,519900,279900
 2026-12-21,Falabella,Marketplace (3P),Tecnomarket.ink,LG,161658517,MONITOR FHD CON PANTALLA IPS DE 27'' 144HZ - 27U411B NEGRO,27,Monitores,919900,589900
 2026-12-21,Falabella,Marketplace (3P),Tecnomarket.ink,LG,161659391,MONITOR 22'' FHD 100Hz 1MS 22U401A,22,Monitores,619900,329900
@@ -1344,11 +1288,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Homecenter,Directo (1P),Homecenter,Ferrum,3030038,Consola Pekin,1,Consolas,609990,609990
 2026-12-21,Homecenter,Directo (1P),Homecenter,Dopesplay,3032608,Monitor Portátil Dopesplay Pantalla FHD Para Laptop Compatible Con Windows MacOS Y Consolas,1,Consolas,389900,389900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Decalmile,3032746,Calcomanía Pared Decalmile Gamer 3D Control Autoadhesiva Removible,1,Controles,169900,169900
+2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,3034081,Cargador Compatible Con Controles Ps5 Vta,1,Consolas,99900,77900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Ferrum,3034941,Consola Versalles,1,Consolas,509900,509900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3036554,Parlante Portátil Bluetooth JBL Boombox 4 Negro 210W RMS Recargable JBL,1,Consolas,2649900,1999000
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3036556,Parlante Jbl Boombox 4 Camuflado de 210 W Rms,1,Consolas,2649900,1999000
 2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,3036563,Audifonos Recargables Cancelacion de Ruido Activa,1,Audífonos,99900,64900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3037278,Parlante Jbl Boombox 4 Azul De 210 W Rms,1,Consolas,2649900,1999000
 2026-12-21,Homecenter,Directo (1P),Homecenter,Lenovo,3040385,Consola Gamer Lenovolegion Go S 8apu1 AMD Ryzen Z1 Extreme,1,Consolas,7599000,3949900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Lenovo,3042614,Portátil Lenovo Legion 5 15akp10 Ryzen Ai 7 1TB,1,Consolas,15709900,8879900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Edifier,3045230,Altavoces Activos de 3 Vías con Sonido Profesional para Estudio,1,Consolas,4069900,4069900
@@ -1373,7 +1315,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Homecenter,Directo (1P),Homecenter,Sly,3066718,Gabinete de Baño de 2 Puertas en MDF Verde Bosque con Rayas Verticales,1,Consolas,799900,799900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Sly,3066845,Gabinete De Baño Blanco En MDF Con Cuatro Cajones Y Puerta De Almacenamiento,1,Consolas,999900,999900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Sly,3066848,Gabinete De Baño En Madera Con Puertas De Ratán Para Almacenamiento,1,Consolas,859900,859900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,3072057,Parlante Recargable Rolly 50W Rms+Tripode+ Microf,1,Consolas,299900,229900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Lenovo,3077071,Consola Lenovo Gaming Legion Go8 AMD Ryzen Z2 1 TB Wi-Fi Bluetooth,1,Consolas,9499900,4739900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Tmy,3078649,Proyector Mini con Pantalla 720p (Compatible 1080p) 4500 Lux TMY,1,Consolas,569900,569900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Estilo Relax,3079834,Cojín Gamer Reposamanos Ps5,1,Consolas,149900,99900
@@ -1389,65 +1330,50 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Homecenter,Directo (1P),Homecenter,HYPERX,3095029,Control HyperX Clutch Gladiate para Xbox,1,Controles,238900,210900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Bertolini,3095176,Mueble Bifé Aparador Vivaldi Estilo Retro75x140x45cm Cafe y Beige,1,Consolas,1109900,759900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Bertolini,3095177,Mueble Bifé Aparador Oasis 80x110x41cm 3 Puertas En Mdp Beige Con Café,1,Consolas,629900,419900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,3098978,Parlante Recargable Becast 150w Rms Hasta 15h Ipx6,1,Consolas,699900,558900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Dahua,3099909,Monitor Gamer Dahua 24.5 Pulgadas IPS Full HD 89.81 PPI 200Hz,24,Monitores,969900,766900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Dahua,3099910,Monitor Gamer Dahua 27 Pulgadas IPS Full HD 81.59 PPI 200Hz,27,Monitores,1139900,905900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3100814,Parlante Jbl Boombox 4 - Naranja,1,Consolas,2649900,1999000
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3100818,Parlante Jbl Partybox Club 130 - Negro,1,Consolas,3999900,1349900
 2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3103807,Jbl Partybox Encore Essential 2,1,Consolas,1299900,899900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,3104501,"Camara Deportiva Recargable Full Hd Con Pantalla Led 1,47 Pulgadas VTA",1,Consolas,99900,99900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3106268,Parlante Jbl Boombox 4 Azul + Spotify 30d,1,Consolas,1999000,1799900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3106269,Parlante Jbl Boombox 4 + Spotify 30d,1,Consolas,1999000,1799900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3108391,Control Ipega Mando para PC Celulares Gamepad 3 en 1 Pg-9076,1,Controles,139900,107900
 2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3108435,JBL Partybox Encore 2 Ai Party Speaker - Black,1,Consolas,2299000,1399900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Amazon,3108439,Amazon Echo Show 8 Pantalla Hd 8.7″ para Alexa + Con Audio Espacial Blanco,1,Consolas,799900,799900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3108446,Parlante Jbl Flip 7 Azul 25W Rms + Google 10Mil,1,Consolas,449900,429900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Amazon,3108447,Amazon Echo Show 8 Pantalla Hd 8.7″ para Alexa + Con Audio Espacial,1,Consolas,799900,749900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Tecnohogarjs,3109501,Control Gamer Bluetooth Hall Effect Mecanico Celular PC,1,Controles,249900,195900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3110676,Audífonos Gaming con Sonido Hifi  In-ear Negro Set X 4 Unidades,1,Audífonos,374900,374900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Multimuebles,3110829,Consola Aparador Multiuso con Puerta 75x137.1x39.5 Miel Gris,1,Consolas,799900,299900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Athletic,3111561,Bicicleta de Spinning Athletic 150bs Residencial Con Consola,1,Consolas,839900,839900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Athletic,3111563,Bicicleta de Spinning Athletic 2600bs Semiprofesional Con Consola,1,Consolas,2199900,2199900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3117086,Mini Consola Game Boy con Control 400 Juegos Clásicos Unimarc,1,Consolas,79900,61900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3117087,Consola Clasica de Juegos Ideal para Toda la Familia Genérico Unimarc,1,Consolas,109900,82900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3117088,Consola Tipo Control de Juegos Portátil de Clasicos Retro Unimarc,1,Consolas,129900,95900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3117090,Consola Portátil 2 Mandos y Juegos para Diversión Familiar Unimarc,1,Consolas,429900,338900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3117091,Consola Retro Portátil con Juegos Revive Tu Infancia Unimarc,1,Consolas,549900,434900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3117092,Mini Consola Retro Recargable y Game Boy con 400 Juegos Unimarc,1,Consolas,79900,61900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3117093,Nintendo Portátil Retro con Miles de Juegos Integrados Genérico,1,Consolas,449900,355900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3117095,Consola Mini HDMI y Mandos Dual Diversión Retro Inmediata Unimarc,1,Consolas,109900,80900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3117096,Nintendo Portátil Emulador Gamer con Pantalla Grande Genérico,1,Consolas,299900,234900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3118921,Parlante Jbl Partybox 130 200w Rms +gplay 10mil,1,Consolas,1399000,1399000
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,3118924,Parlante Jbl Partybox 130 200w Rms Bco +gplay 10mil,1,Consolas,1399900,1399900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Bertolini,3119519,Mueble Bifé Charlotte 80x80x40cm 1 puerta y 3 nichos Roble y Menta,1,Consolas,439900,299900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Unimarc,3124056,Control Inalámbrico para Playstation 3 y Dual Shock Genérico,1,Controles,69900,55900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3124059,Control Inalámbrico para PS4 sin Fallos con Alto Rendimiento Genérico,1,Controles,139900,108900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3124479,Control Mando PS4 Inalámbrico Play Station 4 Genérico,1,Controles,139900,104900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Guddi,3126789,Consola Mezcladora de Audio Mixer F2 2 Canales Guddi,1,Consolas,199900,156900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JVC,3128195,Parlante Portátil Jvc Bluetooth 150w Rms,1,Consolas,799900,799900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JVC,3128197,Parlante Jvc Bluetooth 15pulgadas 35w Rms,1,Consolas,599900,599900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Just Home Collection,3129923,Bife Baru Cartagena 75x80x35 cm Blanco 1 Cajon 1 Puerta Just Home Collection,1,Consolas,569900,569900
+2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3130155,Base Cargador Inalámbrico Dual para Controles PS4 con LED 2 Puertos de Carga CC 5 V 1000 Ma,1,Consolas,69900,52900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3130660,Combo Consola Mini Portátil Retro + Audífonos Inalámbricos Bluetooth + Smartwatch,1,Audífonos,159900,122900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Droplet,3130927,Bicicleta Elíptica Magnética 8 Niveles Consola Lcd Droplet,1,Consolas,1428900,1428900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3137024,Control Gamer Bluetooth Inalámbrico Portátil Multifuncional con Iluminación RGB SN2203-B,1,Controles,149900,113900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,3137025,Control Gamer Bluetooth Inalámbrico Portátil Multifuncional  con Iluminación RGB SN2203-G,1,Controles,149900,113900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,354289,Trípode Extensible Para Parlantes,1,Consolas,69900,54500
 2026-12-21,Homecenter,Directo (1P),Homecenter,Rta Design,380967,Biffet Vassel 75X117X39Cm Miel/Plomo,1,Consolas,729900,419900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Elite Living,417782,Sofá Reclinable + Consola Marsella Tela 80X180X100 Chocolate,1,Consolas,4249900,1969900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,509962,Kit Parlantes Para Gamer 8W Rms Luces Led Multicolor,1,Consolas,84900,84900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Muebles Fiotti,526479,Biffet 2 Puertas 2 Compartimiento Aneto Blanco/Negra,1,Consolas,569900,569900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Muebles Fiotti,542266,Biffet 2 Cajones Aneto Blanco/Negro,1,Consolas,519900,519900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,561180,Megáfono Recargable 25W Rms Bluetooth Y Grabación,1,Consolas,126900,126900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,561186,"Proyector Led 4000 Lumens Full Hd 1080 P Amplia 180"" Función Mirror Screen 2 Puertos Hdmi, 2 Puertos USB, Puerto Av",1,Consolas,1199900,979900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Rta Design,584803,"Vitrina Alcamo Rta Niebla 180X103X48,5",1,Consolas,1459900,909900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Halux,597677,Kit Multitoma 6 Salidas Blanca Y Negra Supresor De Picos 1800 W,1,Consolas,62900,62900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Ferrum,601135,Consola Kioto Hierro y Melamina de 30 Mm 110X35X80cm,1,Consolas,569900,569900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Gladiator,605273,Mueble de 2 Puertas para Garaje de 71.12 X 71.12 X 30.43 cm,1,Consolas,1469900,1469900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Justrite,605874,Mueble de Seguridad 2 Puertas 1 Estante Capacidad de 113.56 L,1,Consolas,7879900,7879900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Rta Design,606333,Buffet Audra Rta 80 X 99 X 39 Wengue,1,Consolas,679900,404900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Amazon,649726,Echo Show 5 Amazon 3ra Gen Hd Altavoz Inteligente Pantalla Negro,1,Consolas,489900,469900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,650494,Audifonos Sumergibles Bone Conduction Flex Bone,1,Audífonos,299900,179900
-2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,651034,Parlante Recargable Eon One Compact JBL Sistema Portable con Batería,1,Consolas,3499900,1999900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Startec,657664,Audífonos Gamer St-g5 Startec,1,Audífonos,111900,111900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Compumax,660967,Computador Gaming 22 Pulgadas AMD Ryzen 5 5600g 16GB SSD 512GB,1,Consolas,4338900,2499900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Compumax,660968,"Computador Gaming Monitor 23.8"" AMD Ryzen 5 5600G 16GB SSD 512GB Windows Preinstalado",23,Monitores,3688900,2586900
@@ -1468,14 +1394,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Homecenter,Directo (1P),Homecenter,Maos Centry,724850,Mueble Estante Organizador en Madera,1,Consolas,499900,499900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Maos Centry,724858,Mueble Estante Organizador en Madera,1,Consolas,514900,514900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Vta,728985,Proyector Led 7000 Lumens Full Hd Mirror Screen,1,Consolas,2399900,1849900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Cubitt,733012,Parlante Cubitt Power Go 8W Ipx7 Verde,1,Consolas,74900,74900
 2026-12-21,Homecenter,Directo (1P),Homecenter,52 Bits,744273,Proyector Mini Hy300 Portable Cine en Casa Set X 4 Unidades,1,Consolas,762900,762900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Bose,752244,Parlante Portátil Bose S1 Pro+ Bluetooth Recargable Negro.,1,Consolas,3499900,3499900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Fayenza,758898,Set Decorativo Espejo Media Luna + Consola + Listones,1,Consolas,2579900,2184900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Top Living,760455,Aparador Vajillero Estilo Nórdico con Puertas y Cajones,1,Consolas,749900,599900
 2026-12-21,Homecenter,Directo (1P),Homecenter,52 Bits,771246,Consola Video Juegos Retro 64gb Color Blanco,1,Consolas,239900,124900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Bowmann,777938,Monitor 24' Led Fhd Ips 100hz Pantalla Gamer Slim Sin Bordes,1,Monitores,499900,307900
-2026-12-21,Homecenter,Directo (1P),Homecenter,Halux,783806,Multitoma Con Supresor 16 Salidas + 4 Puertos USB,1,Consolas,199900,169900
 2026-12-21,Homecenter,Directo (1P),Homecenter,JBL,789937,Audífono JBL Tune Flex 2 Cancelación Bluetooth 48 Horas Negro,1,Audífonos,499900,299900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,793330,Control Ipega Pg9076 Inalámbrico 3 en 1 Rec USB Cod Freefire Genérico,1,Controles,223900,189900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,793331,Control Inalámbrico para Nintendo Switch Compatible con PC Rosa Genérico,1,Controles,196900,166900
@@ -1485,18 +1408,18 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,793335,Control Inalámbrico para Nintendo Switch Compatible con PC Azul Genérico,1,Controles,196900,166900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,793337,Base Vertical Refrigerante PS4 Fat Pro Slim Porta Juegos Genérico,1,Consolas,146900,124900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Generico,793338,Base Refrigerante PS5 Indicador LED de Carga y Temperatura Genéric,1,Consolas,208900,176900
-2026-12-21,Homecenter,Directo (1P),Homecenter,B-Plug,794122,Parlante Recargable Audio Truck 20W Rms Amarillo,1,Consolas,99900,80900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Redragon,796384,Botonera Streamcraft Redragon Ss550 Color Negro,1,Consolas,419900,419900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Xtech,797739,Audífonos Diademas RGB Gamer Rosados Xtech Estéreo,1,Audífonos,99900,85900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Xtech,797741,Audífonos Estéreo Gamer Gwen Spider 3.5mm RGB Waifu Contraruido Xtech,1,Audífonos,209900,141900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Just Home Collection,903675,Vitrina Santa Cruz 104x40x135 cm Roble/Negro,1,Consolas,1199900,629900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Just Home Collection,915660,Vitrina Noir 79x40x190 cm,1,Consolas,999900,419900
 2026-12-21,Homecenter,Directo (1P),Homecenter,Just Home Collection,915697,Vitrina Alba 57x40x197 cm,1,Consolas,1299900,529900
-2026-12-21,Jumbo,Directo (1P),Jumbo,Banana Boat,178230,Locion protectora banana boat fps50x240ml,1,Consolas,54390,54390
-2026-12-21,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20018066,Mini Consola Game Boy Con Control 400 Juegos Clasicos,1,Consolas,155800,77900
 2026-12-21,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20018069,Mini Consola Inalambrica Portatil con Juegos,1,Consolas,289800,144900
 2026-12-21,Jumbo,Marketplace (3P),bertolini,Bertolini,20021166,Mueble Consola aparador 95cm en MDP 3 cajones Negro,1,Consolas,597900,419900
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Play,20021287,Grand theft auto five ps5,1,Consolas,109900,109900
+2026-12-21,Jumbo,Marketplace (3P),dprimero,Playstation,20021735,Gundam breaker 4 ps5,1,Consolas,329900,329900
+2026-12-21,Jumbo,Marketplace (3P),dprimero,Play,20021869,EA Sports FC 25 PS5,1,Consolas,304900,304900
+2026-12-21,Jumbo,Marketplace (3P),dprimero,Play,20022044,Silent Hill 2 Remake PS5,1,Consolas,359900,359900
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Play,20024052,Just Dance 2025 PS5,1,Consolas,259900,259900
 2026-12-21,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20024322,Consola Retro Con Juegos Clasicos Para Diversion,1,Consolas,199800,99900
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Play,20038296,F1 2024 Standard Edition PS5,1,Consolas,379900,379900
@@ -1505,11 +1428,12 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Play,20046431,Demon's Souls PS5,1,Consolas,239900,239900
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Play,20046432,Dead Rising Deluxe Remaster PS5,1,Consolas,249900,249900
 2026-12-21,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20046795,Consola Retro Con Juegos Clasicos Incluidos,1,Consolas,807800,403900
-2026-12-21,Jumbo,Marketplace (3P),dprimero,Xbox,20048235,Assassins Creed Shadows Xbox Series X,1,Consolas,349900,349900
+2026-12-21,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20046796,Base Multifuncional Para PS5 Con Ventilador Y Cargador Dual,1,Consolas,267800,133900
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Play Station,20048240,Resident Evil 7 Biohazard Gold Edition PS5,1,Consolas,159900,159900
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Xbox,20048245,Control XBOX Elite V2 Negro,1,Controles,949900,949900
-2026-12-21,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20050367,Mini Consola Game Boy Recargable 400 Juegos Clasicos,1,Consolas,155800,77900
+2026-12-21,Jumbo,Marketplace (3P),dprimero,Electronics Arts,20052340,EA Sports FC 26 PS5,1,Consolas,389900,389900
 2026-12-21,Jumbo,Marketplace (3P),cambiossystems,Razer,20053371,Audífonos Gamer Razer Blackshark V2 Hyperspeed Inalámbricos Blanco,1,Audífonos,981900,697149
+2026-12-21,Jumbo,Marketplace (3P),dprimero,Nintendo,20055953,Mario Tennis Fever Nintendo Switch 2 Edition,1,Consolas,359900,359900
 2026-12-21,Jumbo,Marketplace (3P),dprimero,Nintendo,20055957,Super Mario Party Jamboree – Nintendo Switch 2 Edition ＋ Jamboree,1,Consolas,409900,409900
 2026-12-21,Jumbo,Marketplace (3P),mueblesrta,Rta Desing,20058473,Repisa Consola Aranjuez 47X60X24 RTA Blanco Fresno  ZF,1,Consolas,199990,129990
 2026-12-21,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20059017,Consola Retro Portatil Con Juegos Para Diversion Sin Fin,1,Consolas,1031800,515900
@@ -1517,10 +1441,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-21,Jumbo,Directo (1P),Jumbo,Garantia Extendida,278152,6M Ge Consolas 1.500.001 Hasta 3.000.000,1,Consolas,170900,170900
 2026-12-21,Jumbo,Directo (1P),Jumbo,Garantia Extendida,278168,6M Ge Consolas 3.000.001 Hasta 4.500.000,1,Consolas,249900,249900
 2026-12-21,Jumbo,Directo (1P),Jumbo,Garantia Extendida,278215,6M Ge Consolas 1 Hasta 1.500.000,1,Consolas,106900,106900
-2026-12-21,Jumbo,Directo (1P),Jumbo,Nivea,335371,Fluido Nivea Solar Facial Invisible Fps50 x40ml,1,Consolas,70390,70390
 2026-12-21,Jumbo,Directo (1P),Jumbo,Nintendo,375274,"Consola NINTENDO Switch 2 - Rojo / Negro - 7,9""",1,Consolas,2949900,2335900
-2026-12-21,Jumbo,Directo (1P),Jumbo,Nivea,377706,Protector Solar Nivea Sun Acabado Invi FPS50 150ml,1,Consolas,74890,74890
-2026-12-21,Jumbo,Directo (1P),Jumbo,Sun Pro,401843,Protector Solar Sun Pro Control Brillo Fps50 50ml,1,Controles,62790,62790
 2026-12-21,Jumbo,Directo (1P),Jumbo,Nintendo,401853,Consola Nintendo Switch Oled + Juego Super Mario Bros Wonder + 3 Meses de Nintendo Switch Online - Blanca,1,Consolas,1799900,1499900
 2026-12-21,Jumbo,Directo (1P),Jumbo,Nintendo,444143,Control Nintendo Switch 2 Alambrico Rematch Legend Of Zelda,1,Controles,129900,79900
 2026-12-21,Jumbo,Directo (1P),Jumbo,Nintendo,451241,Consola Nintendo Switch + Juego Super Mario Bros Wonder Descargable + 3 Meses De Nintendo Switch Online,1,Consolas,1599900,1299900
