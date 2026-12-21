@@ -31,7 +31,7 @@ jobs:
       - name: Run category scrapers (Core)
         run: |
           FAILED=0
-          for s in scraper_ref.py scraper_wm.py scraper_home_care.py scraper_kitchen.py scraper_personal_care.py scraper_tv.py scraper_audio.py; do
+          for s in scraper_ref.py scraper_wm.py scraper_home_care.py scraper_kitchen.py scraper_personal_care.py scraper_tv.py scraper_audio.py scraper_gaming.py; do
             if [ -f "$s" ]; then
               echo "=== Ejecutando $s ==="
               if ! python "$s"; then
