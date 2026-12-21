@@ -535,7 +535,8 @@
             { value: 'Consolas', label: 'Consolas' },
             { value: 'Monitores', label: 'Monitores' },
             { value: 'Audífonos', label: 'Audífonos' },
-            { value: 'Controles', label: 'Controles' }
+            { value: 'Controles', label: 'Controles' },
+            { value: 'Estaciones de Carga', label: 'Estaciones de Carga' }
           ],
           minLabel: 'Pulgadas / Ref. Mín', maxLabel: 'Pulgadas / Ref. Máx', placeholder: 'Ej. PS5, Xbox, DualSense, 27"...',
           presets: [{ label: 'Todos (1-100)', min: 1, max: 100 }, { label: 'Sin pulgadas (1)', min: 1, max: 1 }, { label: 'Monitores (21-49")', min: 21, max: 49 }],
@@ -552,7 +553,8 @@
             { value: 'Consolas', label: 'Consoles' },
             { value: 'Monitores', label: 'Monitors' },
             { value: 'Audífonos', label: 'Headsets' },
-            { value: 'Controles', label: 'Controllers' }
+            { value: 'Controles', label: 'Controllers' },
+            { value: 'Estaciones de Carga', label: 'Charging Stations' }
           ],
           minLabel: 'Min Inches / Ref', maxLabel: 'Max Inches / Ref', placeholder: 'E.g. PS5, Xbox, DualSense, 27"...',
           presets: [{ label: 'All (1-100)', min: 1, max: 100 }, { label: 'Unit ref (1)', min: 1, max: 1 }, { label: 'Monitors (21-49")', min: 21, max: 49 }],
@@ -661,6 +663,12 @@
         }
       }
 
+      if (cat === 'GAMING') {
+        if (/\b(banana boat|sun pro|protector solar|bloqueador|locion|fps50|fps 50|control brillo|citofono|tripode|multitoma|supresor de picos|powerbank|power bank|bateria extraible|bateria externa|videojuego|far cry|immortals fenyx|paw patrol|big buck hunter|brick games|400 juegos|900 juegos|parlante|parlantes)\b/.test(txt)) {
+          return true;
+        }
+      }
+
       return false;
     }
 
@@ -734,10 +742,11 @@
       }
 
       if (cat === 'GAMING') {
-        if (rawTech && ['Consolas', 'Monitores', 'Audífonos', 'Controles'].includes(rawTech)) return rawTech;
-        if (/\bmonitor\b/.test(txt) && !/\bconsola\b/.test(txt)) return 'Monitores';
+        if (/\b(estacion de carga|base de carga|base cargadora|dock de carga|charging station|charging dock)\b/.test(txt)) return 'Estaciones de Carga';
         if (/\b(audifono|diadema|headset|auricular)\b/.test(txt)) return 'Audífonos';
-        if (/\b(control|mando|gamepad|dualsense|dualshock|joy con|joy-con|joystick)\b/.test(txt)) return 'Controles';
+        if (/\b(control|mando|gamepad|dualsense|dualshock|joy con|joy-con|joystick)\b/.test(txt) && !/\b(consola|ps5 slim|xbox series)\b/.test(txt)) return 'Controles';
+        if (/\bmonitor\b/.test(txt) && !/\bconsola\b/.test(txt)) return 'Monitores';
+        if (rawTech && ['Consolas', 'Monitores', 'Audífonos', 'Controles', 'Estaciones de Carga'].includes(rawTech)) return rawTech;
         return 'Consolas';
       }
 
