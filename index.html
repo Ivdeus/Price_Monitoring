@@ -64,9 +64,10 @@
         </div>
 
         <div class="inline-flex flex-wrap items-center gap-1 rounded-xl border border-slate-700/90 bg-slate-800/90 p-1">
-          <span id="group-label-tvaudio" class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">TV & Audio</span>
+          <span id="group-label-tvaudio" class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">TV, Audio & Gaming</span>
           <button id="btn-cat-TV" onclick="setCategory('TV')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
           <button id="btn-cat-AUDIO" onclick="setCategory('AUDIO')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
+          <button id="btn-cat-GAMING" onclick="setCategory('GAMING')" class="px-2.5 py-1 text-xs rounded-lg transition"></button>
         </div>
       </div>
     </div>
@@ -522,6 +523,44 @@
           capEmpty: 'Widen filters to see comparable groups.',
           capCardTitle: (v) => `Power / Ref: ${v}`, scatterTitle: 'Scatter: Watts / Ref vs. Offer Price', axisCap: 'Watts / Reference'
         }
+      },
+      GAMING: {
+        principal: true, csvBase: 'historico_gaming', jsonFile: 'data_dashboard_gaming.json', csvFile: 'historico_gaming.csv', csvColCap: 'capacidad',
+        minDefault: 1, maxDefault: 100, unitShort: 'u',
+        es: {
+          catBtn: 'Gaming', pageTitle: 'Monitor Gaming Colombia | Retail Analytics', headerTitle: 'RetailPrice IQ · Gaming Colombia',
+          techLabel: 'Subcategoría', techHeader: 'Subcategoría',
+          techOptions: [
+            { value: 'TODAS', label: 'Todas' },
+            { value: 'Consolas', label: 'Consolas' },
+            { value: 'Monitores', label: 'Monitores' },
+            { value: 'Audífonos', label: 'Audífonos' },
+            { value: 'Controles', label: 'Controles' }
+          ],
+          minLabel: 'Pulgadas / Ref. Mín', maxLabel: 'Pulgadas / Ref. Máx', placeholder: 'Ej. PS5, Xbox, DualSense, 27"...',
+          presets: [{ label: 'Todos (1-100)', min: 1, max: 100 }, { label: 'Sin pulgadas (1)', min: 1, max: 1 }, { label: 'Monitores (21-49")', min: 21, max: 49 }],
+          kpiUnitTitle: 'Precio Promedio / Unidad', kpiUnitSub: 'Referencia de categoría', kpiLeaderEmpty: 'Menor promedio canal', thUnitPrice: '$/Unidad',
+          capBanner: '<strong>Comparador Intra-Referencia:</strong> Agrupa productos Gaming (especialmente monitores por pulgadas) para comparar marcas y retailers.',
+          capEmpty: 'Amplía el rango de filtros para ver grupos comparables.',
+          capCardTitle: (v) => `Referencia: ${v}`, scatterTitle: 'Dispersión: Pulgadas / Ref vs. Precio Oferta', axisCap: 'Pulgadas / Referencia'
+        },
+        en: {
+          catBtn: 'Gaming', pageTitle: 'Colombia Gaming Price Monitor | Retail Analytics', headerTitle: 'RetailPrice IQ · Colombia Gaming',
+          techLabel: 'Subcategory', techHeader: 'Subcategory',
+          techOptions: [
+            { value: 'TODAS', label: 'All' },
+            { value: 'Consolas', label: 'Consoles' },
+            { value: 'Monitores', label: 'Monitors' },
+            { value: 'Audífonos', label: 'Headsets' },
+            { value: 'Controles', label: 'Controllers' }
+          ],
+          minLabel: 'Min Inches / Ref', maxLabel: 'Max Inches / Ref', placeholder: 'E.g. PS5, Xbox, DualSense, 27"...',
+          presets: [{ label: 'All (1-100)', min: 1, max: 100 }, { label: 'Unit ref (1)', min: 1, max: 1 }, { label: 'Monitors (21-49")', min: 21, max: 49 }],
+          kpiUnitTitle: 'Avg. Price / Unit', kpiUnitSub: 'Category benchmark', kpiLeaderEmpty: 'Lowest channel avg.', thUnitPrice: '$/Unit',
+          capBanner: '<strong>Intra-Reference Comparator:</strong> Groups Gaming items (especially monitors by screen inches) to compare brands and retailers.',
+          capEmpty: 'Widen filters to see comparable groups.',
+          capCardTitle: (v) => `Reference: ${v}`, scatterTitle: 'Scatter: Inches / Ref vs. Offer Price', axisCap: 'Inches / Reference'
+        }
       }
     };
 
@@ -694,6 +733,14 @@
         return rawTech || 'Audio';
       }
 
+      if (cat === 'GAMING') {
+        if (rawTech && ['Consolas', 'Monitores', 'Audífonos', 'Controles'].includes(rawTech)) return rawTech;
+        if (/\bmonitor\b/.test(txt) && !/\bconsola\b/.test(txt)) return 'Monitores';
+        if (/\b(audifono|diadema|headset|auricular)\b/.test(txt)) return 'Audífonos';
+        if (/\b(control|mando|gamepad|dualsense|dualshock|joy con|joy-con|joystick)\b/.test(txt)) return 'Controles';
+        return 'Consolas';
+      }
+
       return rawTech || '—';
     }
 
@@ -757,6 +804,7 @@
 
     function getUnitForItem(item) {
       if (currentCat === 'TV') return (item && (item.tecnologia === 'Audio / Soundbar' || Number(item.cap) > 105)) ? 'W' : '"';
+      if (currentCat === 'GAMING') return (item && item.tecnologia === 'Monitores' && Number(item.cap) >= 21) ? '"' : 'u';
       return catCfg().unitShort;
     }
 
