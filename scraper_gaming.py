@@ -30,20 +30,20 @@ MARCAS = [
 
 EXCLUIDOS_GAMING = [
     'funda', 'forro', 'estuche', 'case ', 'carcasa', 'skin', 'sticker', 'calcomania',
-    'protector de pantalla', 'vidrio templado', 'cable ', 'adaptador',
-    'soporte', 'stand ', 'brazo ', 'silla', 'escritorio', 'mesa ',
+    'protector de pantalla', 'protectores de pantalla', 'vidrio templado', 'mica ',
+    'cable ', 'adaptador', 'soporte', 'stand ', 'brazo ', 'silla', 'escritorio', 'mesa ',
     'control remoto', 'control para tv', 'control universal',
     'alfombrilla', 'mousepad', 'teclado', 'mouse ', 'webcam', 'capturadora',
     'micrófono', 'microfono', 'streaming', 'camara', 'cámara', 'nevera', 'lavadora',
     'televisor', 'smart tv', 'repuesto', 'joystick grip', 'gomas', 'capuchon',
-    # Ruido detectado en capturas:
     'banana boat', 'sun pro', 'protector solar', 'bloqueador', 'locion', 'loción',
     'fps50', 'fps 50', 'control brillo', 'citofono', 'citófono', 'tripode', 'trípode',
     'multitoma', 'supresor de picos', 'powerbank', 'power bank', 'bateria extraible',
     'batería extraíble', 'bateria externa', 'batería externa', 'videojuego ',
     'fisico nuevo', 'físico nuevo', 'edicion estandar', 'edición estándar',
-    'far cry', 'immortals fenyx', 'paw patrol', 'big buck hunter', 'brick games',
-    '400 juegos', '900 juegos', 'parlante', 'parlantes', 'control plagas'
+    'juegos clasicos', 'juegos clásicos', 'mini consola', 'miniconsola',
+    'remastered', 'far cry', 'immortals fenyx', 'paw patrol', 'big buck hunter',
+    'brick games', 'parlante', 'parlantes', 'control plagas'
 ]
 
 
@@ -54,48 +54,57 @@ def limpiar_sku(val):
 def es_estacion_carga(t):
     return any(k in t for k in [
         'estacion de carga', 'estación de carga', 'base de carga', 'base cargadora',
-        'dock de carga', 'cargador para control', 'cargador de controles',
+        'base cargador', 'dock de carga', 'cargador para control', 'cargador de controles',
         'estación cargadora', 'estacion cargadora', 'charging station', 'charging dock'
     ])
+
+
+def es_consola_principal(t):
+    # Si el título describe claramente una consola (incluso en combo con estación o control)
+    if re.search(r'\b(consola|steam deck|rog ally|legion go)\b', t):
+        if not re.search(r'\b(para|compatible con)\s+(la\s+)?consola\b', t):
+            return True
+    if any(k in t for k in ['ps5 slim', 'ps5 digital', 'ps5 pro', 'playstation 5', 'xbox series x', 'xbox series s', 'nintendo switch oled', 'nintendo switch lite', 'nintendo switch 2']):
+        if not re.search(r'\b(para|compatible con)\s+(ps5|playstation|xbox|nintendo|switch)\b', t):
+            return True
+    return False
+
+
+def clasificar_subcategoria_gaming(titulo):
+    t = (titulo or '').lower()
+    # 1. Consolas primero (incluye combos "Consola + Estación de Carga" o "Consola + Control")
+    if es_consola_principal(t):
+        return 'Consolas'
+    # 2. Audífonos antes que monitores (evita que "24ghz" caiga en Monitores)
+    if any(k in t for k in ['audifono', 'audífono', 'diadema', 'headset', 'casco gamer', 'auricular']):
+        return 'Audífonos'
+    # 3. Estaciones de Carga (solo cuando NO es consola)
+    if es_estacion_carga(t):
+        return 'Estaciones de Carga'
+    # 4. Controles
+    if any(k in t for k in ['control ', 'mando ', 'gamepad', 'dualsense', 'dualshock', 'joy con', 'joy-con', 'pro controller', 'joystick']):
+        return 'Controles'
+    # 5. Monitores
+    if any(k in t for k in ['monitor', 'pantalla gamer']):
+        return 'Monitores'
+    return None
 
 
 def es_gaming_valido(titulo, marca_raw=''):
     t = (titulo or '').lower()
     m_raw = str(marca_raw or '').strip().upper()
-    if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA', 'BANANA BOAT', 'SUN PRO']:
+    if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA', 'BANANA BOAT', 'SUN PRO', 'LIGHTBEK']:
         return False
     if any(x in t for x in EXCLUIDOS_GAMING):
         return False
+    if re.search(r'\b\d{2,4}\s*juegos\b', t):
+        return False
+    if re.search(r'\bpara\s+(consola|nintendo|switch|ps5|ps4|xbox)\b', t):
+        if not (es_estacion_carga(t) or any(k in t for k in ['audifono', 'audífono', 'diadema', 'headset', 'control ', 'mando ', 'gamepad', 'dualsense', 'joy con', 'joy-con'])):
+            return False
     if es_estacion_carga(t):
-        return any(g in t for g in ['ps5', 'ps4', 'dualsense', 'dualshock', 'xbox', 'switch', 'joy con', 'joy-con', 'control'])
-    return any(k in t for k in [
-        'playstation', 'ps5', 'ps4', 'xbox', 'nintendo switch', 'consola',
-        'steam deck', 'rog ally', 'legion go', 'monitor', 'audifonos', 'audífonos',
-        'diadema', 'headset', 'control ', 'mando ', 'gamepad', 'dualsense', 'joy con',
-        'joy-con', 'pro controller'
-    ])
-
-
-def clasificar_subcategoria_gaming(titulo):
-    t = (titulo or '').lower()
-    # 1. Estaciones de carga primero
-    if es_estacion_carga(t):
-        return 'Estaciones de Carga'
-    # 2. Audífonos antes que monitores (evita que "24ghz" caiga en Monitores)
-    if any(k in t for k in ['audifono', 'audífono', 'diadema', 'headset', 'casco gamer', 'auricular']):
-        return 'Audífonos'
-    # 3. Controles
-    if any(k in t for k in ['control ', 'mando ', 'gamepad', 'dualsense', 'dualshock', 'joy con', 'joy-con', 'pro controller', 'joystick']):
-        if not any(c in t for c in ['consola ', 'ps5 slim', 'ps5 digital', 'xbox series x', 'xbox series s', 'nintendo switch oled']):
-            return 'Controles'
-    # 4. Monitores
-    if any(k in t for k in ['monitor', 'pantalla gamer']):
-        if 'consola' not in t and 'ps5' not in t and 'xbox' not in t:
-            return 'Monitores'
-    # 5. Consolas
-    if any(k in t for k in ['consola', 'playstation', 'ps5', 'ps4', 'xbox series', 'nintendo switch', 'steam deck', 'rog ally', 'legion go']):
-        return 'Consolas'
-    return 'Consolas'
+        return any(g in t for g in ['ps5', 'ps4', 'dualsense', 'dualshock', 'xbox', 'switch', 'joy con', 'joy-con', 'control', 'consola'])
+    return clasificar_subcategoria_gaming(titulo) is not None
 
 
 def extraer_capacidad_gaming(texto, subcat):
@@ -151,9 +160,6 @@ def df_a_records_limpios(df):
     return json.loads(df.to_json(orient='records'))
 
 
-# ---------------------------------------------------------
-# 1. JUMBO COLOMBIA
-# ---------------------------------------------------------
 def scrape_jumbo():
     items_out = []
     seen_skus = set()
@@ -174,6 +180,8 @@ def scrape_jumbo():
                     if not es_gaming_valido(titulo, marca_raw):
                         continue
                     subcat = clasificar_subcategoria_gaming(titulo)
+                    if not subcat:
+                        continue
                     cap = extraer_capacidad_gaming(titulo, subcat)
                     for item in p.get('items', []):
                         p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo', PRECIO_MINIMO)
@@ -203,9 +211,6 @@ def scrape_jumbo():
     return items_out
 
 
-# ---------------------------------------------------------
-# 2. ÉXITO
-# ---------------------------------------------------------
 def scrape_exito():
     items_out = []
     seen_skus = set()
@@ -269,6 +274,8 @@ def scrape_exito():
                     if not es_gaming_valido(titulo, marca_raw):
                         continue
                     subcat = clasificar_subcategoria_gaming(titulo)
+                    if not subcat:
+                        continue
                     cap = extraer_capacidad_gaming(titulo, subcat)
                     for item in p.get("items", []):
                         p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito", PRECIO_MINIMO)
@@ -301,9 +308,6 @@ def scrape_exito():
     return items_out
 
 
-# ---------------------------------------------------------
-# 3. ALKOSTO (Algolia Direct Index)
-# ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
     seen_skus = set()
@@ -338,6 +342,8 @@ def scrape_alkosto():
                 if not es_gaming_valido(titulo, marca_raw):
                     continue
                 subcat = clasificar_subcategoria_gaming(titulo)
+                if not subcat:
+                    continue
                 cap = extraer_capacidad_gaming(titulo, subcat)
                 raw_precio = h.get('price_double') or h.get('lowestprice_double') or 0
                 p_of = int(float(raw_precio or 0))
@@ -363,9 +369,6 @@ def scrape_alkosto():
     return items_out
 
 
-# ---------------------------------------------------------
-# 4. FALABELLA
-# ---------------------------------------------------------
 def scrape_falabella():
     items_out = []
     seen_skus = set()
@@ -398,6 +401,8 @@ def scrape_falabella():
                     if not es_gaming_valido(titulo, marca_raw):
                         continue
                     subcat = clasificar_subcategoria_gaming(titulo)
+                    if not subcat:
+                        continue
                     cap = extraer_capacidad_gaming(titulo, subcat)
                     p_of, p_li = 0, 0
                     for pr in p.get('prices', []):
