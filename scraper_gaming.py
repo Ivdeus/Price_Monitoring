@@ -25,17 +25,25 @@ MARCAS = [
     'SAMSUNG', 'LG', 'ACER', 'MSI', 'HP', 'LENOVO', 'DELL', 'ALIENWARE',
     'HYPERX', 'LOGITECH', 'RAZER', 'STEELSERIES', 'CORSAIR', 'TURTLE BEACH',
     'ASTRO', 'REDRAGON', 'VSG', 'KRONOS', 'GIGABYTE', 'BENQ', 'AOC', 'VIEWSONIC',
-    'PHILIPS', 'JBL', 'POWERA', 'HORI', 'SCUF', 'NUBWO', 'ONIKUMA'
+    'PHILIPS', 'JBL', 'POWERA', 'HORI', 'SCUF', 'NUBWO', 'ONIKUMA', 'DOBE', 'IPEGA'
 ]
 
 EXCLUIDOS_GAMING = [
     'funda', 'forro', 'estuche', 'case ', 'carcasa', 'skin', 'sticker', 'calcomania',
-    'protector de pantalla', 'vidrio templado', 'cable ', 'adaptador', 'cargador',
-    'base cargadora', 'estacion de carga', 'soporte', 'stand ', 'brazo ', 'silla',
-    'escritorio', 'mesa ', 'control remoto', 'control para tv', 'control universal',
+    'protector de pantalla', 'vidrio templado', 'cable ', 'adaptador',
+    'soporte', 'stand ', 'brazo ', 'silla', 'escritorio', 'mesa ',
+    'control remoto', 'control para tv', 'control universal',
     'alfombrilla', 'mousepad', 'teclado', 'mouse ', 'webcam', 'capturadora',
     'micrófono', 'microfono', 'streaming', 'camara', 'cámara', 'nevera', 'lavadora',
-    'televisor', 'smart tv', 'repuesto', 'joystick grip', 'gomas', 'capuchon'
+    'televisor', 'smart tv', 'repuesto', 'joystick grip', 'gomas', 'capuchon',
+    # Ruido detectado en capturas:
+    'banana boat', 'sun pro', 'protector solar', 'bloqueador', 'locion', 'loción',
+    'fps50', 'fps 50', 'control brillo', 'citofono', 'citófono', 'tripode', 'trípode',
+    'multitoma', 'supresor de picos', 'powerbank', 'power bank', 'bateria extraible',
+    'batería extraíble', 'bateria externa', 'batería externa', 'videojuego ',
+    'fisico nuevo', 'físico nuevo', 'edicion estandar', 'edición estándar',
+    'far cry', 'immortals fenyx', 'paw patrol', 'big buck hunter', 'brick games',
+    '400 juegos', '900 juegos', 'parlante', 'parlantes', 'control plagas'
 ]
 
 
@@ -43,13 +51,23 @@ def limpiar_sku(val):
     return re.sub(r'\.0$', '', str(val or '').strip())
 
 
+def es_estacion_carga(t):
+    return any(k in t for k in [
+        'estacion de carga', 'estación de carga', 'base de carga', 'base cargadora',
+        'dock de carga', 'cargador para control', 'cargador de controles',
+        'estación cargadora', 'estacion cargadora', 'charging station', 'charging dock'
+    ])
+
+
 def es_gaming_valido(titulo, marca_raw=''):
     t = (titulo or '').lower()
     m_raw = str(marca_raw or '').strip().upper()
-    if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA']:
+    if m_raw in ['GENERICO', 'GENÉRICO', 'SIN MARCA', 'BANANA BOAT', 'SUN PRO']:
         return False
     if any(x in t for x in EXCLUIDOS_GAMING):
         return False
+    if es_estacion_carga(t):
+        return any(g in t for g in ['ps5', 'ps4', 'dualsense', 'dualshock', 'xbox', 'switch', 'joy con', 'joy-con', 'control'])
     return any(k in t for k in [
         'playstation', 'ps5', 'ps4', 'xbox', 'nintendo switch', 'consola',
         'steam deck', 'rog ally', 'legion go', 'monitor', 'audifonos', 'audífonos',
@@ -60,14 +78,21 @@ def es_gaming_valido(titulo, marca_raw=''):
 
 def clasificar_subcategoria_gaming(titulo):
     t = (titulo or '').lower()
-    if any(k in t for k in ['monitor', 'pantalla gamer', 'hz ']):
-        if 'consola' not in t and 'ps5' not in t and 'xbox' not in t:
-            return 'Monitores'
+    # 1. Estaciones de carga primero
+    if es_estacion_carga(t):
+        return 'Estaciones de Carga'
+    # 2. Audífonos antes que monitores (evita que "24ghz" caiga en Monitores)
     if any(k in t for k in ['audifono', 'audífono', 'diadema', 'headset', 'casco gamer', 'auricular']):
         return 'Audífonos'
+    # 3. Controles
     if any(k in t for k in ['control ', 'mando ', 'gamepad', 'dualsense', 'dualshock', 'joy con', 'joy-con', 'pro controller', 'joystick']):
         if not any(c in t for c in ['consola ', 'ps5 slim', 'ps5 digital', 'xbox series x', 'xbox series s', 'nintendo switch oled']):
             return 'Controles'
+    # 4. Monitores
+    if any(k in t for k in ['monitor', 'pantalla gamer']):
+        if 'consola' not in t and 'ps5' not in t and 'xbox' not in t:
+            return 'Monitores'
+    # 5. Consolas
     if any(k in t for k in ['consola', 'playstation', 'ps5', 'ps4', 'xbox series', 'nintendo switch', 'steam deck', 'rog ally', 'legion go']):
         return 'Consolas'
     return 'Consolas'
@@ -132,7 +157,7 @@ def df_a_records_limpios(df):
 def scrape_jumbo():
     items_out = []
     seen_skus = set()
-    queries = ['consola', 'ps5', 'xbox', 'nintendo switch', 'monitor gamer', 'audifonos gamer', 'control ps5', 'control xbox']
+    queries = ['consola', 'ps5', 'xbox', 'nintendo switch', 'monitor gamer', 'audifonos gamer', 'control ps5', 'control xbox', 'base de carga ps5']
     for query in queries:
         for start in range(0, 150, 50):
             url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query.replace(' ', '%20')}?_from={start}&_to={start+49}"
@@ -214,6 +239,7 @@ def scrape_exito():
         ("audifonos gamer", 5),
         ("control gamer", 4),
         ("dualsense", 2),
+        ("estacion de carga ps5", 2),
     ]
     page_size = 50
 
@@ -296,7 +322,8 @@ def scrape_alkosto():
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=consola&hitsPerPage=100"},
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=monitor gamer&hitsPerPage=100"},
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=diadema gamer&hitsPerPage=100"},
-            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=control ps5 xbox&hitsPerPage=100"}
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=control ps5 xbox&hitsPerPage=100"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=estacion de carga ps5&hitsPerPage=50"}
         ]
     }
     try:
@@ -348,6 +375,7 @@ def scrape_falabella():
         ('audifonos+gamer', 6),
         ('control+ps5', 4),
         ('control+xbox', 4),
+        ('base+carga+ps5', 2),
     ]
     for query, max_pages in queries:
         for page in range(1, max_pages + 1):
