@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-21 08:59",
+  "ultima_actualizacion": "2026-12-21 15:23",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -1736,15 +1736,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Bauker",
       "sku": "279529",
       "nombre": "Manguera Alta Presión Hidrolavadora 6mt",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 114900.0,
-      "precio_oferta": 114900.0
+      "precio_lista": 114900,
+      "precio_oferta": 114900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -2451,15 +2451,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Truper",
       "sku": "3035168",
       "nombre": "Aspiradora Eléctrica Canister 1.6hp 2l Truper Filtro Hepa",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 445900.0,
-      "precio_oferta": 445900.0
+      "precio_lista": 445900,
+      "precio_oferta": 445900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -3686,15 +3686,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Tikom",
       "sku": "3091905",
       "nombre": "Aspiradora Tikom V500 Inalámbrica 450W 40 KPa Antienredos 6 LED 6en1 Depósito 1.3L Pantalla Táctil Color Giro 90°/180°",
-      "capacidad": 450.0,
+      "capacidad": 450,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 609900.0,
-      "precio_oferta": 609900.0
+      "precio_lista": 609900,
+      "precio_oferta": 609900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -4310,15 +4310,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Shark",
       "sku": "3094078",
       "nombre": "Aspiradora Robot Shark 2 en 1 Autovaciado 60 Días HEPA Autorrecarga Agua 30 Días Mopa Autolimpiante RV2820ZEWH",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 4999900.0,
-      "precio_oferta": 4999900.0
+      "precio_lista": 4999900,
+      "precio_oferta": 4999900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -4440,15 +4440,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Jonr",
       "sku": "3094249",
       "nombre": "Aspiradora Robot JONR 2 en 1 Succión 20.000 Pa Estación Todo en Uno Antienredos 3.0 Mapeo 3D X9 Pro",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 2919900.0,
-      "precio_oferta": 2919900.0
+      "precio_lista": 2919900,
+      "precio_oferta": 2919900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -6715,15 +6715,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "DAPAC",
       "sku": "441222",
       "nombre": "Pad Para Piso 17 Pulgadas 3m Color Cafe X 5",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 144900.0,
-      "precio_oferta": 144900.0
+      "precio_lista": 144900,
+      "precio_oferta": 144900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -6741,15 +6741,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "DAPAC",
       "sku": "441224",
       "nombre": "Pad Para Piso 17 Pulgadas 3m Color Negro X5",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 144900.0,
-      "precio_oferta": 144900.0
+      "precio_lista": 144900,
+      "precio_oferta": 144900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -7417,15 +7417,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Tramontina",
       "sku": "571626",
       "nombre": "Hidrolavadora de Alta Presión 1400W con Manguera de Alta Presión 3m Tramontina",
-      "capacidad": 1400.0,
+      "capacidad": 1400,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 1619900.0,
-      "precio_oferta": 839900.0
+      "precio_lista": 1619900,
+      "precio_oferta": 839900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -8067,15 +8067,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "FORNEY INDUSTRIES",
       "sku": "590790",
       "nombre": "Varilla con Agarre Moldeado con Mango Regulable de 91.44 cm",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 189900.0,
-      "precio_oferta": 189900.0
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -10602,15 +10602,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773908",
       "nombre": "Pad Diamantado Estándar Blanco 7\" 2# - 180 Mm",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 63900.0,
-      "precio_oferta": 63900.0
+      "precio_lista": 63900,
+      "precio_oferta": 63900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -10732,15 +10732,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773926",
       "nombre": "Pad Xpink Hi Performance 17\" 4# - 430mm",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 349900.0,
-      "precio_oferta": 349900.0
+      "precio_lista": 349900,
+      "precio_oferta": 349900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -10888,15 +10888,15 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "janz",
       "sku": "777343",
       "nombre": "Limpiador de Superficies JANZ Acero Inoxidable 4000 PSI 4 Ruedas",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 379900.0,
-      "precio_oferta": 379900.0
+      "precio_lista": 379900,
+      "precio_oferta": 379900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -22959,6 +22959,136 @@
       "tecnologia": "Cuidado del Hogar",
       "precio_lista": 69900,
       "precio_oferta": 69900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773903",
+      "nombre": "Pad Diamantado Estándar Amarillo 17\" 3# - 430 Mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 239900,
+      "precio_oferta": 239900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "DAPAC",
+      "sku": "441195",
+      "nombre": "Pad Para Piso 17 Pulgadas 3m Color Rojo X 5",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 144900,
+      "precio_oferta": 144900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773934",
+      "nombre": "Pad Xnaranja Hi Performance 17\" 2# - 430mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 349900,
+      "precio_oferta": 349900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773907",
+      "nombre": "Pad Diamantado Estándar Blanco 17\" 2# - 430 Mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 239900,
+      "precio_oferta": 239900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773912",
+      "nombre": "Pad Diamantado Estándar Amarillo 9\" 3# - 230 Mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 92900,
+      "precio_oferta": 92900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773930",
+      "nombre": "Pad Xred Hi Performance 20\" 1# - 500mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 439900,
+      "precio_oferta": 439900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773940",
+      "nombre": "Pad Vinotinto 7\" 0# - 180mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 92900,
+      "precio_oferta": 92900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "DAPAC",
+      "sku": "441214",
+      "nombre": "Cepillo Brilladora Ind Cerda Dura 20 Pulgadas",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 145900,
+      "precio_oferta": 145900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Tecnovap",
+      "sku": "773927",
+      "nombre": "Pad Xblu Hi Performance 20\" 3# - 500mm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 439900,
+      "precio_oferta": 439900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Mlonausz",
+      "sku": "3095761",
+      "nombre": "Lava Alfombra Mlonausz Comercial 40L 3 en 1 Extractor de Aspiradora Plata/Negro DR2021",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 2989900,
+      "precio_oferta": 2989900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

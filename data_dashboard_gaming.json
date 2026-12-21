@@ -1,7 +1,7 @@
 {
   "categoria": "GAMING",
   "unidad": "u",
-  "ultima_actualizacion": "2026-12-21 14:18",
+  "ultima_actualizacion": "2026-12-21 15:26",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -18799,6 +18799,19 @@
       "tecnologia": "Consolas",
       "precio_lista": 1199900,
       "precio_oferta": 979900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3020874",
+      "nombre": "Audífonos Gaming con Sonido Hifi",
+      "capacidad": 1,
+      "tecnologia": "Audífonos",
+      "precio_lista": 105900,
+      "precio_oferta": 84900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
