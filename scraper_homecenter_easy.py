@@ -68,6 +68,40 @@ CATEGORIES_CONFIG = {
         "default_tech": "Cuidado Personal",
         "min_price": 40000,
     },
+    "TV": {
+        "csv": "historico_tv.csv",
+        "json": "data_dashboard_tv.json",
+        "cap_col": "capacidad",
+        "easy_queries": ["televisor", "smart tv"],
+        "homecenter_urls": [],
+        "homecenter_queries": ["televisor", "smart tv"],
+        "default_tech": "4K UHD",
+        "min_price": 350000,
+        "exclude_words": [
+            "mesa para tv", "mesa de tv", "mesa tv", "panel de tv", "panel para tv",
+            "mueble", "rack", "soporte", "control remoto", "pedestal", "brazo",
+            "base ", "cable", "antena", "decodificador", "chromecast", "fire tv",
+            "roku", "tv box", "funda", "forro", "protector", "limpiador",
+            "proyector", "smartwatch", "reloj", "barra de sonido", "soundbar",
+            "torre de sonido", "parlante"
+        ],
+    },
+    "AUDIO": {
+        "csv": "historico_audio.csv",
+        "json": "data_dashboard_audio.json",
+        "cap_col": "capacidad",
+        "easy_queries": ["barra de sonido", "parlante", "torre de sonido", "minicomponente"],
+        "homecenter_urls": [],
+        "homecenter_queries": ["barra de sonido", "torre de sonido", "parlante"],
+        "default_tech": "Parlante / Altavoz",
+        "min_price": 200000,
+        "exclude_words": [
+            "televisor", "smart tv", "audifonos", "audífonos", "diadema", "earbuds",
+            "microfono", "micrófono", "cable ", "soporte", "base ", "funda", "forro",
+            "estuche", "protector", "control remoto", "bateria", "batería", "cargador",
+            "adaptador", "radio reloj"
+        ],
+    },
 }
 
 HEADERS_DEFAULT = {
@@ -83,6 +117,11 @@ def limpiar_numero(val):
         return int(round(val)) if val > 0 else 0
     s = re.sub(r"[^\d]", "", str(val).strip())
     return int(s) if s else 0
+
+
+def limpiar_sku(val):
+    s = str(val or "").strip()
+    return re.sub(r"\.0$", "", s)
 
 
 def es_excluido(nombre, cfg):
@@ -118,6 +157,23 @@ def extraer_capacidad(nombre, cat):
             v = float(m.group(1).replace(",", "."))
             if 0.5 <= v <= 120:
                 return v
+    elif cat == "TV":
+        m_in = re.search(r'(\d{2,3})(?:[.,]\d+)?\s*(?:"|\'\'|″|pulgadas\b|pulg\b|in\b)', txt)
+        if m_in:
+            v = int(m_in.group(1))
+            if 24 <= v <= 105:
+                return v
+        m_tv_num = re.search(r"(?:televisor|smart tv|tv)\s+(?:[a-z0-9]+\s+){0,2}(\d{2,3})\b", txt)
+        if m_tv_num:
+            v = int(m_tv_num.group(1))
+            if 24 <= v <= 105:
+                return v
+    elif cat == "AUDIO":
+        m_w = re.search(r"(\d{2,4})\s*(?:w\b|watts\b|vatios\b|rms\b)", txt)
+        if m_w:
+            v = int(m_w.group(1))
+            if 40 <= v <= 3500:
+                return v
     else:
         m = re.search(r"(\d{3,4})\s*(?:w|watts?)\b", txt)
         if m:
@@ -147,6 +203,24 @@ def inferir_tecnologia(nombre, cat, default_tech):
         if "frontal" in txt:
             return "Carga Frontal"
         return "Carga Superior"
+    if cat == "TV":
+        if "oled" in txt:
+            return "OLED"
+        if any(k in txt for k in ["mini led", "miniled", "qned", "neo qled"]):
+            return "Mini LED / QNED"
+        if any(k in txt for k in ["qled", "uled"]):
+            return "QLED"
+        if any(k in txt for k in ["4k", "uhd", "ultra hd", "nanocell", "crystal"]):
+            return "4K UHD"
+        return "HD / FHD"
+    if cat == "AUDIO":
+        if any(k in txt for k in ["barra de sonido", "soundbar"]):
+            return "Barra de Sonido"
+        if any(k in txt for k in ["torre de sonido", "partybox", "xboom", "bafle", "baffle"]):
+            return "Torre / Party Speaker"
+        if any(k in txt for k in ["teatro en casa", "minicomponente", "equipo de sonido", "subwoofer"]):
+            return "Teatro / Minicomponente"
+        return "Parlante / Altavoz"
     return default_tech
 
 
@@ -185,7 +259,7 @@ def scrape_easy(session, cat, cfg):
                 if not isinstance(data, list) or not data:
                     break
                 for prod in data:
-                    sku = str(prod.get("productId", "")).strip()
+                    sku = limpiar_sku(prod.get("productId", ""))
                     if not sku or sku in seen:
                         continue
                     nombre = str(prod.get("productName", "")).strip()
@@ -258,7 +332,7 @@ def scrape_homecenter(session, cat, cfg, max_pages=15):
 
                 nuevos_en_pagina = 0
                 for item in results:
-                    sku = str(item.get("skuId") or item.get("productId") or "").strip()
+                    sku = limpiar_sku(item.get("skuId") or item.get("productId") or "")
                     if not sku or sku in seen:
                         continue
                     nombre = str(item.get("displayName") or item.get("name") or "").strip()
@@ -319,6 +393,8 @@ def merge_into_csv(csv_path, cap_col, new_rows):
             fieldnames = [h.replace("\ufeff", "").strip() for h in (reader.fieldnames or [])]
             for r in reader:
                 clean = {k.replace("\ufeff", "").strip(): v for k, v in r.items() if k}
+                if "sku" in clean:
+                    clean["sku"] = limpiar_sku(clean["sku"])
                 existing.append(clean)
 
     if not fieldnames:
@@ -330,7 +406,7 @@ def merge_into_csv(csv_path, cap_col, new_rows):
 
     index = {}
     for r in existing:
-        key = (str(r.get("fecha", "")).strip()[:10], str(r.get("retailer", "")).strip(), str(r.get("sku", "")).strip())
+        key = (str(r.get("fecha", "")).strip()[:10], str(r.get("retailer", "")).strip(), limpiar_sku(r.get("sku", "")))
         index[key] = r
 
     added = 0
@@ -339,7 +415,7 @@ def merge_into_csv(csv_path, cap_col, new_rows):
         row["fecha"] = nr["fecha"]
         row["retailer"] = nr["retailer"]
         row["marca"] = nr["marca"]
-        row["sku"] = nr["sku"]
+        row["sku"] = limpiar_sku(nr["sku"])
         row["nombre"] = nr["nombre"]
         row["tecnologia"] = nr["tecnologia"]
         row["precio_lista"] = nr["precio_lista"]
@@ -360,7 +436,7 @@ def merge_into_csv(csv_path, cap_col, new_rows):
 
     final_rows = sorted(
         index.values(),
-        key=lambda x: (str(x.get("fecha", "")), str(x.get("retailer", "")), str(x.get("sku", ""))),
+        key=lambda x: (str(x.get("fecha", "")), str(x.get("retailer", "")), limpiar_sku(x.get("sku", ""))),
     )
 
     with open(csv_path, "w", encoding="utf-8", newline="") as f:
@@ -379,14 +455,15 @@ def merge_into_json(json_path, cap_col, new_rows):
     data = json.loads(raw)
 
     hoy_list = data.get("precios_hoy") or []
-    index = {(str(r.get("retailer", "")).strip(), str(r.get("sku", "")).strip()): r for r in hoy_list}
+    index = {(str(r.get("retailer", "")).strip(), limpiar_sku(r.get("sku", ""))): r for r in hoy_list}
 
     for nr in new_rows:
+        sku_clean = limpiar_sku(nr["sku"])
         item = {
             "fecha": nr["fecha"],
             "retailer": nr["retailer"],
             "marca": nr["marca"],
-            "sku": nr["sku"],
+            "sku": sku_clean,
             "nombre": nr["nombre"],
             cap_col: nr["cap"],
             "capacidad": nr["cap"],
