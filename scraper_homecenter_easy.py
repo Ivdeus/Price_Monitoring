@@ -113,8 +113,8 @@ CATEGORIES_CONFIG = {
         "min_price": 50000,
         "exclude_words": [
             "funda", "forro", "estuche", "case ", "carcasa", "skin", "sticker",
-            "protector de pantalla", "vidrio templado", "cable ", "adaptador",
-            "soporte", "stand ", "brazo ", "silla", "escritorio", "mesa ",
+            "protector de pantalla", "protectores de pantalla", "vidrio templado", "mica ",
+            "cable ", "adaptador", "soporte", "stand ", "brazo ", "silla", "escritorio", "mesa ",
             "control remoto", "control para tv", "control universal", "alfombrilla",
             "mousepad", "teclado", "mouse ", "webcam", "micrófono", "microfono",
             "televisor", "smart tv", "repuesto",
@@ -122,8 +122,9 @@ CATEGORIES_CONFIG = {
             "fps50", "fps 50", "control brillo", "citofono", "citófono", "tripode", "trípode",
             "multitoma", "supresor de picos", "powerbank", "power bank", "bateria extraible",
             "batería extraíble", "bateria externa", "batería externa", "videojuego ",
-            "far cry", "immortals fenyx", "paw patrol", "big buck hunter", "brick games",
-            "400 juegos", "900 juegos", "parlante", "parlantes"
+            "juegos clasicos", "juegos clásicos", "mini consola", "miniconsola",
+            "remastered", "far cry", "immortals fenyx", "paw patrol", "big buck hunter",
+            "brick games", "parlante", "parlantes"
         ],
     },
 }
@@ -154,6 +155,24 @@ def es_excluido(nombre, cfg):
         return False
     nl = str(nombre or "").lower()
     return any(w in nl for w in excl)
+
+
+def es_estacion_carga(txt):
+    return any(k in txt for k in [
+        "estacion de carga", "estación de carga", "base de carga", "base cargadora",
+        "base cargador", "dock de carga", "cargador para control", "cargador de controles",
+        "estación cargadora", "estacion cargadora", "charging station", "charging dock"
+    ])
+
+
+def es_consola_principal(txt):
+    if re.search(r"\b(consola|steam deck|rog ally|legion go)\b", txt):
+        if not re.search(r"\b(para|compatible con)\s+(la\s+)?consola\b", txt):
+            return True
+    if any(k in txt for k in ["ps5 slim", "ps5 digital", "ps5 pro", "playstation 5", "xbox series x", "xbox series s", "nintendo switch oled", "nintendo switch lite", "nintendo switch 2"]):
+        if not re.search(r"\b(para|compatible con)\s+(ps5|playstation|xbox|nintendo|switch)\b", txt):
+            return True
+    return False
 
 
 def extraer_capacidad(nombre, cat):
@@ -254,16 +273,17 @@ def inferir_tecnologia(nombre, cat, default_tech):
             return "Teatro / Minicomponente"
         return "Parlante / Altavoz"
     if cat == "GAMING":
-        if any(k in txt for k in ["estacion de carga", "estación de carga", "base de carga", "base cargadora", "dock de carga"]):
-            return "Estaciones de Carga"
+        if es_consola_principal(txt):
+            return "Consolas"
         if any(k in txt for k in ["audifono", "audífono", "diadema", "headset", "auricular"]):
             return "Audífonos"
+        if es_estacion_carga(txt):
+            return "Estaciones de Carga"
         if any(k in txt for k in ["control ", "mando ", "gamepad", "dualsense", "dualshock", "joy con", "joy-con", "joystick"]):
-            if not any(c in txt for c in ["consola ", "ps5 slim", "xbox series"]):
-                return "Controles"
-        if "monitor" in txt and "consola" not in txt:
+            return "Controles"
+        if "monitor" in txt:
             return "Monitores"
-        return "Consolas"
+        return None
     return default_tech
 
 
@@ -307,6 +327,11 @@ def scrape_easy(session, cat, cfg):
                     nombre = str(prod.get("productName", "")).strip()
                     if es_excluido(nombre, cfg):
                         continue
+                    if cat == "GAMING" and re.search(r"\b\d{2,4}\s*juegos\b", nombre.lower()):
+                        continue
+                    tech = inferir_tecnologia(nombre, cat, cfg["default_tech"])
+                    if tech is None:
+                        continue
                     marca = str(prod.get("brand", "Generica")).strip() or "Generica"
                     items = prod.get("items") or []
                     if not items:
@@ -330,7 +355,7 @@ def scrape_easy(session, cat, cfg):
                         "sku": sku,
                         "nombre": nombre,
                         "cap": extraer_capacidad(nombre, cat),
-                        "tecnologia": inferir_tecnologia(nombre, cat, cfg["default_tech"]),
+                        "tecnologia": tech,
                         "precio_lista": max(p_lista, p_oferta),
                         "precio_oferta": p_oferta,
                         "tipo_vendedor": tipo_v,
@@ -379,6 +404,11 @@ def scrape_homecenter(session, cat, cfg, max_pages=15):
                     nombre = str(item.get("displayName") or item.get("name") or "").strip()
                     if es_excluido(nombre, cfg):
                         continue
+                    if cat == "GAMING" and re.search(r"\b\d{2,4}\s*juegos\b", nombre.lower()):
+                        continue
+                    tech = inferir_tecnologia(nombre, cat, cfg["default_tech"])
+                    if tech is None:
+                        continue
                     marca = str(item.get("brand") or "Generica").strip() or "Generica"
                     prices = item.get("prices") or []
                     p_oferta, p_lista = 0, 0
@@ -407,7 +437,7 @@ def scrape_homecenter(session, cat, cfg, max_pages=15):
                         "sku": sku,
                         "nombre": nombre,
                         "cap": extraer_capacidad(nombre, cat),
-                        "tecnologia": inferir_tecnologia(nombre, cat, cfg["default_tech"]),
+                        "tecnologia": tech,
                         "precio_lista": max(p_lista, p_oferta),
                         "precio_oferta": p_oferta,
                         "tipo_vendedor": tipo_v,
