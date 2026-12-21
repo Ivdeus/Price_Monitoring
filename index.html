@@ -919,7 +919,7 @@
         _search: `${cleanRaw.nombre || ''} ${cleanRaw.marca || ''} ${cleanRaw.sku || ''} ${vend}`.toLowerCase(),
         fecha: normalizeFecha(cleanRaw.fecha),
         retailer: String(cleanRaw.retailer || '').trim(),
-        sku: String(cleanRaw.sku || '').trim(),
+        sku: String(cleanRaw.sku || '').trim().replace(/\.0$/, ''),
         cap,
         tecnologia: finalTech,
         tipo_equipo: refMeta.tipoEquipo,
@@ -1269,12 +1269,13 @@
 
     function verHistoricoSKU(retailer, sku) {
       if (!isRetailerAllowedInPlan(retailer)) return;
-      const ref = DATA_HOY.find(d => d.retailer === retailer && d.sku === String(sku))
-        || DATA_HISTORICO.find(d => d.retailer === retailer && d.sku === String(sku));
+      const cleanSku = String(sku || '').trim().replace(/\.0$/, '');
+      const ref = DATA_HOY.find(d => d.retailer === retailer && d.sku === cleanSku)
+        || DATA_HISTORICO.find(d => d.retailer === retailer && d.sku === cleanSku);
       if (!ref) return;
 
       let matchedByName = false;
-      let serie = DATA_HISTORICO.filter(d => d.retailer === retailer && d.sku === String(sku))
+      let serie = DATA_HISTORICO.filter(d => d.retailer === retailer && d.sku === cleanSku)
         .sort((a, b) => a.fecha.localeCompare(b.fecha));
 
       if (serie.length === 0 && ref.nombre) {
@@ -1295,7 +1296,7 @@
       const u = getUnitForItem(ref);
       document.getElementById('modal-retailer').textContent = `${retailer} · ${ref.tipo_vendedor}`;
       document.getElementById('modal-titulo').textContent = ref.nombre;
-      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${sku} · Seller: ${ref.vendedor}${matchedByName ? ' · Historial vinculado por nombre (SKU varió)' : ''}`;
+      document.getElementById('modal-sub').textContent = `${ref.marca} · ${ref.cap} ${u} · SKU ${cleanSku} · Seller: ${ref.vendedor}${matchedByName ? ' · Historial vinculado por nombre (SKU varió)' : ''}`;
       document.getElementById('modal-historico').classList.remove('hidden');
       document.getElementById('modal-empty-msg').classList.toggle('hidden', serie.length > 0);
       document.getElementById('modal-single-note').classList.toggle('hidden', serie.length !== 1);
