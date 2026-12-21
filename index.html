@@ -525,7 +525,7 @@
         }
       },
       GAMING: {
-        principal: true, csvBase: 'historico_gaming', jsonFile: 'data_dashboard_gaming.json', csvFile: 'historico_gaming.csv', csvColCap: 'capacidad',
+        principal: false, csvBase: 'historico_gaming', jsonFile: 'data_dashboard_gaming.json', csvFile: 'historico_gaming.csv', csvColCap: 'capacidad',
         minDefault: 1, maxDefault: 100, unitShort: 'u',
         es: {
           catBtn: 'Gaming', pageTitle: 'Monitor Gaming Colombia | Retail Analytics', headerTitle: 'RetailPrice IQ · Gaming Colombia',
@@ -1049,6 +1049,9 @@
         aplicarFiltros();
       } catch (err) {
         console.error("Error cargando datos:", err);
+        DATA_FILTRADA = [];
+        actualizarKPIs();
+        document.getElementById('pagination-bar').classList.add('hidden');
         LAST_META = { fecha: '', dias: 0, loaded: false, error: err.message };
         badge.className = "text-xs px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40 font-medium";
         badge.textContent = t('status_error');
