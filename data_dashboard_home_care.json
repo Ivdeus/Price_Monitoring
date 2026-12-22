@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-22 08:32",
+  "ultima_actualizacion": "2026-12-22 13:06",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -1903,7 +1903,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "HOTO",
       "sku": "3004507",
@@ -4581,7 +4581,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Be Connected Experiences",
       "sku": "3097057",
@@ -5114,7 +5114,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Karcher",
       "sku": "3113157",
@@ -5491,7 +5491,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Polywood",
       "sku": "3124541",
@@ -5608,7 +5608,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Polywood",
       "sku": "3124887",
@@ -6206,7 +6206,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "AKSI",
       "sku": "352766",
@@ -6557,7 +6557,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "DAPAC",
       "sku": "441194",
@@ -7571,7 +7571,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Richpower",
       "sku": "578158",
@@ -8338,7 +8338,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Makita",
       "sku": "602462",
@@ -8481,7 +8481,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Makita",
       "sku": "626241",
@@ -23080,7 +23080,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Mlonausz",
       "sku": "3095761",
@@ -23206,6 +23206,97 @@
       "tecnologia": "Cuidado del Hogar",
       "precio_lista": 2149900,
       "precio_oferta": 2149900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "LEVOIT",
+      "sku": "3077875",
+      "nombre": "Aspiradora Levoit Inalámbrica 180 W Autovaciado AERO",
+      "capacidad": 180,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 2069900,
+      "precio_oferta": 2069900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Craftsman",
+      "sku": "3091918",
+      "nombre": "Aspiradora Craftsman Inalámbrica 40 W Batería Extraíble CMCVS001D1",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 1049900,
+      "precio_oferta": 1049900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Taurus",
+      "sku": "3077897",
+      "nombre": "Aspiradora Taurus Agua y Polvo 120 W Soplador Tempest",
+      "capacidad": 120,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 709900,
+      "precio_oferta": 709900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "SereneLife",
+      "sku": "3094168",
+      "nombre": "Aspiradora Serenelife Robot 15 W Navegación Inteligente SRV Slim",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 609900,
+      "precio_oferta": 609900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Dyson",
+      "sku": "3077791",
+      "nombre": "Aspiradora Dyson Vertical 180 W Radial Root Cyclone Ball Animal Total Clean",
+      "capacidad": 180,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 2899900,
+      "precio_oferta": 2899900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Fujita",
+      "sku": "770765",
+      "nombre": "Sopladora, Aspiradora y Trituradora A Gasolina Semiprofesional De 25.4  Cc 1.5 Hp 2 Tiempos - Fujita",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 939900,
+      "precio_oferta": 939900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "U.S. Pool Supply",
+      "sku": "764780",
+      "nombre": "Limpiador Automático Octopus para Piscinas Enterradas",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 1389900,
+      "precio_oferta": 1389900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

@@ -1,7 +1,7 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-22 08:31",
+  "ultima_actualizacion": "2026-12-22 13:05",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -145,7 +145,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882074",
@@ -173,7 +173,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882081",
@@ -355,7 +355,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882415",
@@ -495,7 +495,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883438",
@@ -523,7 +523,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883445",
@@ -812,7 +812,7 @@
       "capacidad": 8,
       "tecnologia": "Carga Superior",
       "precio_lista": 1965900,
-      "precio_oferta": 1029900,
+      "precio_oferta": 1965900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
@@ -1148,7 +1148,7 @@
       "capacidad": 20,
       "tecnologia": "Carga Superior",
       "precio_lista": 3010900,
-      "precio_oferta": 1899900,
+      "precio_oferta": 3010900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
@@ -1316,7 +1316,7 @@
       "capacidad": 21,
       "tecnologia": "Carga Superior",
       "precio_lista": 3093900,
-      "precio_oferta": 2049900,
+      "precio_oferta": 3093900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
@@ -3254,7 +3254,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "733322",
@@ -3436,7 +3436,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "790431",
@@ -3632,7 +3632,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3190",
@@ -18248,7 +18248,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "EUHOMY",
       "sku": "3007650",
@@ -18346,7 +18346,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1510430",
@@ -18402,7 +18402,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "558892",
@@ -18622,6 +18622,34 @@
       "tecnologia": "Carga Superior",
       "precio_lista": 799900,
       "precio_oferta": 799900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Artiq",
+      "sku": "645511",
+      "nombre": "Máquina Granizadora Industrial 2 Tanques x 12 Litros cada Tanque Artiq",
+      "kg": 1,
+      "capacidad": 1,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 7519900,
+      "precio_oferta": 4779900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Challenger",
+      "sku": "322669",
+      "nombre": "Congelador Horizontal 152 Litros CH226 Blanco",
+      "kg": 1,
+      "capacidad": 1,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 999900,
+      "precio_oferta": 859900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

@@ -1,7 +1,7 @@
 {
   "categoria": "TV",
   "unidad": "in",
-  "ultima_actualizacion": "2026-12-22 08:34",
+  "ultima_actualizacion": "2026-12-22 13:08",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -16463,7 +16463,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882999",
@@ -16784,6 +16784,19 @@
       "tecnologia": "QLED",
       "precio_lista": 6699900,
       "precio_oferta": 3399900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Samsung",
+      "sku": "3102820",
+      "nombre": "Televisor Smart Samsung 65” Neo Qled Qn75h 4k",
+      "capacidad": 65,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 4699900,
+      "precio_oferta": 3959900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

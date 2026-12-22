@@ -1,7 +1,7 @@
 {
   "categoria": "REF",
   "unidad": "L",
-  "ultima_actualizacion": "2026-12-22 08:30",
+  "ultima_actualizacion": "2026-12-22 13:05",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -1246,7 +1246,7 @@
       "capacidad": 1,
       "tecnologia": "No Frost",
       "precio_lista": 5715900,
-      "precio_oferta": 3799900,
+      "precio_oferta": 5715900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
@@ -1433,7 +1433,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1432183",
@@ -2133,7 +2133,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3014496",
@@ -2371,7 +2371,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3039104",
@@ -2511,7 +2511,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "3057659",
@@ -2637,7 +2637,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064954",
@@ -2679,7 +2679,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3070477",
@@ -2707,7 +2707,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3073159",
@@ -2847,7 +2847,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3075443",
@@ -3225,12 +3225,13 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3126998",
       "nombre": "Dispensador de Bebidas Frías 3 Tanques X18 Litros",
       "litros": 1,
+      "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 3889900,
       "precio_oferta": 3889900,
@@ -3238,7 +3239,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3127009",
@@ -3476,7 +3477,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "546510",
@@ -3574,7 +3575,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "553972",
@@ -3742,7 +3743,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "637882",
@@ -3756,7 +3757,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "637883",
@@ -3854,7 +3855,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "645511",
@@ -4050,12 +4051,13 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "679484",
       "nombre": "Lavadora Semiautomática Carga Superior 11 Kg Blanco Mabe Lmd1123hbab0",
       "litros": 1,
+      "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 699900,
       "precio_oferta": 579900,
@@ -4063,12 +4065,13 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "686519",
       "nombre": "Lavadora Carga Superior Automática 18 Kg Diamond Gray",
       "litros": 1,
+      "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 1899900,
       "precio_oferta": 1549900,
@@ -4272,7 +4275,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718841",
@@ -4286,7 +4289,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718842",
@@ -4552,7 +4555,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "770847",
@@ -4664,7 +4667,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "790431",
@@ -4930,7 +4933,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3187",
@@ -4986,7 +4989,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3364",
@@ -23399,6 +23402,48 @@
       "tecnologia": "Convencional",
       "precio_lista": 799900,
       "precio_oferta": 799900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Easy",
+      "marca": "LG",
+      "sku": "1274882200",
+      "nombre": "Nevera LG 420 Lt GB41WPP Tipo Europeo Inverter Gris",
+      "litros": 420,
+      "capacidad": 420,
+      "tecnologia": "No Frost",
+      "precio_lista": 6599900,
+      "precio_oferta": 1499900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Tech Gelato",
+      "sku": "3127008",
+      "nombre": "Maquina Juguera 3 Tanques X10 Litros Lsj10x3",
+      "litros": 1,
+      "capacidad": 1,
+      "tecnologia": "Convencional",
+      "precio_lista": 3809900,
+      "precio_oferta": 3809900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Challenger",
+      "sku": "322669",
+      "nombre": "Congelador Horizontal 152 Litros CH226 Blanco",
+      "litros": 152,
+      "capacidad": 152,
+      "tecnologia": "Convencional",
+      "precio_lista": 999900,
+      "precio_oferta": 859900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

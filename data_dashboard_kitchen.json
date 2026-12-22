@@ -1,7 +1,7 @@
 {
   "categoria": "KITCHEN",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-22 08:33",
+  "ultima_actualizacion": "2026-12-22 13:07",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -2501,7 +2501,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "3005084",
@@ -7818,7 +7818,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "495757",
@@ -8975,7 +8975,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "732522",
@@ -9027,17 +9027,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Oster",
       "sku": "733184",
       "nombre": "Freidora de Aire Manual Oster Recubrimiento DiamondForce 4 Litros de Capacidad, con Controles de Tiempo y Temperatura",
       "capacidad": 4.0,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 298900.0,
-      "precio_oferta": 239900.0
+      "precio_lista": 298900,
+      "precio_oferta": 239900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-22",
@@ -37536,7 +37536,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Kalorik",
       "sku": "691264",
@@ -37549,7 +37549,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3070816",
@@ -39473,7 +39473,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "3025499",

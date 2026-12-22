@@ -1,7 +1,7 @@
 {
   "categoria": "AUDIO",
   "unidad": "W",
-  "ultima_actualizacion": "2026-12-22 08:34",
+  "ultima_actualizacion": "2026-12-22 13:09",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -4074,7 +4074,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3118700",
@@ -4082,7 +4082,7 @@
       "capacidad": 1,
       "tecnologia": "Barra de Sonido",
       "precio_lista": 699900,
-      "precio_oferta": 699900,
+      "precio_oferta": 594900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4277,7 +4277,7 @@
       "capacidad": 1,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 3499900,
-      "precio_oferta": 3499900,
+      "precio_oferta": 2749900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4811,6 +4811,19 @@
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 458900,
       "precio_oferta": 458900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-22",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3110201",
+      "nombre": "Parlante Portátil con Bajos Impactantes y Control 10 W Negro Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 697900,
+      "precio_oferta": 697900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

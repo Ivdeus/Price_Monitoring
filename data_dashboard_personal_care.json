@@ -1,7 +1,7 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-22 08:34",
+  "ultima_actualizacion": "2026-12-22 13:08",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -525,7 +525,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010448",
@@ -681,7 +681,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010470",
@@ -2020,7 +2020,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3069828",
@@ -2046,7 +2046,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069830",
@@ -3008,7 +3008,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3110767",
@@ -3502,7 +3502,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3117306",
@@ -3593,7 +3593,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3117324",
@@ -3814,7 +3814,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3129946",
@@ -4165,7 +4165,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Ga.Ma.",
       "sku": "434809",
@@ -4659,7 +4659,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "561556",
@@ -5582,7 +5582,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "VDX",
       "sku": "656600",
@@ -5933,7 +5933,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665697",
@@ -6518,7 +6518,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "694925",
@@ -7987,17 +7987,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "52 Bits",
-      "sku": 744261.0,
+      "sku": "744261",
       "nombre": "Secador de Cabello Nova Negro Set X 3 Unidades",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 123900.0,
-      "precio_oferta": 123900.0
+      "precio_lista": 123900,
+      "precio_oferta": 123900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-22",
@@ -8546,7 +8546,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800100",
@@ -8585,7 +8585,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800104",
@@ -8767,7 +8767,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Collezioni",
       "sku": "921920",
@@ -22794,7 +22794,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077825",
@@ -22937,7 +22937,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069853",
@@ -22945,7 +22945,7 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 374900,
-      "precio_oferta": 374900,
+      "precio_oferta": 309900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -22963,7 +22963,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069832",
@@ -22976,7 +22976,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069852",
@@ -22984,12 +22984,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 354900,
-      "precio_oferta": 354900,
+      "precio_oferta": 214900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3110772",
