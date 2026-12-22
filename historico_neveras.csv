@@ -14740,3 +14740,355 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2026-12-21,Jumbo,Mabe,463485,Nevera No Frost 415 L Brutos Grafito Mabe - RMP415YCG,415,No Frost,2796900,1899900,Directo (1P),Jumbo
 2026-12-21,Jumbo,Whirlpool,74086,Nevecon Whirlpool Side By Side 692 Litros 7WCS25SDHM Xpert Energy Saver Gris,692,Nevecón,9714900,5899900,Directo (1P),Jumbo
 2026-12-21,Jumbo,Samsung,98185,Nevera Samsung congelador inferior 307 Litros RB30N4160B1/CO Gris Oscuro,307,Congelador,4168900,3043300,Directo (1P),Jumbo
+2026-12-22,Easy,CHALLENGER,1169521,Nevera Challenger 370lt Cr428b gris,370,Convencional,1799900,1799900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1169522,Nevera Challenger 370lt Cr428 gris,370,Convencional,1749900,1749900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1169524,Nevera Challenger 470lt Cr568 Inoxidable,470,Convencional,2279900,2279900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1169526,Nevera Challenger 360Lt Cr430 Negro,360,Convencional,2149900,2149900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1269501,Nevera Austria Frost Haceb 220 litros,220,Convencional,1214900,1214900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,SAMSUNG,1274882018,Nevera Samsung congelador inferior 307 Litros RB30N4160B1/CO Gris Oscuro,307,Convencional,4168900,3043300,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882021,Nevecón Samsung Side by Side 583 Lt Negro con IA RS57DG4000B4CO,583,Nevecón,4709900,3061440,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882043,Nevera Samsung Congelador Inferior RB50DG6320B1CO 505 Lt Negro,505,Convencional,5999900,4099900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882048,Nevera Samsung No Frost 412 Litros RT42DG6220B1CO Negro,412,No Frost,3749900,2699930,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882049,Nevera Samsung Congelador Inferior RB45DG6300B1CO 455 Lt Negro,455,Convencional,5811900,3487140,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882053,Nevera Samsung No Frost 389 Litros RT38DG6220S9CO Gris,389,No Frost,3374900,2699900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882055,Nevera Samsung No Frost Congelador Superior 256 Litros Brutos RT25FARADS8/CO Gris,256,No Frost,2839900,1732340,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882057,Nevera Samsung No Frost 301 Litros RT31DG5220B1CO Negro,301,No Frost,2941900,2059330,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882061,Nevecón Tipo Europeo Bespoke AI Home 658 Lts RM90F66C1WCO Blanco Samsung,658,Nevecón,13599900,10743920,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882064,Nevecón Samsung Side by Side 778 Litros RS27T5200B1/CO Gris Oscuro,778,Nevecón,8531900,5545740,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882065,Nevecón Samsung Tipo Europeo 625 Litros RF22A4220SG/CO Gris Oscuro,625,Nevecón,7661900,5699900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274882066,Nevecón Samsung Tipo Europeo 859 Litros SpaceMax RF32CG5410B1CO Negro,859,Nevecón,9090900,7272720,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,WHIRLPOOL,1274882128,Nevera Whirlpool Congelador Superior 303 Lts WRW32CKTWW Gris,303,Convencional,3042900,2099900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,WHIRLPOOL,1274882130,Nevera Whirlpool Top Mount 284 Litros WRW27CKTWW Gris,284,Convencional,2885900,1989900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,WHIRLPOOL,1274882131,Nevera Whirlpool 435 Lts WRW45AKTWW,435,Convencional,4099900,2699900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882191,Nevera LG Tipo Europeo 343 Lts DoorCooling No Frost Negro GB37SPV,343,No Frost,5799900,2957900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882194,Nevera Lg No Frost 374Lt Top Freezer Vt38KPM Negro,374,No Frost,4499900,2339950,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882195,Nevera Lg No Frost 334Lt VT34KPM Negra,334,No Frost,4199900,2267900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882197,Nevera LG 459 Lt Top Freezer Platinum VT45APYC,459,Convencional,5499900,3299900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882198,Nevera - 394 lts - VT40SPM - Negro Mate - Door Cooling,394,Convencional,4899900,2596900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882204,Nevera Tipo Europeo 332 lts GB34WPM Negro Mate-Door Cooling,332,Convencional,5499900,3079900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882388,Nevecón LG Side by Side GS51BPP 519L Platinum Silver,519,Nevecón,6799900,3059900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882390,Nevecón LG Side by Side 635 lt InstaView Hielo Esferico Negro GS66SXTC,635,Nevecón,14999900,7949900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882393,Nevecón LG Side by Side 635 lt InstaView Hielo Esferico Plata GS66SXSC,635,Nevecón,14799900,8139900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882412,Nevecón LG 769 Lts GS77SPP Platinum Silver,769,Nevecón,10999900,5599900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882413,Nevecón LG Side by Side 638 Lts Smart Inverter Negro Mate GS66SPM,638,Nevecón,10599900,5829900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882416,Nevecón LG 637lt Side by Side GS66BPM Negro Mate,637,Nevecón,7999900,4479900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882417,Nevecón LG French Door GM78SGP 793L Plata,793,Nevecón,12299900,6395900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882421,Nevecón LG Europeo 642lt GM92SXV Negro Dispensador,642,Nevecón,21999900,11219950,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882422,Nevecón Lg 618L Tipo Europeo 3 Puertas Inverter LM22SSP,618,Nevecón,9699900,5334900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882431,Nevecón LG 847lt GM95SXV Tip Europeo 4 Puerta Negro,847,Nevecón,24999900,12999900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882436,Nevecón LG French Door GM78BGP 816L Plata,816,Nevecón,10599900,5399900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882437,Nevera Lg 461L Bottom Freezer Doorcooling Inverter GB45WPT,461,No Frost,7199900,3671900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882442,Nevecón LG French Door GM78SGT 793L Matte Black,793,Nevecón,12499900,6499900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882443,Nevecón LG Side by Side 638 lt Smart Inverter PLata GS66SPY,638,Nevecón,10299900,5664900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274882752,Nevera LG Top Freezer 217 Litros Multi Air Flow VT22BPY Plata Mate,217,Convencional,2999900,1539900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,LG,1274883446,Nevera LG Top Freezer 264 Litros Multi Air Flow VT26KPM Negro Mate,264,Convencional,3399900,1799900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274883504,Nevera Samsung Congelador Inferior 427 Lts RB43DG6005S9CO Gris con IA,427,Convencional,4049900,3320920,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,SAMSUNG,1274883506,Nevecón Samsung Side By Side Bespoke 640 Lts RS23CB760A12CO,640,Nevecón,8359900,6102730,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,MIDEA,1274883981,Nevecon Side By Side Midea 555lt MDRS710FGM28COW,555,Nevecón,5299900,2815900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,WHIRLPOOL,1274883992,Nevera Whirlpool Top Mount 282 Litros Brutos WRW25CKTMB Negro,282,Convencional,2559900,1889900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,MIDEA,1274884050,Nevecon Side By Side Midea 460lt MDRS619FGM28CO,460,Nevecón,3999900,2449900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,MIDEA,1274884069,Nevera Congelador Superior Midea Jazz Black 239L Quattro Inverter Motor,239,No Frost,2149900,1559900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,MIDEA,1274884071,Nevera Congelador Superior Midea Jazz Black 409L Litros Quattro Inverter Motor,409,No Frost,3199900,2129900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,MABE,1274884712,Nevecón No Frost TecInverter 630L Brutos Black Steel Mabe - MSL630IOLBS0,630,Nevecón,4997900,3999900,Marketplace (3P),Supermercados Jumbo
+2026-12-22,Easy,HACEB,1317576,Nevera Haceb Austria 220Lt Ce R2 Titanio,220,Convencional,1447900,1447900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1322630,Nevera Siberia 240 Se Mi Ti R2,1,Convencional,2001900,2001900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1322631,Nevera Siberia 270 Se Mi Inox R2,1,Convencional,2155900,2155900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1322632,Nevera Siberia 270 Se Me Inox R2,1,Convencional,2193900,2193900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1322634,Nevera Siberia 310 Se Me Inox R2,1,Convencional,2284900,2284900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1322635,Nevera Antartica 400 Se Ti R2,1,Convencional,2574900,2574900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1322636,Nevera Himalaya 448 Se Ti R2,1,Convencional,3111900,3111900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1332447,Nevera Siberia 240 Se Me Ti R1,1,Convencional,2221900,2221900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1332448,Nevera Himalaya 404 Se Pd Inox R1,1,Convencional,3063900,3063900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1333584,Nevera no frost Haceb 533L makalu Se Pd inoxidable r2,533,No Frost,5125900,5125900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1333586,Nevera Challenger 239Lt Frost Cr 239,239,Convencional,1269900,1199900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1333587,Nevera Challenger 256Lt Frost Cr 256,256,Convencional,1339900,1339900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1333588,Nevera no frost Challenger 249L  CR 249,249,No Frost,1599900,1519900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1333589,Nevera Challenger 266Lt No Frost Cr 266,266,No Frost,1729900,1619900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1333590,Nevera Challenger 290Lt No Frost Cr 290,290,No Frost,1779900,1689900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1333591,Nevera no frost Challenger 317L  CR 317,317,No Frost,1829900,1729900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1339416,Nevera HACEB no frost Siberia de 243 Lts.,243,No Frost,2027900,2027900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,ELECTROLUX,1339518,Dispensador De Agua Gabinete Nevera,1,Convencional,899900,899900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,WHIRLPOOL,1359378,NEVERA WHIRLPOOL 262LT WRW25CKTWW,262,Convencional,2149900,2149900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,WHIRLPOOL,1359379,NEVERA WHIRLPOOL 284LT WRW27CKTWW,284,Convencional,2269900,2269900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,WHIRLPOOL,1359390,NEVECON WHIRLPOOL 692LT 7WCS25SDHM,692,Nevecón,8809900,8809900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,WHIRLPOOL,1359391,Nevecon French Door 728L Wrx735Sdhz,728,Nevecón,16099900,16099900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1385759,Nevera 404 L plomo Haceb,404,Convencional,2690900,2690900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1390811,Nevera no frost Haceb 382L congelador inferior Ottawa,382,No Frost,3958900,2699900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1390812,Nevera 240 lt gris plomo H6164NT24 Haceb,240,Convencional,2116900,1549900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1390813,Nevera Haceb 240 SE ME Gris Plomo,1,Convencional,1911990,1911990,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1390814,Nevera Haceb 400 SE Gris Plomo,1,Convencional,2174990,2174990,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1390815,Nevera Haceb 220 CE Gris Plomo,1,Convencional,1404990,1404990,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395601,Nevera Frost Haceb 220 Litros Ce Ti R2,220,Convencional,1656900,1199900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395606,Nevera Frost Haceb 250 Litros Ce Ti R2,250,Convencional,1819900,1249900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395610,Nevera Haceb 243Litros Se Me Ti R2,243,Convencional,2328900,2328900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395612,Nevera Haceb 271 Litros Se Mi Ti R2,271,Convencional,2402900,2402900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395618,Nevera no frost 311L NEV 311 SE MI TI R2 Haceb,311,No Frost,2557900,1729900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395619,Nevera Haceb 311 Litros Se Me Ne R2,311,Convencional,2592900,2592900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395622,Nevera Haceb 403 Litro Se Ni R2,403,Convencional,2296900,2296900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395625,Nevera Haceb 404 Litros Se Pd Ne R2,404,Convencional,3360900,3360900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395627,Nevera Haceb 404 Litros Se Pd In R2,404,Convencional,3376900,3376900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395629,Nevera Haceb 404 Litros Se Pd Inoxidable R2,404,Convencional,3329900,3329900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1395630,Nevera Haceb 448 Litros Se Ti R2,448,Convencional,3241900,3241900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1413133,Nevera no frost Challenger en vidrio 450L golden s,450,No Frost,2369900,2369900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1417887,Nevera no frost Mabe Eco RMB520IWBQP1,1,No Frost,5715900,3799900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1417888,Nevera no frost Mabe 400L RMP421FGCT,400,No Frost,2779900,2779900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1418902,Nevera no frost Mabe 250L inox RMA267PYCU,250,No Frost,2564900,1749900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1418903,Nevera no frost Mabe 313L RMA313FXCT,313,No Frost,2621900,1719900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1418911,Nevecón no frost Mabe 529L MSL521QMLSS0 inox,529,Nevecón,5945900,5945900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,SAMSUNG,1421932,Nevecon no frost samsung 640 Litros RS23CB70NA12CO,640,Nevecón,6599900,6599900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,SAMSUNG,1421936,Nevecon no frost samsung 778 Litros RS27T5200S9/CO,778,Nevecón,6719900,6719900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1426214,Nevera BNF CR370 x370lt Challenger,370,Convencional,2169900,2169900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1426215,Nevera BNF CR390 x390lt Challenger,390,Convencional,2199900,2199900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1426216,Nevera NF CR325 x356lt Challenger,356,Convencional,2339900,2339900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1426259,Nevera NF CR513 x547lt Challenger,547,Convencional,3999900,3999900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1426261,Nevera BNF CR356 x387lt Challenger,387,Convencional,3309900,3309900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1426262,Nevera BNF No frost 432L Challenger,432,No Frost,2729900,2729900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1432184,Nevera No Frost 421Lt Black Steel Mabe,421,No Frost,2149990,2149990,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1432185,Nevera No Frost 267Lt Black Steel Mabe,267,No Frost,2564900,2564900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,ALPES,1446118,Nevera portátil rígida con ruedas azul 47L Alpes,1,Convencional,499900,499900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MIDEA,1448506,Nevecon Midea SXS Plus inverter 555 lt MDRS710FGM46CO gris,555,Nevecón,4999900,2729900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1453101,Nevecon Mabe no frost 631L MSL631LKLNG0 black glass,631,Nevecón,5354900,5354900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1453102,Nevecon No Frost 631L inox MSL631LKLSS0 Mabe,631,Nevecón,4997900,4997900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1469499,Nevecón Side By Side Mabe no frost 480L MSL480LPLPS0 black steel,480,Nevecón,4402900,2508900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1469500,Nevecon Mabe no frost 654L MQL22LEKFPS black steel,654,Nevecón,7429900,7429900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MIDEA,1469819,Nevera no frost 277L MDRT385MTM28COD yazz black,277,No Frost,2529900,1629900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MIDEA,1469820,Nevera no frost 368L MDRT489MTM28COD yazz black,368,No Frost,2999900,1839900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1474473,Nevera No Frost 311L H6164NT31 gris/plomo Haceb,311,No Frost,2330900,1649900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1474477,Nevera No Frost 586L H9164NT58 negro Haceb,586,No Frost,5762900,4199900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1482184,Nevera no frost 415L RMP415ZCC black steel Mabe,415,No Frost,3212900,2299900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1482185,Nevera no frost 415L RMP415GCG grafito Mabe,415,No Frost,2819900,1849900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1482189,Nevera no frost 415L RMP415YCU inox Mabe,415,No Frost,3022900,1999900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1482190,Nevera no frost 415L RMP415YCC black steel Mabe,415,No Frost,2897900,1949900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1482192,Nevera no frost 415L RMP415GCT platinum Mabe,415,No Frost,2897900,2149900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1483006,Nevecon No Frost 560L negro H9164NT56A Haceb,560,Nevecón,4145900,2849900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,ELECTROLUX,1487603,Nevecon Electrolux No Frost 530L,530,Nevecón,4239900,4239900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1488274,Nevera Haceb no Frost 311L negro esmeralda H6164NT31A,311,No Frost,2569900,1699900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1510433,Nevecon Side By Side Haceb congela y refrigera 563 lt Inox,563,Nevecón,3862900,2999900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1512702,Nevera no frost H6164NT27A inox 271 L Haceb,271,No Frost,2370900,1699900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1512703,Nevera no frost H6164NT27A negro 271 L Haceb,271,No Frost,2359900,1699900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1512704,Nevera no frost H6164NT31A 311 L Haceb,311,No Frost,2391900,1799900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1512705,Nevera no frost H6164NT24A negro 243 L Haceb,243,No Frost,2245900,1569900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1512706,Nevecon no frost H7164NT54A 543 L Haceb,543,Nevecón,4545900,3799900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1512707,Nevera no frost H6164NT24A titanio 243 L Haceb,243,No Frost,2227900,1599900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1513380,Nevecón Side By Side Mabe Inox 480 lt MSL480LMLSS0,480,Nevecón,4402900,4402900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1516951,Nevecon Side By Side congela y refrigera 621 lt H9164NT62 negro Haceb,621,Nevecón,5239900,4399900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1520024,Nevera Challenger No Frost Ecool 482 L,482,No Frost,2449900,2329900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1520028,Nevera Challenger No Frost Ecool 478 L,478,No Frost,2329900,2299900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1520033,Nevera Challenger No Frost Ecool 385 lt,385,No Frost,2019900,2019900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1520040,Nevera Challenger No Frost Ecool 415 L,415,No Frost,2149900,2149900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,CHALLENGER,1520042,Nevera Challenger No Frost Ecool 420 L,420,No Frost,2299900,2259900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MIDEA,1523179,Nevera congelador jazz black 409L Midea,409,Convencional,3199900,2129900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MIDEA,1525758,Nevera side by side 460L MDRS619FGM28CO jazz black Midea,460,Nevecón,3999900,3999900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,HACEB,1526185,Nevera no frost 480L HIV9164NT48 negro Haceb,480,No Frost,3510900,3510900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1528072,Nevera no frost 247L RMA247FXCG grafito Mabe,247,No Frost,2177050,1539900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1531883,Nevera no frost 415L RMP415BCG grafito Mabe,415,No Frost,2819900,1799900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1543610,Nevecón no frost TecInverter 630L MSL630IOLSS0 inox Mabe,630,Nevecón,4997900,4997900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,MABE,1543612,Nevera convencional 235L RMU235NACU inox Mabe,235,Convencional,1701900,1701900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Easy,SIN MARCA,2190628,Nevecón Haceb 541 Lts SBS SE 2P T,541,Nevecón,4583900,4583900,Marketplace (3P),CENCOSUD COLOMBIA S.A.
+2026-12-22,Homecenter,General Electric,279762,Cava para Vino 8 Botellas -Negro,1,Convencional,1000900,599900,Directo (1P),Homecenter
+2026-12-22,Homecenter,52 Bits,3003257,Máquina Portátil para Hacer Cubos de Hielo 26lb,1,Convencional,719900,499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,3005501,Nevecón Tipo Europeo 642 Litros Instaview Fabrica Hielo Dual Con Craft Ice Negro Matte Gm92sxv,642,Nevecón,20999900,11439900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,3005503,Nevecón Tipo Europeo 508 Litros Instaview. Tecnología Uvnano Negro Matte Gm57sxm,508,Nevecón,16999900,9349900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,300673,Congelador Vertical 168 Lt CV430 Gris,168,Convencional,1899900,1629900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,3006807,Nevera Samsung 412 Litros Top Mount No Frost Negra Rt42dg6220b1co,412,No Frost,4299900,2699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3014038,Nevera Haceb No Frost 311 Litros Manija Integrada Inverter Negro Esmeralda,311,No Frost,2494900,1649900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,3014494,Nevera No Frost Congelador Superior 217 Litros Línea Cooling Vt22bpy Gris,217,No Frost,2999900,1539900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3014495,Nevera Panelable Challenger Cp 185 Litros,185,Convencional,2479900,2479900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3025540,Nevecón Side By Side 619 Litros ERS65F1C5BI Gris Electrolux,619,Nevecón,5749900,3659900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3025541,Nevecón  Side By Side 619 Litros ERS65F1C5BB Negro Electrolux,619,Nevecón,5999900,3759900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,3026924,Set X 3 Maquinas Granizadoras de 2 Tanques (12 Litros Cada Tanque),1,Convencional,15699900,13999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3027846,Nevera No Frost 470 Litros Black Mabe Panel Digital- Rmp470zcc,470,No Frost,3299900,2199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3028242,Vitrina Vertical No Frost Mabe 316 Litros Blanco Alaskavit316ceg,316,No Frost,3299900,2399900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3029707,Nevera No Frost 243 Litros Manija Externa Negro Cósmico Inverter Haceb,243,No Frost,2180900,1619900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3029708,Nevera No Frost 311 Litros Manija Externa Titanio Haceb H6164NT31A,311,No Frost,2321900,1799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3029709,Nevera No Frost 311 Litros Manija Externa Negro Cósmico H6164NT31A Haceb,311,No Frost,2357900,1799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,3029799,Máquina Fabricadora De Hielo 30 Kg,1,Convencional,3517900,2484900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,3029850,Dispensador De Jugos Eléctrico De 3 Tanques,1,Convencional,4702900,3834900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3030052,Lavadora Carga Superior 22 Kilos Digital Gris LA22EVI16A-ID1I,1,Convencional,2646900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3030856,Lavadora Carga Superior 20 Kilos Manual Negro LA20EVI16B-CC1HW,1,Convencional,2469900,1829900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3033302,Lavadora Carga Superior Automática 20 kg Diamond Gray Mabe Lma0220wdgab0,1,Convencional,2617900,1699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Hisense,3033617,Nevera Frost Hisense 179 Litros Rlh23d1wkdd,179,Convencional,1679900,999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3033701,Nevecón Side By Side Panel Digital 595 Litros Mabe  White Glass Msl631lklsg0,595,Nevecón,4521900,3449900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Indurama,3034143,Nevera Indurama Ri-6357 Ne 315 Litros Negro,315,Convencional,2699900,2699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Indurama,3034155,Nevera Indurama Ri-6357 Cr 315 Litros Gris,315,Convencional,3749900,3749900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,3036540,Nevera Samsung Congelador Inferior 427 Litros RB43DG6005S9CO Gris Con Inteligencia Artificial y Control por Wi-FI,427,Convencional,4799900,3499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3039105,Nevecón Haceb Side By Side 621 Litros Manija Integrada Panel Digital Dispensador de Agua Inverter Negro,621,Nevecón,5239900,3899900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3040450,Nevera Haceb No Frost Congelador Superior Dispensador de Agua Manija Integrada Inverter 271 Litros Inoxidable,271,No Frost,2301900,1699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3040451,Nevera Haceb No Frost Congelador Superior Dispensador de Agua Manija Integrada Inverter 243 Litros Gris Titanio,243,No Frost,2162900,1499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3040454,Lavadora  Carga Superior 22 Kilos LS22D Gris Electrolux,1,Convencional,2999900,1799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Indurama,3043627,Vitrina Refrigeradora No Frost Indurama 216 Litros,216,No Frost,2999900,1799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3044700,Dispensador de Agua de piso para botellón ED30SRBL Negro Electrolux,1,Convencional,1349900,999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Tech Gelato,3048852,Máquina Granizadora Industrial TechGelato Ipro 2 Tanques X12 Litros,1,Convencional,6579900,4359900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,3056163,Máquina Fabricadora de Hielo 12kg Tipo Bala – Acero Inoxidable Set X2,1,Convencional,921900,921900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Hisense,3057162,Nevecón Hisense Side By Side 427 Lts Bcd-431,427,Nevecón,3959900,2599900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3057307,Nevecón Side By Side 423 Litros ERS45F3C5EB Negro Electrolux,423,Nevecón,4189900,2399900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3059285,Nevera Haceb Bottom Mount 543 Litros Con Dispensador de Agua Inox Bm 543 Se Mi Da Inox Inv,543,Convencional,4545900,3799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3059796,Nevecón Side By Side 480 Litros Black Steel Mabe Msl480lmlps0,480,Nevecón,4402900,2499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3060501,Nevecón Side By Side 480 Litros Inox Mabe Msl480lmlss0,480,Nevecón,4402900,2649900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Swan,3060600,"Congelador Swan Chv Sw-538 Tapa Vidrio 307,44 Litros",1,Convencional,5869900,5869900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Swan,3060601,"Congelador Swan Chv Sw-337h Tapa Vidrio 259,31 Litros",1,Convencional,3019900,3019900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3064950,Lavadora Semiautomática Challenger Carga Superior 11 kg Blanco Cw4711,1,Convencional,639900,639900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3064951,Nevera No Frost Challenger 385 Litros Cra 385,385,No Frost,2019900,1929900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3064952,Nevera No Frost Challenger 415 Litros Cra 415,415,No Frost,2149900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3064953,Nevera No Frost Challenger 478 Litros Cra 478,478,No Frost,2329900,2299900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3064955,Nevera No Frost Challenger 420 Litros Cra 420,420,No Frost,2299900,2259900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3070476,Nevecón Side by Side 522 Litros ERS53F3C5CB Negro Electrolux,522,Nevecón,5999900,2929900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3070478,Nevecón Side by Side Inverter 431 Litros ERS44F3C5BI Gris Electrolux,431,Nevecón,4629900,2499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3071228,Congelador Horizontal Inverter EFH20S3C5AW 197 Litros Blanco Electrolux,197,No Frost,1299900,1079900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Swan,3073163,Nevera Swan No Frost 332 Litros Frezzer Top Sw2-45,332,No Frost,2219900,2219900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Swan,3073712,Nevecón French Door Swan 485 Litros No Frost Inverter Acero Inoxidable SW-500WTE 62H,485,Nevecón,4124900,4124900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Talsa,3074864,Cubicadora de Hielo Talsa - 30kg Ss60,1,Convencional,3994900,3994900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Talsa,3074865,Granizadora Industrial Talsa con 2 Tanques de 12 Litros para un Total de 24 Litros 850W 110V Acero Inoxidable,1,Convencional,9734900,9734900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Talsa,3074866,"Granizadora Talsa 3 Tanques 12 Litros 110V  
+1100 W Rlz12*3",1,Convencional,12469900,12469900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Talsa,3074867,Cubicadora de Hielo Talsa - 45kg Ss90,1,Convencional,4739900,4739900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Talsa,3074868,Granizadora Talsa 1 Tanque 12 Litros 110V Rlz12*1,1,Convencional,5114900,5114900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Talsa,3074869,Cubicadora de Hielo Talsa - 68kg Ss150,1,Convencional,5469900,5469900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Talsa,3074870,Cubicadora de Hielo Talsa - 80kg Ss180,1,Convencional,6319900,6319900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Tech Gelato,3075104,Granizadora Frosty Pro 2 tanques X12 litros,1,Convencional,7139900,7139900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3075444,Nevera No Frost Bottom Mount 314 Litros Sin Escarcha con Dispensador de Agua Inoxidable Inverter Negrp HIV6164NT31 Haceb,314,No Frost,2226900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,3075445,Nevecón Side by Side 480 Litros Sin Escarcha Panel Digital Manija Integrada Negro Glass Inverter HIV9164NT48 Haceb,480,Nevecón,3408900,2999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3078436,Nevecón Side By Side 430 Litros Negro Sbs430 Challenger,430,Nevecón,2699900,2359900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3078437,Nevecón Cross Door 502 Litros Negro Cd502 Challenger,502,Nevecón,4449900,3899900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3082491,Nevera No Frost 247 Litros Brutos Black Steel Mabe Rma247fxcc,247,No Frost,2290900,1569900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3082493,Nevera No Frost 247 Litros Brutos Grafito Mabe Rma247fxcg,247,No Frost,2177900,1539900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3086956,Nevera No Frost 267 Litros  Brutos Grafito Rma267fxcg Mabe,267,No Frost,2320900,1599900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,3092222,Máquina Fabricadora de Hielo Industrial Producción hasta 300 kg Tipo Cubo en Acero Inoxidable y Deposito de 200 Kg,1,Convencional,24839900,19374900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,3092289,Máquina Fabricadora de Hielo Industrial Producción de 430 kg tipo Cubo  y Capacidad de 315 Kg en Acero Inoxidable,1,Convencional,33739900,26284900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Techgelato,3093064,Granizadora Frosty Pro 3 Tanques,1,Convencional,9519900,9519900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,3094722,Nevecon Gris Side By Side 529 Litros Rs40h53xatco Con Congelado Rapido Samsung,529,Nevecón,6899900,3199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3094725,Nevera No Frost 267 Litros Brutos Black Steel Mabe - Rma267fxcc,267,No Frost,2379900,1619900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3094726,Nevera No Frost 313 Litros Brutos Grafito Mabe - Rma313fxcg,313,No Frost,2498900,1729900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,3094727,Nevecon Negro Con Congelado Rapido 526 Litros Side By Side Rs40h53wafco Samsung,526,Nevecón,7899900,3299900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,3094728,Nevecon  Negro 836 Litros Bespoke Ai Con Autoview Tipo Europeo Rf80h30jefco  Samsung,836,Nevecón,16999900,8699899,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3099226,Nevecón Challenger Side By Side 525 Litros Negro Inox Sbs525,525,Nevecón,2799900,2599900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,3099569,Nevera Electrolux No Frost Top Mount Inverter 239 Litros Ert25a3c6dc Negro,239,No Frost,2699900,1579900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Indurama,3100108,Nevera Indurama French door 400 Litros RI-6448NE Negro con Congelador Inferior,400,Nevecón,4379900,2489900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3100449,Nevera No Frost Mabe 415 Litros Acero Inoxidable Rmp415gcu,415,No Frost,2099900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,3102647,Fabricador de Hielo 12 Kg Fha12 Negro Challenger,1,Convencional,799900,799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3103536,Nevera No Frost 470 Litros Brutos Grafito Mabe - Rmp470ycg,470,No Frost,2933900,2149900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3103538,Nevera Convencional 235 Litros Brutos Black Steel Mabe - Rmu235nacc,235,Convencional,1701900,1149900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,3104508,Nevecón Whirlpool Tipo Europeo 861 Litros con Xpert Flex y Espacio Convertible WRFF3136SZ,861,Nevecón,9449900,6499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,3104509,Nevecón Whirlpool Tipo Europeo 846 Litros con Xpert Flex y Espacio Convertible WRFF3536SV,846,Nevecón,10199900,7069900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3106802,Nevera No Frost 267 Litros Brutos  110 V  Platinum Mabe - Rma267fxct,267,No Frost,2379900,1629900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3106803,Nevera No Frost 313 Litros Brutos 110 V Grafito Mabe - Rma313pycg,313,No Frost,2498900,1699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,3119909,Nevera Congelador Superior Lg 285 Litros Smart Inverter 110V Gt29wpy,285,No Frost,3599900,1899900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,3125265,Nevera Mabe No Frost 470 Litros Brutos Blanco Polar- Rmp470zcb,470,No Frost,3331900,2199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Tech Gelato,3127010,Dispensador de Bebidas Frías 2 Tanques X18 Litros,1,Convencional,3569900,3569900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Swan,3130846,Nevera Swan 413 L No Frost Con Panel Digital Dark Grey | Sw 2-54,413,No Frost,2699900,2699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Swan,3137441,Vitrina Refrigerada Swan 390 L Circulacion Forzada | Xls 407 W,390,Convencional,4449900,4449900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,364371,Nevecón Whirlpool Side by Side 692 Litros con Dispensador de Agua y Hielo 7WCS25SDHM,692,Nevecón,9659900,5899900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,434669,Triturador de Alimentos 1/2 hp WG1202PH,1,Convencional,681900,589900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,464944,Nevera Samsung Congelador Inferior 307 Litros RB30N4160B1/CO Negro con Optimal Fresh Zone,307,Convencional,4199900,2999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Green Mark,470193,Nevera a Gas Gn-Glp 275 Litros,275,Convencional,4875000,4875000,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,474384,Nevecón Samsung Side by Side 778 Litros RS27T5200S9/CO Gris con SpaceMax™,778,Nevecón,8599900,6099900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,497363,Nevera No Frost Whirlpool 435 Litros Top Mount con Xpert Flow y Dispensador de Agua WRW45AKTWW,435,No Frost,4079900,2599900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,497364,Nevera No Frost Whirlpool 394 Litros Top Mount con Dispensador de Agua y FreshLock WRJ43AKTWW,394,No Frost,3549900,2399900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,512785,Máquina para Raspados Cholados Triturador de Hielo Grande con Bodega,1,Convencional,2150900,1754900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,520682,Nevera Samsung Congelador Superior 256 Litros RT25FARADS8/CO Gris con SpaceMax™,256,Convencional,2699900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,525942,Nevecón Samsung  Side by Side 628 Litros RS22T5200B1/CO Gris con SpaceMax™,628,Nevecón,8299900,5799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,544046,Nevera Mabe Convencional 211 Lts Brutos Grafito  RMU210NACG1,211,Convencional,1286900,1199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,544103,Lavadora Secadora Carga Frontal 14 Kg PLATI WD14VVC4S6,1,Convencional,5899900,3185900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,544388,Nevera No Frost Tipo Europeo 420 Litros GB41WPT Negro,420,No Frost,4600900,3539900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,544394,Nevera No Frost Tipo Europeo 420 Litros GB41WPP Gris,420,No Frost,6599900,3497900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,544768,Nevera No Frost Tipo Europeo 461 Litros GB45SPP Gris,461,No Frost,4871900,3887900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,546859,Nevecón Side by Side 647 Litros RS23T5B00S9/CO Gris,647,Nevecón,5699900,4189900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,548771,Nevera No Frost Whirlpool 303 Litros Top Mount con Tecnología 3D y Dispensador de Agua WRW32CKTWW,303,No Frost,3029900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,553968,Nevera Frost 239 Litros Lumina CR239 Titanio,239,Convencional,1284900,1199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,553969,Nevera Frost 256 Litros Lumina CR 256,256,Convencional,1359900,1229900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,553970,Nevera No Frost 290 Litros Lumina CR 290,290,No Frost,1819900,1689900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,553971,Nevera No Frost 317 Litros Lumina CR 317 Titanio,317,No Frost,1899900,1729900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,553973,Nevera No Frost 266 Litros Lumina CR 266,266,No Frost,1765900,1619900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,558894,Lavadora Carga Superior 20 Kg LA20EVI16B-CC2HW Gris,1,Convencional,2936900,1699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,560222,Máquina Fabricadora De Hielo En Cubos 80Kg Industrial,1,Convencional,7757900,5084900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,563327,Nevera No Frost 468 Litros Inoxidable WRM56BKTWW,468,No Frost,5539900,3689900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,573226,Nevera Samsung Congelador Superior 236 Litros RT22FARADS8/CO Gris con SpaceMax™,236,Convencional,2599900,1849900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,587209,Lavadora Carga Superior 12 Kilos EWIW12F6USVG Gris Electrolux,1,Convencional,1499900,1149900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,587216,Lavadora Carga Frontal 22 Kg WM22VV26R,1,Convencional,6399900,3391900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,598114,Nevera Inverter 581 Litros Acero Inoxidable WRQ661SELZ,581,No Frost,19499900,11589900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,604486,Nevera No Frost Top Mount 258 Litros WRW25,258,No Frost,2729900,1879900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,626821,Lavadora Carga Superior Haceb 18 Kg Digital Gris LA 18EVI16B-CC1HW,1,Convencional,2498900,1582900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,637886,Nevera No Frost 313 Litros Negro RMA313FXCC,313,No Frost,1949900,1749900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,637903,Nevecón Side by Side 519 Lts Multi Air Flow GS51BPP Gris Plateado,519,Nevecón,6799900,3059900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,642505,Nevera Haceb Botton Mount 382 Litros Ottawa Panel Digital Negro,382,Convencional,3958900,2699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,642508,Nevera Haceb No Frost 240 Litros Manija Integrada N240 Se Mi Gris Plomo,240,No Frost,2116900,1499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,644263,Dispensador de Agua con Nevera EA20SR Gris Electrolux,1,Convencional,1149900,869900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,644265,Dispensador de Agua Blanco Electrolux con gabinete ESW11R,1,Convencional,849900,649900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,645510,Máquina Granizadora Industrial 3 Tanques X 12 Litros Artiq,1,Convencional,10654900,6524900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,650210,Nevera Frost 250 Litros N250cetir2 Titanio,250,Convencional,1766900,1249900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,650212,Nevera  No Frost 271 Litros Manija Integrada N271semitir2 Titanio,271,No Frost,2332900,2332900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,650217,Nevera No Frost 311 Litros Manija Integrada Titanio,311,No Frost,2557900,1699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,654672,Nevera Frost 220 Litros N220CETIR2 Titanio,220,Convencional,1608900,1199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,654679,Congelador Horizontal Challenger 337 Litros Chest Free,337,Convencional,1779900,1599900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,654680,Congelador Horizontal 535 Litros Chest Free,535,Convencional,2319900,2299900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,655879,Refrigerador No Frost 356 Litros Twin Cr356,356,No Frost,3309900,2899900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,655880,Nevera No Frost Tipo Europea 325 Litros Bottom Frezzer CR325,325,No Frost,2529900,2339900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,655881,Nevecón No Frost 513 Lts Side by Side con Fabricador de Hielo CR513,513,Nevecón,4599900,4299900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,666607,Nevecón No Frost 586 Litros Cross Door Moscú Panel Digital Negro H9164NT58,586,Nevecón,5762900,4199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,670084,Nevera Mabe No Frost Congelador Superior 267 Litros Grafito - RMA267FBCG,267,No Frost,1769900,1649900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,670085,Nevera Mabe No Frost Congelador Superior 247 Litros Grafito - RMA247FJCG,247,No Frost,1679900,1639900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,670341,Nevecón Samsung 845 Lts Family Hub Tipo Europeo Negro - Rf32cg5910b1/Co,845,Nevecón,15199900,11099900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,676046,Máquina Granizadora Industrial 1 Tanque X 12 Litros Artiq,1,Convencional,5929900,4619900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,686964,Nevera Mabe 247 Litros No Frost Grafito RMA247PJCG,247,No Frost,2892900,1639900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Whirlpool,689493,Nevera No Frost Whirlpool 234 Litros Top Mount con Xpert Inverter WRM22CKTWW,234,No Frost,2589900,1813900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,691263,Nevecón Tipo Europeo 793 Litros Thinq Gm78sgt Negro,793,Nevecón,12499900,6499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,691266,Nevera Door Cooling Congelador Superior 264 Litros Vt26wgpx Gris,264,Convencional,1878900,1878900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,698551,Nevera Samsung Congelador Superior 389 Litros RT38DG6220S9CO Gris con Inteligencia Artificial,389,Convencional,3799900,2649900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,700720,Nevera Samsung Congelador Superior 301 Litros RT31DG5220B1/CO Negra con Inteligencia Artificial,301,Convencional,3099900,2149900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,703321,Nevera No Frost 267 Litros Rma267pycc Negro,267,No Frost,1849900,1699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,706848,Nevecón Samsung Bespoke Family Hub™ Tipo Europeo 809 Litros RF29DB995012CO Blanco con Reconocimiento de Alimentos,809,Nevecón,21299900,14499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,712273,Nevecón Side By Side 631 Litros Black Glass Msl631lklng0,631,Nevecón,5354900,3449900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,718721,Nevera No frost 448 Litros Manija Integrada Dispensador de Agua Gris Titanio,448,No Frost,3179900,2099900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,718834,Nevera No frost 448 litros Manija Integrada Panel Digital Dispensador de Agua Negro Cósmico,448,No Frost,3626900,2149900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,718835,Nevera No Frost 404 litros Manija Integrada Dispensador de Agua Gris,404,No Frost,3177900,2069900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,718840,Nevera No frost 404 litros Manija Externa Panel Digital Dispensador de Agua Negro Esmeralda,404,No Frost,3256900,3256900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,718843,Nevera No Frost 404 Litros Haceb Dispensador Agua Gris Plomo,404,No Frost,2878900,1819900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,722254,Nevera Congelador Inferior 461 Litros Tipo Europeo DoorCooling Negro Mate Gb45wpt,461,Convencional,7199900,3671900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,722256,Nevecón Multi Air Flow 618 Litros Tipo Europeo Thinq Plata Lm22sgp,618,Nevecón,9699900,5334900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,724227,Nevecón Frenchdoor Inverter 421 Litros Erqu40e3hws Gris,421,Nevecón,3999900,3189900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,724228,Nevera No Frost Congelador Inferior 485 Litros IB7B Negro Electrolux,485,No Frost,3999900,3299900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,725582,Máquina Industrial Fabricadora de Hielo Comercial 190 kg 110V,1,Convencional,15949900,11744900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Artiq,726214,"Dispensadora de Jugos, Avena y Leche 18 Litros X2 Tanques",1,Convencional,3949900,2459900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,733321,Nevera Lg No Frost Congelador Superior 264 Litros Brutos Vt26wgpx Gris,264,No Frost,2040900,2040900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,740400,Torre de Lavado a Gas Natural 23 kg Diamond Gray Ultracapacity Mclc2340gsdg0,1,Convencional,7496900,5299900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,740401,Torre de Lavado a Gas Natural 22 kg Blanco Ultracapacity Mclc2240gsbb0,1,Convencional,7199900,4699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,746801,Nevecón Side by Side 635 Lts Instaview Negro GS66SXTC,635,Nevecón,14999900,7949900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,746803,Nevecón Side by Side 664 Lts Smart Inverter Negro GS66BPM,664,Nevecón,7999900,4479900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,755705,Nevecón Samsung Side by Side 578 Litros RS57DG4100b4CO Negro Con Inteligencia Artificial y Wi-Fi,578,Nevecón,5599900,3599900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,765827,Granizadora Comercial 1 Tanque 12 Litros,1,Convencional,6467900,4489900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,768017,Granizadora 3 Tanques 12 Litros Cada Tanque Comercial,1,Convencional,9426900,7129900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,768846,Granizadora Comercial 2 Tanques 12 Litros Cada Tanque,1,Convencional,8710900,6499900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Fuller Machinery,768974,Maquina de Helado Suave Comercial 1 Boquilla,1,Convencional,9614900,7834900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,770841,Nevera Tipo Europeo 343 Litros Door Cooling Negro Gb37spv,343,Convencional,3999900,2957900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,777947,Nevecón Side By Side 480 Litros MSL480LPLPS0 Negro,480,Nevecón,3099900,2549900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Challenger,782479,Lavadora secadora Carga Frontal Inverter 14 Kg CW 8014SI,1,No Frost,2759900,2099900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Indurama,782834,Nevera Frost 173 Litros Indurama Acero,173,Convencional,1678900,929900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,789277,Dispensador de Agua Botellón Oculto de Piso 3 Botones Gris Embl3tgs,1,Convencional,1308900,969900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Hisense,790137,Nevecón Hisense Side By Side 632 Litros Bcd-628,632,Nevecón,4699900,4559900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Hisense,790138,Nevera Hisense No Frost  417 Litros Bcd-422 Congelador Inferior,417,No Frost,3099900,3099900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Hisense,790139,Nevera Hisense No Frost 385 Litros Bcd-375,385,No Frost,2493900,1969900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,790432,Nevera Convencional 211 Litros Inoxidable Rmu210nacu Gris Mabe,211,Convencional,1665900,1199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,790442,Nevera Convencional 235 Litros Inoxidable Rmu235nacu,235,Convencional,1701900,1239900,Directo (1P),Homecenter
+2026-12-22,Homecenter,LG,793379,Nevera No Frost Tipo Europeo 332 Litros Door Cooling Negro Mate Gb34wpm,332,No Frost,5499900,3079900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793380,Nevera No Frost 470 Litros Gris Mabe Rmp470zcu,470,No Frost,3331900,2199900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793381,Nevera No Frost 470 Litros Gris Mabe Rmp470ycu,470,No Frost,3141900,2149900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793382,Nevera No Frost 470 Litros Plateado Mabe Rmp470gct,470,No Frost,2939900,2299900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793383,Nevera No Frost 470 Litros Negro Mabe Rmp470bcg,470,No Frost,2299900,2249900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793384,Nevera No Frost 415 Litros Negro Mabe Rmp415zcc,415,No Frost,3212900,2219900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793385,Nevera No Frost 415 Litros Gris Mabe Rmp415ycu,415,No Frost,3022900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793386,Nevera No Frost 415 Litros Plateado Mabe Rmp415gct,415,No Frost,2897900,2149900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793387,Nevera No Frost 415 Litros Negro Mabe Rmp415ycc,415,No Frost,2897900,1949900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793388,Nevera No Frost 415 Litros Negro Mabe Rmp415gcg,415,No Frost,2149900,1849900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793389,Nevera No Frost 389 Litros Negro Mabe Rmp389jcg,389,No Frost,2782900,1999900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,793390,Nevera No Frost 389 Litros Plateado Mabe Rmp389gct,389,No Frost,2909900,2049900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Samsung,796697,Nevecón Samsung Tipo Europeo Bespoke AI Home 658 Lts RM90F66C1WCO Blanco Con Reconocimiento de Alimentos,658,Nevecón,16399900,11799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Electrolux,799649,Nevera No Frost Congelador Inferior 323 Litros ERBB32N3HXB con acabado en vidrio Negro Electrolux,323,No Frost,3499900,2679900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Haceb,800320,"Nevecón Haceb Negro 560 Litros Con Tecnología Inverter, Manija Externa ,Cuenta Con Panel Digital  SBS60SEMEPDNEINV",560,Nevecón,4371900,2699900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Mabe,800338,Nevecón Side By Side 565 Litros Msl565qmlsp0 Negro,565,Nevecón,5945900,2799900,Directo (1P),Homecenter
+2026-12-22,Homecenter,Generica,CA3185,Combo Nevera Challenger No Frost Tipo Europea 325 Litros Bottom Frezzer CR325 + Lavadora secadora Challenger Carga Frontal Inverter 14 Kg CW 8014SI,325,No Frost,5289800,5289800,Directo (1P),Homecenter
+2026-12-22,Homecenter,Generica,CA3190,Combo Lavadora Challenger Carga Superior Automática CW5713 DG 13Kg Gris + Nevera No Frost Challenger 385 Litros Cra 385,385,No Frost,3495800,3495800,Directo (1P),Homecenter
+2026-12-22,Homecenter,Generica,CA3362,Combo Nevera Mabe No Frost 313 Litros Platinum RMA313FXCT + Lavadora Mabe Carga Superior Automática 16 Diamond Gray,313,No Frost,4097800,4097800,Directo (1P),Homecenter
+2026-12-22,Homecenter,Generica,CA3363,Combo Nevera Mabe No Frost 470 Litros Black Mabe Panel Digital- Rmp470zcc + Lavadora Mabe Carga Superior Automática 20 kg Diamond Gray  Lma0220wdgab0,470,No Frost,5917800,5917800,Directo (1P),Homecenter
+2026-12-22,Homecenter,Generica,CA3367,Combo Horno Microondas Challenger Hm 8008 Negro + Nevera No Frost Challenger 420 Litros Cra 420,420,No Frost,2649800,2649800,Directo (1P),Homecenter
+2026-12-22,Homecenter,Generica,CA3370,Combo Lavadora Mabe Carga Superior Automática 11 kg Diamond Gray Lma1120wdgab0  + Nevera Mabe No Frost 247 Litros Brutos Grafito  Rma247fxcg,247,No Frost,3605800,3605800,Directo (1P),Homecenter
+2026-12-22,Homecenter,Generica,CA3389,Combo Lavadora secadora Challenger Carga Frontal Inverter 14 Kg CW 8014SI + Nevecón Challenger Side By Side 525 Litros Negro Inox Sbs525,525,Nevecón,5559800,5559800,Directo (1P),Homecenter
