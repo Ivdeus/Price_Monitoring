@@ -1,7 +1,11 @@
 {
   "categoria": "TV",
   "unidad": "in",
+<<<<<<< Updated upstream
   "ultima_actualizacion": "2026-12-21 15:25",
+=======
+  "ultima_actualizacion": "2026-12-21 16:45",
+>>>>>>> Stashed changes
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -16648,6 +16652,35 @@
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
       "marca": "Samsung",
+<<<<<<< Updated upstream
+=======
+      "sku": "3102829",
+      "nombre": "Televisor Smart Samsung 85” Mini Led M70h 4K",
+      "capacidad": 85,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 5849900,
+      "precio_oferta": 5144900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "LG",
+      "sku": "3097899",
+      "nombre": "Televisor Lg 55 Pulgadas 4k Uhd Qned Mini Led 55qned65bsa Incluye Ai Magic Remote",
+      "capacidad": 55,
+      "tecnologia": "Mini LED / QNED",
+      "precio_lista": 3599900,
+      "precio_oferta": 1999900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-21",
+      "retailer": "Homecenter",
+      "marca": "Samsung",
+>>>>>>> Stashed changes
       "sku": "3118965",
       "nombre": "Televisor Qled Smart TV 75” Pulgadas 4k Samsung R85h 110 V Negro 25.4 Kg",
       "capacidad": 75,
@@ -16674,6 +16707,7 @@
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
       "marca": "Samsung",
+<<<<<<< Updated upstream
       "sku": "3102829",
       "nombre": "Televisor Smart Samsung 85” Mini Led M70h 4K",
       "capacidad": 85,
@@ -16687,6 +16721,8 @@
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
       "marca": "Samsung",
+=======
+>>>>>>> Stashed changes
       "sku": "3102811",
       "nombre": "Televisor Smart Samsung 65” Crystal Uhd 4k U8200",
       "capacidad": 65,
@@ -16695,6 +16731,7 @@
       "precio_oferta": 2224900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
+<<<<<<< Updated upstream
     },
     {
       "fecha": "2026-12-21",
@@ -16708,6 +16745,8 @@
       "precio_oferta": 1999900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
+=======
+>>>>>>> Stashed changes
     }
   ],
   "historico": [

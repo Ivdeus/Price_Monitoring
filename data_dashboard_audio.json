@@ -1,7 +1,11 @@
 {
   "categoria": "AUDIO",
   "unidad": "W",
+<<<<<<< Updated upstream
   "ultima_actualizacion": "2026-12-21 15:25",
+=======
+  "ultima_actualizacion": "2026-12-21 16:45",
+>>>>>>> Stashed changes
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -4622,6 +4626,7 @@
     {
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
+<<<<<<< Updated upstream
       "marca": "Bowers And Wilkins",
       "sku": "3045285",
       "nombre": "Parlante de Graves Compacto con Sonido Potente y Acabado Premium",
@@ -4655,6 +4660,15 @@
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 849500,
       "precio_oferta": 849500,
+=======
+      "marca": "Unimarc",
+      "sku": "3109744",
+      "nombre": "Parlante Bluetooth Portátil 10 W Negro Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 458900,
+      "precio_oferta": 458900,
+>>>>>>> Stashed changes
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -4662,6 +4676,7 @@
       "fecha": "2026-12-21",
       "retailer": "Homecenter",
       "marca": "Unimarc",
+<<<<<<< Updated upstream
       "sku": "3007071",
       "nombre": "Parlante Inalámbrico con Efectos de Luz",
       "capacidad": 1,
@@ -4785,6 +4800,14 @@
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 307900,
       "precio_oferta": 307900,
+=======
+      "sku": "3110201",
+      "nombre": "Parlante Portátil con Bajos Impactantes y Control 10 W Negro Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 697900,
+      "precio_oferta": 697900,
+>>>>>>> Stashed changes
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
