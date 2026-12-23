@@ -1,7 +1,7 @@
 {
   "categoria": "REF",
   "unidad": "L",
-  "ultima_actualizacion": "2026-12-23 08:31",
+  "ultima_actualizacion": "2026-12-23 13:01",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -2329,7 +2329,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3033701",
@@ -3099,7 +3099,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3100449",
@@ -3645,7 +3645,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "563327",
@@ -3743,7 +3743,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "637882",
@@ -3981,7 +3981,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "655881",
@@ -4933,7 +4933,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3187",
@@ -4947,7 +4947,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3190",
@@ -22972,7 +22972,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793389",
@@ -23084,7 +23084,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "3056163",
@@ -23542,6 +23542,20 @@
       "tecnologia": "Convencional",
       "precio_lista": 4459900,
       "precio_oferta": 2274900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Hisense",
+      "sku": "787252",
+      "nombre": "Nevecón Hisense Tipo Europeo 483 Litros Bcd-470",
+      "litros": 483,
+      "capacidad": 483,
+      "tecnologia": "Nevecón",
+      "precio_lista": 4407900,
+      "precio_oferta": 4407900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

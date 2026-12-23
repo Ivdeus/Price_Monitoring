@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-23 08:32",
+  "ultima_actualizacion": "2026-12-23 13:02",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -2711,7 +2711,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3043650",
       "nombre": "Hidrolavadora 1300w 1600 Psi + Atornillador 4V Pivote y Luz B+D",
       "capacidad": 1300,
@@ -2826,7 +2826,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3052903",
@@ -2839,7 +2839,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3052929",
@@ -2904,7 +2904,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3053009",
@@ -3088,7 +3088,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3070497",
       "nombre": "Hidrolavadora Eléctrica Autocebante 1300 PSI 1300W BEPW1300-B3 Black And Decker",
       "capacidad": 1300,
@@ -3101,7 +3101,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3070498",
       "nombre": "Hidrolavadora Autocebante 1400W 1520 PSI 6.5 L/min BEPW1520L-B3 Black And Decker",
       "capacidad": 1400,
@@ -3411,7 +3411,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Dyson",
       "sku": "3077826",
@@ -3816,7 +3816,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3092070",
       "nombre": "Aspiradora BLACK+DECKER POWERSERIES 16V AUTOSENSE Antienredos Depósito Frontal Plano LED Autoportante 40 min",
       "capacidad": 1,
@@ -4622,7 +4622,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3097895",
       "nombre": "Combo Hogar Aspiradora de Mano+ Batidora inalámbrica Black+decker HLVA325J10 de Inmersion",
       "capacidad": 1,
@@ -5075,7 +5075,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "BON AUGURE",
       "sku": "3108478",
@@ -5218,7 +5218,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3117352",
@@ -5361,7 +5361,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Polywood",
       "sku": "3123302",
@@ -5896,7 +5896,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3132595",
       "nombre": "Combo Hidrolavadora Brushless 1740PSI 5.3Lt/min +Atornillador Inalámbrico Black+Decker",
       "capacidad": 1,
@@ -5974,7 +5974,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3134433",
       "nombre": "Hidrolavadora Eléctrica 2100 W 2390 PSI BLACK + DECKER",
       "capacidad": 2100,
@@ -5987,7 +5987,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3134434",
       "nombre": "Hidrolavadora Eléctrica 1300 W 1600 PSI BLACK + DECKER",
       "capacidad": 1300,
@@ -6195,7 +6195,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "347754",
       "nombre": "Aspiradora Black+Decker 1800W Filtro HEPA Bolsa Lavable Rojo VCBD603",
       "capacidad": 1800,
@@ -6247,7 +6247,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "356613",
       "nombre": "Aspiradora Inalambrica Black+Decker Con Bateria de Litio HLVA325J10-B3",
       "capacidad": 1,
@@ -6271,7 +6271,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "CLEVA HONG KONG",
       "sku": "361603",
@@ -6468,7 +6468,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "405217",
       "nombre": "Aspiradora Black+Decker Power Pro Filtro Lavable 2.5 Litros VCBD8530",
       "capacidad": 1,
@@ -6494,7 +6494,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "433801",
       "nombre": "Sopladora Aspiradora y Trituradora Eléctrica Black+Decker BV3100",
       "capacidad": 1,
@@ -6533,7 +6533,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "435686",
       "nombre": "Aspiradora Vehículo 12V Compacta",
       "capacidad": 1,
@@ -6546,7 +6546,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "435687",
       "nombre": "null",
       "capacidad": 1,
@@ -7014,7 +7014,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "549274",
       "nombre": "Pistola presion limpieza 20v 350psi 2ah 1bat. b+d",
       "capacidad": 1,
@@ -7597,7 +7597,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "MI-T-M",
       "sku": "578731",
@@ -7625,7 +7625,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "579030",
       "nombre": "Aspiradora Black+Decker de Mano Inalámbrica 3.6 V QuickClean",
       "capacidad": 1,
@@ -7742,7 +7742,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "579485",
       "nombre": "Aspiradora de mano para Carro Inalámbrica 8 V Blanca Black+Decker",
       "capacidad": 1,
@@ -7781,7 +7781,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "579603",
       "nombre": "Filtro De Repuesto Black Decker Modelo BSVF1 Para Aspiradoras Powerseries Extreme",
       "capacidad": 1,
@@ -7885,7 +7885,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "581466",
       "nombre": "Aspiradora de Mano Inalámbrica 10.8 V 2 Ah con Filtro Lavable Black+Decker",
       "capacidad": 1,
@@ -8145,7 +8145,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "597026",
       "nombre": "Aspiradora Manual Inal 20V + Bat 2.0 Ah",
       "capacidad": 1,
@@ -9510,7 +9510,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "698310",
       "nombre": "Aspiradora Black+Decker Vertical Inalámbrica 32 W Autosense",
       "capacidad": 1,
@@ -9651,7 +9651,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Eureka",
       "sku": "702065",
@@ -9690,7 +9690,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Eureka",
       "sku": "702355",
@@ -10355,7 +10355,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "721892",
       "nombre": "Hidrolavadora Eléctrica Black+Decker 1950Psi 8.5Lt/min 2000W",
       "capacidad": 2000,
@@ -10368,7 +10368,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "721893",
       "nombre": "Hidrolavadora Eléctrica Black+Decker 1740Psi 5.3Lt/min 1500W",
       "capacidad": 1500,
@@ -10392,7 +10392,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Surtek",
       "sku": "728710",
@@ -10782,7 +10782,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773932",
@@ -10808,7 +10808,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773936",
@@ -10966,7 +10966,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "782468",
       "nombre": "Aspiradora Inalambrica BLACK+DECKER Dustbuster , HLWVA325J21-B3",
       "capacidad": 1,
@@ -11291,7 +11291,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "876610",
       "nombre": "Aspiradora 1800 Watts VCBD603G Gris",
       "capacidad": 1800,
@@ -23394,7 +23394,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "433798",
       "nombre": "Sopladora Aspiradora y Trituradora de Hojas Black+Decker BEBL7000 VACPACK? De 12 Ah",
       "capacidad": 1,
@@ -23453,6 +23453,58 @@
       "tecnologia": "Cuidado del Hogar",
       "precio_lista": 1999900,
       "precio_oferta": 1999900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Maquiequipos",
+      "sku": "3030095",
+      "nombre": "Maquina Destroncadora Pulidora de Piso de 3 Discos",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 13636900,
+      "precio_oferta": 13636900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "VACMASTER",
+      "sku": "577539",
+      "nombre": "Bolsa para Filtro Recol de Polvo Alta Eficiencia Capacidad de 45 A 60 L",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 139900,
+      "precio_oferta": 139900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Ubermann",
+      "sku": "905575",
+      "nombre": "Filtro Lavable 20 Y 30 Litros Ubermann",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 79900,
+      "precio_oferta": 79900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "VACMASTER",
+      "sku": "615323",
+      "nombre": "Boquilla para Limpiar Pisos de 3.17 cm",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 69900,
+      "precio_oferta": 69900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

@@ -1,7 +1,7 @@
 {
   "categoria": "KITCHEN",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-23 08:33",
+  "ultima_actualizacion": "2026-12-23 13:04",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -57,7 +57,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "RTA",
       "sku": "1217124",
@@ -1825,7 +1825,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "BERTOLINI",
       "sku": "1444707",
@@ -2711,7 +2711,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3020386",
       "nombre": "Cafetera Black and Decker de Goteo Individual Compacta CM618",
       "capacidad": 1,
@@ -2906,7 +2906,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3030391",
       "nombre": "Cafetera de 12 Tazas Black+Decker Café Craft CM0021-0SDLA Negro",
       "capacidad": 1,
@@ -3127,7 +3127,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3043466",
       "nombre": "Cafetera Programable  Black+Decker  12 Tazas 975 Watts CM0322-0BDLA",
       "capacidad": 1,
@@ -3398,17 +3398,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Buffer",
       "sku": "3051760",
       "nombre": "Termo Botella Térmica 700ml Buffer Frio Caliente Acero Inox",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 99900.0,
-      "precio_oferta": 84900.0
+      "precio_lista": 99900,
+      "precio_oferta": 84900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-23",
@@ -3593,17 +3593,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Buffer",
       "sku": "3055296",
       "nombre": "Mug Vaso Termo para Agua Café 400ml Buffer en Acero Inoxidable + Tapas Negro",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 69900.0,
-      "precio_oferta": 64900.0
+      "precio_lista": 69900,
+      "precio_oferta": 64900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-23",
@@ -3710,7 +3710,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Volhoply",
       "sku": "3059371",
@@ -3775,17 +3775,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Bambaw",
       "sku": "3059404",
       "nombre": "Botella Reutilizable de Acero Inoxidable para Hidratación Diaria",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 199900.0,
-      "precio_oferta": 199900.0
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-23",
@@ -3827,7 +3827,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hydraful",
       "sku": "3059429",
@@ -3866,17 +3866,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Rockbros",
       "sku": "3059445",
       "nombre": "Botella de Agua Aislada con Pitillo y Agarradero Blanco",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 179900.0,
-      "precio_oferta": 179900.0
+      "precio_lista": 179900,
+      "precio_oferta": 179900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -3931,7 +3931,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hydro Flask",
       "sku": "3059475",
@@ -3996,7 +3996,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Yppahhhh",
       "sku": "3059516",
@@ -4035,7 +4035,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059528",
@@ -4061,7 +4061,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Custom",
       "sku": "3059562",
@@ -4074,7 +4074,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059607",
@@ -4167,7 +4167,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3061346",
       "nombre": "Combo Exprimidor de Jugos 1 Litro  Blanco  + Sandwichera 2 Puestos  Black+decker Cj625+sm24520",
       "capacidad": 1.0,
@@ -4373,20 +4373,20 @@
       "precio_oferta": 259900.0
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Ello",
       "sku": "3061925",
       "nombre": "Termo para Líquidos de Acero Inoxidable 470 ml Isotérmico",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 189900.0,
-      "precio_oferta": 189900.0
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Gemful",
       "sku": "3061926",
@@ -4451,30 +4451,30 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Gemful",
       "sku": "3061939",
       "nombre": "Taza Térmica de Acero Inoxidable para Café con Tapa a Prueba de Fugas",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 209900.0,
-      "precio_oferta": 209900.0
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Elemental",
       "sku": "3061941",
       "nombre": "Taza Térmica Libre  con Agarradero y Aislamiento de Triple Pared",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 199900.0,
-      "precio_oferta": 199900.0
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-23",
@@ -4529,7 +4529,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "FELLOW",
       "sku": "3061955",
@@ -4633,17 +4633,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Reduce",
       "sku": "3062016",
       "nombre": "Termo para Líquidos REDUCE GoGo's de Plástico 355 ml Pack de 5 para Niños",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 239900.0,
-      "precio_oferta": 239900.0
+      "precio_lista": 239900,
+      "precio_oferta": 239900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -4711,7 +4711,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Corkcicle",
       "sku": "3062065",
@@ -4815,7 +4815,7 @@
       "precio_oferta": 189900.0
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Onebttl",
       "sku": "3062091",
@@ -4945,17 +4945,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Cafezi",
       "sku": "3062107",
       "nombre": "Termo para Líquidos Cafezi de Acero Inoxidable con Cerámica 235 ml Pack de 2",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 249900.0,
-      "precio_oferta": 249900.0
+      "precio_lista": 249900,
+      "precio_oferta": 249900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-23",
@@ -4997,7 +4997,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Chillout Life",
       "sku": "3062114",
@@ -5010,7 +5010,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Baodaadan",
       "sku": "3062118",
@@ -5036,17 +5036,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Onebttl",
       "sku": "3062121",
       "nombre": "Termo para Líquidos Onebttl de Acero Inoxidable 590 ml",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 209900.0,
-      "precio_oferta": 209900.0
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-23",
@@ -5088,7 +5088,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Ideus",
       "sku": "3062128",
@@ -5101,7 +5101,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Madflow",
       "sku": "3062129",
@@ -5166,7 +5166,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Yawbay",
       "sku": "3062142",
@@ -5218,7 +5218,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Kxiaochen",
       "sku": "3062149",
@@ -5270,7 +5270,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Wacaco",
       "sku": "3062154",
@@ -5426,7 +5426,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Liquid Hardware",
       "sku": "3065523",
@@ -5439,33 +5439,33 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Simple Modern",
       "sku": "3065713",
       "nombre": "Botella Infantil Aislada con Pitillo y Agarre Color Frambuesa Vibrante",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 189900.0,
-      "precio_oferta": 189900.0
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Chugjug",
       "sku": "3065725",
       "nombre": "Botella Deportiva Aislada con Pitillo y Correa Color Verde Neón",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 269900.0,
-      "precio_oferta": 269900.0
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Discount Promos",
       "sku": "3065727",
@@ -5478,7 +5478,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Chandler",
       "sku": "3065815",
@@ -5491,30 +5491,30 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Chandler",
       "sku": "3065817",
       "nombre": "Botella Térmica de Acero Inoxidable Color Azul Claro para Bebidas Calientes y Frías",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 209900.0,
-      "precio_oferta": 209900.0
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Amvra",
       "sku": "3065818",
       "nombre": "Botella Térmica de Acero Inoxidable Color Azul Marino con Tapa de Agarre",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 219900.0,
-      "precio_oferta": 219900.0
+      "precio_lista": 219900,
+      "precio_oferta": 219900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -5530,46 +5530,46 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Outsider",
       "sku": "3065875",
       "nombre": "Botella Térmica de Acero Inoxidable Color Verde Bosque para Uso Exterior",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 269900.0,
-      "precio_oferta": 269900.0
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Liquid Hardware",
       "sku": "3065877",
       "nombre": "Botella Térmica de Acero Inoxidable Color Nuez Madera con Tapa Magnética",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 269900.0,
-      "precio_oferta": 269900.0
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Bjpkpk",
       "sku": "3065891",
       "nombre": "Botella Térmica de Acero Inoxidable Color Rosa Vibrante con Agarradero",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 259900.0,
-      "precio_oferta": 259900.0
+      "precio_lista": 259900,
+      "precio_oferta": 259900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Coifer",
       "sku": "3065996",
@@ -5595,17 +5595,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Fafaxoxo",
       "sku": "3066112",
       "nombre": "Botella Térmica de Acero Inoxidable Color Blanco Suave",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Freidora de Aire",
-      "precio_lista": 229900.0,
-      "precio_oferta": 229900.0
+      "precio_lista": 229900,
+      "precio_oferta": 229900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-21",
@@ -5634,7 +5634,7 @@
       "precio_oferta": 269900.0
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Liquid Hardware",
       "sku": "3066164",
@@ -5647,7 +5647,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Coifer",
       "sku": "3066166",
@@ -5673,7 +5673,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Simple Modern",
       "sku": "3066183",
@@ -5881,7 +5881,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3070753",
@@ -5894,7 +5894,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3070757",
@@ -5907,7 +5907,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3070759",
@@ -5920,7 +5920,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3070764",
@@ -5961,7 +5961,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3071238",
       "nombre": "Licuadora Black+Decker Jarra De 1.25 Litros Ice Crush, 8 velocidades 900w Bl2209gbb",
       "capacidad": 25.0,
@@ -5974,7 +5974,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3071241",
       "nombre": "Freidora de Aire Black+Decker de 4.2 Litros PURIFRY - AFBD42-3BDLA",
       "capacidad": 4.2,
@@ -6065,7 +6065,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3076237",
       "nombre": "Cafetera Programable Black+Decker 12 Tazas 1000 Watts CM0423-0SDLA",
       "capacidad": 1,
@@ -6091,7 +6091,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3077459",
       "nombre": "Máquina de Espresso Black+Decker 1.8 Litros Café crema Em0412-1sdla",
       "capacidad": 1.8,
@@ -6468,7 +6468,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3078384",
       "nombre": "Cafetera Individual Con Taza Térmica Black&Decker Cm618",
       "capacidad": 1,
@@ -6481,7 +6481,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3080908",
       "nombre": "Combo 3 en 1 Black+Decker Cafetera Plancha Licuadora CBBD1746",
       "capacidad": 1,
@@ -6544,7 +6544,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Imusa",
       "sku": "3091677",
@@ -6689,7 +6689,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3097893",
       "nombre": "Combo Café Cafetera Programable + Jarra de Café 12 Tazas Black+decker",
       "capacidad": 1,
@@ -6702,7 +6702,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3097895",
       "nombre": "Combo Hogar Aspiradora de Mano+ Batidora inalámbrica Black+decker HLVA325J10 de Inmersion",
       "capacidad": 1,
@@ -7064,7 +7064,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "3111466",
@@ -7129,7 +7129,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3117277",
@@ -7547,7 +7547,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "328218",
       "nombre": "Licuadora de mano BLACK+DECKER 3 en 1 Mezcla, Bate y Tritura, HB2800B",
       "capacidad": 1,
@@ -7612,7 +7612,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "446608",
       "nombre": "Licuadora Black+Decker 1.25 Litros DuraPro 550W 10 Vel BLBD210GB",
       "capacidad": 25.0,
@@ -7638,7 +7638,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "451194",
       "nombre": "Cafetera Percoladora Black+Decker 40 Tazas Aluminio Cepillado CMU4010",
       "capacidad": 1,
@@ -7742,7 +7742,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "478025",
       "nombre": "Cafetera BLACK+DECKER 12 Tazas Programable con Filtro CM1331S-LA",
       "capacidad": 1,
@@ -7857,7 +7857,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Oster",
       "sku": "517132",
@@ -7950,7 +7950,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "550780",
       "nombre": "Cafetera Eléctrica BLACK+DECKER 12 Tazas Filtro Permanente CM0916B",
       "capacidad": 1,
@@ -8041,7 +8041,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "584180",
       "nombre": "Cafetera Black+Decker 5 Tazas Compacta Negra con Filtro CM0701B",
       "capacidad": 1,
@@ -8078,7 +8078,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Ninja",
       "sku": "597730",
@@ -9118,9 +9118,9 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "739176",
       "nombre": "Freidora De Aire Black+Decker  Purifry De 4.2 Litros , Con 9 Funciones AFBD42-1BDLA",
       "capacidad": 4.2,
@@ -9133,7 +9133,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "739293",
       "nombre": "Cafetera Espresso Semi-Automatica Black+Decker 1.5 Litros EM0312-0SDLA",
       "capacidad": 1.5,
@@ -9445,7 +9445,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "747204",
       "nombre": "Microondas Digital Black and Decker",
       "capacidad": 1,
@@ -9627,7 +9627,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "782469",
       "nombre": "Freidora de aire BLACK+DECKER Purifry de 5.5 Litros AFBD62-1BDLA",
       "capacidad": 5.5,
@@ -9705,7 +9705,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "791323",
       "nombre": "Freidora de Aire Digital  Black+Decker  8 Litros 1800 Watts AFBD82-1BDLA",
       "capacidad": 8.0,
@@ -9744,7 +9744,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "795129",
       "nombre": "Jarra de Repuesto Cafetera  Black+Decker  Vidrio 12 Tazas GC3100B-LA",
       "capacidad": 1,
@@ -9757,7 +9757,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "795444",
       "nombre": "Freidora de Aire Black+Decker 9L Doble Cesta 9 Funciones AFBD92-1BDLA",
       "capacidad": 9.0,
@@ -37887,7 +37887,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Barístico",
       "sku": "3005258",
@@ -38108,7 +38108,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Bottle Bottle",
       "sku": "3059338",
@@ -38121,7 +38121,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Volhoply",
       "sku": "3059412",
@@ -38160,7 +38160,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3055281",
@@ -38173,7 +38173,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3055288",
@@ -38199,7 +38199,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051729",
@@ -38212,7 +38212,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050586",
@@ -38225,7 +38225,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Powcan",
       "sku": "3059476",
@@ -38303,7 +38303,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Nurdewn",
       "sku": "3064599",
@@ -38316,7 +38316,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Discount Promos",
       "sku": "3064569",
@@ -38342,7 +38342,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Magvortex",
       "sku": "3064576",
@@ -38797,7 +38797,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059531",
@@ -38849,7 +38849,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Madflow",
       "sku": "3061867",
@@ -38888,7 +38888,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Zojirushi",
       "sku": "3061873",
@@ -38953,7 +38953,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hwawhin",
       "sku": "3062131",
@@ -39018,7 +39018,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050584",
@@ -39109,7 +39109,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Bottle Bottle",
       "sku": "3059403",
@@ -39213,7 +39213,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051761",
@@ -39226,7 +39226,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3050615",
@@ -39278,7 +39278,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swig Life",
       "sku": "3061866",
@@ -39304,7 +39304,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Kxiaochen",
       "sku": "3061903",
@@ -39356,7 +39356,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Volhoply",
       "sku": "3059434",
@@ -39486,7 +39486,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hamilton Beach",
       "sku": "3086181",
@@ -39642,7 +39642,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Lars Nysom",
       "sku": "3066811",
@@ -39668,7 +39668,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Takeya",
       "sku": "3059340",
@@ -39733,7 +39733,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051721",
@@ -39772,7 +39772,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Twbdmkc",
       "sku": "3059322",
@@ -39811,7 +39811,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Contigo",
       "sku": "3065957",
@@ -39980,7 +39980,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Oggi",
       "sku": "3059390",
@@ -39993,7 +39993,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Campus Colors",
       "sku": "3059384",
@@ -40188,7 +40188,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3051727",
@@ -40240,7 +40240,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Bambaw",
       "sku": "3059421",
@@ -40422,7 +40422,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Iron Infidel",
       "sku": "3059463",
@@ -40658,7 +40658,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "3028244",
       "nombre": "Licuadora Black+Decker Ice Crush 700 Watts 1.25 Litros BL0876-4BDLA",
       "capacidad": 25.0,
@@ -40684,7 +40684,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "282921",
       "nombre": "Licuadora Digital Black+Decker FusionBlade 1100W 1.9 Litros BL6010",
       "capacidad": 1.9,
@@ -40799,7 +40799,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Kalvin By Vivora",
       "sku": "3066792",
@@ -40825,7 +40825,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068044",
@@ -40864,7 +40864,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068051",
@@ -40877,7 +40877,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068055",
@@ -40903,7 +40903,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Decorvo",
       "sku": "3064590",
@@ -40916,7 +40916,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Buffer",
       "sku": "3068060",
@@ -40981,7 +40981,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Thermos",
       "sku": "3058409",
@@ -41085,7 +41085,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Campus Colors",
       "sku": "3059365",
@@ -41241,7 +41241,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Suds2Go",
       "sku": "3064540",
@@ -41360,7 +41360,7 @@
     {
       "fecha": "2026-12-23",
       "retailer": "Homecenter",
-      "marca": "BLACK+DECKER",
+      "marca": "Black And Decker",
       "sku": "648945",
       "nombre": "Cafetera Digital Programable BLACK+DECKER 12 TAZAS, CM1110B-LA",
       "capacidad": 1,
@@ -41848,6 +41848,422 @@
       "tecnologia": "Freidora de Aire",
       "precio_lista": 1329900,
       "precio_oferta": 1329900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Cuisinart",
+      "sku": "3113188",
+      "nombre": "Freidora de Aire Cuisinart 4.26 L 1600 W Negra",
+      "capacidad": 26.0,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 729900,
+      "precio_oferta": 729900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Chefman",
+      "sku": "765150",
+      "nombre": "Freidora de Aire CHEFMAN de 5.7L con Doble Cesta y Control Digital",
+      "capacidad": 5.7,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 749900,
+      "precio_oferta": 749900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Oster",
+      "sku": "3055547",
+      "nombre": "Licuadora Portátil Oster Gomax 590 ml de Capacidad para Batidos y Smoothies. Tecnología Anti atasco. Tapas a Prueba de Derrames. Recargable Usb-c. Color Negro",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 279900,
+      "precio_oferta": 195900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Takeya",
+      "sku": "3059507",
+      "nombre": "Botella de Agua Takeya Aislada Alpine con Boquilla Antiderrames",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 299900,
+      "precio_oferta": 299900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051784",
+      "nombre": "Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas",
+      "capacidad": 1.0,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 119900,
+      "precio_oferta": 99990,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Hqhzaha",
+      "sku": "3059509",
+      "nombre": "Botella Deportiva Aislada con Diseño de Beisbol y Boca Ancha",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 249900,
+      "precio_oferta": 249900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Ello",
+      "sku": "3061974",
+      "nombre": "Taza Térmica de Acero Inoxidable Ello con Agarradero y Tapa Deslizante",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051716",
+      "nombre": "Termo Botella Térmica con Mango Buffer Acero Inoxidable",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 99900,
+      "precio_oferta": 74900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051715",
+      "nombre": "Termo Botella Térmica con Mango Buffer Acero Inoxidable",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 99900,
+      "precio_oferta": 74900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051720",
+      "nombre": "Vaso Shaker Batidor Proteínas Buffer Acero Inoxidable",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 109900,
+      "precio_oferta": 79900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Volhoply",
+      "sku": "3059321",
+      "nombre": "Botella de Agua Aislada para Niños de Acero Inoxidable con Pitillo Azul",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 149900,
+      "precio_oferta": 149900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Generico",
+      "sku": "3043453",
+      "nombre": "Termo Térmico Feenik 2.0l Bebidas Calientes Frías Acero Inox",
+      "capacidad": 2.0,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 189900,
+      "precio_oferta": 189900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Fahrmosis",
+      "sku": "3059444",
+      "nombre": "Botella de Agua Aislada con Correa y 3 Tapas Camuflaje",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 229900,
+      "precio_oferta": 229900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Fafaxoxo",
+      "sku": "3065549",
+      "nombre": "Botella Térmica de Acero Inoxidable Color Gradiente Azul Rosa",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 229900,
+      "precio_oferta": 229900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051769",
+      "nombre": "Termo Vaso Mug Térmico Cafe 1 Lt Buffer Acero",
+      "capacidad": 1.0,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 119900,
+      "precio_oferta": 89900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051731",
+      "nombre": "Termo Vaso Térmico con Pitillo 1.2 Lt Buffer Acero Inox",
+      "capacidad": 1.2,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 159900,
+      "precio_oferta": 94900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3055306",
+      "nombre": "Termo para Café Vaso Térmico Mug Buffer 500ml 17oz Sellable Color Negro",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 59900,
+      "precio_oferta": 54900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Generico",
+      "sku": "3043454",
+      "nombre": "Termo Térmico Feenik 1.5l Bebidas Calientes Frías Acero Inox",
+      "capacidad": 1.5,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 169900,
+      "precio_oferta": 169900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Soumaa",
+      "sku": "3059474",
+      "nombre": "Botella de Acero Inoxidable Verde con Triple Aislamiento y Popote Intercambiable",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 169900,
+      "precio_oferta": 169900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "General",
+      "sku": "734263",
+      "nombre": "Termo Termico Pitillo Acero Inoxidable Lila 860ml Negro",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 79900,
+      "precio_oferta": 79900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Twbdmkc",
+      "sku": "3059505",
+      "nombre": "Botella de Agua Aislada Estilo Mecánico con Pitillo Antiderrames",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 209900,
+      "precio_oferta": 209900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Hydro Flask",
+      "sku": "688617",
+      "nombre": "Botella de Boca Ancha con Tapa Flex Sip Hydro",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 269900,
+      "precio_oferta": 269900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Campus Colors",
+      "sku": "3059385",
+      "nombre": "Botella Térmica para Viaje con Aislamiento y Tapa de Flujo Fácil",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 309900,
+      "precio_oferta": 309900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Sluxke",
+      "sku": "3059517",
+      "nombre": "Botella Deportiva Aislada con Pitillo y Correa de Transporte 3 Colores",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 179900,
+      "precio_oferta": 179900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Custom",
+      "sku": "3059552",
+      "nombre": "Botella Infantil Aislada Personalizada para Agua con Pitillo en Diseño Colorido",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 179900,
+      "precio_oferta": 179900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3048548",
+      "nombre": "Termo Botella Térmica 700ml Buffer Frio Caliente Acero Inox",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 99900,
+      "precio_oferta": 84900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Sunnychicc",
+      "sku": "3059503",
+      "nombre": "Botellas para Sublimación en Blanco con Agarre Portátil para Niños",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 259900,
+      "precio_oferta": 259900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Takeya",
+      "sku": "3059605",
+      "nombre": "Botella Deportiva Aislada para Agua con Boquilla en Color Eucalipto",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 329900,
+      "precio_oferta": 329900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3055297",
+      "nombre": "Mug Vaso Termo para Agua Café 400ml Buffer en Acero Inoxidable + Tapas Ivory",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 69900,
+      "precio_oferta": 64900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Buffer",
+      "sku": "3051790",
+      "nombre": "Mug Vaso Termo Agua Cafe 700ml Buffer Acero Inox + Tapas",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 89900,
+      "precio_oferta": 79900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Frigidaire",
+      "sku": "3133920",
+      "nombre": "Horno Microondas Frigidaire Digital 31.15 l 1000 W con Bloqueo Frigidaire",
+      "capacidad": 15.0,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 1129900,
+      "precio_oferta": 1129900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Magic Chef",
+      "sku": "747206",
+      "nombre": "Microondas Magic Chef 1100W: 10 Niveles",
+      "capacidad": 1,
+      "tecnologia": "Freidora de Aire",
+      "precio_lista": 1509900,
+      "precio_oferta": 1509900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
