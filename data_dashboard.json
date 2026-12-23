@@ -1,11 +1,11 @@
 {
   "categoria": "REF",
   "unidad": "L",
-  "ultima_actualizacion": "2026-12-22 13:05",
+  "ultima_actualizacion": "2026-12-23 08:31",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1169521",
@@ -19,7 +19,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1169522",
@@ -33,7 +33,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1169524",
@@ -47,7 +47,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1169526",
@@ -61,7 +61,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1269501",
@@ -75,7 +75,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882018",
@@ -89,7 +89,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882021",
@@ -103,7 +103,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882043",
@@ -117,7 +117,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882048",
@@ -131,7 +131,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882049",
@@ -145,7 +145,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882053",
@@ -159,7 +159,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882055",
@@ -173,7 +173,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882057",
@@ -187,7 +187,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882061",
@@ -201,7 +201,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882064",
@@ -215,7 +215,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882065",
@@ -229,7 +229,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882066",
@@ -243,7 +243,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882128",
@@ -257,7 +257,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882130",
@@ -271,7 +271,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882131",
@@ -285,7 +285,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882191",
@@ -299,7 +299,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882194",
@@ -313,7 +313,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882195",
@@ -327,7 +327,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882197",
@@ -341,7 +341,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882198",
@@ -355,7 +355,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882204",
@@ -369,7 +369,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882388",
@@ -383,7 +383,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882390",
@@ -397,7 +397,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882393",
@@ -411,7 +411,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882412",
@@ -425,7 +425,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882413",
@@ -439,7 +439,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882416",
@@ -453,7 +453,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882417",
@@ -467,7 +467,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882421",
@@ -481,7 +481,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882422",
@@ -495,7 +495,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882431",
@@ -509,7 +509,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882436",
@@ -523,7 +523,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882437",
@@ -537,7 +537,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882442",
@@ -551,7 +551,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882443",
@@ -565,7 +565,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882752",
@@ -579,7 +579,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883446",
@@ -593,7 +593,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274883504",
@@ -607,7 +607,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274883506",
@@ -621,7 +621,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274883981",
@@ -635,7 +635,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274883992",
@@ -649,7 +649,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884050",
@@ -663,7 +663,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884069",
@@ -677,7 +677,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884071",
@@ -691,7 +691,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1274884712",
@@ -705,7 +705,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322630",
@@ -719,7 +719,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322631",
@@ -733,7 +733,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322632",
@@ -747,7 +747,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322634",
@@ -761,7 +761,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322635",
@@ -775,7 +775,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322636",
@@ -789,7 +789,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1326405",
@@ -803,7 +803,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1326408",
@@ -817,7 +817,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1326411",
@@ -831,7 +831,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1326413",
@@ -845,7 +845,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1332447",
@@ -859,7 +859,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1332448",
@@ -873,7 +873,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1333584",
@@ -887,7 +887,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1333586",
@@ -901,7 +901,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1333587",
@@ -929,7 +929,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1333589",
@@ -943,7 +943,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1333590",
@@ -957,7 +957,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1333591",
@@ -971,7 +971,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "ELECTROLUX",
       "sku": "1339518",
@@ -985,7 +985,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359378",
@@ -999,7 +999,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359390",
@@ -1013,7 +1013,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359391",
@@ -1027,7 +1027,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1390811",
@@ -1041,7 +1041,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1390812",
@@ -1055,7 +1055,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1390813",
@@ -1069,7 +1069,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1390814",
@@ -1083,7 +1083,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1390815",
@@ -1097,7 +1097,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395601",
@@ -1111,7 +1111,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395606",
@@ -1125,7 +1125,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395610",
@@ -1139,7 +1139,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395613",
@@ -1153,7 +1153,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395617",
@@ -1167,7 +1167,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395618",
@@ -1181,7 +1181,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395622",
@@ -1195,7 +1195,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395630",
@@ -1209,7 +1209,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395636",
@@ -1223,7 +1223,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1413133",
@@ -1237,7 +1237,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1417887",
@@ -1251,7 +1251,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1417888",
@@ -1265,7 +1265,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418902",
@@ -1279,7 +1279,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418903",
@@ -1293,7 +1293,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418904",
@@ -1307,7 +1307,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418911",
@@ -1321,7 +1321,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1421932",
@@ -1335,7 +1335,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1421936",
@@ -1349,7 +1349,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1426214",
@@ -1363,7 +1363,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1426215",
@@ -1377,7 +1377,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1426216",
@@ -1391,7 +1391,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1426259",
@@ -1405,7 +1405,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1426261",
@@ -1419,7 +1419,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1426262",
@@ -1433,7 +1433,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1432183",
@@ -1447,7 +1447,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1432184",
@@ -1461,7 +1461,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1432185",
@@ -1475,7 +1475,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "ALPES",
       "sku": "1446118",
@@ -1489,7 +1489,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448506",
@@ -1503,7 +1503,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1453101",
@@ -1517,7 +1517,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1453102",
@@ -1531,7 +1531,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1469499",
@@ -1545,7 +1545,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1469500",
@@ -1559,7 +1559,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1469819",
@@ -1573,7 +1573,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1469820",
@@ -1587,7 +1587,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1474473",
@@ -1601,7 +1601,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1474477",
@@ -1615,7 +1615,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1482184",
@@ -1643,7 +1643,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1482189",
@@ -1657,7 +1657,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1482190",
@@ -1671,7 +1671,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1482192",
@@ -1685,7 +1685,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1483006",
@@ -1699,7 +1699,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "ELECTROLUX",
       "sku": "1487603",
@@ -1713,7 +1713,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1488274",
@@ -1727,7 +1727,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1510433",
@@ -1741,7 +1741,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512702",
@@ -1755,7 +1755,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512703",
@@ -1769,7 +1769,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512704",
@@ -1783,7 +1783,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512705",
@@ -1797,7 +1797,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512706",
@@ -1811,7 +1811,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512707",
@@ -1825,7 +1825,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1513380",
@@ -1839,7 +1839,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1516951",
@@ -1853,7 +1853,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1520024",
@@ -1867,7 +1867,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1520028",
@@ -1881,7 +1881,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1520033",
@@ -1895,7 +1895,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1520040",
@@ -1909,7 +1909,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1520042",
@@ -1923,7 +1923,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1523179",
@@ -1937,7 +1937,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1525758",
@@ -1951,7 +1951,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1526185",
@@ -1965,7 +1965,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1528072",
@@ -1979,7 +1979,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1531883",
@@ -1993,7 +1993,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1543610",
@@ -2007,7 +2007,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1543612",
@@ -2021,7 +2021,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SIN MARCA",
       "sku": "2190628",
@@ -2049,7 +2049,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3003257",
@@ -2063,7 +2063,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3005501",
@@ -2077,7 +2077,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3005503",
@@ -2091,7 +2091,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3014038",
@@ -2119,7 +2119,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3014495",
@@ -2133,7 +2133,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3014496",
@@ -2147,7 +2147,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3025540",
@@ -2161,7 +2161,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3025541",
@@ -2175,7 +2175,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3027846",
@@ -2189,7 +2189,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3028242",
@@ -2203,7 +2203,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3029707",
@@ -2217,7 +2217,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3029708",
@@ -2231,7 +2231,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3029709",
@@ -2245,7 +2245,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "3029799",
@@ -2259,7 +2259,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "3029850",
@@ -2273,7 +2273,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3030052",
@@ -2287,7 +2287,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3030856",
@@ -2301,7 +2301,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3033302",
@@ -2315,7 +2315,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hisense",
       "sku": "3033617",
@@ -2343,7 +2343,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "3034143",
@@ -2357,7 +2357,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3036540",
@@ -2371,7 +2371,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3039104",
@@ -2385,7 +2385,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3039105",
@@ -2399,7 +2399,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3040450",
@@ -2413,7 +2413,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3040451",
@@ -2427,7 +2427,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "3043627",
@@ -2441,7 +2441,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3044700",
@@ -2455,7 +2455,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3048852",
@@ -2469,7 +2469,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3049051",
@@ -2483,7 +2483,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hisense",
       "sku": "3057162",
@@ -2497,7 +2497,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3057307",
@@ -2511,7 +2511,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "3057659",
@@ -2520,12 +2520,12 @@
       "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 3134900,
-      "precio_oferta": 2219900,
+      "precio_oferta": 2184900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3059285",
@@ -2539,7 +2539,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3059796",
@@ -2553,7 +2553,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3060501",
@@ -2567,7 +2567,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3060600",
@@ -2581,7 +2581,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3060601",
@@ -2595,7 +2595,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064951",
@@ -2609,7 +2609,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064952",
@@ -2623,7 +2623,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064953",
@@ -2637,7 +2637,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064954",
@@ -2651,7 +2651,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064955",
@@ -2665,7 +2665,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3070476",
@@ -2679,7 +2679,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3070477",
@@ -2693,7 +2693,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3070478",
@@ -2707,7 +2707,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3073159",
@@ -2721,7 +2721,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3073163",
@@ -2735,7 +2735,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3073712",
@@ -2749,7 +2749,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3074864",
@@ -2763,7 +2763,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3074865",
@@ -2777,7 +2777,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3074866",
@@ -2791,7 +2791,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3074867",
@@ -2805,7 +2805,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3074868",
@@ -2819,7 +2819,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3074869",
@@ -2833,7 +2833,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Talsa",
       "sku": "3074870",
@@ -2847,7 +2847,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3075443",
@@ -2861,7 +2861,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3075444",
@@ -2875,7 +2875,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3075445",
@@ -2889,7 +2889,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3078436",
@@ -2903,7 +2903,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3078437",
@@ -2917,7 +2917,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3082491",
@@ -2931,7 +2931,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3082493",
@@ -2945,7 +2945,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3086956",
@@ -2959,7 +2959,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Techgelato",
       "sku": "3093064",
@@ -2968,12 +2968,12 @@
       "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 9519900,
-      "precio_oferta": 9519900,
+      "precio_oferta": 6249900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3094722",
@@ -2987,7 +2987,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3094725",
@@ -3001,7 +3001,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3094726",
@@ -3015,7 +3015,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3094727",
@@ -3029,7 +3029,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3094728",
@@ -3043,7 +3043,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3099226",
@@ -3057,7 +3057,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3099569",
@@ -3085,7 +3085,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "3100108",
@@ -3113,7 +3113,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3103536",
@@ -3127,7 +3127,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3103538",
@@ -3141,7 +3141,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "3104508",
@@ -3155,7 +3155,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "3104509",
@@ -3169,7 +3169,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3106802",
@@ -3183,7 +3183,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3106803",
@@ -3197,7 +3197,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3119909",
@@ -3211,7 +3211,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3125265",
@@ -3225,7 +3225,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3126998",
@@ -3239,7 +3239,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3127009",
@@ -3253,7 +3253,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3127010",
@@ -3267,7 +3267,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3130846",
@@ -3281,7 +3281,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "364371",
@@ -3295,7 +3295,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "464944",
@@ -3309,7 +3309,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Green Mark",
       "sku": "470193",
@@ -3323,7 +3323,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "474384",
@@ -3337,7 +3337,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "497363",
@@ -3365,7 +3365,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "512785",
@@ -3379,7 +3379,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "520682",
@@ -3393,7 +3393,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "525942",
@@ -3407,7 +3407,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "544046",
@@ -3435,7 +3435,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "544388",
@@ -3449,7 +3449,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "544394",
@@ -3463,7 +3463,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "544768",
@@ -3477,7 +3477,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "546510",
@@ -3491,7 +3491,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "546859",
@@ -3505,7 +3505,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "548771",
@@ -3519,7 +3519,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "553968",
@@ -3533,7 +3533,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "553969",
@@ -3547,7 +3547,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "553970",
@@ -3561,7 +3561,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "553971",
@@ -3575,7 +3575,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "553972",
@@ -3589,7 +3589,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "553973",
@@ -3617,7 +3617,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "558894",
@@ -3631,7 +3631,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "560222",
@@ -3659,7 +3659,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "573226",
@@ -3673,7 +3673,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "587209",
@@ -3687,7 +3687,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "598114",
@@ -3701,7 +3701,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "604486",
@@ -3757,7 +3757,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "637883",
@@ -3771,7 +3771,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "637886",
@@ -3785,7 +3785,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "637903",
@@ -3799,7 +3799,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "642505",
@@ -3813,7 +3813,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "642508",
@@ -3827,7 +3827,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "644265",
@@ -3841,7 +3841,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "645510",
@@ -3855,7 +3855,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "645511",
@@ -3864,12 +3864,12 @@
       "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 7519900,
-      "precio_oferta": 4779900,
+      "precio_oferta": 4669900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "650210",
@@ -3883,7 +3883,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "650212",
@@ -3897,7 +3897,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "650217",
@@ -3911,7 +3911,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "654672",
@@ -3925,7 +3925,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "654679",
@@ -3939,7 +3939,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "654680",
@@ -3953,7 +3953,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "655879",
@@ -3967,7 +3967,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "655880",
@@ -3995,7 +3995,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "666607",
@@ -4009,7 +4009,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "670084",
@@ -4023,7 +4023,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "670085",
@@ -4037,7 +4037,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "670341",
@@ -4079,7 +4079,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "686964",
@@ -4093,7 +4093,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "689493",
@@ -4107,7 +4107,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "691263",
@@ -4121,7 +4121,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "691266",
@@ -4149,7 +4149,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "698551",
@@ -4163,7 +4163,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "700720",
@@ -4177,7 +4177,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "703321",
@@ -4191,7 +4191,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "706848",
@@ -4205,7 +4205,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "712273",
@@ -4219,7 +4219,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718721",
@@ -4233,7 +4233,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718834",
@@ -4247,7 +4247,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718835",
@@ -4261,7 +4261,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718840",
@@ -4275,7 +4275,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718841",
@@ -4289,7 +4289,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718842",
@@ -4303,7 +4303,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "718843",
@@ -4317,7 +4317,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "722254",
@@ -4345,7 +4345,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "724227",
@@ -4359,7 +4359,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "724228",
@@ -4387,7 +4387,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "733321",
@@ -4415,7 +4415,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "740401",
@@ -4429,7 +4429,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "746803",
@@ -4443,7 +4443,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "755705",
@@ -4457,7 +4457,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "765827",
@@ -4471,7 +4471,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "768017",
@@ -4485,7 +4485,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "768846",
@@ -4499,7 +4499,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "768974",
@@ -4527,7 +4527,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "770841",
@@ -4555,7 +4555,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "770847",
@@ -4569,7 +4569,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "777947",
@@ -4583,7 +4583,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "782479",
@@ -4597,7 +4597,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "782834",
@@ -4611,7 +4611,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "789277",
@@ -4625,7 +4625,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hisense",
       "sku": "790137",
@@ -4639,7 +4639,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hisense",
       "sku": "790138",
@@ -4653,7 +4653,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Hisense",
       "sku": "790139",
@@ -4667,7 +4667,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "790431",
@@ -4681,7 +4681,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "790432",
@@ -4695,7 +4695,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "790442",
@@ -4709,7 +4709,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "793379",
@@ -4723,7 +4723,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793380",
@@ -4737,7 +4737,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793381",
@@ -4751,7 +4751,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793382",
@@ -4765,7 +4765,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793383",
@@ -4779,7 +4779,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793384",
@@ -4793,7 +4793,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793385",
@@ -4807,7 +4807,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793386",
@@ -4821,7 +4821,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793387",
@@ -4835,7 +4835,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793388",
@@ -4849,7 +4849,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793390",
@@ -4863,7 +4863,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "796697",
@@ -4877,7 +4877,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "799649",
@@ -4891,7 +4891,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "800320",
@@ -4905,7 +4905,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "800338",
@@ -4961,7 +4961,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3362",
@@ -4975,7 +4975,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3363",
@@ -4989,7 +4989,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3364",
@@ -22930,7 +22930,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3367",
@@ -22944,7 +22944,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3370",
@@ -22958,7 +22958,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3075104",
@@ -22967,7 +22967,7 @@
       "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 7139900,
-      "precio_oferta": 7139900,
+      "precio_oferta": 4669900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
@@ -22986,7 +22986,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3137441",
@@ -23000,7 +23000,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "3034155",
@@ -23028,7 +23028,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3389",
@@ -23042,7 +23042,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "3092222",
@@ -23056,7 +23056,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "3092289",
@@ -23098,7 +23098,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "676046",
@@ -23112,7 +23112,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "746801",
@@ -23140,7 +23140,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1385759",
@@ -23154,7 +23154,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359379",
@@ -23266,7 +23266,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3006807",
@@ -23280,7 +23280,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Artiq",
       "sku": "3026924",
@@ -23308,7 +23308,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3071228",
@@ -23322,7 +23322,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3040454",
@@ -23364,7 +23364,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "587216",
@@ -23420,7 +23420,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3127008",
@@ -23434,7 +23434,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "322669",
@@ -23444,6 +23444,104 @@
       "tecnologia": "Convencional",
       "precio_lista": 999900,
       "precio_oferta": 859900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Easy",
+      "marca": "LG",
+      "sku": "1274882201",
+      "nombre": "Nevera LG GB41WPT tipo europeo 420 litros inverter Negro",
+      "litros": 420,
+      "capacidad": 420,
+      "tecnologia": "No Frost",
+      "precio_lista": 6799900,
+      "precio_oferta": 3539900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Easy",
+      "marca": "CHALLENGER",
+      "sku": "1274884655",
+      "nombre": "Nevecon Challenger 430Lt Brut Sbc 430 Dark Inox",
+      "litros": 430,
+      "capacidad": 430,
+      "tecnologia": "Nevecón",
+      "precio_lista": 2499900,
+      "precio_oferta": 2359900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Whirlpool",
+      "sku": "689492",
+      "nombre": "Nevecón Whirlpool Side by Side 694 Litros con Xpert Inverter WD5720V",
+      "litros": 694,
+      "capacidad": 694,
+      "tecnologia": "Nevecón",
+      "precio_lista": 10709900,
+      "precio_oferta": 6199900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Generica",
+      "sku": "CA3189",
+      "nombre": "Combo Lavadora Carga Superior  Challenger 18 Kg Gris Cw5718Dg + Nevera No Frost Challenger 420 Litros Cra 420",
+      "litros": 420,
+      "capacidad": 420,
+      "tecnologia": "No Frost",
+      "precio_lista": 3949800,
+      "precio_oferta": 3949800,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Mabe",
+      "sku": "3099126",
+      "nombre": "Minibar  Mabe 117 Litros Inox Rmf05lgcs0",
+      "litros": 117,
+      "capacidad": 117,
+      "tecnologia": "Convencional",
+      "precio_lista": 987900,
+      "precio_oferta": 669900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Samsung",
+      "sku": "3042734",
+      "nombre": "Lavadora Secadora Samsung Carga Frontal 14 kg WD14BB904DGBCO con IA EcoBubble™",
+      "litros": 1,
+      "capacidad": 1,
+      "tecnologia": "Convencional",
+      "precio_lista": 5709900,
+      "precio_oferta": 3179900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "LG",
+      "sku": "3014493",
+      "nombre": "Lavadora Carga Superior LG 23kg Con Ai Dd. 6 Motion. Turbowash Wt23egtx6",
+      "litros": 1,
+      "capacidad": 1,
+      "tecnologia": "Convencional",
+      "precio_lista": 4459900,
+      "precio_oferta": 2274900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

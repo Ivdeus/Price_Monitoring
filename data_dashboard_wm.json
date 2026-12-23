@@ -1,11 +1,11 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-22 13:05",
+  "ultima_actualizacion": "2026-12-23 08:31",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1042834",
@@ -19,7 +19,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1169631",
@@ -33,7 +33,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1176502",
@@ -42,12 +42,12 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 899900,
-      "precio_oferta": 899900,
+      "precio_oferta": 764915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1187156",
@@ -61,7 +61,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1191061",
@@ -70,12 +70,12 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 5299900,
-      "precio_oferta": 5299900,
+      "precio_oferta": 4504915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1214030",
@@ -89,7 +89,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1232219",
@@ -103,7 +103,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1232247",
@@ -117,7 +117,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882014",
@@ -131,7 +131,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882072",
@@ -159,7 +159,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882076",
@@ -187,7 +187,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882085",
@@ -201,7 +201,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882086",
@@ -215,7 +215,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882089",
@@ -229,7 +229,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882090",
@@ -243,7 +243,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882132",
@@ -257,7 +257,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882133",
@@ -271,7 +271,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882134",
@@ -285,7 +285,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882135",
@@ -299,7 +299,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882137",
@@ -313,7 +313,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882180",
@@ -327,7 +327,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882183",
@@ -341,7 +341,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882190",
@@ -355,7 +355,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882415",
@@ -369,7 +369,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882430",
@@ -383,7 +383,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882434",
@@ -397,7 +397,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882440",
@@ -411,7 +411,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882445",
@@ -425,7 +425,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882753",
@@ -439,7 +439,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882754",
@@ -453,7 +453,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1274883326",
@@ -467,7 +467,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883435",
@@ -481,7 +481,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883436",
@@ -495,7 +495,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883438",
@@ -509,7 +509,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883439",
@@ -523,7 +523,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883445",
@@ -537,7 +537,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883452",
@@ -551,7 +551,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883463",
@@ -579,7 +579,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274883934",
@@ -593,7 +593,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "GLADIATOR PRO",
       "sku": "1289722",
@@ -607,7 +607,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "GLADIATOR PRO",
       "sku": "1289732",
@@ -621,7 +621,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299704",
@@ -635,7 +635,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299744",
@@ -649,7 +649,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299748",
@@ -663,7 +663,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "ROBUST",
       "sku": "1300056",
@@ -672,12 +672,12 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 599900,
-      "precio_oferta": 599900,
+      "precio_oferta": 509915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1300628",
@@ -686,12 +686,12 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 739900,
-      "precio_oferta": 659900,
+      "precio_oferta": 560915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322622",
@@ -705,7 +705,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322623",
@@ -719,7 +719,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322624",
@@ -733,7 +733,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322625",
@@ -747,7 +747,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322626",
@@ -761,7 +761,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322627",
@@ -775,7 +775,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322628",
@@ -789,7 +789,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322629",
@@ -803,7 +803,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1326224",
@@ -817,7 +817,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1326225",
@@ -831,7 +831,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339222",
@@ -845,7 +845,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339223",
@@ -859,7 +859,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339224",
@@ -873,7 +873,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339225",
@@ -887,7 +887,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339226",
@@ -901,7 +901,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1358862",
@@ -915,7 +915,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1358863",
@@ -929,7 +929,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1359078",
@@ -943,7 +943,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359381",
@@ -957,7 +957,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359382",
@@ -971,7 +971,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359392",
@@ -985,7 +985,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1370588",
@@ -999,7 +999,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1372675",
@@ -1013,7 +1013,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1386978",
@@ -1027,7 +1027,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1386979",
@@ -1041,7 +1041,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1389560",
@@ -1055,7 +1055,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1390809",
@@ -1069,7 +1069,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HERRAGRO",
       "sku": "1407443",
@@ -1078,12 +1078,12 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 532490,
-      "precio_oferta": 532490,
+      "precio_oferta": 452616,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1410447",
@@ -1097,7 +1097,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1416312",
@@ -1111,7 +1111,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418908",
@@ -1125,7 +1125,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418909",
@@ -1139,7 +1139,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418910",
@@ -1153,7 +1153,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418941",
@@ -1167,7 +1167,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1421586",
@@ -1181,7 +1181,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1421934",
@@ -1195,7 +1195,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1424840",
@@ -1204,12 +1204,12 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 1399900,
-      "precio_oferta": 1399900,
+      "precio_oferta": 1189915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1445967",
@@ -1218,12 +1218,12 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 499900,
-      "precio_oferta": 499900,
+      "precio_oferta": 424915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448500",
@@ -1237,7 +1237,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448507",
@@ -1251,7 +1251,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448509",
@@ -1265,7 +1265,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1452796",
@@ -1279,7 +1279,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1465922",
@@ -1293,7 +1293,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1466388",
@@ -1307,7 +1307,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1469497",
@@ -1321,7 +1321,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "BOSCH",
       "sku": "1476729",
@@ -1330,7 +1330,7 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 799900,
-      "precio_oferta": 799900,
+      "precio_oferta": 679915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
@@ -1349,7 +1349,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1483792",
@@ -1363,7 +1363,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1503177",
@@ -1377,7 +1377,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1510431",
@@ -1391,7 +1391,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1513378",
@@ -1405,7 +1405,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1526188",
@@ -1419,7 +1419,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1535727",
@@ -1428,7 +1428,7 @@
       "capacidad": 1,
       "tecnologia": "Carga Superior",
       "precio_lista": 799900,
-      "precio_oferta": 799900,
+      "precio_oferta": 679915,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
@@ -18360,7 +18360,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883455",
@@ -18444,7 +18444,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299716",
