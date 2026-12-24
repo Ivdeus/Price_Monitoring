@@ -1,7 +1,7 @@
 {
   "categoria": "REF",
   "unidad": "L",
-  "ultima_actualizacion": "2026-12-24 08:30",
+  "ultima_actualizacion": "2026-12-24 12:51",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -75,7 +75,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882018",
@@ -84,7 +84,7 @@
       "capacidad": 307,
       "tecnologia": "Convencional",
       "precio_lista": 4168900,
-      "precio_oferta": 3043300,
+      "precio_oferta": 3326900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
@@ -103,7 +103,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882043",
@@ -112,12 +112,12 @@
       "capacidad": 505,
       "tecnologia": "Convencional",
       "precio_lista": 5999900,
-      "precio_oferta": 4099900,
+      "precio_oferta": 4649900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882048",
@@ -126,12 +126,12 @@
       "capacidad": 412,
       "tecnologia": "No Frost",
       "precio_lista": 3749900,
-      "precio_oferta": 2699930,
+      "precio_oferta": 2887420,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882049",
@@ -140,12 +140,12 @@
       "capacidad": 455,
       "tecnologia": "Convencional",
       "precio_lista": 5811900,
-      "precio_oferta": 3487140,
+      "precio_oferta": 4184570,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882053",
@@ -154,12 +154,12 @@
       "capacidad": 389,
       "tecnologia": "No Frost",
       "precio_lista": 3374900,
-      "precio_oferta": 2699900,
+      "precio_oferta": 2531180,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882055",
@@ -168,12 +168,12 @@
       "capacidad": 256,
       "tecnologia": "No Frost",
       "precio_lista": 2839900,
-      "precio_oferta": 1732340,
+      "precio_oferta": 1845940,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882057",
@@ -182,7 +182,7 @@
       "capacidad": 301,
       "tecnologia": "No Frost",
       "precio_lista": 2941900,
-      "precio_oferta": 2059330,
+      "precio_oferta": 2206430,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
@@ -243,7 +243,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882128",
@@ -285,7 +285,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882191",
@@ -299,7 +299,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882194",
@@ -308,7 +308,7 @@
       "capacidad": 374,
       "tecnologia": "No Frost",
       "precio_lista": 4499900,
-      "precio_oferta": 2339950,
+      "precio_oferta": 2384900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
@@ -327,7 +327,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882197",
@@ -341,7 +341,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882198",
@@ -355,7 +355,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882204",
@@ -523,7 +523,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882437",
@@ -565,7 +565,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882752",
@@ -574,12 +574,12 @@
       "capacidad": 217,
       "tecnologia": "Convencional",
       "precio_lista": 2999900,
-      "precio_oferta": 1539900,
+      "precio_oferta": 1499900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883446",
@@ -593,7 +593,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274883504",
@@ -602,7 +602,7 @@
       "capacidad": 427,
       "tecnologia": "Convencional",
       "precio_lista": 4049900,
-      "precio_oferta": 3320920,
+      "precio_oferta": 3401920,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
@@ -635,7 +635,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274883992",
@@ -663,7 +663,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884069",
@@ -677,7 +677,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274884071",
@@ -775,7 +775,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322636",
@@ -971,7 +971,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "ELECTROLUX",
       "sku": "1339518",
@@ -985,7 +985,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359378",
@@ -1167,7 +1167,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1395618",
@@ -1223,7 +1223,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1413133",
@@ -1559,7 +1559,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1469819",
@@ -1573,7 +1573,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1469820",
@@ -1587,7 +1587,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1474473",
@@ -1615,7 +1615,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1482184",
@@ -1713,7 +1713,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1488274",
@@ -1741,7 +1741,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512702",
@@ -1755,7 +1755,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512703",
@@ -1783,7 +1783,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512705",
@@ -1811,7 +1811,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1512707",
@@ -2049,7 +2049,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3003257",
@@ -3225,7 +3225,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3126998",
@@ -3253,7 +3253,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3127010",
@@ -4471,7 +4471,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Fuller Machinery",
       "sku": "768017",
@@ -4779,7 +4779,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793384",
@@ -22972,7 +22972,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "793389",
@@ -23028,7 +23028,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3389",
@@ -23140,7 +23140,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1385759",
@@ -23154,7 +23154,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359379",
@@ -23420,7 +23420,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Tech Gelato",
       "sku": "3127008",
@@ -23448,7 +23448,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882201",
@@ -23626,6 +23626,34 @@
       "tecnologia": "Convencional",
       "precio_lista": 1634900,
       "precio_oferta": 1229900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "793947",
+      "nombre": "Nevera Electrolux Bottom Freezer 166 Litros Black Erb163hb",
+      "litros": 166,
+      "capacidad": 166,
+      "tecnologia": "Convencional",
+      "precio_lista": 1349900,
+      "precio_oferta": 1074900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Haceb",
+      "sku": "718720",
+      "nombre": "Nevera No frost 448 litros Manija Externa Panel Digital Inox",
+      "litros": 448,
+      "capacidad": 448,
+      "tecnologia": "No Frost",
+      "precio_lista": 3555900,
+      "precio_oferta": 2299900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

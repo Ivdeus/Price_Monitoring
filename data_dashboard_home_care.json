@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-24 08:32",
+  "ultima_actualizacion": "2026-12-24 12:53",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -2007,7 +2007,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Einhell",
       "sku": "3014811",
@@ -2761,7 +2761,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "ENERGY PLUS",
       "sku": "3044693",
@@ -4516,7 +4516,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Ferre Equipos",
       "sku": "3094801",
@@ -4633,7 +4633,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3099568",
@@ -5842,7 +5842,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Stanley Pt",
       "sku": "312946",
@@ -5868,7 +5868,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3129974",
@@ -6219,7 +6219,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Maxtool",
       "sku": "352767",
@@ -6557,7 +6557,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "DAPAC",
       "sku": "441194",
@@ -6713,7 +6713,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "DAPAC",
       "sku": "441222",
@@ -6739,7 +6739,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "DAPAC",
       "sku": "441224",
@@ -8416,7 +8416,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "MI-T-M",
       "sku": "621457",
@@ -8442,7 +8442,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "MI-T-M",
       "sku": "621878",
@@ -9144,7 +9144,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Bissell",
       "sku": "688335",
@@ -10600,7 +10600,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773908",
@@ -10626,7 +10626,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773910",
@@ -10795,7 +10795,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773935",
@@ -23531,6 +23531,45 @@
       "tecnologia": "Cuidado del Hogar",
       "precio_lista": 6151900,
       "precio_oferta": 6151900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Kqaha",
+      "sku": "3092803",
+      "nombre": "Aspiradora KQAHA V08 Vertical 550W 45 KPa 65 min Pantalla LED Táctil Cepillo Antienredos 8en1",
+      "capacidad": 550,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 749900,
+      "precio_oferta": 749900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "MUNDOLUX",
+      "sku": "788278",
+      "nombre": "Hidrolimpiador de Pisos Alta Presión Mundolux",
+      "capacidad": 1,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 2084900,
+      "precio_oferta": 2034900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Generica",
+      "sku": "CA3453",
+      "nombre": "Combo Aspiradora Inalámbrica T-Fal X-FORCE FLEX 12.60, 350 Watts, Batería 45min, Accesorio Mascota + Cafetera Automática Compacta KRUPS Coffee Crush Experience Black +, Con Molinillo, Cold Brew y Espumador, 1,8 litros",
+      "capacidad": 350,
+      "tecnologia": "Cuidado del Hogar",
+      "precio_lista": 3899800,
+      "precio_oferta": 3899800,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

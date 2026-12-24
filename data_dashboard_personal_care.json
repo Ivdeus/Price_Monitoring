@@ -1,7 +1,7 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-24 08:34",
+  "ultima_actualizacion": "2026-12-24 12:55",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -213,7 +213,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3000345",
@@ -473,7 +473,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010437",
@@ -603,7 +603,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010463",
@@ -2475,7 +2475,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Dyson",
       "sku": "3077877",
@@ -2540,7 +2540,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077931",
@@ -3021,7 +3021,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3110770",
@@ -3047,7 +3047,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3111196",
@@ -3073,7 +3073,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3111225",
@@ -3853,7 +3853,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3129949",
@@ -3918,7 +3918,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3129975",
@@ -4646,7 +4646,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "561553",
@@ -4659,7 +4659,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "561556",
@@ -4685,7 +4685,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "561560",
@@ -4698,7 +4698,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "561561",
@@ -4763,7 +4763,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "561568",
@@ -5816,7 +5816,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665681",
@@ -5868,7 +5868,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665688",
@@ -5881,7 +5881,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665691",
@@ -6063,7 +6063,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "685037",
@@ -6076,7 +6076,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "685040",
@@ -6102,7 +6102,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "685042",
@@ -6167,7 +6167,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "685049",
@@ -6401,7 +6401,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Htc",
       "sku": "694896",
@@ -7428,7 +7428,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705188",
@@ -8013,7 +8013,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "746106",
@@ -8026,7 +8026,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "746107",
@@ -22768,7 +22768,7 @@
       "precio_oferta": 1769900.0
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "744235",
@@ -22807,7 +22807,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Gama Italy",
       "sku": "561565",
@@ -23067,7 +23067,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3026349",
@@ -23115,6 +23115,32 @@
       "tecnologia": "Cuidado Personal",
       "precio_lista": 216900,
       "precio_oferta": 216900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Easy",
+      "marca": "REMINGTON",
+      "sku": "1274882666",
+      "nombre": "Plancha Cabello Remington Keratina",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 389900,
+      "precio_oferta": 289900,
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Supermercados Jumbo"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Lazer",
+      "sku": "654758",
+      "nombre": "Cepillo Secador Y Modelador Aguacate Lazer Avocado 3D",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 64900,
+      "precio_oferta": 44900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
