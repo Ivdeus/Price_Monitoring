@@ -281,6 +281,61 @@
     let currentPlan = (urlParams.get('plan') || localStorage.getItem('pm_plan') || 'starter').toLowerCase();
     if (currentPlan !== 'starter' && currentPlan !== 'pro') currentPlan = 'starter';
 
+    const BRAND_UPPER_SET = new Set([
+      'LG', 'HP', 'MSI', 'AOC', 'VSG', 'JBL', 'ROG', 'GE', 'TCL', 'RCA', 'JVC', 'AKAI', 'ONN', 'CAIXUN'
+    ]);
+
+    const BRAND_ALIASES = {
+      'lg electronics': 'LG',
+      'general electric': 'GE',
+      'ge profile': 'GE',
+      'black and decker': 'Black+Decker',
+      'black & decker': 'Black+Decker',
+      'black+decker': 'Black+Decker',
+      'kitchen aid': 'KitchenAid',
+      'kitchenaid': 'KitchenAid',
+      'midea': 'Midea',
+      'samsung': 'Samsung',
+      'haceb': 'Haceb',
+      'mabe': 'Mabe',
+      'challenger': 'Challenger',
+      'whirlpool': 'Whirlpool',
+      'electrolux': 'Electrolux',
+      'kalley': 'Kalley',
+      'centrales': 'Centrales',
+      'hisense': 'Hisense',
+      'indurama': 'Indurama',
+      'frigidaire': 'Frigidaire',
+      'hyundai': 'Hyundai',
+      'abbas': 'Abba',
+      'abba': 'Abba',
+      'sony': 'Sony',
+      'playstation': 'PlayStation',
+      'nintendo': 'Nintendo',
+      'xbox': 'Xbox',
+      'logitech': 'Logitech',
+      'hyperx': 'HyperX',
+      'razer': 'Razer',
+      'steelseries': 'SteelSeries',
+      'powera': 'PowerA',
+      'generica': 'Genérico',
+      'generico': 'Genérico'
+    };
+
+    function normalizeBrand(rawBrand) {
+      let b = String(rawBrand || '').replace(/^\uFEFF/, '').trim();
+      if (!b) return 'Otra';
+      const key = b.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+      if (BRAND_ALIASES[key]) return BRAND_ALIASES[key];
+      const upper = b.toUpperCase();
+      if (BRAND_UPPER_SET.has(upper)) return upper;
+      return b
+        .toLowerCase()
+        .split(/\s+/)
+        .map(w => (w.length <= 2 && BRAND_UPPER_SET.has(w.toUpperCase())) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1))
+        .join(' ');
+    }
+
     const CATEGORIES = {
       REF: {
         principal: true, csvBase: 'historico_neveras', jsonFile: 'data_dashboard.json', csvFile: 'historico_neveras.csv', csvColCap: 'litros',
@@ -766,15 +821,10 @@
       }
 
       if (cat === 'GAMING') {
-        // 1. Consolas primero (incluye combos "Consola + Estación de Carga")
         if (esConsolaPrincipalJS(txt)) return 'Consolas';
-        // 2. Audífonos
         if (/\b(audifono|diadema|headset|auricular)\b/.test(txt)) return 'Audífonos';
-        // 3. Estaciones de Carga (solo cuando NO es consola)
         if (/\b(estacion de carga|base de carga|base cargadora|base cargador|dock de carga|charging station|charging dock)\b/.test(txt)) return 'Estaciones de Carga';
-        // 4. Controles
         if (/\b(control|mando|gamepad|dualsense|dualshock|joy con|joy-con|joystick)\b/.test(txt)) return 'Controles';
-        // 5. Monitores
         if (/\bmonitor\b/.test(txt)) return 'Monitores';
         return '';
       }
@@ -993,16 +1043,18 @@
         ? String(cleanRaw.tecnologia).trim()
         : (cleanRaw.carga && String(cleanRaw.carga).trim() ? String(cleanRaw.carga).trim() : '');
 
-      const _txt = normText(`${cleanRaw.nombre || ''} ${rawTech} ${cleanRaw.marca || ''}`);
+      const marcaNorm = normalizeBrand(cleanRaw.marca);
+      const _txt = normText(`${cleanRaw.nombre || ''} ${rawTech} ${marcaNorm}`);
       const _excl = checkExcluded(currentCat, _txt, cap);
       const refMeta = currentCat === 'REF' ? classifyRefFields(_txt) : { frostTech: '', tipoEquipo: '' };
       const finalTech = classifyCategoryTech(currentCat, _txt, rawTech);
 
       return {
         ...cleanRaw,
+        marca: marcaNorm,
         _txt,
         _excl,
-        _search: `${cleanRaw.nombre || ''} ${cleanRaw.marca || ''} ${cleanRaw.sku || ''} ${vend}`.toLowerCase(),
+        _search: `${cleanRaw.nombre || ''} ${marcaNorm} ${cleanRaw.sku || ''} ${vend}`.toLowerCase(),
         fecha: normalizeFecha(cleanRaw.fecha),
         retailer: String(cleanRaw.retailer || '').trim(),
         sku: String(cleanRaw.sku || '').trim().replace(/\.0$/, ''),

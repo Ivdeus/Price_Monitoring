@@ -3402,7 +3402,7 @@
       "precio_oferta": 799900.0
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "retailer": "Easy",
       "marca": "HISENSE",
       "sku": "1274884624",
@@ -3415,7 +3415,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1274884065",
@@ -3428,7 +3428,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "TCL",
       "sku": "1274882599",
@@ -3441,7 +3441,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1274884063",
@@ -3454,7 +3454,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1274883235",
@@ -3467,7 +3467,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1274883236",
@@ -3480,7 +3480,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274883002",
@@ -3488,12 +3488,12 @@
       "capacidad": 1,
       "tecnologia": "Barra de Sonido",
       "precio_lista": 599900,
-      "precio_oferta": 299900,
+      "precio_oferta": 269900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "CAIXUN",
       "sku": "1274882675",
@@ -3506,7 +3506,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1527537",
@@ -3514,12 +3514,12 @@
       "capacidad": 1,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 529000,
-      "precio_oferta": 529000,
+      "precio_oferta": 479000,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883454",
@@ -3532,7 +3532,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1426258",
@@ -3545,7 +3545,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "TCL",
       "sku": "1274884061",
@@ -3558,7 +3558,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1504548",
@@ -3566,12 +3566,12 @@
       "capacidad": 1,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 1699900,
-      "precio_oferta": 1699900,
+      "precio_oferta": 1699000,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "ESENSES",
       "sku": "1274884247",
@@ -3584,7 +3584,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "ESENSES",
       "sku": "1274884246",
@@ -3597,7 +3597,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1504549",
@@ -3605,12 +3605,12 @@
       "capacidad": 110,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 699900,
-      "precio_oferta": 699900,
+      "precio_oferta": 659000,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1504404",
@@ -3618,12 +3618,12 @@
       "capacidad": 1000,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 899900,
-      "precio_oferta": 899900,
+      "precio_oferta": 899000,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1274884727",
@@ -3636,7 +3636,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883457",
@@ -3649,7 +3649,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1493386",
@@ -3657,12 +3657,12 @@
       "capacidad": 1,
       "tecnologia": "Torre / Party Speaker",
       "precio_lista": 899900,
-      "precio_oferta": 899900,
+      "precio_oferta": 899000,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1423425",
@@ -3675,7 +3675,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1423421",
@@ -3688,7 +3688,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1539244",
@@ -3701,7 +3701,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1477268",
@@ -3714,7 +3714,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "NEX",
       "sku": "1336244",
@@ -3727,7 +3727,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1274883370",
@@ -3740,7 +3740,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882424",
@@ -3753,7 +3753,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882432",
@@ -3766,7 +3766,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882439",
@@ -3779,7 +3779,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "AIWA",
       "sku": "1477267",
@@ -3787,12 +3787,12 @@
       "capacidad": 250,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 1388990,
-      "precio_oferta": 1388990,
+      "precio_oferta": 1299000,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Easy",
       "marca": "NEX",
       "sku": "1248323",
@@ -3805,7 +3805,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Esenses",
       "sku": "3075339",
@@ -3818,7 +3818,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3046165",
@@ -3831,7 +3831,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3045406",
@@ -3844,7 +3844,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Tcl",
       "sku": "3032872",
@@ -3857,7 +3857,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Edifier",
       "sku": "3045260",
@@ -3870,7 +3870,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3100013",
@@ -3883,7 +3883,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Yamaha",
       "sku": "3032122",
@@ -3896,7 +3896,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Larksound",
       "sku": "3031624",
@@ -3909,7 +3909,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3045701",
@@ -3922,7 +3922,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Bose",
       "sku": "3032392",
@@ -3935,7 +3935,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Sonos",
       "sku": "3045275",
@@ -3948,7 +3948,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Tcl",
       "sku": "796637",
@@ -3961,7 +3961,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Steren",
       "sku": "782774",
@@ -3974,7 +3974,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Steren",
       "sku": "782765",
@@ -3987,7 +3987,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Klip Xtreme",
       "sku": "3000659",
@@ -4000,7 +4000,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3045593",
@@ -4013,7 +4013,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3006163",
@@ -4026,7 +4026,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Sonos",
       "sku": "3031347",
@@ -4039,7 +4039,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Movisun",
       "sku": "3118925",
@@ -4065,7 +4065,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Bazooka",
       "sku": "3031604",
@@ -4078,7 +4078,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3118700",
@@ -4086,12 +4086,12 @@
       "capacidad": 1,
       "tecnologia": "Barra de Sonido",
       "precio_lista": 699900,
-      "precio_oferta": 699900,
+      "precio_oferta": 594900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Klipsch",
       "sku": "3045584",
@@ -4104,7 +4104,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Xiaomi",
       "sku": "3078352",
@@ -4117,7 +4117,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3033046",
@@ -4130,7 +4130,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3118703",
@@ -4138,12 +4138,12 @@
       "capacidad": 42,
       "tecnologia": "Barra de Sonido",
       "precio_lista": 3099900,
-      "precio_oferta": 3099900,
+      "precio_oferta": 3069900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3136874",
@@ -4156,7 +4156,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "PHILIPS",
       "sku": "3046369",
@@ -4169,7 +4169,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Sonos",
       "sku": "3045383",
@@ -4182,7 +4182,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Bowers And Wilkins",
       "sku": "3045252",
@@ -4195,7 +4195,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Denon",
       "sku": "3045274",
@@ -4208,7 +4208,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3014728",
@@ -4216,12 +4216,12 @@
       "capacidad": 1,
       "tecnologia": "Torre / Party Speaker",
       "precio_lista": 689900,
-      "precio_oferta": 548900,
+      "precio_oferta": 494900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "695081",
@@ -4234,7 +4234,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3109788",
@@ -4247,7 +4247,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3100818",
@@ -4260,7 +4260,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-23",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3006768",
@@ -4273,7 +4273,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Bose",
       "sku": "752244",
@@ -4281,12 +4281,12 @@
       "capacidad": 1,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 3499900,
-      "precio_oferta": 3499900,
+      "precio_oferta": 2749900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3103807",
@@ -4299,7 +4299,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3006770",
@@ -4307,12 +4307,12 @@
       "capacidad": 45,
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 999900,
-      "precio_oferta": 739900,
+      "precio_oferta": 629900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3106269",
@@ -4351,7 +4351,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Vta",
       "sku": "3072057",
@@ -4364,7 +4364,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Amazon",
       "sku": "3108439",
@@ -4377,7 +4377,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3106268",
@@ -4390,7 +4390,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3109856",
@@ -4403,7 +4403,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Amazon",
       "sku": "3108447",
@@ -4416,7 +4416,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Sony",
       "sku": "3030884",
@@ -4429,7 +4429,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "JVC",
       "sku": "3128195",
@@ -4442,7 +4442,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3036556",
@@ -4455,7 +4455,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Vta",
       "sku": "3055632",
@@ -4468,7 +4468,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3100814",
@@ -4481,7 +4481,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3108435",
@@ -4494,7 +4494,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Vta",
       "sku": "3098971",
@@ -4507,7 +4507,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3118924",
@@ -4520,7 +4520,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Vta",
       "sku": "3098978",
@@ -4533,7 +4533,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3108446",
@@ -4546,7 +4546,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3118921",
@@ -4559,7 +4559,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Vta",
       "sku": "713772",
@@ -4572,7 +4572,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-24",
       "retailer": "Homecenter",
       "marca": "Vta",
       "sku": "3110059",
@@ -4598,7 +4598,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3036554",
@@ -4611,7 +4611,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "JBL",
       "sku": "3037278",
@@ -4808,6 +4808,201 @@
       "precio_lista": 697900,
       "precio_oferta": 697900,
 >>>>>>> Stashed changes
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Bluedee",
+      "sku": "3032025",
+      "nombre": "Barra de Sonido Bluetooth Estéreo 50 W para TV Bluedee",
+      "capacidad": 50,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 539900,
+      "precio_oferta": 539900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-23",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3109744",
+      "nombre": "Parlante Bluetooth Portátil 10 W Negro Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 458900,
+      "precio_oferta": 458900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3110201",
+      "nombre": "Parlante Portátil con Bajos Impactantes y Control 10 W Negro Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 697900,
+      "precio_oferta": 697900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "Samsung",
+      "sku": "729804",
+      "nombre": "Barra de Sonido Samsung 2.0 Ch 40 Wattas Hw",
+      "capacidad": 1,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 424900,
+      "precio_oferta": 273900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "Aiwa",
+      "sku": "619030",
+      "nombre": "Barra de Sonido Bluetooth 130 W Woofer 40W Aiwa- Awsbh22",
+      "capacidad": 130,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 824900,
+      "precio_oferta": 461900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Sony",
+      "sku": "3030887",
+      "nombre": "Parlante Sony Ult Field 3 Gris de 40 Rms",
+      "capacidad": 40,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 699000,
+      "precio_oferta": 699000,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "Vta",
+      "sku": "3098977",
+      "nombre": "Parlante Recargable Becast 50w Rms Hasta 30h Ipx6",
+      "capacidad": 50,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 299900,
+      "precio_oferta": 238900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "PHILIPS",
+      "sku": "3031822",
+      "nombre": "Barra de Sonido Envolvente Dolby Digital Plus 180 W Philips",
+      "capacidad": 180,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 739900,
+      "precio_oferta": 739900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "Bose",
+      "sku": "796231",
+      "nombre": "Sistema Portátil Bose L1 Pro8",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 6587900,
+      "precio_oferta": 6587900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-24",
+      "retailer": "Homecenter",
+      "marca": "JBL",
+      "sku": "3045233",
+      "nombre": "Altavoz Bluetooth Compacto con Sonido Potente y Resistencia Extrema",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 499900,
+      "precio_oferta": 499900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "JVC",
+      "sku": "3128197",
+      "nombre": "Parlante Jvc Bluetooth 15pulgadas 35w Rms",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 599900,
+      "precio_oferta": 599900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "Sony",
+      "sku": "3043470",
+      "nombre": "Parlante Sony Ult Field 5 Negro",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 1099900,
+      "precio_oferta": 1099900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "JBL",
+      "sku": "3118922",
+      "nombre": "Parlante Jbl Partybox 520 400W Rms + Gplay 10Mil",
+      "capacidad": 400,
+      "tecnologia": "Torre / Party Speaker",
+      "precio_lista": 2599900,
+      "precio_oferta": 2599900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "JBL",
+      "sku": "3106292",
+      "nombre": "Parlante Jbl Clip 5 Negro 7W Rms+Google Play 10Mil",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 274900,
+      "precio_oferta": 219900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-25",
+      "retailer": "Homecenter",
+      "marca": "JBL",
+      "sku": "764190",
+      "nombre": "Parlante Jbl Clip 5 Bluetooth Azul",
+      "capacidad": 1,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 299900,
+      "precio_oferta": 277900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
