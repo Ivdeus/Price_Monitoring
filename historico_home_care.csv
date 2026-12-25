@@ -12659,8 +12659,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3052903,Aspiradora de Mano Inalámbrica Compacta con Alta Succión para Coche,1,Cuidado del Hogar,269900,269900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3052929,Aspiradora de Mano con Alta Succión y Función Multifunción para Coche,1,Cuidado del Hogar,319900,319900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3052937,Aspiradora de Mano Inalámbrica Portátil con Carga USB para Coche,1,Cuidado del Hogar,309900,309900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3052952,Aspiradora de Mano Inalámbrica Compacta con Potente Succión para Coche,1,Cuidado del Hogar,349900,349900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3052981,Colector de Polvo Compacto de Alta Eficiencia para Taller y Hogar,1,Cuidado del Hogar,269900,269900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3052995,Aspiradora de Mano con Cable Compacta Plateada para Coche y Hogar,1,Cuidado del Hogar,269900,269900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3052998,Aspiradora de Mano con Cable y Fuerte Succión para Limpieza Vehicular,1,Cuidado del Hogar,269900,269900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,3053009,Aspiradora de Mano Inalámbrica Portátil con Carga USB para Coche,1,Cuidado del Hogar,309900,309900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Dyllu,3057143,Aspiradora Sopladora 500W 1.3 Galones (5L) Dyllu,500,Cuidado del Hogar,339900,237900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Karcher,3059798,Hidrolavadora Karcher K4-La 1885psi 5.8lt/Min 1700w,1700,Cuidado del Hogar,1299900,1299900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Karcher,3061591,Aspiradora Inalámbrica Karcher Kva2. 230 Watts; Batería 40min,230,Cuidado del Hogar,1199900,999900
@@ -12764,9 +12767,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Bissell,3094006,Aspiradora Lavadora BISSELL ProHeat 2X Revolution Pet Limpieza Profunda Negro y verde,1,Cuidado del Hogar,2159900,2159900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Keromee,3094011,Aspiradora de Mano KEROMEE Bastón Mini 2 en 1 120W 8kPa Antienredos Pelo Mascotas 30 Min,120,Cuidado del Hogar,449900,449900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tikom,3094033,Aspiradora Robot Tikom 2 en 1 Succión 6.000 Pa Autovaciado 90 Días LiDAR 5 Mapas WiFi Doble Banda L8000 Plus,1,Cuidado del Hogar,1609900,1609900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Irobot,3094036,Aspiradora Robot iRobot 2 en 1 Succión 175x PowerSpin AutoWash 75 Días PerfectEdge LiDAR 3D Roomba Max 705 Combo,1,Cuidado del Hogar,5789900,5789900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Dyson,3094055,"Aspiradora Robot Dyson Mayor Potencia del Sector HEPA 99,99% 26 Sensores Cepillo 30 cm Navegación 360° 360 Vis Nav",1,Cuidado del Hogar,2109900,2109900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Ecovacs,3094073,Aspiradora Robot ECOVACS 2 en 1 Succión 22.000 Pa FocusJet OZMO TruEdge ZeroTangle Autolavado DEEBOT X12 PRO Omni,1,Cuidado del Hogar,5989900,5989900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Shark,3094078,Aspiradora Robot Shark 2 en 1 Autovaciado 60 Días HEPA Autorrecarga Agua 30 Días Mopa Autolimpiante RV2820ZEWH,1,Cuidado del Hogar,4999900,4999900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,3094085,Aspiradora Robot Eureka 2 en 1 Succión 10.000 Pa Autovaciado 45 Días Sin Bolsa Cepillo DragonClaw E20 Evo Plus,1,Cuidado del Hogar,2649900,2649900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Fieety,3094102,Aspiradora Fieety Inalámbrica Tipo Stick 650W Auto Mode con Pantalla Táctil,650,Cuidado del Hogar,1329900,1329900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Coovy,3094119,Aspiradora coovy Escoba Inalámbrica 650 W Con Cepillo Antienredos SU7,650,Cuidado del Hogar,1269900,1269900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eioeir,3094123,Aspiradora EIOEIR Escoba Inalámbrica 200 W Con Filtro HEPA HC-20G,200,Cuidado del Hogar,489900,489900
@@ -12917,6 +12922,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Power Master,364024,Motor a Gasolina 9HP de 270 cc Power Master,1,Cuidado del Hogar,1199900,1069900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Power Master,364025,Motor a Gasolina 15HP/420 cc Power Master,1,Cuidado del Hogar,1464900,1304900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Power Master,364026,Motor a Gasolina 6.5HP/3600 RPM Power Master,1,Cuidado del Hogar,744900,660900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Karcher,364418,Lanza Pulverizadora Variable Para Hidrolavadora K2-K5,1,Cuidado del Hogar,89900,89900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Karcher,364419,Lanza Pulverizadora Rotativa Para Hidrolavadora K2-K5,1,Cuidado del Hogar,109900,109900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Toolcraft,372497,Hidrolavadora Eléctrica Vertical 2000 PSI Toolcraft,1,Cuidado del Hogar,884900,715900
 2026-12-25,Homecenter,Directo (1P),Homecenter,LUX,380084,Lava Alfombras Domestica 7 H.P Rojo Cromado Lux22018,1,Cuidado del Hogar,1959900,1959900
@@ -12938,6 +12944,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441202,Filtro Intermedio Aspiradora Karcher Ds5500-5800,1,Cuidado del Hogar,69900,69900
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441203,Filtro Cónico para Aspiradora Uz867-Uz865,1,Cuidado del Hogar,64900,64900
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441204,Filtro Cónico para Aspiradoras De 60-80 Litros,1,Cuidado del Hogar,79900,79900
+2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441205,Filtro Cartucho Aspiradora Acuaclean 1 Pieza,1,Cuidado del Hogar,79900,79900
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441212,Cepillo Brilladora Ind Porta Pad 17 Pulgadas,1,Cuidado del Hogar,135900,135900
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441213,Cepillo Brilladora Ind Porta Pad 20 Pulgadas,1,Cuidado del Hogar,145900,145900
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441222,Pad Para Piso 17 Pulgadas 3m Color Cafe X 5,1,Cuidado del Hogar,144900,144900
@@ -12945,6 +12952,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,441224,Pad Para Piso 17 Pulgadas 3m Color Negro X5,1,Cuidado del Hogar,144900,144900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Discover,448321,Aspiradora Especial Para Carros Cordón 3Mts 12V,1,Cuidado del Hogar,70900,60900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Intakta Steam Plus,509320,Generador de Vapor 110V,1,Cuidado del Hogar,6151900,6151900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Black And White,509925,Hidrolavadora Eléctrica 1305PSI 1200W Black&white,1200,Cuidado del Hogar,449900,249900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Makita,514300,Hidrolavadora Eléctrica Makita 1450psi 6lt/Min 1300w,1300,Cuidado del Hogar,549900,379900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Elite,522116,Hidrolavadora Eléctrica 1700W 1600PSI 7.0Lt/Min Elite,1700,Cuidado del Hogar,419900,411900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Elite,522118,Hidrolavadora Eléctrica 2400W 2400PSI 8.2Lt/Min Elite,2400,Cuidado del Hogar,1092900,975900
@@ -13051,6 +13059,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Kreg,604773,Sistema Estabilizador de Sujeción para 720 / 520 Pro,1,Cuidado del Hogar,409900,409900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Toolcraft,606928,Espumadora para Hidrolavadora 1 Litro Toolcraft,1,Cuidado del Hogar,89900,85900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Toolcraft,608311,Aspiradora 12 Galones Líquidos y Sólidos 5.5Hp,1,Cuidado del Hogar,776900,628900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Karcher,613656,Aspiradora Seco/húmedo 18 Lts 1200w Karcher,1200,Cuidado del Hogar,499900,479900
 2026-12-25,Homecenter,Directo (1P),Homecenter,DAPAC,613978,Secador De Alfombras Y Pisos 925,1,Cuidado del Hogar,1289900,1289900
 2026-12-25,Homecenter,Directo (1P),Homecenter,VACMASTER,615323,Boquilla para Limpiar Pisos de 3.17 cm,1,Cuidado del Hogar,69900,69900
 2026-12-25,Homecenter,Directo (1P),Homecenter,MI-T-M,621457,Hidrolavadora con Correa de Transmisión de 389 Cc,1,Cuidado del Hogar,14219900,14219900
@@ -13137,6 +13146,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702033,Aspiradora Eureka de Trineo con Bolsa y Gran Potencia para Múltiples Superficies,1,Cuidado del Hogar,589900,589900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702049,Aspiradora Vertical Eureka PowerSpeed con Alta Potencia para Mascotas,1,Cuidado del Hogar,809900,809900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702052,Aspiradora Vertical Eureka PowerSpeed Compacta y de Gran Capacidad,1,Cuidado del Hogar,679900,679900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702064,Aspiradora Eureka Inalámbrica Liviana con Alta Potencia para Mascotas,1,Cuidado del Hogar,839900,839900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702065,Aspiradora Eureka Inalámbrica con Varilla Flexible y Alta Potencia,1,Cuidado del Hogar,1319900,1319900
 2026-12-25,Homecenter,Directo (1P),Homecenter,THISWORX,702278,Aspiradora Portátil ThisWorx para Auto con Filtro Lavable y Gran Alcance,1,Cuidado del Hogar,229900,229900
 2026-12-25,Homecenter,Directo (1P),Homecenter,THISWORX,702335,Aspiradora Portátil ThisWorx para Auto con Luz LED y Filtro Lavable,1,Cuidado del Hogar,219900,219900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702355,Aspiradora Eureka PowerSpeed con Enrollador Automático y Gran Potencia,1,Cuidado del Hogar,879900,879900
@@ -13158,6 +13169,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702768,Aspiradora Eureka PowerSpeed con Alta Succión y Sistema Ciclónico Mejorado,1,Cuidado del Hogar,699900,699900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702771,Aspiradora Vertical Eureka Liviana con Gran Potencia para Todo Tipo de Piso,1,Cuidado del Hogar,539900,539900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702790,Aspiradora Trapeadora Eureka Inalámbrica Para Piso Duro con Autolimpieza,1,Cuidado del Hogar,1049900,1049900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Eureka,702798,Aspiradora Eureka RapidClean Inalámbrica con Alta Potencia y Diseño Plano,1,Cuidado del Hogar,1529900,1529900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Fanttik,702915,Aspiradora Portátil Fanttik V8 APEX para Auto y Oficina sin Cable,1,Cuidado del Hogar,549900,549900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Ferton,705689,Hidrolavadora Inalámbrica a Batería 20 V 38 Bar 20 V con Jabonera Ferton,1,Cuidado del Hogar,689900,689900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Einhell,705912,Hidrolavadora Eléctrica 1300 PSI 372 L/h 1.200 Watts Einhell,200,Cuidado del Hogar,386900,345900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Einhell,705987,Aspiradora 25 L Seco - Húmedo Inalámbrica 18v Incluye 2 Baterías 4.0 Ah y 2 Cargadores Einhell,1,Cuidado del Hogar,1659900,1481900
@@ -13188,6 +13201,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Bissell,736655,Aspiradora BISSELL CleanView 1831 - Naranja Samba,1,Cuidado del Hogar,659900,659900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Bissell,736662,Aspiradora Bissell Vertical Ciclónica Compacta con Cepillo Turbo 3437F,1,Cuidado del Hogar,659900,659900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tvnovedades,738339,Aspiradora e Infladora Portátil Easy Touch Max Airflow,1,Cuidado del Hogar,299900,199900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Karcher,739451,Aspiradora Robot Con Limpieza En Húmedo Rcv 3,1,Cuidado del Hogar,1726900,1726900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Karcher,740404,Aspiradora Robot de Limpieza RCV 1 310 ml,1,Cuidado del Hogar,519900,469900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Cleaning Gun,745966,Hidrolavadora Batería 48V Inalámbrica Boquilla Metálica Cleaning Gun-,1,Cuidado del Hogar,126900,70900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Emtop,750403,Aspiradora Sopladora Acero 1400W 30 L Emtop,1400,Cuidado del Hogar,749900,627900
@@ -13206,6 +13220,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tecnovap,773912,"Pad Diamantado Estándar Amarillo 9"" 3# - 230 Mm",1,Cuidado del Hogar,92900,92900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tecnovap,773914,"Pad Diamantado Estándar Blanco 9"" 2# - 230 Mm",1,Cuidado del Hogar,92900,92900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tecnovap,773919,"Pad Xpink Hi Performance 20"" 4# - 500mm",1,Cuidado del Hogar,439900,439900
+2026-12-25,Homecenter,Directo (1P),Homecenter,Tecnovap,773920,"Pad Xpink Hi Performance 9"" 4# - 230mm",1,Cuidado del Hogar,130900,130900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tecnovap,773921,"Pad Xpink Hi Performance 7"" 4# - 180mm",1,Cuidado del Hogar,92900,92900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tecnovap,773922,"Pad Xblu Hi Performance 17"" 3# - 430mm",1,Cuidado del Hogar,349900,349900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Tecnovap,773923,"Pad Xblu Hi Performance 7"" 3# - 180mm",1,Cuidado del Hogar,92900,92900

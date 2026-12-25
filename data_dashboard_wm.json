@@ -1,7 +1,7 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-25 08:31",
+  "ultima_actualizacion": "2026-12-25 12:52",
   "fecha_corte": "2026-12-21",
   "precios_hoy": [
     {
@@ -1909,7 +1909,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064950",
@@ -2343,7 +2343,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3125233",
@@ -2637,7 +2637,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "558893",
@@ -3240,7 +3240,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "732783",
@@ -18192,7 +18192,7 @@
       "carga": "Torre / Centro Lavado"
     },
     {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "356001",
@@ -18388,7 +18388,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3112329",
