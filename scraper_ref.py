@@ -21,10 +21,41 @@ HEADERS = {
 }
 
 MARCAS = [
-    'SAMSUNG', 'LG', 'HACEB', 'MABE', 'WHIRLPOOL', 'CHALLENGER', 'ELECTROLUX',
+    'SAMSUNG', 'LG', 'MIDEA', 'HACEB', 'MABE', 'WHIRLPOOL', 'CHALLENGER', 'ELECTROLUX',
     'CENTRALES', 'HISENSE', 'KALLEY', 'FRIGIDAIRE', 'BOSCH', 'GENERAL ELECTRIC',
-    'GE', 'INDURAMA', 'DAEWOO', 'PANASONIC', 'ABBA', 'HIBRIDO', 'TEKA', 'KITCHENAID'
+    'GE', 'INDURAMA', 'DAEWOO', 'PANASONIC', 'ABBA', 'HIBRIDO', 'TEKA', 'KITCHENAID',
+    'BLACK+DECKER', 'BLACK & DECKER', 'BLACK AND DECKER', 'HYUNDAI'
 ]
+
+MARCAS_UPPER = {'LG', 'GE', 'TCL', 'RCA', 'JVC', 'HP', 'MSI', 'AOC', 'VSG', 'JBL', 'ROG'}
+
+MARCAS_ALIASES = {
+    'lg electronics': 'LG',
+    'general electric': 'GE',
+    'ge profile': 'GE',
+    'black and decker': 'Black+Decker',
+    'black & decker': 'Black+Decker',
+    'black+decker': 'Black+Decker',
+    'kitchen aid': 'KitchenAid',
+    'kitchenaid': 'KitchenAid',
+    'midea': 'Midea',
+    'samsung': 'Samsung',
+    'haceb': 'Haceb',
+    'mabe': 'Mabe',
+    'challenger': 'Challenger',
+    'whirlpool': 'Whirlpool',
+    'electrolux': 'Electrolux',
+    'kalley': 'Kalley',
+    'centrales': 'Centrales',
+    'hisense': 'Hisense',
+    'indurama': 'Indurama',
+    'frigidaire': 'Frigidaire',
+    'hyundai': 'Hyundai',
+    'abbas': 'Abba',
+    'abba': 'Abba',
+    'generica': 'Genérico',
+    'generico': 'Genérico',
+}
 
 EXCLUIDOS_ACCESORIOS = [
     'filtro', 'repuesto', 'base ', 'soporte', 'bandeja', 'cajon', 'cajón',
@@ -34,6 +65,11 @@ EXCLUIDOS_ACCESORIOS = [
     'aire acondicionado', 'minisplit', 'dispensador de agua', 'organizador',
     'bolsa nevera', 'abrazadera'
 ]
+
+
+def limpiar_sku(val):
+    return re.sub(r'\.0$', '', str(val or '').strip())
+
 
 def es_nevera_valida(titulo, marca_raw=''):
     t = (titulo or '').lower()
@@ -46,6 +82,7 @@ def es_nevera_valida(titulo, marca_raw=''):
         'nevera', 'nevecon', 'nevecón', 'refrigerador', 'refrigeradora',
         'congelador', 'minibar', 'mini bar', 'cava', 'side by side', 'french door'
     ])
+
 
 def extraer_litros(texto):
     if not texto:
@@ -69,6 +106,7 @@ def extraer_litros(texto):
             return val
     return None
 
+
 def extraer_litros_vtex(producto_dict, titulo):
     val = extraer_litros(titulo)
     if val:
@@ -88,12 +126,24 @@ def extraer_litros_vtex(producto_dict, titulo):
                         return val_s
     return None
 
-def normalizar_marca(marca_raw, titulo):
+
+def normalizar_marca(marca_raw, titulo=''):
+    b = str(marca_raw or '').strip()
+    if b:
+        key = re.sub(r'\s+', ' ', b.lower())
+        if key in MARCAS_ALIASES:
+            return MARCAS_ALIASES[key]
+        if b.upper() in MARCAS_UPPER:
+            return b.upper()
     texto = f"{marca_raw or ''} {titulo or ''}".upper()
     for m in MARCAS:
-        if m in texto:
-            return 'LG' if m == 'LG' else ('GE' if m == 'GE' else m.title())
-    return str(marca_raw).strip().title() if marca_raw else 'Otra'
+        if re.search(r'\b' + re.escape(m) + r'\b', texto):
+            key = m.lower()
+            if key in MARCAS_ALIASES:
+                return MARCAS_ALIASES[key]
+            return m if m in MARCAS_UPPER else m.title()
+    return b.title() if b else 'Otra'
+
 
 def clasificar_tecnologia(titulo, litros=None):
     t = (titulo or '').lower()
@@ -109,11 +159,11 @@ def clasificar_tecnologia(titulo, litros=None):
         return 'No Frost'
     return 'Convencional'
 
+
 def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MINIMO):
-    mejor_oferta = None
-    mejor_lista = None
-    tipo_vendedor = 'Directo (1P)'
-    vendedor_nombre = retailer_nombre
+    """Prioriza oferta Directo (1P) cuando existe y tiene stock; si no, usa la mejor 3P."""
+    oferta_1p = None
+    oferta_3p = None
 
     for s in sellers or []:
         oferta = s.get("commertialOffer", {})
@@ -121,20 +171,28 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MIN
         p_li = int(float(oferta.get("ListPrice") or p_of))
         disponible = oferta.get("AvailableQuantity", 0)
 
-        if p_of >= precio_minimo and disponible > 0:
-            if mejor_oferta is None or p_of < mejor_oferta:
-                mejor_oferta = p_of
-                mejor_lista = p_li if p_li > 0 else p_of
-                s_id = str(s.get("sellerId") or "1").strip()
-                s_name = str(s.get("sellerName") or retailer_nombre).strip()
-                if s_id == "1" or s_name.lower() in ["exito", "éxito", "jumbo", "jumbo colombia"]:
-                    tipo_vendedor = 'Directo (1P)'
-                    vendedor_nombre = retailer_nombre
-                else:
-                    tipo_vendedor = 'Marketplace (3P)'
-                    vendedor_nombre = s_name
+        if p_of < precio_minimo or disponible <= 0:
+            continue
 
-    return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
+        s_id = str(s.get("sellerId") or "1").strip()
+        s_name = str(s.get("sellerName") or retailer_nombre).strip()
+        es_1p = (s_id == "1") or any(k in s_name.lower() for k in ["exito", "éxito", "jumbo", "cencosud"])
+
+        cand = (
+            p_of,
+            p_li if p_li > 0 else p_of,
+            'Directo (1P)' if es_1p else 'Marketplace (3P)',
+            retailer_nombre if es_1p else s_name
+        )
+        if es_1p:
+            if oferta_1p is None or p_of < oferta_1p[0]:
+                oferta_1p = cand
+        else:
+            if oferta_3p is None or p_of < oferta_3p[0]:
+                oferta_3p = cand
+
+    return oferta_1p if oferta_1p else (oferta_3p if oferta_3p else (None, None, None, None))
+
 
 # ---------------------------------------------------------
 # 1. JUMBO COLOMBIA (VTEX Legacy API)
@@ -142,10 +200,16 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MIN
 def scrape_jumbo():
     items_out = []
     seen_skus = set()
-    queries = ['nevera', 'nevecon', 'congelador', 'minibar', 'refrigerador']
+    queries = [
+        'nevera', 'nevecon', 'congelador', 'minibar', 'refrigerador',
+        'nevera midea', 'nevecon midea', 'midea',
+        'nevera samsung', 'nevera lg', 'nevera haceb', 'nevera mabe',
+        'nevera challenger', 'nevera whirlpool', 'nevera electrolux',
+        'nevera kalley', 'nevera centrales', 'nevera hisense'
+    ]
     for query in queries:
         for start in range(0, 250, 50):
-            url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query}?_from={start}&_to={start+49}"
+            url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query.replace(' ', '%20')}?_from={start}&_to={start+49}"
             try:
                 r = requests.get(url, headers=HEADERS, impersonate="chrome124", verify=False, timeout=20)
                 if r.status_code not in [200, 206]:
@@ -164,8 +228,8 @@ def scrape_jumbo():
                     for item in p.get('items', []):
                         p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo')
                         if p_of:
-                            sku_val = str(item.get('itemId') or p.get('productReference') or p.get('productId'))
-                            if sku_val not in seen_skus:
+                            sku_val = limpiar_sku(item.get('itemId') or p.get('productReference') or p.get('productId'))
+                            if sku_val and sku_val not in seen_skus:
                                 seen_skus.add(sku_val)
                                 items_out.append({
                                     'fecha': FECHA_HOY,
@@ -182,14 +246,15 @@ def scrape_jumbo():
                                 })
                 if len(data) < 50:
                     break
-                time.sleep(0.6)
+                time.sleep(0.5)
             except Exception as e:
                 print(f"[Jumbo REF] Error en {query}: {e}")
                 break
     return items_out
 
+
 # ---------------------------------------------------------
-# 2. ÉXITO (Búsqueda VTEX ?ft= amplia)
+# 2. ÉXITO (Búsqueda VTEX ?ft= amplia + por marca)
 # ---------------------------------------------------------
 def scrape_exito():
     items_out = []
@@ -224,6 +289,18 @@ def scrape_exito():
         ("side by side", 4),
         ("no frost", 6),
         ("inverter", 6),
+        ("nevera midea", 4),
+        ("nevecon midea", 3),
+        ("nevera samsung", 4),
+        ("nevera lg", 4),
+        ("nevera haceb", 4),
+        ("nevera mabe", 4),
+        ("nevera challenger", 4),
+        ("nevera whirlpool", 4),
+        ("nevera electrolux", 4),
+        ("nevera kalley", 3),
+        ("nevera centrales", 3),
+        ("nevera hisense", 3),
     ]
     page_size = 50
 
@@ -258,8 +335,8 @@ def scrape_exito():
                     for item in p.get("items", []):
                         p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito")
                         if p_of:
-                            sku_val = str(item.get("itemId") or p.get("productReference") or p.get("productId"))
-                            if sku_val not in seen_skus:
+                            sku_val = limpiar_sku(item.get("itemId") or p.get("productReference") or p.get("productId"))
+                            if sku_val and sku_val not in seen_skus:
                                 seen_skus.add(sku_val)
                                 items_out.append({
                                     "fecha": FECHA_HOY,
@@ -278,12 +355,13 @@ def scrape_exito():
                 print(f"[Exito REF] {q_term} p.{pagina} -> {len(data)} crudos, {agregados} nuevos")
                 if len(data) < page_size:
                     break
-                time.sleep(0.8)
+                time.sleep(0.6)
             except Exception as e:
                 print(f"[Exito REF] Error en {q_term} p.{pagina}: {e}")
                 break
 
     return items_out
+
 
 # ---------------------------------------------------------
 # 3. ALKOSTO (Algolia Direct Index)
@@ -326,8 +404,8 @@ def scrape_alkosto():
                 raw_precio = h.get('price_double') or h.get('lowestprice_double') or 0
                 p_of = int(float(raw_precio or 0))
                 p_li = int(float(h.get('price_double') or p_of))
-                sku_val = str(h.get('code_string') or h.get('objectID'))
-                if p_of >= PRECIO_MINIMO and sku_val not in seen_skus:
+                sku_val = limpiar_sku(h.get('code_string') or h.get('objectID'))
+                if p_of >= PRECIO_MINIMO and sku_val and sku_val not in seen_skus:
                     seen_skus.add(sku_val)
                     items_out.append({
                         'fecha': FECHA_HOY,
@@ -345,6 +423,7 @@ def scrape_alkosto():
     except Exception as e:
         print(f"[Alkosto REF] Error: {e}")
     return items_out
+
 
 # ---------------------------------------------------------
 # 4. FALABELLA COLOMBIA (__NEXT_DATA__ JSON Extraction)
@@ -394,8 +473,8 @@ def scrape_falabella():
                             p_li = val
                     seller_fala = str(p.get('sellerName') or 'Falabella').strip()
                     es_directo = seller_fala.lower() in ['falabella', 'falabella colombia', '']
-                    sku_val = str(p.get('skuId') or p.get('productId'))
-                    if p_of >= PRECIO_MINIMO and sku_val not in seen_skus:
+                    sku_val = limpiar_sku(p.get('skuId') or p.get('productId'))
+                    if p_of >= PRECIO_MINIMO and sku_val and sku_val not in seen_skus:
                         seen_skus.add(sku_val)
                         items_out.append({
                             'fecha': FECHA_HOY,
@@ -418,6 +497,7 @@ def scrape_falabella():
                 print(f"[Falabella REF] Error p.{page}: {e}")
                 break
     return items_out
+
 
 def main():
     print(f"=== Iniciando monitoreo de precios Neveras (REF) {FECHA_HOY} ===")
@@ -444,12 +524,14 @@ def main():
     archivo_csv = 'historico_neveras.csv'
     if os.path.exists(archivo_csv):
         df_hist = pd.read_csv(archivo_csv)
+        df_hist['sku'] = df_hist['sku'].astype(str).str.replace(r'\.0$', '', regex=True).str.strip()
         retailers_activos = df_hoy['retailer'].unique().tolist()
         df_hist = df_hist[~((df_hist['fecha'] == FECHA_HOY) & (df_hist['retailer'].isin(retailers_activos)))]
         df_total = pd.concat([df_hist, df_hoy], ignore_index=True)
     else:
         df_total = df_hoy
 
+    df_total['sku'] = df_total['sku'].astype(str).str.replace(r'\.0$', '', regex=True).str.strip()
     if 'tipo_vendedor' not in df_total.columns:
         df_total['tipo_vendedor'] = 'Directo (1P)'
     else:
@@ -479,6 +561,7 @@ def main():
     with open('data_dashboard.json', 'w', encoding='utf-8') as f:
         json.dump(export_json, f, ensure_ascii=False, indent=2, allow_nan=False)
     print("JSON generado: data_dashboard.json listo para el dashboard.")
+
 
 if __name__ == '__main__':
     main()
