@@ -1,7 +1,7 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-26 11:15",
+  "ultima_actualizacion": "2026-12-26 11:59",
   "fecha_corte": "2026-12-26",
   "precios_hoy": [
     {
@@ -1463,15 +1463,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Gonka",
-      "sku": 3075474.0,
+      "sku": "3075474",
       "nombre": "Secador Profesional para Cabello 3900 W 2 Temperaruras Gonka Wonder",
-      "capacidad": 3900.0,
+      "capacidad": 3900,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 159900.0,
-      "precio_oferta": 159900.0
+      "precio_lista": 159900,
+      "precio_oferta": 159900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -2308,15 +2308,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Unimarc",
-      "sku": 3110768.0,
+      "sku": "3110768",
       "nombre": "Pulidor de Uñas Drill Eléctrico Set X 4 Unidades",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 201900.0,
-      "precio_oferta": 201900.0
+      "precio_lista": 201900,
+      "precio_oferta": 201900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -2607,15 +2607,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Vgr Voyager",
-      "sku": 3116723.0,
+      "sku": "3116723",
       "nombre": "Combo Cortadora + Patillera Vgr V-885 S2 Motor Bldc 9000 & 8000 Rpm Color Verde",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 749900.0,
-      "precio_oferta": 749900.0
+      "precio_lista": 749900,
+      "precio_oferta": 749900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -2633,15 +2633,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Vgr Voyager",
-      "sku": 3116725.0,
+      "sku": "3116725",
       "nombre": "Combo Patillera Cortadora Vgr v-646 Inalámbrica 10 Peines Barber 110 V",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 169900.0,
-      "precio_oferta": 169900.0
+      "precio_lista": 169900,
+      "precio_oferta": 169900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -2711,15 +2711,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Kemei",
-      "sku": 3116732.0,
+      "sku": "3116732",
       "nombre": "Cortadora de Pelo Inalámbrica Kemei Km-1977 Acero Al Carbono y Recargable",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 179900.0,
-      "precio_oferta": 179900.0
+      "precio_lista": 179900,
+      "precio_oferta": 179900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -2737,15 +2737,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Wmark",
-      "sku": 3116734.0,
+      "sku": "3116734",
       "nombre": "Soplador Barberia Wmark Tb001 Turbo Jet 130.000 Rmp",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 289900.0,
-      "precio_oferta": 289900.0
+      "precio_lista": 289900,
+      "precio_oferta": 289900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -4453,15 +4453,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Gonka",
-      "sku": 665491.0,
+      "sku": "665491",
       "nombre": "Plancha Profesional Iris Gonka",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 154900.0,
-      "precio_oferta": 144900.0
+      "precio_lista": 154900,
+      "precio_oferta": 144900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -6273,15 +6273,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Turbox",
-      "sku": 715658.0,
+      "sku": "715658",
       "nombre": "Maquina de Corte Profesional Turbox Nt-rocket 7500 Rpm",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 498900.0,
-      "precio_oferta": 498900.0
+      "precio_lista": 498900,
+      "precio_oferta": 498900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -6897,15 +6897,15 @@
     {
       "fecha": "2026-12-26",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Wufayhd",
-      "sku": 785483.0,
+      "sku": "785483",
       "nombre": "Secador Difusor de Pelo 2 en 1 con Puntas de Cerámica para Rizos Perfectos",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 359900.0,
-      "precio_oferta": 359900.0
+      "precio_lista": 359900,
+      "precio_oferta": 359900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-26",
@@ -14119,6 +14119,45 @@
       "tecnologia": "Cuidado Personal",
       "precio_lista": 56900,
       "precio_oferta": 56900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-26",
+      "retailer": "Homecenter",
+      "marca": "Turbox",
+      "sku": "609440",
+      "nombre": "Plancha Turbox NT Thermo Plus Placas Titanio Premium",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 269900,
+      "precio_oferta": 239900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-26",
+      "retailer": "Homecenter",
+      "marca": "Babylisspro",
+      "sku": "3077864",
+      "nombre": "Plancha para Cabello Azul Nano Titanium Iónica Digital BaBylissPRO Profesional",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 909900,
+      "precio_oferta": 909900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-26",
+      "retailer": "Homecenter",
+      "marca": "Turbox",
+      "sku": "3075475",
+      "nombre": "Plancha Semi Profesiona Placas Nano Turmalina 230 C Wow Iron",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 199900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
