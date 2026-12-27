@@ -1,7 +1,7 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-27 08:31",
+  "ultima_actualizacion": "2026-12-27 12:28",
   "fecha_corte": "2026-12-26",
   "precios_hoy": [
     {
@@ -1503,7 +1503,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3016440",
@@ -1629,19 +1629,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3030855",
       "nombre": "Lavadora Carga Superior 18 Kilos Manual LA18EVI16B-CC1HW Negro Haceb",
-      "capacidad": 18.0,
+      "kg": 18,
+      "capacidad": 18,
       "tecnologia": "Carga Superior",
-      "precio_lista": 2221900.0,
-      "precio_oferta": 1729900.0,
+      "precio_lista": 2221900,
+      "precio_oferta": 1729900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 18.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -2820,7 +2819,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "587203",
@@ -3394,7 +3393,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Induham",
       "sku": "746591",
@@ -3563,7 +3562,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "794171",
@@ -3675,7 +3674,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3187",
@@ -3717,19 +3716,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3362",
       "nombre": "Combo Nevera Mabe No Frost 313 Litros Platinum RMA313FXCT + Lavadora Mabe Carga Superior Automática 16 Diamond Gray",
-      "capacidad": 1.0,
+      "kg": 1,
+      "capacidad": 1,
       "tecnologia": "Carga Superior",
-      "precio_lista": 4097800.0,
-      "precio_oferta": 4097800.0,
+      "precio_lista": 4097800,
+      "precio_oferta": 4097800,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 1.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -14198,7 +14196,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Induham",
       "sku": "746592",
@@ -14380,7 +14378,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "329198",

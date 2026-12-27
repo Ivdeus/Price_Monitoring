@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-27 08:31",
+  "ultima_actualizacion": "2026-12-27 12:29",
   "fecha_corte": "2026-12-26",
   "precios_hoy": [
     {
@@ -1643,7 +1643,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Bestway",
       "sku": "236219",
@@ -2683,7 +2683,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3052903",
@@ -2748,7 +2748,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3052995",
@@ -3112,7 +3112,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Hayward",
       "sku": "3077019",
@@ -3190,7 +3190,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Dyson",
       "sku": "3077799",
@@ -4490,7 +4490,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3101335",
@@ -6102,7 +6102,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Karcher",
       "sku": "364418",
@@ -7025,17 +7025,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "VACMASTER",
       "sku": "577463",
       "nombre": "Retenedor para Filtro Cartucho Estandar",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 69900.0,
-      "precio_oferta": 69900.0
+      "precio_lista": 69900,
+      "precio_oferta": 69900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -7623,7 +7623,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "FORNEY INDUSTRIES",
       "sku": "590790",
@@ -8663,7 +8663,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Bissell",
       "sku": "688562",
@@ -8975,7 +8975,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "THISWORX",
       "sku": "702278",
@@ -9092,7 +9092,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Eureka",
       "sku": "702564",
@@ -9729,7 +9729,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Bissell",
       "sku": "764869",
@@ -9781,7 +9781,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773903",
@@ -9963,7 +9963,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773926",
@@ -17178,7 +17178,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "retailer": "Homecenter",
       "marca": "Truper",
       "sku": "626038",
