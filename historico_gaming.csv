@@ -1,23 +1,23 @@
-fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta
-2026-12-21,Alkosto,Directo (1P),Alkosto,Sony,027242923546,Audífonos de Diadema Sony Alámbricos Over Ear Gaming MDR-G300 Blanco|Negro,1,Audífonos,249900,249900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Sony,027242933132,Audífonos de Diadema SONY Inalámbricos Over Ear INZONE WH-G910N Gaming Cancelación de Ruido Blanco,1,Audífonos,899900,899900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Sony,027242934252,Audífonos de Diadema Sony Alámbricos Over Ear Gaming MDR-G300 Negro,1,Audífonos,249900,249900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496590130,Control NINTENDO SWITCH Joy Con R/L Rojo/Azul,1,Controles,337900,337900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496590161,Pro Control NINTENDO SWITCH,1,Controles,287900,287900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496881900,Control NINTENDO SWITCH Joy Con R/L Rosado/Verde,1,Controles,337900,337900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496882228,Control NINTENDO SWITCH Joy Con L/R Purpura /Naranja,1,Controles,337900,337900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496885380,Consola NINTENDO SWITCH™ con Joy -Con Azul|Negro| Rojo Neon + Juego Super Mario Bros Wonder Descargable + 3 meses de Nintendo Switch Online,1,Consolas,1299900,1299900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496885496,Consola NINTENDO SWITCH Modelo OLED Blanco|Negro + Juego Super Mario Bros. Wonder + 3 Meses de Nintendo Switch Online,1,Consolas,1499900,1499900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496885854,Consola NINTENDO SWITCH 2,1,Consolas,2335900,2335900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496885892,Control NINTENDO SWITCH 2 Joy-Con R/L Azul/Rojo,1,Consolas,439900,439900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496886295,Control NINTENDO SWITCH 2 Joy Con L/R Azul|Amarillo,1,Consolas,439900,439900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,045496886981,Consola NINTENDO SWITCH 2 + EA SPORTS FC™ 27 (Digital),1,Consolas,2425900,2425900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,053891138352,Licuadora OSTER BLSTKAGBRD Control de perilla Negro,1,Controles,180030,180030
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,097855165459,"Audífonos de Diadema LOGITECH G Alámbrica Gaming Negra para PC, Xbox One|Series X|S, PS4|PS5, Nintendo Switch y Celulares G335",1,Audífonos,189900,189900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,097855165480,"Audífonos de Diadema LOGITECH G Alámbrica Gaming Blanco para PC, Xbox One|Series X|S, PS4|PS5, Nintendo Switch y Celulares G335",1,Audífonos,259900,259900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Astro,097855172600,Audífonos de Diadema ASTRO Alámbricos Over Ear A10 2da Gaming Multiplataforma Blanco,1,Audífonos,269900,269900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Logitech,097855205575,Audífonos de Diadema  LOGITECH G Inalámbrico Over Ear Gaming G522 LIGHTSPEED  para PC/Consolas/ cancelacion de ruido Bl,1,Audífonos,899900,899900
-2026-12-21,Alkosto,Directo (1P),Alkosto,Logitech,097855207449,Audífonos de Diadema LOGITECH G Inalámbrica Gaming G321 Negro,1,Audífonos,239900,239900
+﻿fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta
+2026-12-21,Alkosto,Directo (1P),Alkosto,Sony,27242923546,Audífonos de Diadema Sony Alámbricos Over Ear Gaming MDR-G300 Blanco|Negro,1,Audífonos,249900,249900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Sony,27242933132,Audífonos de Diadema SONY Inalámbricos Over Ear INZONE WH-G910N Gaming Cancelación de Ruido Blanco,1,Audífonos,899900,899900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Sony,27242934252,Audífonos de Diadema Sony Alámbricos Over Ear Gaming MDR-G300 Negro,1,Audífonos,249900,249900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496590130,Control NINTENDO SWITCH Joy Con R/L Rojo/Azul,1,Controles,337900,337900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496590161,Pro Control NINTENDO SWITCH,1,Controles,287900,287900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496881900,Control NINTENDO SWITCH Joy Con R/L Rosado/Verde,1,Controles,337900,337900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496882228,Control NINTENDO SWITCH Joy Con L/R Purpura /Naranja,1,Controles,337900,337900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496885380,Consola NINTENDO SWITCH™ con Joy -Con Azul|Negro| Rojo Neon + Juego Super Mario Bros Wonder Descargable + 3 meses de Nintendo Switch Online,1,Consolas,1299900,1299900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496885496,Consola NINTENDO SWITCH Modelo OLED Blanco|Negro + Juego Super Mario Bros. Wonder + 3 Meses de Nintendo Switch Online,1,Consolas,1499900,1499900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496885854,Consola NINTENDO SWITCH 2,1,Consolas,2335900,2335900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496885892,Control NINTENDO SWITCH 2 Joy-Con R/L Azul/Rojo,1,Consolas,439900,439900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496886295,Control NINTENDO SWITCH 2 Joy Con L/R Azul|Amarillo,1,Consolas,439900,439900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,45496886981,Consola NINTENDO SWITCH 2 + EA SPORTS FC™ 27 (Digital),1,Consolas,2425900,2425900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,53891138352,Licuadora OSTER BLSTKAGBRD Control de perilla Negro,1,Controles,180030,180030
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,97855165459,"Audífonos de Diadema LOGITECH G Alámbrica Gaming Negra para PC, Xbox One|Series X|S, PS4|PS5, Nintendo Switch y Celulares G335",1,Audífonos,189900,189900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Nintendo,97855165480,"Audífonos de Diadema LOGITECH G Alámbrica Gaming Blanco para PC, Xbox One|Series X|S, PS4|PS5, Nintendo Switch y Celulares G335",1,Audífonos,259900,259900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Astro,97855172600,Audífonos de Diadema ASTRO Alámbricos Over Ear A10 2da Gaming Multiplataforma Blanco,1,Audífonos,269900,269900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Logitech,97855205575,Audífonos de Diadema  LOGITECH G Inalámbrico Over Ear Gaming G522 LIGHTSPEED  para PC/Consolas/ cancelacion de ruido Bl,1,Audífonos,899900,899900
+2026-12-21,Alkosto,Directo (1P),Alkosto,Logitech,97855207449,Audífonos de Diadema LOGITECH G Inalámbrica Gaming G321 Negro,1,Audífonos,239900,239900
 2026-12-21,Alkosto,Directo (1P),Alkosto,JBL,1200130022197,Audífonos de Diadema JBL Alámbricos Over Ear Gaming Quantum Q250 Negro,1,Audífonos,215900,215900
 2026-12-21,Alkosto,Directo (1P),Alkosto,JBL,1200130036309,Audífonos de Diadema JBL Alámbricos Over Ear Gaming Quantum Q120 Cancelación de Ruido Negro,1,Audífonos,159900,159900
 2026-12-21,Alkosto,Directo (1P),Alkosto,Otra,193268735217,Audífonos de Diadema LEGION H300 Alámbricos Over Ear Gaming  cancelacion de ruido Negro,1,Audífonos,229900,229900
@@ -1542,3 +1542,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-25,Homecenter,Directo (1P),Homecenter,Generico,793335,Control Inalámbrico para Nintendo Switch Compatible con PC Azul Genérico,1,Controles,196900,166900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Xtech,797739,Audífonos Diademas RGB Gamer Rosados Xtech Estéreo,1,Audífonos,99900,85900
 2026-12-25,Homecenter,Directo (1P),Homecenter,Xtech,797741,Audífonos Estéreo Gamer Gwen Spider 3.5mm RGB Waifu Contraruido Xtech,1,Audífonos,209900,141900
+2026-12-27,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20059017,Consola Retro Portatil Con Juegos Para Diversion Sin Fin,1,Consolas,1031800,515900
+2026-12-27,Jumbo,Marketplace (3P),mueblesrta,Rta Desing,20058473,Repisa Consola Aranjuez 47X60X24 RTA Blanco Fresno  ZF,1,Consolas,199990,129990
+2026-12-27,Jumbo,Marketplace (3P),bertolini,Bertolini,20021166,Mueble Consola aparador 95cm en MDP 3 cajones Negro,1,Consolas,597900,419900
+2026-12-27,Jumbo,Directo (1P),Jumbo,Nintendo,451241,Consola Nintendo Switch + Juego Super Mario Bros Wonder Descargable + 3 Meses De Nintendo Switch Online,1,Consolas,1599900,1379900
+2026-12-27,Jumbo,Directo (1P),Jumbo,Nintendo,401853,Consola Nintendo Switch Oled + Juego Super Mario Bros Wonder + 3 Meses de Nintendo Switch Online - Blanca,1,Consolas,1799900,1549900
+2026-12-27,Jumbo,Directo (1P),Jumbo,Nintendo,375274,"Consola NINTENDO Switch 2 - Rojo / Negro - 7,9""",1,Consolas,2949900,2529900
+2026-12-27,Jumbo,Marketplace (3P),dprimero,Xbox,20048245,Control XBOX Elite V2 Negro,1,Controles,949900,949900
+2026-12-27,Jumbo,Marketplace (3P),dprimero,Xbox,20048235,Assassins Creed Shadows Xbox Series X,1,Consolas,349900,349900
+2026-12-27,Jumbo,Directo (1P),Jumbo,Nintendo,444143,Control Nintendo Switch 2 Alambrico Rematch Legend Of Zelda,1,Consolas,129900,79900
+2026-12-27,Jumbo,Marketplace (3P),dprimero,Nintendo,20055957,Super Mario Party Jamboree – Nintendo Switch 2 Edition ＋ Jamboree,1,Consolas,409900,409900
