@@ -1,11 +1,11 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-27 12:42",
+  "ultima_actualizacion": "2026-12-28 08:34",
   "fecha_corte": "2026-12-27",
   "precios_hoy": [
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "REMINGTON",
       "sku": "1274882666",
@@ -13,12 +13,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 389900,
-      "precio_oferta": 289900,
+      "precio_oferta": 269900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "REMINGTON",
       "sku": "1274882709",
@@ -26,12 +26,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 211900,
-      "precio_oferta": 159900,
+      "precio_oferta": 139900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "REMINGTON",
       "sku": "1274882711",
@@ -39,12 +39,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 449900,
-      "precio_oferta": 339900,
+      "precio_oferta": 319900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "REMINGTON",
       "sku": "1274882716",
@@ -57,7 +57,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "REMINGTON",
       "sku": "1274882720",
@@ -65,12 +65,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 351900,
-      "precio_oferta": 269900,
+      "precio_oferta": 229900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "REMINGTON",
       "sku": "1274882722",
@@ -78,12 +78,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 271900,
-      "precio_oferta": 209900,
+      "precio_oferta": 179900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "REMINGTON",
       "sku": "1274882723",
@@ -96,7 +96,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SHARK BEAUTY",
       "sku": "1274883368",
@@ -109,7 +109,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tesa",
       "sku": "204950",
@@ -122,7 +122,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "296149",
@@ -130,12 +130,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 309900,
-      "precio_oferta": 216900,
+      "precio_oferta": 309900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "296154",
@@ -148,7 +148,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "296156",
@@ -156,12 +156,12 @@
       "capacidad": 1200,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 144900,
-      "precio_oferta": 144900,
+      "precio_oferta": 134900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "296157",
@@ -174,7 +174,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "296158",
@@ -182,12 +182,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 196900,
-      "precio_oferta": 149900,
+      "precio_oferta": 139900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "296169",
@@ -195,12 +195,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 82900,
-      "precio_oferta": 69900,
+      "precio_oferta": 59900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3000337",
@@ -213,7 +213,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3000338",
@@ -226,7 +226,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3000345",
@@ -234,12 +234,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 199900,
-      "precio_oferta": 139900,
+      "precio_oferta": 149900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3000346",
@@ -247,12 +247,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 359900,
-      "precio_oferta": 269900,
+      "precio_oferta": 249900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Style Stars",
       "sku": "3003923",
@@ -265,7 +265,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Style Stars",
       "sku": "3003924",
@@ -278,7 +278,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Style Stars",
       "sku": "3003952",
@@ -291,7 +291,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Style Stars",
       "sku": "3003953",
@@ -304,7 +304,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010407",
@@ -317,7 +317,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010408",
@@ -330,7 +330,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010409",
@@ -343,7 +343,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010413",
@@ -356,7 +356,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010415",
@@ -382,7 +382,7 @@
       "precio_oferta": 153900.0
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010417",
@@ -395,20 +395,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Unimarc",
-      "sku": 3010418.0,
+      "sku": "3010418",
       "nombre": "Maquina Cortadora Inalambrica Ajuste Facil",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 177900.0,
-      "precio_oferta": 177900.0
+      "precio_lista": 177900,
+      "precio_oferta": 177900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010419",
@@ -421,7 +421,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010431",
@@ -434,7 +434,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010432",
@@ -447,7 +447,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010433",
@@ -460,7 +460,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010434",
@@ -473,7 +473,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010435",
@@ -486,7 +486,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010437",
@@ -499,7 +499,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010438",
@@ -512,7 +512,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010444",
@@ -525,7 +525,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010446",
@@ -538,7 +538,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010448",
@@ -551,7 +551,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010449",
@@ -564,7 +564,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010450",
@@ -577,7 +577,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010453",
@@ -590,7 +590,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010454",
@@ -603,7 +603,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010455",
@@ -616,7 +616,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010457",
@@ -629,7 +629,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010463",
@@ -642,7 +642,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "3010464",
@@ -655,7 +655,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010465",
@@ -668,7 +668,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010467",
@@ -681,7 +681,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010468",
@@ -694,7 +694,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3010470",
@@ -707,7 +707,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3014880",
@@ -715,12 +715,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 379900,
-      "precio_oferta": 299900,
+      "precio_oferta": 199900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3015807",
@@ -733,7 +733,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3015809",
@@ -746,7 +746,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3015811",
@@ -759,7 +759,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "NANO-TEC",
       "sku": "3015827",
@@ -772,7 +772,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3015829",
@@ -785,7 +785,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3015832",
@@ -798,7 +798,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3015833",
@@ -811,7 +811,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "3025801",
@@ -824,7 +824,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "3025802",
@@ -837,7 +837,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "3025810",
@@ -850,7 +850,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "3025811",
@@ -863,7 +863,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "3026054",
@@ -876,7 +876,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "3026066",
@@ -915,7 +915,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3026360",
@@ -928,7 +928,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3026361",
@@ -941,7 +941,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3027359",
@@ -954,7 +954,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3027374",
@@ -967,7 +967,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3029051",
@@ -975,12 +975,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 679900,
-      "precio_oferta": 539900,
+      "precio_oferta": 509900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3029052",
@@ -988,12 +988,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 599900,
-      "precio_oferta": 479900,
+      "precio_oferta": 449900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3029053",
@@ -1001,12 +1001,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 669900,
-      "precio_oferta": 499900,
+      "precio_oferta": 469900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3029704",
@@ -1019,7 +1019,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Etechy",
       "sku": "3029997",
@@ -1032,7 +1032,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3030050",
@@ -1045,7 +1045,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3030051",
@@ -1071,7 +1071,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Just Home Collection",
       "sku": "3030877",
@@ -1084,7 +1084,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "3031123",
@@ -1097,7 +1097,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hatteker",
       "sku": "3031240",
@@ -1110,7 +1110,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Philips Norelco",
       "sku": "3031831",
@@ -1123,7 +1123,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Handsomeface",
       "sku": "3032545",
@@ -1136,7 +1136,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Luctry",
       "sku": "3032662",
@@ -1149,7 +1149,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mertec",
       "sku": "3043198",
@@ -1162,7 +1162,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mertec",
       "sku": "3043199",
@@ -1175,7 +1175,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3044359",
@@ -1188,7 +1188,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wiwu",
       "sku": "3046877",
@@ -1201,7 +1201,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wiwu",
       "sku": "3046908",
@@ -1214,7 +1214,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3052654",
@@ -1227,7 +1227,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3053689",
@@ -1240,7 +1240,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tvnovedades",
       "sku": "3056248",
@@ -1253,7 +1253,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3059278",
@@ -1266,7 +1266,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3059279",
@@ -1279,7 +1279,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3059280",
@@ -1292,7 +1292,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3059281",
@@ -1305,7 +1305,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3059775",
@@ -1318,7 +1318,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3059776",
@@ -1331,7 +1331,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3060618",
@@ -1344,7 +1344,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3060619",
@@ -1357,7 +1357,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3061671",
@@ -1370,7 +1370,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3062416",
@@ -1383,7 +1383,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3069824",
@@ -1396,7 +1396,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3069825",
@@ -1409,7 +1409,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3069827",
@@ -1422,7 +1422,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3069828",
@@ -1435,7 +1435,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069829",
@@ -1448,7 +1448,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069830",
@@ -1461,20 +1461,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Generico",
-      "sku": 3069832.0,
+      "sku": "3069832",
       "nombre": "Máquina de Alta Frecuencia Facial 4 Electrodos Electroterapia",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 74900.0,
-      "precio_oferta": 74900.0
+      "precio_lista": 74900,
+      "precio_oferta": 74900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069851",
@@ -1487,20 +1487,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Generico",
-      "sku": 3069852.0,
+      "sku": "3069852",
       "nombre": "Mini Hifu Máquina de Rejuvenecimiento Facial Ultrasónico",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 354900.0,
-      "precio_oferta": 214900.0
+      "precio_lista": 354900,
+      "precio_oferta": 214900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3069853",
@@ -1513,7 +1513,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Briton",
       "sku": "3070730",
@@ -1526,7 +1526,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Big Machine",
       "sku": "3073584",
@@ -1539,7 +1539,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Big Machine",
       "sku": "3073585",
@@ -1552,7 +1552,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Big Machine",
       "sku": "3073586",
@@ -1565,7 +1565,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3075475",
@@ -1578,7 +1578,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3077462",
@@ -1591,7 +1591,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3077516",
@@ -1604,7 +1604,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babyliss",
       "sku": "3077651",
@@ -1617,7 +1617,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babyliss",
       "sku": "3077656",
@@ -1630,7 +1630,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077782",
@@ -1643,7 +1643,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077793",
@@ -1656,7 +1656,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077803",
@@ -1669,7 +1669,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077806",
@@ -1682,7 +1682,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077809",
@@ -1695,7 +1695,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077814",
@@ -1708,7 +1708,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077816",
@@ -1721,7 +1721,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077820",
@@ -1734,7 +1734,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077822",
@@ -1747,7 +1747,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077823",
@@ -1760,20 +1760,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Babylisspro",
-      "sku": 3077825.0,
+      "sku": "3077825",
       "nombre": "Plancha para Cabello Azul Nano Titanium Prima Ionic BaBylissPRO Profesional",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 1479900.0,
-      "precio_oferta": 1479900.0
+      "precio_lista": 1479900,
+      "precio_oferta": 1479900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077827",
@@ -1786,7 +1786,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077834",
@@ -1799,7 +1799,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077837",
@@ -1812,7 +1812,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077842",
@@ -1825,7 +1825,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077845",
@@ -1838,7 +1838,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077846",
@@ -1851,7 +1851,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077847",
@@ -1864,7 +1864,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077861",
@@ -1877,7 +1877,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077863",
@@ -1890,7 +1890,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077864",
@@ -1903,7 +1903,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077868",
@@ -1916,7 +1916,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077874",
@@ -1929,7 +1929,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Dyson",
       "sku": "3077877",
@@ -1942,7 +1942,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077887",
@@ -1955,7 +1955,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077893",
@@ -1968,7 +1968,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077916",
@@ -1981,7 +1981,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077930",
@@ -1994,7 +1994,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077931",
@@ -2007,7 +2007,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077939",
@@ -2020,7 +2020,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3077945",
@@ -2033,7 +2033,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ghd",
       "sku": "3077949",
@@ -2046,7 +2046,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babylisspro",
       "sku": "3078686",
@@ -2059,7 +2059,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3082661",
@@ -2072,7 +2072,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3085234",
@@ -2085,7 +2085,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Bigmachine",
       "sku": "3090868",
@@ -2098,7 +2098,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Sokany",
       "sku": "3091351",
@@ -2111,7 +2111,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Shark",
       "sku": "3092581",
@@ -2124,7 +2124,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3096820",
@@ -2137,7 +2137,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Sokany",
       "sku": "3097477",
@@ -2150,7 +2150,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3102094",
@@ -2163,7 +2163,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3102110",
@@ -2176,7 +2176,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Etechy",
       "sku": "3103344",
@@ -2189,7 +2189,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3104001",
@@ -2202,7 +2202,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3104013",
@@ -2215,7 +2215,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3104144",
@@ -2228,7 +2228,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3104145",
@@ -2254,7 +2254,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "3104156",
@@ -2267,7 +2267,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3108122",
@@ -2280,7 +2280,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3108123",
@@ -2293,7 +2293,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mertec",
       "sku": "3108149",
@@ -2306,7 +2306,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mertec",
       "sku": "3108150",
@@ -2319,7 +2319,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3109721",
@@ -2332,7 +2332,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Titanium",
       "sku": "3109750",
@@ -2345,7 +2345,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3109752",
@@ -2358,7 +2358,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3109785",
@@ -2371,7 +2371,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3109804",
@@ -2384,7 +2384,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3109805",
@@ -2397,7 +2397,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3110246",
@@ -2410,7 +2410,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3110247",
@@ -2423,7 +2423,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3110251",
@@ -2436,7 +2436,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3110768",
@@ -2449,7 +2449,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3110771",
@@ -2462,7 +2462,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3110772",
@@ -2475,7 +2475,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3111196",
@@ -2488,7 +2488,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3111224",
@@ -2501,7 +2501,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3111225",
@@ -2514,7 +2514,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3111230",
@@ -2527,7 +2527,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Etechy",
       "sku": "3111873",
@@ -2540,7 +2540,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Polywood",
       "sku": "3116080",
@@ -2553,7 +2553,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Perduoutlet",
       "sku": "3116661",
@@ -2566,7 +2566,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Perduoutlet",
       "sku": "3116662",
@@ -2579,7 +2579,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116710",
@@ -2592,7 +2592,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Etechy",
       "sku": "3116712",
@@ -2605,7 +2605,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116713",
@@ -2618,7 +2618,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116714",
@@ -2631,7 +2631,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116716",
@@ -2644,7 +2644,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116717",
@@ -2657,7 +2657,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116718",
@@ -2670,7 +2670,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116719",
@@ -2683,7 +2683,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116720",
@@ -2696,7 +2696,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116721",
@@ -2709,7 +2709,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116723",
@@ -2722,7 +2722,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3116724",
@@ -2735,7 +2735,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116726",
@@ -2761,7 +2761,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3116729",
@@ -2774,7 +2774,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3116730",
@@ -2787,7 +2787,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Kemei",
       "sku": "3116731",
@@ -2800,7 +2800,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Geemy",
       "sku": "3116733",
@@ -2813,7 +2813,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3116734",
@@ -2826,7 +2826,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Kemei",
       "sku": "3116736",
@@ -2865,7 +2865,7 @@
       "precio_oferta": 239900.0
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gemei",
       "sku": "3117302",
@@ -2878,7 +2878,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3117305",
@@ -2904,7 +2904,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3117307",
@@ -2917,7 +2917,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3117309",
@@ -2930,7 +2930,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3117310",
@@ -2943,7 +2943,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3117311",
@@ -2956,7 +2956,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3117320",
@@ -2969,7 +2969,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "3117324",
@@ -2982,7 +2982,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "I-Smart",
       "sku": "3117433",
@@ -2995,7 +2995,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "I-Smart",
       "sku": "3117434",
@@ -3008,7 +3008,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3117526",
@@ -3021,7 +3021,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Etechy",
       "sku": "3119845",
@@ -3034,7 +3034,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3125264",
@@ -3042,12 +3042,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 229900,
-      "precio_oferta": 199900,
+      "precio_oferta": 229900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3125266",
@@ -3055,12 +3055,12 @@
       "capacidad": 1900,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 229900,
-      "precio_oferta": 199900,
+      "precio_oferta": 229900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "3126818",
@@ -3073,7 +3073,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Etechy",
       "sku": "3126825",
@@ -3086,7 +3086,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Guddi",
       "sku": "3126844",
@@ -3099,7 +3099,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Guddi",
       "sku": "3126845",
@@ -3112,7 +3112,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Nova",
       "sku": "3127658",
@@ -3125,7 +3125,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3128291",
@@ -3138,7 +3138,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3129940",
@@ -3151,7 +3151,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "3129945",
@@ -3164,7 +3164,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3129946",
@@ -3177,7 +3177,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gemei",
       "sku": "3129947",
@@ -3190,7 +3190,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3129948",
@@ -3203,7 +3203,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3129949",
@@ -3216,7 +3216,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Waer",
       "sku": "3129959",
@@ -3229,7 +3229,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3129960",
@@ -3242,7 +3242,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3129966",
@@ -3255,7 +3255,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3129973",
@@ -3281,7 +3281,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3129978",
@@ -3294,7 +3294,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3131491",
@@ -3302,12 +3302,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 309900,
-      "precio_oferta": 309900,
+      "precio_oferta": 299900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3131579",
@@ -3320,7 +3320,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3131581",
@@ -3328,12 +3328,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 389900,
-      "precio_oferta": 389900,
+      "precio_oferta": 369900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3131582",
@@ -3341,12 +3341,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 409900,
-      "precio_oferta": 409900,
+      "precio_oferta": 379900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3132276",
@@ -3359,7 +3359,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "3132277",
@@ -3372,7 +3372,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Rifle Paper Co. X Loloi",
       "sku": "3134286",
@@ -3385,7 +3385,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Shark",
       "sku": "3137422",
@@ -3398,7 +3398,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "358404",
@@ -3411,7 +3411,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "358426",
@@ -3424,7 +3424,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "384796",
@@ -3437,7 +3437,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "384797",
@@ -3450,7 +3450,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "394462",
@@ -3463,7 +3463,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "451597",
@@ -3476,7 +3476,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "451598",
@@ -3484,12 +3484,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 299900,
-      "precio_oferta": 239900,
+      "precio_oferta": 229900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "469943",
@@ -3502,7 +3502,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "513575",
@@ -3515,7 +3515,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Geemy",
       "sku": "534114",
@@ -3528,7 +3528,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "557185",
@@ -3541,7 +3541,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "576642",
@@ -3554,7 +3554,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "580382",
@@ -3567,7 +3567,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Razor-Back",
       "sku": "581438",
@@ -3580,7 +3580,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "598118",
@@ -3593,7 +3593,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "601669",
@@ -3601,12 +3601,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 247900,
-      "precio_oferta": 169900,
+      "precio_oferta": 189900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vivitar",
       "sku": "607458",
@@ -3619,7 +3619,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "609439",
@@ -3632,7 +3632,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "609440",
@@ -3645,7 +3645,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "609442",
@@ -3658,7 +3658,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625741",
@@ -3671,7 +3671,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625742",
@@ -3684,7 +3684,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625743",
@@ -3697,7 +3697,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625744",
@@ -3710,7 +3710,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625745",
@@ -3723,7 +3723,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625748",
@@ -3736,7 +3736,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625749",
@@ -3749,7 +3749,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "625752",
@@ -3762,7 +3762,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "626986",
@@ -3775,7 +3775,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "635475",
@@ -3788,7 +3788,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "636441",
@@ -3801,7 +3801,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "636447",
@@ -3814,7 +3814,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "636448",
@@ -3827,7 +3827,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "636453",
@@ -3840,7 +3840,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "636455",
@@ -3853,7 +3853,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "636459",
@@ -3866,7 +3866,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "636462",
@@ -3879,7 +3879,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "638681",
@@ -3892,7 +3892,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "638686",
@@ -3905,7 +3905,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "638696",
@@ -3918,7 +3918,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "638708",
@@ -3931,7 +3931,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hyde Tools",
       "sku": "640510",
@@ -3944,7 +3944,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Revlon",
       "sku": "641680",
@@ -3957,7 +3957,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "644778",
@@ -3970,7 +3970,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "644779",
@@ -3983,7 +3983,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "644794",
@@ -3996,7 +3996,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "644795",
@@ -4009,7 +4009,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "644796",
@@ -4022,7 +4022,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "644799",
@@ -4035,7 +4035,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "651027",
@@ -4048,7 +4048,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "654751",
@@ -4061,7 +4061,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "654753",
@@ -4074,17 +4074,17 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Gonka",
-      "sku": 654755.0,
+      "sku": "654755",
       "nombre": "Plancha Profesional Kyoto Gonka",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 144900.0,
-      "precio_oferta": 134900.0
+      "precio_lista": 144900,
+      "precio_oferta": 134900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -4100,7 +4100,7 @@
       "precio_oferta": 144900.0
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "655580",
@@ -4113,7 +4113,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "655833",
@@ -4126,7 +4126,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "655834",
@@ -4139,7 +4139,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "655835",
@@ -4152,7 +4152,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656460",
@@ -4165,7 +4165,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656461",
@@ -4178,7 +4178,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656462",
@@ -4191,7 +4191,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656463",
@@ -4204,7 +4204,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656464",
@@ -4217,7 +4217,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656465",
@@ -4230,7 +4230,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656468",
@@ -4243,7 +4243,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656469",
@@ -4256,7 +4256,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656470",
@@ -4269,7 +4269,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656471",
@@ -4282,7 +4282,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656472",
@@ -4295,7 +4295,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656473",
@@ -4308,7 +4308,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656474",
@@ -4321,7 +4321,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "656475",
@@ -4334,7 +4334,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "General",
       "sku": "656596",
@@ -4347,7 +4347,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "656598",
@@ -4360,7 +4360,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "VDX",
       "sku": "656600",
@@ -4373,7 +4373,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "656606",
@@ -4386,7 +4386,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "General",
       "sku": "656608",
@@ -4399,7 +4399,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "657630",
@@ -4412,7 +4412,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "657631",
@@ -4425,7 +4425,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "657641",
@@ -4438,7 +4438,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "657643",
@@ -4451,7 +4451,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "657644",
@@ -4464,7 +4464,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "664938",
@@ -4477,7 +4477,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "664939",
@@ -4490,7 +4490,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "664942",
@@ -4503,7 +4503,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "664978",
@@ -4516,7 +4516,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "664981",
@@ -4529,7 +4529,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "664982",
@@ -4542,7 +4542,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665681",
@@ -4555,7 +4555,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665682",
@@ -4568,7 +4568,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665683",
@@ -4581,7 +4581,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665684",
@@ -4594,7 +4594,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665688",
@@ -4607,7 +4607,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665690",
@@ -4620,7 +4620,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665691",
@@ -4633,7 +4633,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665692",
@@ -4646,7 +4646,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665693",
@@ -4659,7 +4659,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665696",
@@ -4672,7 +4672,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665697",
@@ -4685,7 +4685,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665698",
@@ -4698,7 +4698,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wolfox",
       "sku": "668106",
@@ -4711,7 +4711,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Accusharp",
       "sku": "671686",
@@ -4724,7 +4724,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wolfox",
       "sku": "673570",
@@ -4737,7 +4737,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Shark",
       "sku": "674684",
@@ -4750,7 +4750,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Shark",
       "sku": "674718",
@@ -4763,7 +4763,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Shark",
       "sku": "688584",
@@ -4776,7 +4776,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Shark",
       "sku": "688587",
@@ -4789,7 +4789,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "690204",
@@ -4802,7 +4802,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "690211",
@@ -4815,7 +4815,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "690213",
@@ -4828,7 +4828,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "690415",
@@ -4836,12 +4836,12 @@
       "capacidad": 1900,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 289900,
-      "precio_oferta": 229900,
+      "precio_oferta": 219900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Sun",
       "sku": "690561",
@@ -4854,7 +4854,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Blueque",
       "sku": "690567",
@@ -4867,7 +4867,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Blueque",
       "sku": "690572",
@@ -4880,7 +4880,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "691422",
@@ -4893,7 +4893,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "691423",
@@ -4906,7 +4906,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "691431",
@@ -4919,7 +4919,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "691432",
@@ -4932,7 +4932,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "691448",
@@ -4945,7 +4945,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "694172",
@@ -4958,7 +4958,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Alizz",
       "sku": "694187",
@@ -4971,7 +4971,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Htc",
       "sku": "694896",
@@ -4984,7 +4984,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "694907",
@@ -4997,7 +4997,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "694909",
@@ -5010,20 +5010,20 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Generico",
-      "sku": 694915.0,
+      "sku": "694915",
       "nombre": "Cortadora de Pelo Dorada Con Diseño de Calavera - Recargable y Portátil",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 110900.0,
-      "precio_oferta": 110900.0
+      "precio_lista": 110900,
+      "precio_oferta": 110900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Geemy",
       "sku": "694916",
@@ -5036,7 +5036,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "694917",
@@ -5049,7 +5049,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "694918",
@@ -5062,7 +5062,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "694920",
@@ -5075,7 +5075,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "694921",
@@ -5088,7 +5088,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "694925",
@@ -5101,7 +5101,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "694928",
@@ -5114,7 +5114,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Geemy",
       "sku": "694931",
@@ -5127,7 +5127,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "694935",
@@ -5140,7 +5140,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wahl",
       "sku": "694940",
@@ -5153,7 +5153,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "694998",
@@ -5166,7 +5166,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "694999",
@@ -5179,7 +5179,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Titanium",
       "sku": "695000",
@@ -5192,7 +5192,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "695003",
@@ -5205,7 +5205,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "695005",
@@ -5218,7 +5218,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "695006",
@@ -5231,7 +5231,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "695007",
@@ -5244,7 +5244,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "695008",
@@ -5257,7 +5257,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Shark",
       "sku": "699137",
@@ -5270,7 +5270,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "700576",
@@ -5283,7 +5283,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "700578",
@@ -5296,7 +5296,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "700579",
@@ -5309,7 +5309,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "700580",
@@ -5322,7 +5322,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "700581",
@@ -5335,7 +5335,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Maxi",
       "sku": "700599",
@@ -5348,7 +5348,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Nova",
       "sku": "700603",
@@ -5361,7 +5361,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vidix",
       "sku": "700604",
@@ -5374,7 +5374,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "701067",
@@ -5382,12 +5382,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 249900,
-      "precio_oferta": 179900,
+      "precio_oferta": 169900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702071",
@@ -5400,7 +5400,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lange Hair",
       "sku": "702077",
@@ -5413,7 +5413,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702078",
@@ -5426,7 +5426,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "ToiletTree Products",
       "sku": "702083",
@@ -5439,7 +5439,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702084",
@@ -5452,7 +5452,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702092",
@@ -5465,7 +5465,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702198",
@@ -5478,7 +5478,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702199",
@@ -5491,7 +5491,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702229",
@@ -5504,7 +5504,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702238",
@@ -5517,7 +5517,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702334",
@@ -5530,7 +5530,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702383",
@@ -5543,7 +5543,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702407",
@@ -5556,7 +5556,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lange Hair",
       "sku": "702438",
@@ -5569,7 +5569,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lange Hair",
       "sku": "702440",
@@ -5595,7 +5595,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702455",
@@ -5608,7 +5608,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702461",
@@ -5621,7 +5621,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702462",
@@ -5634,7 +5634,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702490",
@@ -5647,7 +5647,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "ToiletTree Products",
       "sku": "702491",
@@ -5660,7 +5660,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702518",
@@ -5673,7 +5673,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lange Hair",
       "sku": "702577",
@@ -5686,7 +5686,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702578",
@@ -5699,7 +5699,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lange Hair",
       "sku": "702613",
@@ -5712,7 +5712,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702614",
@@ -5725,7 +5725,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lange Hair",
       "sku": "702624",
@@ -5738,7 +5738,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702631",
@@ -5751,7 +5751,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702632",
@@ -5764,7 +5764,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "702654",
@@ -5777,7 +5777,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702670",
@@ -5790,7 +5790,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702802",
@@ -5803,7 +5803,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lange Hair",
       "sku": "702902",
@@ -5816,7 +5816,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702905",
@@ -5829,7 +5829,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702925",
@@ -5842,7 +5842,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tymo",
       "sku": "702926",
@@ -5855,7 +5855,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wavytalk",
       "sku": "703204",
@@ -5868,7 +5868,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705166",
@@ -5881,7 +5881,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705172",
@@ -5894,7 +5894,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705174",
@@ -5907,7 +5907,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705175",
@@ -5920,7 +5920,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705176",
@@ -5933,7 +5933,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705178",
@@ -5946,7 +5946,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705179",
@@ -5959,7 +5959,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705180",
@@ -5972,7 +5972,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705181",
@@ -5985,7 +5985,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705183",
@@ -5998,7 +5998,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705184",
@@ -6011,7 +6011,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705185",
@@ -6024,7 +6024,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705186",
@@ -6037,7 +6037,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705188",
@@ -6050,7 +6050,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705189",
@@ -6063,7 +6063,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705190",
@@ -6076,7 +6076,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705195",
@@ -6089,7 +6089,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705196",
@@ -6102,7 +6102,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "705197",
@@ -6115,7 +6115,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Triple Clean",
       "sku": "707924",
@@ -6128,7 +6128,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "713786",
@@ -6136,12 +6136,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 237900,
-      "precio_oferta": 189900,
+      "precio_oferta": 179900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "715511",
@@ -6154,7 +6154,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715566",
@@ -6167,7 +6167,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715567",
@@ -6180,7 +6180,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715568",
@@ -6193,7 +6193,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715571",
@@ -6206,7 +6206,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715573",
@@ -6219,7 +6219,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715574",
@@ -6232,7 +6232,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715575",
@@ -6245,7 +6245,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715576",
@@ -6258,7 +6258,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715577",
@@ -6271,7 +6271,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715578",
@@ -6284,7 +6284,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715582",
@@ -6297,7 +6297,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715584",
@@ -6310,7 +6310,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715653",
@@ -6323,7 +6323,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715656",
@@ -6336,7 +6336,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715658",
@@ -6349,7 +6349,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715659",
@@ -6362,7 +6362,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715663",
@@ -6375,7 +6375,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715665",
@@ -6388,7 +6388,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715668",
@@ -6401,7 +6401,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Reflekta",
       "sku": "722313",
@@ -6414,7 +6414,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Taili",
       "sku": "727061",
@@ -6427,7 +6427,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Taili",
       "sku": "727132",
@@ -6440,7 +6440,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Taili",
       "sku": "727615",
@@ -6453,7 +6453,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Essenza",
       "sku": "728649",
@@ -6466,7 +6466,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Daling",
       "sku": "734219",
@@ -6479,7 +6479,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Granteva",
       "sku": "737843",
@@ -6492,7 +6492,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "739163",
@@ -6500,12 +6500,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 354900,
-      "precio_oferta": 269900,
+      "precio_oferta": 229900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "739164",
@@ -6513,12 +6513,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 274900,
-      "precio_oferta": 209900,
+      "precio_oferta": 179900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "739165",
@@ -6526,12 +6526,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 214900,
-      "precio_oferta": 159900,
+      "precio_oferta": 139900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "739167",
@@ -6539,12 +6539,12 @@
       "capacidad": 1,
       "tecnologia": "Cuidado Personal",
       "precio_lista": 144900,
-      "precio_oferta": 109900,
+      "precio_oferta": 99900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "739168",
@@ -6557,7 +6557,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "739169",
@@ -6570,7 +6570,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Remington",
       "sku": "739172",
@@ -6583,7 +6583,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Daling",
       "sku": "742347",
@@ -6596,7 +6596,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "744235",
@@ -6609,7 +6609,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "746100",
@@ -6622,7 +6622,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "746106",
@@ -6635,7 +6635,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "52 Bits",
       "sku": "746107",
@@ -6648,7 +6648,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "764588",
@@ -6661,7 +6661,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Tvnovedades",
       "sku": "768702",
@@ -6674,7 +6674,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "771493",
@@ -6687,7 +6687,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "771705",
@@ -6700,7 +6700,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "771733",
@@ -6713,7 +6713,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "771779",
@@ -6726,7 +6726,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "771781",
@@ -6739,7 +6739,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "771980",
@@ -6752,7 +6752,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "772105",
@@ -6765,7 +6765,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "777590",
@@ -6778,7 +6778,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "783081",
@@ -6791,7 +6791,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "783086",
@@ -6817,7 +6817,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Andis",
       "sku": "783116",
@@ -6830,7 +6830,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "783119",
@@ -6843,7 +6843,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "783120",
@@ -6856,7 +6856,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Bopcal",
       "sku": "783122",
@@ -6869,7 +6869,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Babyliss",
       "sku": "783123",
@@ -6882,7 +6882,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ella Bella",
       "sku": "783124",
@@ -6895,7 +6895,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Bopcal",
       "sku": "783135",
@@ -6908,7 +6908,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Bellissima Italia",
       "sku": "783145",
@@ -6921,7 +6921,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lura",
       "sku": "783152",
@@ -6934,7 +6934,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ella Bella",
       "sku": "783153",
@@ -6947,7 +6947,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Lura",
       "sku": "785469",
@@ -6960,7 +6960,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wufayhd",
       "sku": "785483",
@@ -6973,7 +6973,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Conair",
       "sku": "785603",
@@ -6986,7 +6986,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ella Bella",
       "sku": "785976",
@@ -6999,7 +6999,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Visit The Hot Tools Store",
       "sku": "785989",
@@ -7012,7 +7012,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Andis",
       "sku": "786042",
@@ -7025,7 +7025,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hot Tools",
       "sku": "786048",
@@ -7038,7 +7038,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "794034",
@@ -7051,7 +7051,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "794035",
@@ -7064,7 +7064,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "794036",
@@ -7077,7 +7077,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "794037",
@@ -7090,7 +7090,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "794038",
@@ -7103,7 +7103,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr",
       "sku": "794041",
@@ -7116,7 +7116,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800097",
@@ -7129,7 +7129,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800099",
@@ -7142,7 +7142,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800100",
@@ -7155,7 +7155,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800101",
@@ -7168,7 +7168,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800104",
@@ -7181,7 +7181,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800107",
@@ -7194,7 +7194,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800108",
@@ -7207,7 +7207,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800120",
@@ -7220,7 +7220,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800122",
@@ -7233,7 +7233,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800124",
@@ -7246,7 +7246,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800125",
@@ -7259,7 +7259,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800127",
@@ -7272,7 +7272,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800130",
@@ -7285,7 +7285,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800131",
@@ -7298,7 +7298,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800132",
@@ -7311,7 +7311,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800133",
@@ -7324,7 +7324,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800134",
@@ -7337,7 +7337,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800135",
@@ -7350,7 +7350,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Collezioni",
       "sku": "921920",
@@ -14058,7 +14058,7 @@
       "precio_oferta": 42500.0
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665491",
@@ -14071,7 +14071,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Gonka",
       "sku": "665492",
@@ -14084,7 +14084,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "800102",
@@ -14110,7 +14110,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Turbox",
       "sku": "715652",
@@ -14123,7 +14123,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3111210",
@@ -14136,7 +14136,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3117322",
@@ -14149,7 +14149,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Unimarc",
       "sku": "3010414",
@@ -14162,7 +14162,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Wmark",
       "sku": "3116735",
@@ -14175,7 +14175,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Kemei",
       "sku": "3116732",
@@ -14188,7 +14188,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Vgr Voyager",
       "sku": "3116725",
@@ -14201,7 +14201,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Keykel",
       "sku": "3130054",
@@ -14210,6 +14210,58 @@
       "tecnologia": "Cuidado Personal",
       "precio_lista": 159900,
       "precio_oferta": 159900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Hittiona",
+      "sku": "783142",
+      "nombre": "Secador HITTIONA Iónico de 2000 W con Difusor y Voltaje Dual para Viajes",
+      "capacidad": 2000,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 759900,
+      "precio_oferta": 759900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Wavytalk",
+      "sku": "702147",
+      "nombre": "Mini Plancha de Pelo de Cerámica",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 149900,
+      "precio_oferta": 149900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3110767",
+      "nombre": "Pulidor Anticallos para Pies Portátil Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 234900,
+      "precio_oferta": 234900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3110770",
+      "nombre": "Pulidor de Uñas Drill con Pedal Set X 4 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 764900,
+      "precio_oferta": 764900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

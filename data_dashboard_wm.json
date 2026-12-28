@@ -1,11 +1,11 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-27 12:37",
+  "ultima_actualizacion": "2026-12-28 08:31",
   "fecha_corte": "2026-12-27",
   "precios_hoy": [
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1042834",
@@ -19,7 +19,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1169631",
@@ -33,7 +33,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1176502",
@@ -47,7 +47,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1187156",
@@ -61,7 +61,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1191061",
@@ -75,7 +75,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1214030",
@@ -89,7 +89,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1232219",
@@ -103,7 +103,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1232247",
@@ -117,7 +117,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882014",
@@ -131,7 +131,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882072",
@@ -145,7 +145,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882074",
@@ -159,7 +159,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882076",
@@ -173,7 +173,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882081",
@@ -187,7 +187,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882085",
@@ -201,7 +201,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882089",
@@ -215,7 +215,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1274882090",
@@ -229,7 +229,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882132",
@@ -243,7 +243,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882133",
@@ -257,7 +257,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882134",
@@ -266,12 +266,12 @@
       "capacidad": 17,
       "tecnologia": "Carga Superior",
       "precio_lista": 2799900,
-      "precio_oferta": 1779900,
+      "precio_oferta": 1859900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882135",
@@ -285,7 +285,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1274882137",
@@ -294,12 +294,12 @@
       "capacidad": 25,
       "tecnologia": "Carga Superior",
       "precio_lista": 3999900,
-      "precio_oferta": 2279900,
+      "precio_oferta": 2399900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882180",
@@ -308,12 +308,12 @@
       "capacidad": 20,
       "tecnologia": "Carga Frontal",
       "precio_lista": 6499900,
-      "precio_oferta": 3299900,
+      "precio_oferta": 3499900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882183",
@@ -327,7 +327,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882190",
@@ -341,7 +341,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882430",
@@ -355,7 +355,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882434",
@@ -369,7 +369,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882440",
@@ -383,7 +383,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882445",
@@ -392,12 +392,12 @@
       "capacidad": 22,
       "tecnologia": "Lavadora-Secadora",
       "precio_lista": 12999900,
-      "precio_oferta": 6339900,
+      "precio_oferta": 7149900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274882753",
@@ -425,7 +425,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1274883326",
@@ -439,7 +439,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883435",
@@ -453,7 +453,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883436",
@@ -462,12 +462,12 @@
       "capacidad": 20,
       "tecnologia": "Carga Superior",
       "precio_lista": 3599900,
-      "precio_oferta": 1899900,
+      "precio_oferta": 1979900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883438",
@@ -481,7 +481,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883439",
@@ -495,7 +495,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883445",
@@ -537,7 +537,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "LG",
       "sku": "1274883463",
@@ -546,12 +546,12 @@
       "capacidad": 17,
       "tecnologia": "Carga Superior",
       "precio_lista": 3199900,
-      "precio_oferta": 1519900,
+      "precio_oferta": 1599900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1274883934",
@@ -565,7 +565,7 @@
       "vendedor": "Supermercados Jumbo"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "GLADIATOR PRO",
       "sku": "1289722",
@@ -579,7 +579,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "GLADIATOR PRO",
       "sku": "1289732",
@@ -593,7 +593,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299704",
@@ -607,7 +607,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299716",
@@ -621,7 +621,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299744",
@@ -635,7 +635,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1299748",
@@ -649,7 +649,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "ROBUST",
       "sku": "1300056",
@@ -663,7 +663,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1300628",
@@ -677,7 +677,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322622",
@@ -691,7 +691,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322623",
@@ -705,7 +705,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322624",
@@ -719,7 +719,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322625",
@@ -733,7 +733,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322626",
@@ -747,7 +747,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322627",
@@ -761,7 +761,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322628",
@@ -775,7 +775,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1322629",
@@ -789,7 +789,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1326224",
@@ -803,7 +803,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1326225",
@@ -817,7 +817,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339222",
@@ -831,7 +831,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339223",
@@ -845,7 +845,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339224",
@@ -859,7 +859,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339225",
@@ -873,7 +873,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1339226",
@@ -887,7 +887,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1358862",
@@ -901,7 +901,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1358863",
@@ -915,7 +915,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1359078",
@@ -929,7 +929,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359381",
@@ -943,7 +943,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359382",
@@ -957,7 +957,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1359392",
@@ -971,7 +971,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1370588",
@@ -985,7 +985,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1372675",
@@ -999,7 +999,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1386978",
@@ -1013,7 +1013,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1386979",
@@ -1027,7 +1027,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "WHIRLPOOL",
       "sku": "1389560",
@@ -1041,7 +1041,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1390809",
@@ -1055,7 +1055,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HERRAGRO",
       "sku": "1407443",
@@ -1069,7 +1069,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1410447",
@@ -1083,7 +1083,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1416312",
@@ -1097,7 +1097,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418908",
@@ -1111,7 +1111,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418909",
@@ -1125,7 +1125,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418910",
@@ -1139,7 +1139,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1418941",
@@ -1148,12 +1148,12 @@
       "capacidad": 14,
       "tecnologia": "Carga Superior",
       "precio_lista": 1921900,
-      "precio_oferta": 1339900,
+      "precio_oferta": 1399900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1421586",
@@ -1167,7 +1167,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "SAMSUNG",
       "sku": "1421934",
@@ -1181,7 +1181,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1424840",
@@ -1195,7 +1195,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1445967",
@@ -1209,7 +1209,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448500",
@@ -1218,12 +1218,12 @@
       "capacidad": 20,
       "tecnologia": "Carga Superior",
       "precio_lista": 2719900,
-      "precio_oferta": 1623900,
+      "precio_oferta": 1653900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448501",
@@ -1232,12 +1232,12 @@
       "capacidad": 15,
       "tecnologia": "Lavadora-Secadora",
       "precio_lista": 3999900,
-      "precio_oferta": 2078900,
+      "precio_oferta": 2158900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448507",
@@ -1251,7 +1251,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1448509",
@@ -1260,12 +1260,12 @@
       "capacidad": 14,
       "tecnologia": "Carga Superior",
       "precio_lista": 1429900,
-      "precio_oferta": 836900,
+      "precio_oferta": 849900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1452796",
@@ -1279,7 +1279,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "BLACK+DECKER",
       "sku": "1465922",
@@ -1308,7 +1308,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1466388",
@@ -1322,7 +1322,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1469497",
@@ -1336,7 +1336,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "BOSCH",
       "sku": "1476729",
@@ -1350,7 +1350,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1483524",
@@ -1364,7 +1364,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "CHALLENGER",
       "sku": "1483792",
@@ -1378,7 +1378,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1503177",
@@ -1387,12 +1387,12 @@
       "capacidad": 20,
       "tecnologia": "Carga Superior",
       "precio_lista": 2617900,
-      "precio_oferta": 1649900,
+      "precio_oferta": 1699900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1510430",
@@ -1406,7 +1406,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "HACEB",
       "sku": "1510431",
@@ -1420,7 +1420,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MABE",
       "sku": "1513378",
@@ -1429,12 +1429,12 @@
       "capacidad": 11,
       "tecnologia": "Carga Superior",
       "precio_lista": 1427900,
-      "precio_oferta": 1089900,
+      "precio_oferta": 1099900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "MIDEA",
       "sku": "1526188",
@@ -1443,12 +1443,12 @@
       "capacidad": 16,
       "tecnologia": "Carga Superior",
       "precio_lista": 2419900,
-      "precio_oferta": 1349900,
+      "precio_oferta": 1419900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Easy",
       "marca": "KARCHER",
       "sku": "1535727",
@@ -1462,7 +1462,7 @@
       "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "279382",
@@ -1476,7 +1476,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "299372",
@@ -1490,22 +1490,21 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "E Star",
       "sku": "3006108",
       "nombre": "Lavadora Doble Tina Semiautomática E Star 7 Kg",
-      "capacidad": 7.0,
+      "kg": 7,
+      "capacidad": 7,
       "tecnologia": "Semiautomática",
-      "precio_lista": 609900.0,
-      "precio_oferta": 474900.0,
+      "precio_lista": 609900,
+      "precio_oferta": 474900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 7.0,
-      "carga": "Semiautomática"
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "EUHOMY",
       "sku": "3007650",
@@ -1519,22 +1518,21 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "EUHOMY",
       "sku": "3008040",
       "nombre": "Lavavajillas Portátil EUHOMY Compacto 6 Modos 5L para RV y Apartamentos",
-      "capacidad": 1.0,
+      "kg": 1,
+      "capacidad": 1,
       "tecnologia": "Carga Superior",
-      "precio_lista": 2079900.0,
-      "precio_oferta": 2079900.0,
+      "precio_lista": 2079900,
+      "precio_oferta": 2079900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 1.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Induham",
       "sku": "3010831",
@@ -1563,7 +1561,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3014493",
@@ -1577,7 +1575,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3014882",
@@ -1591,7 +1589,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3016698",
@@ -1605,7 +1603,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3021692",
@@ -1619,7 +1617,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3021851",
@@ -1633,7 +1631,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Hisense",
       "sku": "3026459",
@@ -1662,7 +1660,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3028234",
@@ -1676,7 +1674,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3028240",
@@ -1690,7 +1688,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3030052",
@@ -1704,7 +1702,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3030856",
@@ -1718,7 +1716,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3033302",
@@ -1732,7 +1730,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3038983",
@@ -1746,7 +1744,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3038985",
@@ -1775,7 +1773,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3040454",
@@ -1789,7 +1787,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3040459",
@@ -1803,7 +1801,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3040460",
@@ -1817,7 +1815,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3040608",
@@ -1831,7 +1829,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3042734",
@@ -1840,12 +1838,12 @@
       "capacidad": 14,
       "tecnologia": "Lavadora-Secadora",
       "precio_lista": 5709900,
-      "precio_oferta": 3179900,
+      "precio_oferta": 3299900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3043464",
@@ -1874,7 +1872,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3044701",
@@ -1903,7 +1901,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3049051",
@@ -1917,7 +1915,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3057306",
@@ -1961,7 +1959,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3061579",
@@ -1975,7 +1973,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3063157",
@@ -1989,19 +1987,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "3064950",
       "nombre": "Lavadora Semiautomática Challenger Carga Superior 11 kg Blanco Cw4711",
-      "capacidad": 11.0,
+      "kg": 11,
+      "capacidad": 11,
       "tecnologia": "Semiautomática",
-      "precio_lista": 639900.0,
-      "precio_oferta": 639900.0,
+      "precio_lista": 639900,
+      "precio_oferta": 639900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 11.0,
-      "carga": "Semiautomática"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -2049,7 +2046,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3071597",
@@ -2063,7 +2060,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3071599",
@@ -2077,7 +2074,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3071600",
@@ -2091,7 +2088,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3071601",
@@ -2105,7 +2102,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3073170",
@@ -2134,7 +2131,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ge Profile",
       "sku": "3076894",
@@ -2148,7 +2145,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Seagtom",
       "sku": "3077800",
@@ -2162,7 +2159,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3078435",
@@ -2176,22 +2173,21 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Ge Profile",
       "sku": "3082489",
       "nombre": "Lavadora Secadora Carga Frontal Eléctrica a 110v 23 Kg Lavado / 12 Kg Secado Diamond Gray Ge Profile Cpac2312nxdg0",
-      "capacidad": 23.0,
+      "kg": 23,
+      "capacidad": 23,
       "tecnologia": "Lavadora-Secadora",
-      "precio_lista": 10400900.0,
-      "precio_oferta": 5959900.0,
+      "precio_lista": 10400900,
+      "precio_oferta": 5959900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 23.0,
-      "carga": "Lavadora-Secadora"
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3082490",
@@ -2220,7 +2216,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3082495",
@@ -2234,7 +2230,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "3083226",
@@ -2248,19 +2244,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3095157",
       "nombre": "Lavadora Secadora Samsung Carga Frontal Bespoke Ai Combo™ 26 kg Lavado/secado 18 kg Wd80h26bhbco Negra Con Inteligencia Artificial",
-      "capacidad": 26.0,
+      "kg": 26,
+      "capacidad": 26,
       "tecnologia": "Lavadora-Secadora",
-      "precio_lista": 11599900.0,
-      "precio_oferta": 7999900.0,
+      "precio_lista": 11599900,
+      "precio_oferta": 7999900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 26.0,
-      "carga": "Lavadora-Secadora"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -2308,7 +2303,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generico",
       "sku": "3099455",
@@ -2322,7 +2317,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3100119",
@@ -2336,7 +2331,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "3102645",
@@ -2345,12 +2340,12 @@
       "capacidad": 23,
       "tecnologia": "Carga Superior",
       "precio_lista": 3299900,
-      "precio_oferta": 2299900,
+      "precio_oferta": 2449900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3104193",
@@ -2364,7 +2359,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3104194",
@@ -2378,7 +2373,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "3104196",
@@ -2392,7 +2387,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "WESTINGHOUSE",
       "sku": "3104197",
@@ -2406,7 +2401,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "WESTINGHOUSE",
       "sku": "3104198",
@@ -2420,7 +2415,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "3104504",
@@ -2434,7 +2429,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3111369",
@@ -2448,7 +2443,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3111370",
@@ -2462,19 +2457,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "3112329",
       "nombre": "Lavadora Automática  Mabe 18 kg Tecinverter Dark Silver - Lma812twbgab0",
-      "capacidad": 18.0,
+      "kg": 18,
+      "capacidad": 18,
       "tecnologia": "Carga Superior",
-      "precio_lista": 2260900.0,
-      "precio_oferta": 1849900.0,
+      "precio_lista": 2260900,
+      "precio_oferta": 1849900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 18.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -2491,7 +2485,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Empero",
       "sku": "3125127",
@@ -2505,19 +2499,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Swan",
       "sku": "3125233",
       "nombre": "Lavadora Swan Revolution Doble Tina 15 kg Gris Xn | Sw150-8116",
-      "capacidad": 15.0,
+      "kg": 15,
+      "capacidad": 15,
       "tecnologia": "Semiautomática",
-      "precio_lista": 1429900.0,
-      "precio_oferta": 1429900.0,
+      "precio_lista": 1429900,
+      "precio_oferta": 1429900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 15.0,
-      "carga": "Semiautomática"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -2534,7 +2527,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "General Electric",
       "sku": "321842",
@@ -2563,7 +2556,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "329197",
@@ -2577,7 +2570,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "347892",
@@ -2605,7 +2598,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "399152",
@@ -2634,7 +2627,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "461329",
@@ -2648,7 +2641,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "461330",
@@ -2662,7 +2655,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "461332",
@@ -2676,7 +2669,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "501711",
@@ -2690,7 +2683,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "510324",
@@ -2704,7 +2697,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "514115",
@@ -2718,7 +2711,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Fischer",
       "sku": "514518",
@@ -2732,7 +2725,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "526652",
@@ -2746,7 +2739,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "532509",
@@ -2760,7 +2753,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "543574",
@@ -2774,7 +2767,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "544103",
@@ -2788,7 +2781,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "545176",
@@ -2832,7 +2825,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "554485",
@@ -2846,7 +2839,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "558893",
@@ -2860,7 +2853,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "558894",
@@ -2874,7 +2867,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "GE",
       "sku": "560254",
@@ -2888,7 +2881,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "562681",
@@ -2902,19 +2895,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "566823",
       "nombre": "Lavadora Secadora Samsung 22 Kg Inox WD22T6500GP/CO con Lavado Inteligente",
-      "capacidad": 22.0,
+      "kg": 22,
+      "capacidad": 22,
       "tecnologia": "Lavadora-Secadora",
-      "precio_lista": 6399900.0,
-      "precio_oferta": 4599900.0,
+      "precio_lista": 6399900,
+      "precio_oferta": 4599900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 22.0,
-      "carga": "Lavadora-Secadora"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -2931,7 +2923,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "572485",
@@ -2960,7 +2952,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Electrolux",
       "sku": "587209",
@@ -2974,7 +2966,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "587213",
@@ -2988,7 +2980,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "596188",
@@ -3002,7 +2994,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "607771",
@@ -3016,7 +3008,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "610219",
@@ -3030,7 +3022,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "610220",
@@ -3044,7 +3036,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "610221",
@@ -3058,7 +3050,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "610222",
@@ -3072,7 +3064,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "613166",
@@ -3086,7 +3078,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "613167",
@@ -3100,7 +3092,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "613168",
@@ -3114,22 +3106,21 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "613169",
       "nombre": "Lavadora Whirlpool 23 Kg Carga Frontal con Steam Clean y Tumble Fresh 7MWFW6605MW",
-      "capacidad": 23.0,
+      "kg": 23,
+      "capacidad": 23,
       "tecnologia": "Carga Frontal",
-      "precio_lista": 6419900.0,
-      "precio_oferta": 4349900.0,
+      "precio_lista": 6419900,
+      "precio_oferta": 4349900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 23.0,
-      "carga": "Carga Frontal"
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "626107",
@@ -3143,7 +3134,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "626821",
@@ -3157,19 +3148,18 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "634577",
       "nombre": "Secadora a Gas Carga Frontal 22 Kg Sensor de Secado DF22VV2R",
-      "capacidad": 22.0,
+      "kg": 22,
+      "capacidad": 22,
       "tecnologia": "Secadora",
-      "precio_lista": 4999900.0,
-      "precio_oferta": 2599900.0,
+      "precio_lista": 4999900,
+      "precio_oferta": 2599900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 22.0,
-      "carga": "Secadora"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -3232,7 +3222,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "COMFEE'",
       "sku": "656962",
@@ -3246,7 +3236,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "679345",
@@ -3260,7 +3250,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "679475",
@@ -3274,7 +3264,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "679484",
@@ -3288,7 +3278,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "686519",
@@ -3302,7 +3292,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "686520",
@@ -3316,7 +3306,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "686522",
@@ -3330,7 +3320,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "686523",
@@ -3344,7 +3334,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Haceb",
       "sku": "689497",
@@ -3358,7 +3348,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "690413",
@@ -3372,7 +3362,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "690414",
@@ -3401,7 +3391,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "698547",
@@ -3410,12 +3400,12 @@
       "capacidad": 22,
       "tecnologia": "Torre / Centro Lavado",
       "precio_lista": 10699900,
-      "precio_oferta": 7099900,
+      "precio_oferta": 7399900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "701412",
@@ -3429,7 +3419,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "701413",
@@ -3443,7 +3433,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "707054",
@@ -3457,7 +3447,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "707383",
@@ -3486,7 +3476,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "732783",
@@ -3514,7 +3504,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "733328",
@@ -3523,12 +3513,12 @@
       "capacidad": 18,
       "tecnologia": "Lavadora-Secadora",
       "precio_lista": 5789900,
-      "precio_oferta": 3589900,
+      "precio_oferta": 5789900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "739171",
@@ -3542,7 +3532,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Mabe",
       "sku": "740401",
@@ -3556,7 +3546,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "752222",
@@ -3570,7 +3560,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "752224",
@@ -3584,7 +3574,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "752226",
@@ -3598,7 +3588,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "770846",
@@ -3627,7 +3617,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "782479",
@@ -3655,7 +3645,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Whirlpool",
       "sku": "790447",
@@ -3684,7 +3674,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "795123",
@@ -3693,12 +3683,12 @@
       "capacidad": 26,
       "tecnologia": "Carga Frontal",
       "precio_lista": 6599900,
-      "precio_oferta": 3599900,
+      "precio_oferta": 3799900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "795127",
@@ -3707,12 +3697,12 @@
       "capacidad": 19,
       "tecnologia": "Carga Superior",
       "precio_lista": 3099900,
-      "precio_oferta": 1949900,
+      "precio_oferta": 1999900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Challenger",
       "sku": "796715",
@@ -3756,7 +3746,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Volker",
       "sku": "898319",
@@ -3785,19 +3775,18 @@
       "carga": "Lavadora-Secadora"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3189",
       "nombre": "Combo Lavadora Carga Superior  Challenger 18 Kg Gris Cw5718Dg + Nevera No Frost Challenger 420 Litros Cra 420",
-      "capacidad": 18.0,
+      "kg": 18,
+      "capacidad": 18,
       "tecnologia": "Carga Superior",
-      "precio_lista": 3949800.0,
-      "precio_oferta": 3949800.0,
+      "precio_lista": 3949800,
+      "precio_oferta": 3949800,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 18.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-27",
@@ -3815,7 +3804,7 @@
       "carga": "Carga Superior"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3363",
@@ -3829,22 +3818,21 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3364",
       "nombre": "Combo Lavadora Mabe Carga Superior Automática 20 kg Diamond Gray Lma0220wdgab0 + Nevecón Mabe Side By Side 480 Litros Black Steel  Msl480lmlps0",
-      "capacidad": 20.0,
+      "kg": 20,
+      "capacidad": 20,
       "tecnologia": "Carga Superior",
-      "precio_lista": 7020800.0,
-      "precio_oferta": 7020800.0,
+      "precio_lista": 7020800,
+      "precio_oferta": 7020800,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 20.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Generica",
       "sku": "CA3370",
@@ -14026,7 +14014,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Samsung",
       "sku": "794171",
@@ -14035,12 +14023,12 @@
       "capacidad": 24,
       "tecnologia": "Secadora",
       "precio_lista": 4599900,
-      "precio_oferta": 2899900,
+      "precio_oferta": 2999900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3016440",
@@ -14054,7 +14042,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Indurama",
       "sku": "3117672",
@@ -14068,7 +14056,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3127409",
@@ -14082,7 +14070,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "LG",
       "sku": "3127407",
@@ -14096,7 +14084,7 @@
       "vendedor": "Homecenter"
     },
     {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "retailer": "Homecenter",
       "marca": "Induham",
       "sku": "746592",
@@ -14162,6 +14150,48 @@
       "tecnologia": "Carga Superior",
       "precio_lista": 4097800,
       "precio_oferta": 4097800,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Challenger",
+      "sku": "329198",
+      "nombre": "Lavavajillas 8 Puestos DW3908.1 Silver",
+      "kg": 1,
+      "capacidad": 1,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 1999900,
+      "precio_oferta": 1699900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Induham",
+      "sku": "746591",
+      "nombre": "Lavadora Semiautomática Doble Tina 10 Kgs Marca Induham Ham10-2208Sa Color Blanco 110V",
+      "kg": 1,
+      "capacidad": 1,
+      "tecnologia": "Semiautomática",
+      "precio_lista": 840900,
+      "precio_oferta": 840900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Generica",
+      "sku": "CA3187",
+      "nombre": "Combo Nevera Challenger No Frost 266 Litros Lumina CR 266 + Lavadora Challenger Carga Superior 11 Kilos 5711DGM Gris",
+      "kg": 11,
+      "capacidad": 11,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 2961800,
+      "precio_oferta": 2961800,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }
