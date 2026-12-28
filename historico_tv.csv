@@ -51,7 +51,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Alkosto,LG,7705946478236,"TV KALLEY 55"" Pulgadas 137.7 cm 55GM405 4K-UHD MINILED QLED GAMING Smart TV Google",55,Mini LED / QNED,2499900,2499900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705946479608,"TV KALLEY 50"" Pulgadas 126 cm 50GM400 4K-UHD MINILED QLED Smart TV Google",50,Mini LED / QNED,1699900,1699900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705946479615,"TV KALLEY 55"" Pulgadas 139 cm 55GM400 4K-UHD MINILED QLED Smart TV Google",55,Mini LED / QNED,1999900,1999900,Directo (1P),Alkosto
-2026-12-28,Alkosto,LG,7705946479714,"TV KALLEY 55"" Pulgadas 139 cm 55GQ405 4K-UHD QLED Smart TV Google",55,QLED,1499900,1499900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705946479738,"TV KALLEY 70"" Pulgadas 177 cm 70GQ405 4K-UHD QLED Smart TV Google",70,QLED,2599900,2599900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705946479745,"TV KALLEY 75"" Pulgadas 190 cm 75GQ405 4K-UHD QLED Smart TV Google",75,QLED,5599900,5599900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705946479806,"TV KALLEY 65"" Pulgadas 164 cm 65GQ405 4K-UHD QLED Smart TV Google",65,QLED,2399900,2399900,Directo (1P),Alkosto
@@ -108,6 +107,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Alkosto,Samsung,8806097966159,"TV SAMSUNG 65"" Pulgadas 165,1 cm 65S85H 4K-UHD OLED Smart TV con IA",65,OLED,5899900,5899900,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,8806097966326,"TV SAMSUNG 77"" Pulgadas 195,6 cm 77S85H 4K-UHD OLED Smart TV con IA",77,OLED,8499900,8499900,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,8806097977766,"TV SAMSUNG 55"" Pulgadas 139,7 cm 55U8000H 4K-UHD LED Crystal Smart TV con IA",55,4K UHD,1699900,1699900,Directo (1P),Alkosto
+2026-12-28,Alkosto,Samsung,8806097978305,"TV SAMSUNG 58"" Pulgadas 147,32 cm 58U8000H 4K-UHD LED Crystal Smart TV con IA",58,4K UHD,1809900,1809900,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,8806097978336,"TV SAMSUNG 65"" Pulgadas 165,1 cm 65U8000H 4K-UHD LED Crystal Smart TV con IA",65,4K UHD,2199900,2199900,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,8806097999171,"TV SAMSUNG 55"" Pulgadas 139,7 cm 55M80H 4K-UHD Mini LED Smart TV con IA",55,Mini LED / QNED,2199000,2199000,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,8806097999188,"TV SAMSUNG 65"" Pulgadas 165,1 cm 65M80H 4K-UHD Mini LEDSmart TV con IA",65,Mini LED / QNED,3399900,3399900,Directo (1P),Alkosto
@@ -740,7 +740,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Samsung,126881082,Televisor 32 Pulgadas Led Hd Smart Tv,32,HD / FHD,1100000,759000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
 2026-12-28,Falabella,LG,129062935,Televisor 50 Pulgadas 4k Con Tdt Smart Tv,50,4K UHD,1799900,1259900,Marketplace (3P),Shopping Online Colombia Sas
 2026-12-28,Falabella,Caixun,129629064,Televisor 55 Uhd 4k Smart Led Karaoke Tv C55VSUG,55,4K UHD,2129000,1689900,Marketplace (3P),Grupo Mansion S.a.s.
-2026-12-28,Falabella,Samsung,132268021,Televisor Smart 70 Pulgadas Crystal UHD 4K - UN70DU7000KXZL,70,4K UHD,3845300,3099500,Marketplace (3P),Jonatan Ocampo Bonilla
 2026-12-28,Falabella,Samsung,132451446,Televisor 65 Pulgadas LED Uhd4K Smart TV UN65DU7000KXZL,65,4K UHD,2485500,2399900,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,Samsung,133089583,Televisor 40 pulgadas Smart TV LED UN40H6000,40,HD / FHD,1600000,1149500,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,LG,133090349,Televisor 32 Pulgadas Smart Tv Netflix Youtube Tdt Incluido2,32,HD / FHD,999900,999900,Marketplace (3P),Shopping Online Colombia Sas
@@ -786,7 +785,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Samsung,146998289,Televisor Smart TV QLED 43 Pulgadas Q7FA 4K Vision AI,43,QLED,1850000,1375990,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,LG,147213155,Televisor 55 Pulgadas 4K UHD Smart TV UA75,55,4K UHD,3069900,1604900,Marketplace (3P),Hometec Store
 2026-12-28,Falabella,Kalley,147228072,Televisor 65 65GM405 MiniLED QLED Gaming 4K UHD Google TV,65,Mini LED / QNED,5439900,3318900,Marketplace (3P),K-tienda
-2026-12-28,Falabella,Samsung,147430364,Televisor 55 U8500H LED Crystal UHD 4K TDT,55,4K UHD,2708006,1899900,Marketplace (3P),Ts Online
 2026-12-28,Falabella,LG,148300908,"Televisor  65"" Pulgadas Smart TV 4K Ultra HD Nano 65NU850BPSA",65,4K UHD,3000000,2499000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
 2026-12-28,Falabella,Samsung,148305668,Televisor - 55 Pulgadas 4K Ultra HD - Crystal UHD - UN55U8000HKXZL,55,4K UHD,2000000,1799000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
 2026-12-28,Falabella,Samsung,148346001,Televisor 50 pulgadas LED 4K Ultra HD Smart TV UN50U8000FKXZL,50,4K UHD,1900000,1669000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
@@ -835,6 +833,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Challenger,152268120,Televisor 32 80 cm LED Google TV HD LED32KG90BT2GOOGLETV,80,HD / FHD,1015000,607900,Marketplace (3P),Distribuidor Oficial Colombia
 2026-12-28,Falabella,Challenger,152338649,Televisor 50 50KG190BT QLED Smart TV Google,50,QLED,2044900,1533900,Marketplace (3P),Marketplace Ten
 2026-12-28,Falabella,Challenger,152339585,Televisor 58 58KG290BT QLED Smart TV Google,58,QLED,2424900,1802900,Marketplace (3P),Marketplace Ten
+2026-12-28,Falabella,Challenger,152340727,Televisor 65 65KG290BT QLED Smart TV Google,65,QLED,3273900,2169900,Marketplace (3P),Marketplace Ten
 2026-12-28,Falabella,LG,152581413,Televisor JLC Smart TV LED 40 Pulgadas HD Google TV y Comando de Voz - Ref. JLC-40A71SGO,40,HD / FHD,1460900,789900,Marketplace (3P),Jlc Electronics
 2026-12-28,Falabella,LG,152581417,"Televisor JLC Smart TV LED 55"" Pulgadas 4K UHD Google TV y Comando de Voz - Ref. JLC-55A71SGO",55,4K UHD,2621900,1399900,Marketplace (3P),Jlc Electronics
 2026-12-28,Falabella,LG,152581419,Televisor JLC Smart TV LED 65 Pulgadas 4K UHD Google TV Borderless - Ref. JLC-65A71SGO,65,4K UHD,4119900,2059900,Marketplace (3P),Jlc Electronics
@@ -1185,6 +1184,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Homecenter,Volker,904186,"Televisor Volker Smart 32 Pulgadas Negro Resolución HD, TV32HEL2F4",32,HD / FHD,699900,479900,Directo (1P),Homecenter
 2026-12-28,Homecenter,Volker,918436,"Televisor 55"" Uhd Qled Volker",55,QLED,1999900,1099900,Directo (1P),Homecenter
 2026-12-28,Homecenter,Volker,918437,Televisor Volker 65 Pulgadas Uhd Qled,65,QLED,2399900,1549900,Directo (1P),Homecenter
+2026-12-28,Homecenter,Generica,CA3393,Combo Congelador Horizontal Challenger 100 Lt Chest Freezer Blanco + Televisor Challenger 32 Pulgadas Led 32kg90 Bt T2,32,HD / FHD,1489800,1489800,Directo (1P),Homecenter
 2026-12-28,Jumbo,LG,20059035,"Televisor Panasonic 65"" Pulgadas 65W80CPN 4K-UHD QLED Smart TV Google con IA",65,QLED,3921900,2519900,Marketplace (3P),Merpes
 2026-12-28,Jumbo,LG,20063051,"TELEVISOR PANASONIC 55"" Pulgadas 55W80CPN 4K-UHD QLED Smart TV Google con IA",55,QLED,2457900,1718900,Marketplace (3P),Merpes
 2026-12-28,Jumbo,LG,20063066,"TELEVISOR PANASONIC 50"" Pulgadas 50W80CPN 4K-UHD QLED Smart TV Google con IA",50,QLED,2235900,1499900,Marketplace (3P),Merpes
