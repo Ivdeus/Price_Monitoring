@@ -107,7 +107,6 @@ def es_gaming_valido(titulo, marca_raw=''):
 
 
 def extraer_capacidad_gaming(texto, subcat):
-    """Para Monitores extrae pulgadas (21-49); para los demás devuelve 1."""
     if subcat != 'Monitores' or not texto:
         return 1
     t = str(texto).lower()
@@ -128,10 +127,6 @@ def normalizar_marca(marca_raw, titulo=''):
 
 
 def obtener_ofertas_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MINIMO):
-    """
-    Devuelve la mejor oferta 1P (si existe) y la mejor oferta 3P (si existe).
-    No descarta productos con Price válido aunque AvailableQuantity venga en 0.
-    """
     oferta_1p = None
     oferta_3p = None
 
@@ -231,7 +226,12 @@ def scrape_exito():
     items_out = []
     seen_keys = set()
 
-    session = requests.Session(impersonate="chrome124")
+    proxy_url = os.environ.get("EXITO_PROXY_URL", "").strip()
+    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
+    if proxies:
+        print("[Exito GAMING] Usando proxy residencial rotativo (EXITO_PROXY_URL)")
+
+    session = requests.Session(impersonate="chrome124", proxies=proxies)
     exito_headers = {
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
