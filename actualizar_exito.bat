@@ -15,7 +15,7 @@ echo [1/4] git pull... >> "%LOG%"
 git pull --rebase --autostash origin main >> "%LOG%" 2>&1
 
 echo [2/4] Ejecutando scrapers por categoria (Core)...
-for %%F in (scraper_ref.py scraper_wm.py scraper_home_care.py scraper_kitchen.py scraper_personal_care.py scraper_tv.py scraper_audio.py) do (
+for %%F in (scraper_ref.py scraper_wm.py scraper_home_care.py scraper_kitchen.py scraper_personal_care.py scraper_tv.py scraper_audio.py scraper_gaming.py) do (
   if exist "%%F" (
     echo --- Ejecutando %%F ---
     echo --- Ejecutando %%F --- >> "%LOG%"
