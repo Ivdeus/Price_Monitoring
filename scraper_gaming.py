@@ -28,10 +28,12 @@ MARCAS = [
     'PHILIPS', 'JBL', 'POWERA', 'HORI', 'SCUF', 'NUBWO', 'ONIKUMA', 'DOBE', 'IPEGA'
 ]
 
+MARCAS_UPPER = {'LG', 'HP', 'MSI', 'AOC', 'VSG', 'JBL', 'ROG'}
+
 EXCLUIDOS_GAMING = [
     'funda', 'forro', 'estuche', 'case ', 'carcasa', 'skin', 'sticker', 'calcomania',
     'protector de pantalla', 'protectores de pantalla', 'vidrio templado', 'mica ',
-    'cable ', 'adaptador', 'soporte', 'stand ', 'brazo ', 'silla', 'escritorio', 'mesa ',
+    'adaptador', 'soporte', 'stand ', 'brazo ', 'silla', 'escritorio', 'mesa ',
     'control remoto', 'control para tv', 'control universal',
     'alfombrilla', 'mousepad', 'teclado', 'mouse ', 'webcam', 'capturadora',
     'micrófono', 'microfono', 'streaming', 'camara', 'cámara', 'nevera', 'lavadora',
@@ -40,7 +42,6 @@ EXCLUIDOS_GAMING = [
     'fps50', 'fps 50', 'control brillo', 'citofono', 'citófono', 'tripode', 'trípode',
     'multitoma', 'supresor de picos', 'powerbank', 'power bank', 'bateria extraible',
     'batería extraíble', 'bateria externa', 'batería externa', 'videojuego ',
-    'fisico nuevo', 'físico nuevo', 'edicion estandar', 'edición estándar',
     'juegos clasicos', 'juegos clásicos', 'mini consola', 'miniconsola',
     'remastered', 'far cry', 'immortals fenyx', 'paw patrol', 'big buck hunter',
     'brick games', 'parlante', 'parlantes', 'control plagas'
@@ -60,31 +61,29 @@ def es_estacion_carga(t):
 
 
 def es_consola_principal(t):
-    # Si el título describe claramente una consola (incluso en combo con estación o control)
     if re.search(r'\b(consola|steam deck|rog ally|legion go)\b', t):
         if not re.search(r'\b(para|compatible con)\s+(la\s+)?consola\b', t):
             return True
-    if any(k in t for k in ['ps5 slim', 'ps5 digital', 'ps5 pro', 'playstation 5', 'xbox series x', 'xbox series s', 'nintendo switch oled', 'nintendo switch lite', 'nintendo switch 2']):
-        if not re.search(r'\b(para|compatible con)\s+(ps5|playstation|xbox|nintendo|switch)\b', t):
+    if any(k in t for k in [
+        'ps5', 'playstation 5', 'playstation 4', 'ps4 pro',
+        'xbox series x', 'xbox series s',
+        'nintendo switch oled', 'nintendo switch lite', 'nintendo switch 2'
+    ]):
+        if not re.search(r'\b(para|compatible con|control|mando|estacion|estación|base|dock|funda|forro|cable|audifono|audífono)\b', t):
             return True
     return False
 
 
 def clasificar_subcategoria_gaming(titulo):
     t = (titulo or '').lower()
-    # 1. Consolas primero (incluye combos "Consola + Estación de Carga" o "Consola + Control")
     if es_consola_principal(t):
         return 'Consolas'
-    # 2. Audífonos antes que monitores (evita que "24ghz" caiga en Monitores)
     if any(k in t for k in ['audifono', 'audífono', 'diadema', 'headset', 'casco gamer', 'auricular']):
         return 'Audífonos'
-    # 3. Estaciones de Carga (solo cuando NO es consola)
     if es_estacion_carga(t):
         return 'Estaciones de Carga'
-    # 4. Controles
     if any(k in t for k in ['control ', 'mando ', 'gamepad', 'dualsense', 'dualshock', 'joy con', 'joy-con', 'pro controller', 'joystick']):
         return 'Controles'
-    # 5. Monitores
     if any(k in t for k in ['monitor', 'pantalla gamer']):
         return 'Monitores'
     return None
@@ -120,40 +119,52 @@ def extraer_capacidad_gaming(texto, subcat):
     return 1
 
 
-def normalizar_marca(marca_raw, titulo):
+def normalizar_marca(marca_raw, titulo=''):
     texto = f"{marca_raw or ''} {titulo or ''}".upper()
     for m in MARCAS:
-        if m in texto:
-            return m if m in ['LG', 'HP', 'MSI', 'AOC', 'VSG', 'JBL', 'ROG'] else m.title()
+        if re.search(r'\b' + re.escape(m) + r'\b', texto):
+            return m if m in MARCAS_UPPER else m.title()
     return str(marca_raw).strip().title() if marca_raw else 'Otra'
 
 
-def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MINIMO):
-    mejor_oferta = None
-    mejor_lista = None
-    tipo_vendedor = 'Directo (1P)'
-    vendedor_nombre = retailer_nombre
+def obtener_ofertas_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MINIMO):
+    """
+    Devuelve la mejor oferta 1P (si existe) y la mejor oferta 3P (si existe).
+    No descarta productos con Price válido aunque AvailableQuantity venga en 0.
+    """
+    oferta_1p = None
+    oferta_3p = None
 
     for s in sellers or []:
         oferta = s.get("commertialOffer", {})
         p_of = int(float(oferta.get("Price") or 0))
         p_li = int(float(oferta.get("ListPrice") or p_of))
-        disponible = oferta.get("AvailableQuantity", 0)
+        if p_of < precio_minimo:
+            continue
 
-        if p_of >= precio_minimo and disponible > 0:
-            if mejor_oferta is None or p_of < mejor_oferta:
-                mejor_oferta = p_of
-                mejor_lista = p_li if p_li > 0 else p_of
-                s_id = str(s.get("sellerId") or "1").strip()
-                s_name = str(s.get("sellerName") or retailer_nombre).strip()
-                if s_id == "1" or s_name.lower() in ["exito", "éxito", "jumbo", "jumbo colombia"]:
-                    tipo_vendedor = 'Directo (1P)'
-                    vendedor_nombre = retailer_nombre
-                else:
-                    tipo_vendedor = 'Marketplace (3P)'
-                    vendedor_nombre = s_name
+        s_id = str(s.get("sellerId") or "1").strip()
+        s_name = str(s.get("sellerName") or retailer_nombre).strip()
+        es_1p = (s_id == "1") or any(k in s_name.lower() for k in ["exito", "éxito", "jumbo", "cencosud"])
 
-    return mejor_oferta, mejor_lista, tipo_vendedor, vendedor_nombre
+        cand = (
+            p_of,
+            p_li if p_li > 0 else p_of,
+            'Directo (1P)' if es_1p else 'Marketplace (3P)',
+            retailer_nombre if es_1p else s_name
+        )
+        if es_1p:
+            if oferta_1p is None or p_of < oferta_1p[0]:
+                oferta_1p = cand
+        else:
+            if oferta_3p is None or p_of < oferta_3p[0]:
+                oferta_3p = cand
+
+    resultados = []
+    if oferta_1p:
+        resultados.append(oferta_1p)
+    if oferta_3p:
+        resultados.append(oferta_3p)
+    return resultados
 
 
 def df_a_records_limpios(df):
@@ -162,8 +173,12 @@ def df_a_records_limpios(df):
 
 def scrape_jumbo():
     items_out = []
-    seen_skus = set()
-    queries = ['consola', 'ps5', 'xbox', 'nintendo switch', 'monitor gamer', 'audifonos gamer', 'control ps5', 'control xbox', 'base de carga ps5']
+    seen_keys = set()
+    queries = [
+        'consola', 'playstation', 'playstation 5', 'ps5', 'xbox',
+        'nintendo switch', 'monitor gamer', 'audifonos gamer',
+        'control ps5', 'control xbox', 'base de carga ps5'
+    ]
     for query in queries:
         for start in range(0, 150, 50):
             url = f"https://www.jumbocolombia.com/api/catalog_system/pub/products/search/{query.replace(' ', '%20')}?_from={start}&_to={start+49}"
@@ -184,11 +199,12 @@ def scrape_jumbo():
                         continue
                     cap = extraer_capacidad_gaming(titulo, subcat)
                     for item in p.get('items', []):
-                        p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get('sellers', []), 'Jumbo', PRECIO_MINIMO)
-                        if p_of:
-                            sku_val = limpiar_sku(item.get('itemId') or p.get('productReference') or p.get('productId'))
-                            if sku_val and sku_val not in seen_skus:
-                                seen_skus.add(sku_val)
+                        ofertas = obtener_ofertas_vtex(item.get('sellers', []), 'Jumbo', PRECIO_MINIMO)
+                        sku_val = limpiar_sku(item.get('itemId') or p.get('productReference') or p.get('productId'))
+                        for p_of, p_li, tipo_v, vend_nom in ofertas:
+                            key = (sku_val, tipo_v)
+                            if sku_val and key not in seen_keys:
+                                seen_keys.add(key)
                                 items_out.append({
                                     'fecha': FECHA_HOY,
                                     'retailer': 'Jumbo',
@@ -213,9 +229,9 @@ def scrape_jumbo():
 
 def scrape_exito():
     items_out = []
-    seen_skus = set()
+    seen_keys = set()
 
-    session = requests.Session(impersonate="chrome")
+    session = requests.Session(impersonate="chrome124")
     exito_headers = {
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
@@ -237,7 +253,9 @@ def scrape_exito():
     base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
         ("consola videojuegos", 4),
+        ("playstation", 3),
         ("playstation 5", 3),
+        ("ps5", 3),
         ("xbox series", 3),
         ("nintendo switch", 3),
         ("monitor gamer", 5),
@@ -278,11 +296,12 @@ def scrape_exito():
                         continue
                     cap = extraer_capacidad_gaming(titulo, subcat)
                     for item in p.get("items", []):
-                        p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito", PRECIO_MINIMO)
-                        if p_of:
-                            sku_val = limpiar_sku(item.get("itemId") or p.get("productReference") or p.get("productId"))
-                            if sku_val and sku_val not in seen_skus:
-                                seen_skus.add(sku_val)
+                        ofertas = obtener_ofertas_vtex(item.get("sellers", []), "Exito", PRECIO_MINIMO)
+                        sku_val = limpiar_sku(item.get("itemId") or p.get("productReference") or p.get("productId"))
+                        for p_of, p_li, tipo_v, vend_nom in ofertas:
+                            key = (sku_val, tipo_v)
+                            if sku_val and key not in seen_keys:
+                                seen_keys.add(key)
                                 items_out.append({
                                     "fecha": FECHA_HOY,
                                     "retailer": "Exito",
@@ -324,6 +343,7 @@ def scrape_alkosto():
     payload = {
         "requests": [
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=consola&hitsPerPage=100"},
+            {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=playstation&hitsPerPage=80"},
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=monitor gamer&hitsPerPage=100"},
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=diadema gamer&hitsPerPage=100"},
             {"indexName": "alkostoIndexAlgoliaPRD", "params": "query=control ps5 xbox&hitsPerPage=100"},
@@ -374,6 +394,7 @@ def scrape_falabella():
     seen_skus = set()
     queries = [
         ('consola+videojuegos', 6),
+        ('playstation+5', 4),
         ('monitor+gamer', 6),
         ('audifonos+gamer', 6),
         ('control+ps5', 4),
@@ -452,7 +473,7 @@ def main():
         ('Falabella', scrape_falabella)
     ]:
         res = fn()
-        print(f"{nombre}: {len(res)} productos Gaming extraídos")
+        print(f"{nombre}: {len(res)} ofertas Gaming extraídas")
         if res:
             print(f"   Ejemplo -> {res[0]['marca']} | {res[0]['tecnologia']} | {res[0]['tipo_vendedor']} | ${res[0]['precio_oferta']:,}")
         datos_hoy.extend(res)
@@ -462,7 +483,7 @@ def main():
         print("No se extrajeron registros Gaming hoy.")
         return
 
-    df_hoy = pd.DataFrame(datos_hoy).drop_duplicates(subset=['fecha', 'retailer', 'sku'])
+    df_hoy = pd.DataFrame(datos_hoy).drop_duplicates(subset=['fecha', 'retailer', 'sku', 'tipo_vendedor'])
 
     archivo_csv = 'historico_gaming.csv'
     if os.path.exists(archivo_csv):
@@ -487,8 +508,8 @@ def main():
 
     df_total.to_csv(archivo_csv, index=False, encoding='utf-8-sig')
 
-    df_hoy_dashboard = df_total[df_total['fecha'] == FECHA_HOY].drop_duplicates(subset=['retailer', 'sku'])
-    print(f"\nCSV histórico GAMING guardado: {len(df_total)} registros totales ({len(df_hoy_dashboard)} hoy).")
+    df_hoy_dashboard = df_total[df_total['fecha'] == FECHA_HOY].drop_duplicates(subset=['retailer', 'sku', 'tipo_vendedor'])
+    print(f"\nCSV histórico GAMING guardado: {len(df_total)} registros totales ({len(df_hoy_dashboard)} ofertas hoy).")
 
     export_json = {
         'categoria': 'GAMING',
