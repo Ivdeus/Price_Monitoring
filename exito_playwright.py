@@ -23,7 +23,8 @@ def _build_playwright_proxy(proxy_url: str):
 def scrape_exito_playwright(queries, label="Exito", max_pages=1, page_size=50):
     """
     Extrae items crudos de la API VTEX de Exito usando un navegador Chromium real
-    (Playwright) para resolver el reto JS de Cloudflare y reutilizar cf_clearance.
+    (Playwright) con page.goto() para resolver cualquier reto JS de Cloudflare
+    en la ruta de la API.
 
     Acepta `queries` como lista de strings o lista de tuplas (termino, max_pags).
     """
@@ -65,7 +66,7 @@ def scrape_exito_playwright(queries, label="Exito", max_pages=1, page_size=50):
         except Exception as e:
             print(f"[{label}] Aviso warm-up Playwright: {e}")
 
-        # 2. Consultar la API VTEX desde dentro del mismo navegador
+        # 2. Consultar la API VTEX navegando directamente con page.goto()
         for entry in queries:
             if isinstance(entry, (tuple, list)):
                 q, q_max_pages = entry[0], int(entry[1])
@@ -80,22 +81,23 @@ def scrape_exito_playwright(queries, label="Exito", max_pages=1, page_size=50):
                     f"?ft={quote(q)}&_from={_from}&_to={_to}"
                 )
                 try:
-                    resp = page.evaluate(
-                        """async (url) => {
-                            const r = await fetch(url, { credentials: 'include' });
-                            const text = await r.text();
-                            return { status: r.status, text };
-                        }""",
-                        api_url,
-                    )
-                    status = resp.get("status")
+                    resp = page.goto(api_url, wait_until="domcontentloaded", timeout=35000)
+                    page.wait_for_timeout(1500)
+
+                    if "just a moment" in (page.title() or "").lower():
+                        print(f"[{label}] Reto Cloudflare en {q} p.{pg}, esperando 8s...")
+                        page.wait_for_timeout(8000)
+
+                    status = resp.status if resp else None
+                    raw_text = page.evaluate("() => document.body.innerText")
+
                     if status == 416:
                         break
                     if status not in (200, 206):
                         print(f"[{label}] {q} p.{pg} -> HTTP {status}")
                         break
 
-                    items = json.loads(resp["text"])
+                    items = json.loads(raw_text)
                     if not isinstance(items, list) or not items:
                         print(f"[{label}] {q} p.{pg} -> 0 crudos")
                         break
