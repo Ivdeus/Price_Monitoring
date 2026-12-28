@@ -1,7 +1,7 @@
 {
   "categoria": "PERSONAL_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-28 16:49",
+  "ultima_actualizacion": "2026-12-28 17:34",
   "fecha_corte": "2026-12-28",
   "precios_hoy": [
     {
@@ -7898,28 +7898,28 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Unimarc",
-      "sku": 3026357,
+      "sku": "3026357",
       "nombre": "Pulidor de Uñas Electrico Portatil Con Accesorios",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 66900.0,
-      "precio_oferta": 66900.0
+      "precio_lista": 66900,
+      "precio_oferta": 66900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Unimarc",
-      "sku": 3026360,
+      "sku": "3026360",
       "nombre": "Pulidor de Uñas Drill para Bebe Niño",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 46900.0,
-      "precio_oferta": 46900.0
+      "precio_lista": 46900,
+      "precio_oferta": 46900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -8938,15 +8938,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Dyson",
-      "sku": 3077877,
+      "sku": "3077877",
       "nombre": "Plancha para Cabello Rosa Cerámico Airstrait Dyson Profesional",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 2379900.0,
-      "precio_oferta": 2379900.0
+      "precio_lista": 2379900,
+      "precio_oferta": 2379900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -9458,15 +9458,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Unimarc",
-      "sku": 3110770,
+      "sku": "3110770",
       "nombre": "Pulidor de Uñas Drill con Pedal Set X 4 Unidades",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 764900.0,
-      "precio_oferta": 764900.0
+      "precio_lista": 764900,
+      "precio_oferta": 764900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -10823,15 +10823,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Turbox",
-      "sku": 625745,
+      "sku": "625745",
       "nombre": "Secador Semiprofesional Nt- Satory 3000w",
-      "capacidad": 3000.0,
+      "capacidad": 3000,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 169900.0,
-      "precio_oferta": 149900.0
+      "precio_lista": 169900,
+      "precio_oferta": 149900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -11772,15 +11772,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Gonka",
-      "sku": 665691,
+      "sku": "665691",
       "nombre": "Maquina Patillera Profesional Chevalier Gonka",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 149900.0,
-      "precio_oferta": 134900.0
+      "precio_lista": 149900,
+      "precio_oferta": 134900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -12123,15 +12123,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Htc",
-      "sku": 694896,
+      "sku": "694896",
       "nombre": "Máquina Cortadora De Pelo Inalámbrica Htc At-119",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 57900.0,
-      "precio_oferta": 57900.0
+      "precio_lista": 57900,
+      "precio_oferta": 57900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -13020,15 +13020,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Turbox",
-      "sku": 705166,
+      "sku": "705166",
       "nombre": "Cuchilla de Repuesto Microdentada Dorada Turbox",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 64900.0,
-      "precio_oferta": 59900.0
+      "precio_lista": 64900,
+      "precio_oferta": 59900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -13072,15 +13072,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Turbox",
-      "sku": 705176,
+      "sku": "705176",
       "nombre": "Cuchilla de Repuesto Microdentada Turbox",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 64900.0,
-      "precio_oferta": 59900.0
+      "precio_lista": 64900,
+      "precio_oferta": 59900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -13254,15 +13254,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Turbox",
-      "sku": 705197,
+      "sku": "705197",
       "nombre": "Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Ocean",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado Personal",
-      "precio_lista": 54900.0,
-      "precio_oferta": 49900.0
+      "precio_lista": 54900,
+      "precio_oferta": 49900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -21126,6 +21126,19 @@
       "tecnologia": "Cuidado Personal",
       "precio_lista": 66900,
       "precio_oferta": 66900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "52 Bits",
+      "sku": "744261",
+      "nombre": "Secador de Cabello Nova Negro Set X 3 Unidades",
+      "capacidad": 1,
+      "tecnologia": "Cuidado Personal",
+      "precio_lista": 123900,
+      "precio_oferta": 123900,
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Homecenter"
     }

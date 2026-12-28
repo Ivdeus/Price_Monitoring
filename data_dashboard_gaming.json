@@ -1,7 +1,7 @@
 {
   "categoria": "GAMING",
   "unidad": "u",
-  "ultima_actualizacion": "2026-12-28 16:51",
+  "ultima_actualizacion": "2026-12-28 17:35",
   "fecha_corte": "2026-12-28",
   "precios_hoy": [
     {
@@ -6364,15 +6364,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Kimitimi",
       "sku": "3064648",
       "nombre": "Botella Infantil Aislada con Pitillo Diseño Consola",
       "capacidad": 1,
       "tecnologia": "Consolas",
       "precio_lista": 169900,
-      "precio_oferta": 169900
+      "precio_oferta": 169900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -15239,6 +15239,19 @@
       "tecnologia": "Estaciones de Carga",
       "precio_lista": 139900,
       "precio_oferta": 79900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Unimarc",
+      "sku": "3020874",
+      "nombre": "Audífonos Gaming con Sonido Hifi",
+      "capacidad": 1,
+      "tecnologia": "Audífonos",
+      "precio_lista": 105900,
+      "precio_oferta": 84900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     }
   ],
   "historico": [

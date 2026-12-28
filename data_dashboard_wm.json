@@ -1,7 +1,7 @@
 {
   "categoria": "WM",
   "unidad": "kg",
-  "ultima_actualizacion": "2026-12-28 16:46",
+  "ultima_actualizacion": "2026-12-28 17:31",
   "fecha_corte": "2026-12-28",
   "precios_hoy": [
     {
@@ -1384,14 +1384,13 @@
       "marca": "HACEB",
       "sku": "1510431",
       "nombre": "Lavadora Haceb 18 kg LA18EVI16B-CC1HW negro",
-      "capacidad": 18.0,
+      "kg": 18,
+      "capacidad": 18,
       "tecnologia": "Carga Superior",
-      "precio_lista": 2288900.0,
-      "precio_oferta": 1729900.0,
+      "precio_lista": 2288900,
+      "precio_oferta": 1729900,
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "CENCOSUD COLOMBIA S.A.",
-      "kg": 18.0,
-      "carga": "Carga Superior"
+      "vendedor": "CENCOSUD COLOMBIA S.A."
     },
     {
       "fecha": "2026-12-28",
@@ -5979,14 +5978,13 @@
       "marca": "LG",
       "sku": "3038985",
       "nombre": "Secadora Lg Gas Natural 22 kg Df22bfxs6bk",
-      "capacidad": 22.0,
+      "kg": 22,
+      "capacidad": 22,
       "tecnologia": "Secadora",
-      "precio_lista": 5994900.0,
-      "precio_oferta": 2879900.0,
+      "precio_lista": 5994900,
+      "precio_oferta": 2879900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 22.0,
-      "carga": "Secadora"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -6793,14 +6791,13 @@
       "marca": "Challenger",
       "sku": "3137947",
       "nombre": "Lavadora Challenger Semiautomática 7 kg Carga Superior Tecnología Convencional,con Filtro Atrapa Pelusas y Doble Motor Cw 4707 Blsa L3",
-      "capacidad": 7.0,
+      "kg": 7,
+      "capacidad": 7,
       "tecnologia": "Semiautomática",
-      "precio_lista": 509900.0,
-      "precio_oferta": 509900.0,
+      "precio_lista": 509900,
+      "precio_oferta": 509900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 7.0,
-      "carga": "Semiautomática"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -7861,14 +7858,13 @@
       "marca": "Induham",
       "sku": "746592",
       "nombre": "Lavadora Semiautomática Blanca Doble Tina 7 Kgs Induham110V",
-      "capacidad": 1.0,
+      "kg": 1,
+      "capacidad": 1,
       "tecnologia": "Semiautomática",
-      "precio_lista": 684900.0,
-      "precio_oferta": 684900.0,
+      "precio_lista": 684900,
+      "precio_oferta": 684900,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 1.0,
-      "carga": "Semiautomática"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -8171,14 +8167,13 @@
       "marca": "Generica",
       "sku": "CA3362",
       "nombre": "Combo Nevera Mabe No Frost 313 Litros Platinum RMA313FXCT + Lavadora Mabe Carga Superior Automática 16 Diamond Gray",
-      "capacidad": 1.0,
+      "kg": 1,
+      "capacidad": 1,
       "tecnologia": "Carga Superior",
-      "precio_lista": 4097800.0,
-      "precio_oferta": 4097800.0,
+      "precio_lista": 4097800,
+      "precio_oferta": 4097800,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 1.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -8186,14 +8181,13 @@
       "marca": "Generica",
       "sku": "CA3363",
       "nombre": "Combo Nevera Mabe No Frost 470 Litros Black Mabe Panel Digital- Rmp470zcc + Lavadora Mabe Carga Superior Automática 20 kg Diamond Gray  Lma0220wdgab0",
-      "capacidad": 20.0,
+      "kg": 20,
+      "capacidad": 20,
       "tecnologia": "Carga Superior",
-      "precio_lista": 5917800.0,
-      "precio_oferta": 5917800.0,
+      "precio_lista": 5917800,
+      "precio_oferta": 5917800,
       "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
-      "kg": 20.0,
-      "carga": "Carga Superior"
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -17746,6 +17740,20 @@
       "vendedor": "Homecenter",
       "kg": 20.0,
       "carga": "Torre / Centro Lavado"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "3071228",
+      "nombre": "Congelador Horizontal Inverter EFH20S3C5AW 197 Litros Blanco Electrolux",
+      "kg": 1,
+      "capacidad": 1,
+      "tecnologia": "Carga Superior",
+      "precio_lista": 1299900,
+      "precio_oferta": 1079900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     }
   ],
   "historico": [

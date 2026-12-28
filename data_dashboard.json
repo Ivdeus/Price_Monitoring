@@ -1,7 +1,7 @@
 {
   "categoria": "REF",
   "unidad": "L",
-  "ultima_actualizacion": "2026-12-28 16:46",
+  "ultima_actualizacion": "2026-12-28 17:30",
   "fecha_corte": "2026-12-28",
   "precios_hoy": [
     {
@@ -9519,6 +9519,7 @@
       "sku": "3033701",
       "nombre": "Nevecón Side By Side Panel Digital 595 Litros Mabe  White Glass Msl631lklsg0",
       "litros": 595,
+      "capacidad": 595,
       "tecnologia": "Nevecón",
       "precio_lista": 4521900,
       "precio_oferta": 3449900,
@@ -9546,6 +9547,7 @@
       "sku": "3034155",
       "nombre": "Nevera Indurama Ri-6357 Cr 315 Litros Gris",
       "litros": 315,
+      "capacidad": 315,
       "tecnologia": "Convencional",
       "precio_lista": 3749900,
       "precio_oferta": 3749900,
@@ -10048,6 +10050,7 @@
       "sku": "3075104",
       "nombre": "Granizadora Frosty Pro 2 tanques X12 litros",
       "litros": 1,
+      "capacidad": 1,
       "tecnologia": "Convencional",
       "precio_lista": 7139900,
       "precio_oferta": 4669900,
@@ -11025,6 +11028,7 @@
       "sku": "637903",
       "nombre": "Nevecón Side by Side 519 Lts Multi Air Flow GS51BPP Gris Plateado",
       "litros": 519,
+      "capacidad": 519,
       "tecnologia": "Nevecón",
       "precio_lista": 6799900,
       "precio_oferta": 3059900,
@@ -11806,6 +11810,7 @@
       "sku": "789893",
       "nombre": "Nevera No Frost 294 Litros Electrolux bottom freezer Inverter- Inteligencia Artificial",
       "litros": 294,
+      "capacidad": 294,
       "tecnologia": "No Frost",
       "precio_lista": 2899900,
       "precio_oferta": 1869900,
@@ -12252,6 +12257,7 @@
       "sku": "CA3370",
       "nombre": "Combo Lavadora Mabe Carga Superior Automática 11 kg Diamond Gray Lma1120wdgab0  + Nevera Mabe No Frost 247 Litros Brutos Grafito  Rma247fxcg",
       "litros": 247,
+      "capacidad": 247,
       "tecnologia": "No Frost",
       "precio_lista": 3605800,
       "precio_oferta": 3605800,
@@ -23165,6 +23171,20 @@
       "precio_oferta": 2119900,
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Fantasia Electronica"
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Homecenter",
+      "marca": "Electrolux",
+      "sku": "3071228",
+      "nombre": "Congelador Horizontal Inverter EFH20S3C5AW 197 Litros Blanco Electrolux",
+      "litros": 197,
+      "capacidad": 197,
+      "tecnologia": "No Frost",
+      "precio_lista": 1299900,
+      "precio_oferta": 1079900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     }
   ],
   "historico": [

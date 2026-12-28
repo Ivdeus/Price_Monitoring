@@ -1,7 +1,7 @@
 {
   "categoria": "HOME_CARE",
   "unidad": "unit",
-  "ultima_actualizacion": "2026-12-28 16:47",
+  "ultima_actualizacion": "2026-12-28 17:32",
   "fecha_corte": "2026-12-28",
   "precios_hoy": [
     {
@@ -4557,15 +4557,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Ecovacs",
       "sku": "3061829",
       "nombre": "Aspiradora Robot con Succión Alta y Limpieza Automática en Color Negro",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 4119900.0,
-      "precio_oferta": 4119900.0
+      "precio_lista": 4119900,
+      "precio_oferta": 4119900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -4752,15 +4752,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Shark",
       "sku": "3076885",
       "nombre": "Aspiradora de Mano Inalámbrica Negro Shark Ch951",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 399900.0,
-      "precio_oferta": 289900.0
+      "precio_lista": 399900,
+      "precio_oferta": 289900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -5181,15 +5181,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Shark",
       "sku": "3091820",
       "nombre": "Aspiradora Shark PowerPro Flex Pet Plus Inalámbrica HiperVelocidad MultiFLEX FloorDetect HEPA 99.97% 50 min FurFins LED",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 2169900.0,
-      "precio_oferta": 2169900.0
+      "precio_lista": 2169900,
+      "precio_oferta": 2169900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -5415,15 +5415,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Buty Bulu",
       "sku": "3092666",
       "nombre": "Aspiradora BUTY BULU De Mano Inalámbrica 150W 30 KPa 5 Capas Filtración 99.97% Depósito 1.5L Filtros Lavables 40 min",
-      "capacidad": 150.0,
+      "capacidad": 150,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 499900.0,
-      "precio_oferta": 499900.0
+      "precio_lista": 499900,
+      "precio_oferta": 499900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -5467,15 +5467,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Gtech",
       "sku": "3092703",
       "nombre": "Aspiradora Gtech AirRAM MK2 Inalámbrica 22V Tecnología AirLOC 3.18 kg 40 min Sin Bolsa Indicador LED 4 Etapas",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 1679900.0,
-      "precio_oferta": 1679900.0
+      "precio_lista": 1679900,
+      "precio_oferta": 1679900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -5571,15 +5571,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Ultenic",
       "sku": "3092902",
       "nombre": "Aspiradora Ultenic Vertical Inalámbrica 650W 55kPa 80 Min Varilla Plegable 3/7 Multiciclón Vaso 1,8L 260m²",
-      "capacidad": 650.0,
+      "capacidad": 650,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 889900.0,
-      "precio_oferta": 889900.0
+      "precio_lista": 889900,
+      "precio_oferta": 889900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -6624,15 +6624,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "BON AUGURE",
       "sku": "3108478",
       "nombre": "Mesa de Centro Diseño Acanalado Bon Augure Gris 110.00 x 42.80 x 54.99 cm",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 1209900.0,
-      "precio_oferta": 1209900.0
+      "precio_lista": 1209900,
+      "precio_oferta": 1209900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -6884,15 +6884,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Master Herramientas",
       "sku": "3122848",
       "nombre": "Hidrolavadora Eléctrica con Jabonera 2500 PSI 6 L/min Master Herramientas",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 789900.0,
-      "precio_oferta": 789900.0
+      "precio_lista": 789900,
+      "precio_oferta": 789900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -6910,15 +6910,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Master Herramientas",
       "sku": "3122856",
       "nombre": "Hidrolavadora Eléctrica con Jabonera 2000 PSI 5.6 L/min Master Herramientas",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 589900.0,
-      "precio_oferta": 589900.0
+      "precio_lista": 589900,
+      "precio_oferta": 589900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -7001,15 +7001,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Polywood",
       "sku": "3124278",
       "nombre": "Aspiradora Evonet Robótica 1800 Pa con Wifi y Autocarga WFLYF950",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 1339900.0,
-      "precio_oferta": 1339900.0
+      "precio_lista": 1339900,
+      "precio_oferta": 1339900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -7937,15 +7937,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Karcher",
       "sku": "364418",
       "nombre": "Lanza Pulverizadora Variable Para Hidrolavadora K2-K5",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 89900.0,
-      "precio_oferta": 89900.0
+      "precio_lista": 89900,
+      "precio_oferta": 89900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -8171,15 +8171,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "DAPAC",
       "sku": "441199",
       "nombre": "Filtro Cartucho Aspiradora Hidrodapac 1 Pieza",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 79900.0,
-      "precio_oferta": 79900.0
+      "precio_lista": 79900,
+      "precio_oferta": 79900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -8613,15 +8613,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Truper",
       "sku": "557267",
       "nombre": "Aspiradora y Sopladora de 5 Galones Para Sólidos y Líquidos",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 543900.0,
-      "precio_oferta": 543900.0
+      "precio_lista": 543900,
+      "precio_oferta": 543900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -8873,15 +8873,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "VACMASTER",
       "sku": "577463",
       "nombre": "Retenedor para Filtro Cartucho Estandar",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 69900.0,
-      "precio_oferta": 69900.0
+      "precio_lista": 69900,
+      "precio_oferta": 69900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -9276,15 +9276,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Bissell",
       "sku": "579858",
       "nombre": "Aspiradora Vertical Bissell 1020 W para Pelo de Mascotas",
-      "capacidad": 1020.0,
+      "capacidad": 1020,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 1699900.0,
-      "precio_oferta": 1699900.0
+      "precio_lista": 1699900,
+      "precio_oferta": 1699900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -9575,15 +9575,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "FORNEY INDUSTRIES",
       "sku": "591683",
       "nombre": "Pistola Rociadora de 0.95 cm Rosca H Npt X 0.63 cm Rosca H Npt",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 179900.0,
-      "precio_oferta": 179900.0
+      "precio_lista": 179900,
+      "precio_oferta": 179900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -10875,15 +10875,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Eureka",
       "sku": "702022",
       "nombre": "Aspiradora Eureka Whirlwind Compacta con Gran Potencia para Todo Tipo de Piso",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 579900.0,
-      "precio_oferta": 579900.0
+      "precio_lista": 579900,
+      "precio_oferta": 579900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -11811,15 +11811,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Tecnovap",
       "sku": "773910",
       "nombre": "Pad Diamantado Estándar Rojo 9\" 1# - 230 Mm",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 92900.0,
-      "precio_oferta": 92900.0
+      "precio_lista": 92900,
+      "precio_oferta": 92900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
@@ -12617,15 +12617,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter",
       "marca": "Autostyle",
       "sku": "904813",
       "nombre": "Aspiradora Inalámbrica Recargable 50 W Autostyle",
-      "capacidad": 1.0,
+      "capacidad": 1,
       "tecnologia": "Cuidado del Hogar",
-      "precio_lista": 149900.0,
-      "precio_oferta": 119900.0
+      "precio_lista": 149900,
+      "precio_oferta": 119900,
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter"
     },
     {
       "fecha": "2026-12-28",
