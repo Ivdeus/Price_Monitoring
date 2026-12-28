@@ -129,7 +129,6 @@ def extraer_litros_vtex(producto_dict, titulo):
         val_d = extraer_litros(desc)
         if val_d:
             return val_d
-    # En lugar de descartar el producto, devolvemos None para que el caller use 1 si quiere incluirlo
     return None
 
 
@@ -167,10 +166,6 @@ def clasificar_tecnologia(titulo, litros=None):
 
 
 def obtener_ofertas_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MINIMO):
-    """
-    Devuelve la mejor oferta 1P (si existe) y la mejor oferta 3P (si existe).
-    No descarta productos con Price válido aunque AvailableQuantity venga en 0 en el primer nodo.
-    """
     oferta_1p = None
     oferta_3p = None
 
@@ -206,9 +201,6 @@ def obtener_ofertas_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MINIMO):
     return resultados
 
 
-# ---------------------------------------------------------
-# 1. JUMBO COLOMBIA (VTEX Legacy API)
-# ---------------------------------------------------------
 def scrape_jumbo():
     items_out = []
     seen_keys = set()
@@ -264,14 +256,16 @@ def scrape_jumbo():
     return items_out
 
 
-# ---------------------------------------------------------
-# 2. ÉXITO (Búsqueda VTEX ?ft= amplia + por marca)
-# ---------------------------------------------------------
 def scrape_exito():
     items_out = []
     seen_keys = set()
 
-    session = requests.Session(impersonate="chrome")
+    proxy_url = os.environ.get("EXITO_PROXY_URL", "").strip()
+    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
+    if proxies:
+        print("[Exito REF] Usando proxy residencial rotativo (EXITO_PROXY_URL)")
+
+    session = requests.Session(impersonate="chrome124", proxies=proxies)
     exito_headers = {
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
@@ -374,9 +368,6 @@ def scrape_exito():
     return items_out
 
 
-# ---------------------------------------------------------
-# 3. ALKOSTO (Algolia Direct Index)
-# ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
     seen_skus = set()
@@ -435,9 +426,6 @@ def scrape_alkosto():
     return items_out
 
 
-# ---------------------------------------------------------
-# 4. FALABELLA COLOMBIA (__NEXT_DATA__ JSON Extraction)
-# ---------------------------------------------------------
 def scrape_falabella():
     items_out = []
     seen_skus = set()
