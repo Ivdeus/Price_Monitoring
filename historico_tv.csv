@@ -165,8 +165,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Alkosto,LG,98806096819302,"TV Reacondicionado LG 55"" Pulgadas 139 Cm 55LX7BPSA 4K-UHD QNED Mini LED Smart TV Reacondicionado WebOS Gallery TV con IA",55,Mini LED / QNED,1844990,1844990,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,98806096839263,"TV Reacondicionado LG 50"" Pulgadas 127 Cm 50NU800BPSC NANO 4K-UHD LED Smart TV WebOS con IA",50,4K UHD,1279990,1279990,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,98806096839270,"TV reacondicionado LG 43"" Pulgadas 109 Cm 43NU800BPSC NANO 4K-UHD LED Smart TV WebOS con IA",43,4K UHD,1109990,1109990,Directo (1P),Alkosto
-2026-12-28,Alkosto,Samsung,98806097953401,"TV reacondicionado SAMSUNG 70"" Pulgadas 177,8 cm 70U8500H 4K-UHD LED Crystal Smart TV con IA",70,4K UHD,2109990,2109990,Directo (1P),Alkosto
-2026-12-28,Alkosto,Samsung,98806097978305,"TV Reacondicionado SAMSUNG 58"" Pulgadas 147,32 cm 58U8000H 4K-UHD LED Crystal Smart TV con IA",58,4K UHD,1529990,1529990,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,98806097978336,"TV reacondicionado SAMSUNG 65"" Pulgadas 165,1 cm 65U8000H 4K-UHD LED Crystal Smart TV con IA",65,4K UHD,1859990,1859990,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,98806099056469,"TV reacondicionado SAMSUNG 48"" Pulgadas 121,92 cm 48S90H 4K-UHD OLED Smart TV con IA",48,OLED,2909990,2909990,Directo (1P),Alkosto
 2026-12-28,Easy,MODUOFI,1042863,"Mesa para Televisor Azhar 42"" ModuOfi",42,HD / FHD,359990,359990,Marketplace (3P),CENCOSUD COLOMBIA S.A.
@@ -230,6 +228,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Easy,SAMSUNG,1274884539,Televisor Samsung 85'' Pulgadas Mini LED 4K Smart TV UN85M75HAKXZL,85,Mini LED / QNED,9999900,5399900,Marketplace (3P),Supermercados Jumbo
 2026-12-28,Easy,CHALLENGER,1274884540,"Televisor Challenger 65"" Pulgadas QLED 65TG380 BT T2",65,QLED,2999900,2999900,Marketplace (3P),Supermercados Jumbo
 2026-12-28,Easy,SAMSUNG,1274884541,Televisor Samsung 65'' Pulgadas Neo QLED Smart TV QN65QN70HAKXZL,65,Mini LED / QNED,7839900,3999900,Marketplace (3P),Supermercados Jumbo
+2026-12-28,Easy,LG,1274884543,"Televisor LG 83"" pulgadas 4K Ultra HD OLED OLED83W6PSA",83,OLED,29999900,19999900,Marketplace (3P),Supermercados Jumbo
 2026-12-28,Easy,LG,1274884607,Smart TV Qned 4K UHD Miniled 55 Pulgadas LG 55QNED74BSA,55,Mini LED / QNED,3699900,1849900,Marketplace (3P),Supermercados Jumbo
 2026-12-28,Easy,LG,1274884610,Smart TV Oled 4K UHD 4K 55 Pulgadas  LG OLED55C6PSA,55,OLED,9999900,5999900,Marketplace (3P),Supermercados Jumbo
 2026-12-28,Easy,LG,1274884611,Smart TV Miniled UHD Micro RGB evo AI 4K 65 Pulgadas LG 65MRGB85BSC,65,Mini LED / QNED,7899900,4499900,Marketplace (3P),Supermercados Jumbo
@@ -774,7 +773,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,LG,144652199,Televisor 40 Pulgadas UHD 4K Smart Negro Pantalla DLED,40,4K UHD,1800000,999900,Marketplace (3P),Isi Shop
 2026-12-28,Falabella,LG,144699426,Televisor - 32 pulgadas 32S5K FHD QLED Smart TV Google,32,QLED,1035900,714900,Marketplace (3P),K-tienda
 2026-12-28,Falabella,LG,144847266,Tv 55 pulgadas 4k Uhd Smart Tv Ai Thinq 55ut8050ps,55,4K UHD,2684900,1654900,Marketplace (3P),Homecenter
-2026-12-28,Falabella,Samsung,145010007,Televisor Smart 75 Pulgadas Crystal 4K U8000F (2025),75,4K UHD,6200000,3389990,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,TCL,145114758,Televisor iFFALCON 75 4K Smart TV LED 75U65 Google TV,75,4K UHD,3829900,3369800,Marketplace (3P),Electroferia De La Carrera 13 Sas
 2026-12-28,Falabella,LG,145134977,Televisor MiniQLed 55 pulgadas 4K Smart tv HYLED5530QMG,55,QLED,2729900,1669900,Marketplace (3P),Hyundai Electronics
 2026-12-28,Falabella,LG,145252022,"Tv Gl 55"" 4k Uhd Led Smart Tv Ai Thing 55ut801",55,4K UHD,2684900,1654900,Marketplace (3P),Homecenter
@@ -804,6 +802,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Samsung,150050137,Televisor 70 Pulgadas Cristal 4K Vision AI Smart TV 2025 UN70U8000FK,70,4K UHD,4500000,2849500,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,Samsung,150663313,Televisor 32 Pulgadas LED Smart TV HD UN32H5000FKXZL,32,HD / FHD,1200000,743990,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,Indurama,150967516,Smart TV QLED 58” IND-58UQE11 - 4K UHD Google TV,58,QLED,2379900,1479900,Marketplace (3P),Fantasia Electronica
+2026-12-28,Falabella,Indurama,150969858,Smart TV QLED 65” 4K UHD Google TV,65,QLED,3359900,1949900,Marketplace (3P),Fantasia Electronica
 2026-12-28,Falabella,Indurama,150970527,Smart TV 75” 4K UHD -Google TV-Dolby Audio,75,4K UHD,4619900,2699900,Marketplace (3P),Fantasia Electronica
 2026-12-28,Falabella,Challenger,151050753,Televisor 65 QLED Smart TV 65KG290 Google TV,65,QLED,3519900,2379800,Marketplace (3P),Electroferia De La Carrera 13 Sas
 2026-12-28,Falabella,Challenger,151050755,Televisor 58 QLED Smart TV 58KG290 Google TV,58,QLED,2539900,1868800,Marketplace (3P),Electroferia De La Carrera 13 Sas
@@ -1037,6 +1036,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,LG,73261428,Televisor |  75 Pulgadas |  QLED 4K Dolby Vision | 75Q6QV,75,QLED,6699900,2899900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73261429,Televisor | 85 Pulgadas |Hi QLED 4K | 85Q6QV,85,QLED,10499900,3929900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73261431,Televisor | 100 pulgadas QLED 4K UHD | 100Q7QG,100,QLED,18599900,7299900,Directo (1P),Falabella
+2026-12-28,Falabella,Samsung,73298020,Televisor | 70 pulgadas Crystal UHD 4K Ultra HD | UN70U8000FKXZL,70,4K UHD,5299900,5299900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73317210,TCL|43 pulgadas| Smart TV | FHD QLED|43S5K,43,QLED,1899900,949900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73317214,TCL|98 pulgadas|4K UHD|QLED|98P8K,98,QLED,16999900,6999900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73336585,Televisor | | 70 Pulgadas | 4K UHD (3.840 x 2.160) | LT-70KM858,70,4K UHD,5299900,2199900,Directo (1P),Falabella

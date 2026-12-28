@@ -2134,7 +2134,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Alkosto,Directo (1P),Alkosto,Nintendo,097855165480,"Audífonos de Diadema LOGITECH G Alámbrica Gaming Blanco para PC, Xbox One|Series X|S, PS4|PS5, Nintendo Switch y Celulares G335",1,Audífonos,259900,259900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Astro,097855172600,Audífonos de Diadema ASTRO Alámbricos Over Ear A10 2da Gaming Multiplataforma Blanco,1,Audífonos,269900,269900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Logitech,097855205575,Audífonos de Diadema  LOGITECH G Inalámbrico Over Ear Gaming G522 LIGHTSPEED  para PC/Consolas/ cancelacion de ruido Bl,1,Audífonos,899900,899900
-2026-12-28,Alkosto,Directo (1P),Alkosto,Logitech,097855207449,Audífonos de Diadema LOGITECH G Inalámbrica Gaming G321 Negro,1,Audífonos,199900,199900
 2026-12-28,Alkosto,Directo (1P),Alkosto,JBL,1200130022197,Audífonos de Diadema JBL Alámbricos Over Ear Gaming Quantum Q250 Negro,1,Audífonos,215900,215900
 2026-12-28,Alkosto,Directo (1P),Alkosto,JBL,1200130036309,Audífonos de Diadema JBL Alámbricos Over Ear Gaming Quantum Q120 Cancelación de Ruido Negro,1,Audífonos,159900,159900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Otra,193268735217,Audífonos de Diadema LEGION H300 Alámbricos Over Ear Gaming  cancelacion de ruido Negro,1,Audífonos,229900,229900
@@ -2242,6 +2241,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Alkosto,Directo (1P),Alkosto,Xbox,840454400564,Control TURTLE BEACH Alambrico para XBOX|PC Rematch Glitch (Verde),1,Controles,189900,189900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Xbox,840454400571,Control TURTLE BEACH Alambrico para XBOX|PC Rematch Fade (Púrpura),1,Controles,189900,189900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Nintendo,840454402254,Control TURTLE BEACH Alambrico Nintendo Switch 2 Afterglow Clear (Transparente),1,Controles,129900,129900
+2026-12-28,Alkosto,Directo (1P),Alkosto,Nintendo,840454402278,Control TURTLE BEACH Alambrico para Nintendo Switch 2 Afterglow Wave (Negro),1,Controles,129900,129900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Nintendo,840454402292,Control TURTLE BEACH Alambrico para Nintendo Switch 2 Afterglow Wave (Gris),1,Controles,129900,129900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Nintendo,840454402308,Control TURTLE BEACH Inalámbrico para Nintendo Switch 2 Afterglow Clear (Transparente),1,Controles,279900,279900
 2026-12-28,Alkosto,Directo (1P),Alkosto,Turtle Beach,840454402568,Audífonos de Diadema TURTLE BEACH Inalámbricos para NSW 2 Stealth 500 (Negro),1,Audífonos,359900,359900
@@ -2820,6 +2820,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Essentia Sas,Neotek,139614270,Audífonos Gaming A60L RGB Súper Bajos y Comodidad Total,1,Audífonos,129900,70900
 2026-12-28,Falabella,Marketplace (3P),Essentia Sas,Neotek,139614305,Headset Gamer A60L con RGB y Bajos Reforzados para Gamers Pro,1,Audífonos,129900,70900
 2026-12-28,Falabella,Marketplace (3P),Essentia Sas,Neotek,139614307,Diadema Gamer A60L RGB Potencia en Sonido y Estilo,1,Audífonos,129900,70900
+2026-12-28,Falabella,Marketplace (3P),Essentia Sas,Neotek,139657497,Audífonos LY806 Sonido Envolvente y Ajuste Perfecto,1,Audífonos,89900,69900
 2026-12-28,Falabella,Marketplace (3P),Essentia Sas,Neotek,139666495,Audífonos Gamer LY806 Sonido Premium y Diseño Elegante,1,Audífonos,89900,69900
 2026-12-28,Falabella,Marketplace (3P),Essentia Sas,Neotek,139666496,Diadema Gamer LY806 Negro Sonido Súper Bajos y Comodidad,1,Audífonos,89900,69900
 2026-12-28,Falabella,Marketplace (3P),Essentia Sas,Neotek,139666506,Diadema Gamer LY806 Comodidad Estilo y Alta Calidad de Sonido,1,Audífonos,89900,69900
@@ -2871,6 +2872,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Rxggames,Xbox,144123803,Control One Series S X Verde Electric Volt,1,Controles,589900,319900
 2026-12-28,Falabella,Marketplace (3P),Ingesoft Mn Sas,AOC,144236372,MONITOR IPS 27” 27G4H GAMING 1920x1080 0.3Ms 200HZ 1.HDM/ 1.DP FHD,1,Monitores,774000,699000
 2026-12-28,Falabella,Marketplace (3P),Silver Shopping,Kz,144294923,Modulo Bluetooth Az09 +audifonos Castor Con Cable,1,Audífonos,223353,196443
+2026-12-28,Falabella,Marketplace (3P),Silver Shopping,Kz,144294927,Modulo Bluetooth Az09 +audifonos Zsn Pro Con Cable,1,Audífonos,245583,199953
+2026-12-28,Falabella,Marketplace (3P),Silver Shopping,Kz,144294931,Modulo Bluetooth Az09 +audifonos Edx Pro Con Cable,1,Audífonos,205803,161343
 2026-12-28,Falabella,Marketplace (3P),Exonica Sas,Xbox,144312710,DIADEMA AUDIFONOS GAMER RGB PROFESIONAL 35MM Y USB XBOX PC PS5,1,Consolas,155940,119953
 2026-12-28,Falabella,Marketplace (3P),Ap Computadores Sas,Primus,144530562,Audífonos Gamer ARCUS300S Inalámbricos Bluetooth,1,Audífonos,169900,169900
 2026-12-28,Falabella,Marketplace (3P),Ap Computadores Sas,Primus,144530792,Audífonos Gamer ARCUS90T,1,Audífonos,149900,149900
@@ -2888,6 +2891,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Fly,145674571,Audífonos Diadema Bluetooth RGB Orejas Gato,1,Audífonos,124900,89900
 2026-12-28,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Fly,145675041,Audífonos Diadema Bluetooth RGB Orejas Gato,1,Audífonos,124900,89900
 2026-12-28,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Fly,145675432,Audífonos Diadema Bluetooth RGB Orejas Gato,1,Audífonos,124900,89900
+2026-12-28,Falabella,Marketplace (3P),Silver Shopping,Kz,145745580,Modulo Bluetooth Az10 + Audifonos Edx Pro Con Cable,1,Audífonos,257283,187083
 2026-12-28,Falabella,Marketplace (3P),Silver Shopping,Kz,145745619,Modulo Bluetooth Az10 + Audifonos Castor Con Cable,1,Audífonos,257283,206973
 2026-12-28,Falabella,Marketplace (3P),Ingesoft Mn Sas,AOC,145802156,MONITOR IPS 215” 22B35HM 1920x1080 1Ms 120HZ HDMI FHD,1,Monitores,328000,315000
 2026-12-28,Falabella,Marketplace (3P),Kmsystems,AOC,145882756,Monitor 24b30h2 24 Ips 120Hz Hfd,1,Monitores,899999,399999
@@ -2925,6 +2929,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Ts Online,LG,150640672,Monitor 27 UltraGear G4 FHD IPS con 144Hz 27G411A,1,Monitores,999900,599900
 2026-12-28,Falabella,Marketplace (3P),Lg Tienda Oficial,LG,150739531,Monitor UltraGear 24” FHD 240Hz 24GS65F-BAWP,1,Monitores,1099900,599900
 2026-12-28,Falabella,Marketplace (3P),Films_storecol,Playstation,150861745,Control Inalambrico Blanco PS5,1,Controles,349999,299999
+2026-12-28,Falabella,Marketplace (3P),High Tech Supply Sas,HP,151330169,"Monitor V24v G5 FHD 23,8",1,Monitores,699900,479900
 2026-12-28,Falabella,Marketplace (3P),Ap Computadores Sas,LG,151387006,Monitor 24U411A-B IPS 24” Full HD 120Hz,1,Monitores,849900,849900
 2026-12-28,Falabella,Marketplace (3P),Nubatech,Boetec,151446494,Monitor Gamer 27 Pulgadas HD 300Hz Con Giro de Pantalla 90° Tiempo de Respuesta 1ms,27,Monitores,1268865,899900
 2026-12-28,Falabella,Marketplace (3P),Nubatech,Boetec,151471775,Monitor Gamer 24 Pulgadas IPS 144Hz Tiempo de Respuesta 1ms Negro,24,Monitores,599875,429900
@@ -2932,7 +2937,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Compra Tecnología,Viewsonic,151489247,Monitor Gamer 32 Curvo Full Mhd 180hz 1ms Vx3218 Black,1,Monitores,1799900,1019900
 2026-12-28,Falabella,Marketplace (3P),Inteco Mc Sas,AOC,151493770,Monitor 27B35H3 27 Pulgadas 120Hz Full HD IPS Freesync 1ms,27,Monitores,699900,399900
 2026-12-28,Falabella,Marketplace (3P),Kmsystems,LG,151500116,Monitor 24 24U411A-B Ips Full Hd 120Hz Negro,1,Monitores,799999,399999
-2026-12-28,Falabella,Marketplace (3P),Digital Technology J & Y,AOC,151502379,"Monitor Portable 15,6 pulgadas 60hz",1,Monitores,600000,600000
 2026-12-28,Falabella,Marketplace (3P),Smartbuy,AOC,151519615,"Monitor 22B35HM23 Led Profesional plano 21.5"" VA Full HD 1920 X 1080 120Hz 1 ms",21,Monitores,359900,243900
 2026-12-28,Falabella,Marketplace (3P),One Pc Gamer,Asus,151520721,MONITOR GAMER TUF - 24 FULL HD - 146HZ 1MS - PANEL IPS - ADAPTIVE-SYNC - DISPLAYPORT - HDMI,1,Monitores,739900,469900
 2026-12-28,Falabella,Marketplace (3P),Giftronic,AOC,151541940,Monitor 27B35H3 27 Pulgadas Full HD IPS 120Hz Black,27,Monitores,999999,491999
@@ -2958,6 +2962,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Alz Market,Asus,152888677,Monitor 27 2K QHD 0.3ms 210Hz VG27AQ5A,1,Monitores,1721900,1048900
 2026-12-28,Falabella,Marketplace (3P),Teratech Sas,Acer,153072482,Monitor Gamer Nitro KG270 180Hz 1ms FHD,1,Monitores,945000,945000
 2026-12-28,Falabella,Marketplace (3P),Center System,AOC,153077026,27B35H3 27 Casual Gaming Monitor,1,Monitores,448840,385900
+2026-12-28,Falabella,Marketplace (3P),Comprando Ando,Xiaomi,153091700,Monitor A27i 27” Full HD IPS 100Hz HDR10 Diseño Delgado Negro,1,Monitores,549900,419900
 2026-12-28,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,153326521,Monitor Gaming G27i 2026 Panel IPS 27” Full HD 1080p Frecuencia 200Hz Respuesta 1ms HDR400.,1,Monitores,999900,679900
 2026-12-28,Falabella,Marketplace (3P),Giftronic,Samsung,153471506,Monitor LED 22″ Full HD 120Hz 22F310EAN Potencia y Fluidez.,22,Monitores,639999,315999
 2026-12-28,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Samsung,153486032,Monitor 27 LS27F320GANXZA Full HD IPS 100Hz HDMI Plano,1,Monitores,799900,569900
@@ -2981,7 +2986,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Giftronic,LG,154753877,Monitor UltraWide 29U511A-B IPS 100Hz 1ms HDR Gamer y Trabajo,1,Monitores,1849999,912999
 2026-12-28,Falabella,Marketplace (3P),Technology S.a.s,Acer,154758552,"MONITOR GAMER KA272 27"" Full HD 1920x1080 Panel IPS - 144Hz - 1ms - AMD FreeSync",27,Monitores,1050999,489900
 2026-12-28,Falabella,Marketplace (3P),Merqueclick,Xiaomi,154905924,Monitor 23.8 Pulgadas Ips 144Hz Fhd A24i 2026 Negro,23,Monitores,599900,439900
-2026-12-28,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Gigabyte,155009162,Monitor 27 Gs27qa Ss Ips Qhd 180hz 1ms Color Negro,1,Monitores,1399900,849900
 2026-12-28,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Xiaomi,155036237,Monitor Gamer Curvo G34WQi 34 UltraWide QHD 180Hz FreeSync,1,Monitores,1899900,1201900
 2026-12-28,Falabella,Marketplace (3P),Pixel Tech Colombia,Asus,155091090,Monitor 24 Pulgadas VA249QGS - Pivote,24,Monitores,2000000,795000
 2026-12-28,Falabella,Marketplace (3P),Ecommerce Innova,Xbox,155091266,Monitor Portatil Mb16ah Full Hd Mac Xbox Ps4 Windows,1,Monitores,1256400,998900
@@ -2997,6 +3001,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,155315476,"Monitor Gamer Curvo 34"" G34WQi 2026 Pantalla Ultra Ancha WQHD HDR 400 180Hz 1ms GTG 100% sRGB",34,Monitores,1699900,1299900
 2026-12-28,Falabella,Marketplace (3P),Ts Online,LG,155353613,Monitor Full HD de 22 con 100Hz y 1ms MBR,1,Monitores,372900,278900
 2026-12-28,Falabella,Marketplace (3P),Eco Interprise Technology Sas,AOC,155385218,"MONITOR GAMER 27"" / 200HZ / 0.3MS",27,Monitores,870000,550000
+2026-12-28,Falabella,Marketplace (3P),Giftronic,AOC,155393378,Monitor Gaming 27G4H 27″ Fast IPS 200Hz 0.3ms con Pantalla Pivot,27,Monitores,1399999,649900
 2026-12-28,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Asus,155394414,MONITOR SERIES VG3A TUFF GAMING 27¨180HZ IPS,1,Monitores,1230000,1150000
 2026-12-28,Falabella,Marketplace (3P),Imperial Dream,Playstation,155416560,"Assassins Creed Mirage 5 Ps5, Físico",1,Consolas,90000,90000
 2026-12-28,Falabella,Marketplace (3P),Eco Interprise Technology Sas,Asus,155417054,MONITOR TUFF GAMING 27 2K QHD 200HZ 1MS AMD FREESYNC PREMIUM,1,Monitores,1390000,1100000
@@ -3064,6 +3069,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Ingesoft Mn Sas,LG,157784844,"MONITOR GAMER 24"" IPS FHD 24U41B-B 144Hz 1Ms HDMI/VGA NEGRO SIN BORDES",24,Monitores,490000,399000
 2026-12-28,Falabella,Marketplace (3P),Dibow,Kotion Each,157898583,Audifonos Gamer G9000 Azul PS4 y PC,1,Audífonos,99900,91900
 2026-12-28,Falabella,Marketplace (3P),Argentos Tech,LG,157924375,"Monitor Multiusos LED IPS UltraWide 34"" 34U511A-B WFHD 21:9 100Hz 1ms HDR400 Negro",34,Monitores,1739900,1579900
+2026-12-28,Falabella,Marketplace (3P),Argentos Tech,AOC,157924886,"Monitor Gamer LED Fast IPS 27"" 27G4H Full HD 200Hz 0.3ms Pivot",27,Monitores,849900,769900
 2026-12-28,Falabella,Marketplace (3P),Camcron Seguridad Electronica Sas,Dahua,157940417,Monitor 22 100hz Negro,1,Monitores,449900,449900
 2026-12-28,Falabella,Marketplace (3P),Argentos Tech,AOC,157954995,Monitor LED 27B35H3 IPS Full HD 27 Pulgadas 120Hz 1ms Estabilidad Visual,27,Monitores,629900,569900
 2026-12-28,Falabella,Marketplace (3P),Argentos Tech,LG,157957123,"Monitor Competitivo LED 27"" IPS FHD (1ms-240Hz) 27G440A-B G4 PIVOT Alta Eficiencia",27,Monitores,1159900,1049900
@@ -3119,7 +3125,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Idagizi,Amazon,159281636,Control de Videojuegos Luna Inalámbrico Bluetooth Negro,1,Controles,489900,379900
 2026-12-28,Falabella,Marketplace (3P),Oc Technology S.a.s.,AOC,159282639,"Monitor 24G42HE 24"" Gamer FHD 1920X1080 200HZ 1MS IPS",24,Monitores,899900,519900
 2026-12-28,Falabella,Marketplace (3P),Oc Technology S.a.s.,AOC,159283374,"Monitor 27G4H 27"" Gamer FHD 1920X1080 200HZ 1 MS Pivoteable",27,Monitores,1099900,628900
-2026-12-28,Falabella,Marketplace (3P),Hardsoft Tecnhology,Samsung,159325297,"Monitor Odyssey G5 27"" QHD 180Hz 1ms IPS Gaming",27,Monitores,1105250,1105250
 2026-12-28,Falabella,Marketplace (3P),Technology S.a.s,Compumax,159422462,"MONITOR GAMER SERIES 24.5"" – FHD 1920×1080 – IPS – 200Hz – 2MS – ADAPTIVE-SYNC – HDMI/DP",24,Monitores,769900,370800
 2026-12-28,Falabella,Marketplace (3P),Compuservices,LG,159489283,"27U411B-B Monitor 27"" Full HD IPS USB-C Negro - Tu espacio de trabajo, redefinido",27,Monitores,495423,495423
 2026-12-28,Falabella,Marketplace (3P),Ash Colombia Sas,Acer,159602451,Monitor Gamer KA242Y P6 24 Pulgadas IPS 144Hz 1ms Full HD Negro,24,Monitores,450000,450000
@@ -3183,7 +3188,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Directo (1P),Falabella,Sony,54487337,Video Juego God Of War Ragnarok - Latam PS5 | Play Station 5,1,Consolas,439900,329900
 2026-12-28,Falabella,Directo (1P),Falabella,HP,64051281,Audífonos headset HP Cloud Stinger Noise cancelling,1,Audífonos,379000,189900
 2026-12-28,Falabella,Directo (1P),Falabella,Playstation,73472607,Consola PlayStation: PS5 Slim Digital + 2 Videojuegos | 825GB de Almacenamiento | Edición Digital | Videojuegos Incluidos Astro Bot y Gran turismo 7,1,Consolas,3299000,3299000
-2026-12-28,Falabella,Directo (1P),Falabella,Lenovo,73557654,Monitor Gamer Lenovo Legion R27fc-30 27 pulgadas FHD,27,Monitores,1699900,1699900
+2026-12-28,Falabella,Directo (1P),Falabella,Lenovo,73557654,Monitor Gamer Lenovo Legion R27fc-30 27 pulgadas FHD,27,Monitores,1699900,1099900
 2026-12-28,Falabella,Directo (1P),Falabella,Acer,73581706,Monitor SB243Y G0BI FHD Plano Negro 23.8 Pulgadas,23,Monitores,999000,499000
 2026-12-28,Falabella,Directo (1P),Falabella,Playstation,73662147,PS5 Marvels Spider-Man 2 - Latam,1,Consolas,329900,329900
 2026-12-28,Falabella,Directo (1P),Falabella,Playstation,73662148,PS5 Horizon Zero Dawn Rmst - Latam,1,Consolas,239900,239900
@@ -3262,7 +3267,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Jumbo,Marketplace (3P),dprimero,Playstation,20021292,Nba 2k25 playstation 5,1,Consolas,359900,359900
 2026-12-28,Jumbo,Marketplace (3P),dprimero,Playstation,20021735,Gundam breaker 4 ps5,1,Consolas,329900,329900
 2026-12-28,Jumbo,Marketplace (3P),dprimero,Play,20021869,EA Sports FC 25 PS5,1,Consolas,304900,304900
-2026-12-28,Jumbo,Marketplace (3P),dprimero,Play,20024052,Just Dance 2025 PS5,1,Consolas,259900,259900
+2026-12-28,Jumbo,Marketplace (3P),dprimero,Play,20022044,Silent Hill 2 Remake PS5,1,Consolas,359900,359900
 2026-12-28,Jumbo,Marketplace (3P),dprimero,Play,20038296,F1 2024 Standard Edition PS5,1,Consolas,379900,379900
 2026-12-28,Jumbo,Marketplace (3P),dprimero,Play,20046431,Demon's Souls PS5,1,Consolas,239900,239900
 2026-12-28,Jumbo,Marketplace (3P),dprimero,Play,20046432,Dead Rising Deluxe Remaster PS5,1,Consolas,249900,249900

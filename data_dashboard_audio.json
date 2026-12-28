@@ -1,7 +1,7 @@
 {
   "categoria": "AUDIO",
   "unidad": "W",
-  "ultima_actualizacion": "2026-12-28 12:47",
+  "ultima_actualizacion": "2026-12-28 13:15",
   "fecha_corte": "2026-12-28",
   "precios_hoy": [
     {
@@ -2321,15 +2321,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter",
       "marca": "Sonos",
       "sku": "3045275",
       "nombre": "Bajo Inalámbrico de Alta Potencia para Cine en Casa",
-      "capacidad": 1,
+      "capacidad": "1",
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 6359900,
-      "precio_oferta": 6359900,
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter"
+      "precio_lista": "6359900",
+      "precio_oferta": "6359900"
     },
     {
       "fecha": "2026-12-28",
@@ -2360,15 +2360,15 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Homecenter",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Homecenter",
       "marca": "Klipsch",
       "sku": "3045584",
       "nombre": "Subwoofer Inalámbrico Klipsch Flexus Sub 200 12 Pulgadas para Barras de Sonido",
-      "capacidad": 1,
+      "capacidad": "1",
       "tecnologia": "Teatro / Minicomponente",
-      "precio_lista": 3639900,
-      "precio_oferta": 3639900,
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Homecenter"
+      "precio_lista": "3639900",
+      "precio_oferta": "3639900"
     },
     {
       "fecha": "2026-12-28",
@@ -2830,6 +2830,19 @@
       "retailer": "Jumbo",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Jumbo",
+      "marca": "Aiwa",
+      "sku": "264790",
+      "nombre": "Barra de sonido Aiwa AWSBH1 Negro",
+      "capacidad": 40,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 299900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Jumbo",
       "marca": "TCL",
       "sku": "352738",
       "nombre": "Barra de Sonido Tcl S45H",
@@ -2867,19 +2880,6 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Jumbo",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Jumbo",
-      "marca": "Aiwa",
-      "sku": "264790",
-      "nombre": "Barra de sonido Aiwa AWSBH1 Negro",
-      "capacidad": 40,
-      "tecnologia": "Barra de Sonido",
-      "precio_lista": 299900,
-      "precio_oferta": 279900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "amlcomercializadora",
       "marca": "Unimarc",
@@ -2906,19 +2906,6 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Jumbo",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Jumbo",
-      "marca": "Challenger",
-      "sku": "391339",
-      "nombre": "Barra de Sonido 50W Challenger SB50Y",
-      "capacidad": 50,
-      "tecnologia": "Barra de Sonido",
-      "precio_lista": 349900,
-      "precio_oferta": 349900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "cambiossystems",
       "marca": "Jaltech",
@@ -2928,6 +2915,19 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 856900,
       "precio_oferta": 694089
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Jumbo",
+      "marca": "Challenger",
+      "sku": "391339",
+      "nombre": "Barra de Sonido 50W Challenger SB50Y",
+      "capacidad": 50,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 349900,
+      "precio_oferta": 349900
     },
     {
       "fecha": "2026-12-28",
@@ -3416,6 +3416,19 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
       "marca": "LG",
+      "sku": "8806091958914",
+      "nombre": "Minicomponente LG XBOOM RNC9 1800 Watts Negro Torre de Sonido",
+      "capacidad": 1800,
+      "tecnologia": "Torre / Party Speaker",
+      "precio_lista": 1249900,
+      "precio_oferta": 1249900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "LG",
       "sku": "8806091958891",
       "nombre": "Minicomponente LG XBOOM RNC5 500 Watts Negro Torre de Sonido",
       "capacidad": 500,
@@ -3699,6 +3712,19 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Essentia Sas",
+      "marca": "Jaltech",
+      "sku": "161866144",
+      "nombre": "Teatro En Casa 5.1 JAL-2029 135w Rms Bluetooth Torres Rgb",
+      "capacidad": 135,
+      "tecnologia": "Teatro / Minicomponente",
+      "precio_lista": 1099900,
+      "precio_oferta": 758900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -3753,19 +3779,6 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Jd Market Sas",
-      "marca": "Xiaomi",
-      "sku": "158585579",
-      "nombre": "Barra de Sonido Soundbar Pro 2.1ch 300W Subwoofer Inalámbrico 6.5\" Dolby Audio DTS Virtual:X.",
-      "capacidad": 300,
-      "tecnologia": "Barra de Sonido",
-      "precio_lista": 1229900,
-      "precio_oferta": 879900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Jd Market Sas",
       "marca": "JBL",
       "sku": "160271308",
       "nombre": "Barra de Sonido Cinema SB180 220W: Subwoofer Inalámbrico de 6.5\", Bluetooth 5.2 y Conexión HDMI.",
@@ -3773,6 +3786,19 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 879900,
       "precio_oferta": 679900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jd Market Sas",
+      "marca": "Xiaomi",
+      "sku": "158585579",
+      "nombre": "Barra de Sonido Soundbar Pro 2.1ch 300W Subwoofer Inalámbrico 6.5\" Dolby Audio DTS Virtual:X.",
+      "capacidad": 300,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 1229900,
+      "precio_oferta": 879900
     },
     {
       "fecha": "2026-12-28",
@@ -3838,6 +3864,19 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 1999900,
       "precio_oferta": 1099900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Essentia Sas",
+      "marca": "Jaltech",
+      "sku": "146236603",
+      "nombre": "Teatro En Casa Bluetooth 5.1 Led Jal-2030 135w Rms",
+      "capacidad": 135,
+      "tecnologia": "Teatro / Minicomponente",
+      "precio_lista": 899900,
+      "precio_oferta": 711900
     },
     {
       "fecha": "2026-12-28",
@@ -4012,32 +4051,6 @@
       "fecha": "2026-12-28",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Essentia Sas",
-      "marca": "Jaltech",
-      "sku": "146236603",
-      "nombre": "Teatro En Casa Bluetooth 5.1 Led Jal-2030 135w Rms",
-      "capacidad": 135,
-      "tecnologia": "Teatro / Minicomponente",
-      "precio_lista": 899900,
-      "precio_oferta": 711900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Essentia Sas",
-      "marca": "Jaltech",
-      "sku": "161866144",
-      "nombre": "Teatro En Casa 5.1 JAL-2029 135w Rms Bluetooth Torres Rgb",
-      "capacidad": 135,
-      "tecnologia": "Teatro / Minicomponente",
-      "precio_lista": 1099900,
-      "precio_oferta": 758900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Vipime",
       "marca": "Jaltech",
       "sku": "146955744",
@@ -4170,7 +4183,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Idagizi",
       "marca": "JBL",
-      "sku": "154455169",
+      "sku": "154454968",
       "nombre": "Parlante Portátil Inalámbrico Boombox 4 Bluetooth 200W Negro",
       "capacidad": 200,
       "tecnologia": "Parlante / Altavoz",
@@ -4248,6 +4261,19 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
+      "sku": "150563015",
+      "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 999900,
+      "precio_oferta": 629900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "JBL",
       "sku": "150563016",
       "nombre": "Parlante Charge 6 Rojo Bluetooth De 45W Rms",
       "capacidad": 45,
@@ -4261,12 +4287,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
-      "sku": "150563015",
-      "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
-      "capacidad": 45,
+      "sku": "150563785",
+      "nombre": "Parlante Boombox 4 Azul De 210 W Rms",
+      "capacidad": 210,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 999900,
-      "precio_oferta": 629900
+      "precio_lista": 2649900,
+      "precio_oferta": 1999000
     },
     {
       "fecha": "2026-12-28",
@@ -4280,19 +4306,6 @@
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 999900,
       "precio_oferta": 679900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "JBL",
-      "sku": "150563753",
-      "nombre": "Parlante Boombox 4 Camuflado de 210 W Rms",
-      "capacidad": 210,
-      "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 2649900,
-      "precio_oferta": 1999000
     },
     {
       "fecha": "2026-12-28",
@@ -4339,12 +4352,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
-      "sku": "159036778",
-      "nombre": "Parlante Partybox 130 200w Rms Bco +gplay 10mil",
-      "capacidad": 200,
-      "tecnologia": "Torre / Party Speaker",
-      "precio_lista": 1399900,
-      "precio_oferta": 1399900
+      "sku": "159037482",
+      "nombre": "Parlante Charge 6 Negro 45W Rms + Google 10Mil",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 739900,
+      "precio_oferta": 619900
     },
     {
       "fecha": "2026-12-28",
@@ -4365,12 +4378,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
-      "sku": "159037482",
-      "nombre": "Parlante Charge 6 Negro 45W Rms + Google 10Mil",
-      "capacidad": 45,
-      "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 739900,
-      "precio_oferta": 619900
+      "sku": "159036778",
+      "nombre": "Parlante Partybox 130 200w Rms Bco +gplay 10mil",
+      "capacidad": 200,
+      "tecnologia": "Torre / Party Speaker",
+      "precio_lista": 1399900,
+      "precio_oferta": 1399900
     },
     {
       "fecha": "2026-12-28",
@@ -4384,19 +4397,6 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 899900,
       "precio_oferta": 469900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Tecnooptima",
-      "marca": "JBL",
-      "sku": "161400900",
-      "nombre": "PARLANTE PORTATIL CHARGE ESSENTIAL 2 40W IP7 20HORAS - NEGRO",
-      "capacidad": 40,
-      "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 699900,
-      "precio_oferta": 539900
     },
     {
       "fecha": "2026-12-28",
@@ -4417,12 +4417,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnooptima",
       "marca": "JBL",
-      "sku": "135729089",
-      "nombre": "Parlante portatil Authentics 300 retro 100w 8h BT WiFi",
-      "capacidad": 100,
+      "sku": "161400900",
+      "nombre": "PARLANTE PORTATIL CHARGE ESSENTIAL 2 40W IP7 20HORAS - NEGRO",
+      "capacidad": 40,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 2499900,
-      "precio_oferta": 2347900
+      "precio_lista": 699900,
+      "precio_oferta": 539900
     },
     {
       "fecha": "2026-12-28",
@@ -4443,12 +4443,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnooptima",
       "marca": "JBL",
-      "sku": "161309620",
-      "nombre": "Parlante Portatil Charge 6 Bt Resiste Agua 45w Powerbank - ROSA",
-      "capacidad": 45,
+      "sku": "135729089",
+      "nombre": "Parlante portatil Authentics 300 retro 100w 8h BT WiFi",
+      "capacidad": 100,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 999900,
-      "precio_oferta": 755900
+      "precio_lista": 2499900,
+      "precio_oferta": 2347900
     },
     {
       "fecha": "2026-12-28",
@@ -4467,14 +4467,14 @@
       "fecha": "2026-12-28",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
+      "vendedor": "Tecnooptima",
       "marca": "JBL",
-      "sku": "150563718",
-      "nombre": "Parlante Portátil Bluetooth Boombox 4 Negro 210W RMS Recargable",
-      "capacidad": 210,
+      "sku": "161309620",
+      "nombre": "Parlante Portatil Charge 6 Bt Resiste Agua 45w Powerbank - ROSA",
+      "capacidad": 45,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 2649900,
-      "precio_oferta": 1999000
+      "precio_lista": 999900,
+      "precio_oferta": 755900
     },
     {
       "fecha": "2026-12-28",
@@ -4533,6 +4533,19 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+      "marca": "JBL",
+      "sku": "150563718",
+      "nombre": "Parlante Portátil Bluetooth Boombox 4 Negro 210W RMS Recargable",
+      "capacidad": 210,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 2649900,
+      "precio_oferta": 1999000
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
       "marca": "Xiaomi",
       "sku": "157996023",
       "nombre": "Barra de Sonido 2.1 Bluetooth 300 W Subwoofer 2.1 Canales",
@@ -4566,6 +4579,19 @@
       "tecnologia": "Torre / Party Speaker",
       "precio_lista": 1169900,
       "precio_oferta": 1169900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "JBL",
+      "sku": "151352931",
+      "nombre": "Altavoz Charge 6 Bluetooth Hasta 28 Horas 45W Carga Rápida Negro",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 899900,
+      "precio_oferta": 619900
     },
     {
       "fecha": "2026-12-28",
@@ -30912,6 +30938,19 @@
       "retailer": "Jumbo",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Jumbo",
+      "marca": "Aiwa",
+      "sku": "264790",
+      "nombre": "Barra de sonido Aiwa AWSBH1 Negro",
+      "capacidad": 40,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 299900,
+      "precio_oferta": 279900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Jumbo",
       "marca": "TCL",
       "sku": "352738",
       "nombre": "Barra de Sonido Tcl S45H",
@@ -30949,19 +30988,6 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Jumbo",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Jumbo",
-      "marca": "Aiwa",
-      "sku": "264790",
-      "nombre": "Barra de sonido Aiwa AWSBH1 Negro",
-      "capacidad": 40,
-      "tecnologia": "Barra de Sonido",
-      "precio_lista": 299900,
-      "precio_oferta": 279900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "amlcomercializadora",
       "marca": "Unimarc",
@@ -30988,19 +31014,6 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Jumbo",
-      "tipo_vendedor": "Directo (1P)",
-      "vendedor": "Jumbo",
-      "marca": "Challenger",
-      "sku": "391339",
-      "nombre": "Barra de Sonido 50W Challenger SB50Y",
-      "capacidad": 50,
-      "tecnologia": "Barra de Sonido",
-      "precio_lista": 349900,
-      "precio_oferta": 349900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Jumbo",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "cambiossystems",
       "marca": "Jaltech",
@@ -31010,6 +31023,19 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 856900,
       "precio_oferta": 694089
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Jumbo",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Jumbo",
+      "marca": "Challenger",
+      "sku": "391339",
+      "nombre": "Barra de Sonido 50W Challenger SB50Y",
+      "capacidad": 50,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 349900,
+      "precio_oferta": 349900
     },
     {
       "fecha": "2026-12-28",
@@ -31498,6 +31524,19 @@
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Alkosto",
       "marca": "LG",
+      "sku": "8806091958914",
+      "nombre": "Minicomponente LG XBOOM RNC9 1800 Watts Negro Torre de Sonido",
+      "capacidad": 1800,
+      "tecnologia": "Torre / Party Speaker",
+      "precio_lista": 1249900,
+      "precio_oferta": 1249900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Alkosto",
+      "tipo_vendedor": "Directo (1P)",
+      "vendedor": "Alkosto",
+      "marca": "LG",
       "sku": "8806091958891",
       "nombre": "Minicomponente LG XBOOM RNC5 500 Watts Negro Torre de Sonido",
       "capacidad": 500,
@@ -31781,6 +31820,19 @@
     {
       "fecha": "2026-12-28",
       "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Essentia Sas",
+      "marca": "Jaltech",
+      "sku": "161866144",
+      "nombre": "Teatro En Casa 5.1 JAL-2029 135w Rms Bluetooth Torres Rgb",
+      "capacidad": 135,
+      "tecnologia": "Teatro / Minicomponente",
+      "precio_lista": 1099900,
+      "precio_oferta": 758900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
       "tipo_vendedor": "Directo (1P)",
       "vendedor": "Falabella",
       "marca": "LG",
@@ -31835,19 +31887,6 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Jd Market Sas",
-      "marca": "Xiaomi",
-      "sku": "158585579",
-      "nombre": "Barra de Sonido Soundbar Pro 2.1ch 300W Subwoofer Inalámbrico 6.5\" Dolby Audio DTS Virtual:X.",
-      "capacidad": 300,
-      "tecnologia": "Barra de Sonido",
-      "precio_lista": 1229900,
-      "precio_oferta": 879900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Jd Market Sas",
       "marca": "JBL",
       "sku": "160271308",
       "nombre": "Barra de Sonido Cinema SB180 220W: Subwoofer Inalámbrico de 6.5\", Bluetooth 5.2 y Conexión HDMI.",
@@ -31855,6 +31894,19 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 879900,
       "precio_oferta": 679900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Jd Market Sas",
+      "marca": "Xiaomi",
+      "sku": "158585579",
+      "nombre": "Barra de Sonido Soundbar Pro 2.1ch 300W Subwoofer Inalámbrico 6.5\" Dolby Audio DTS Virtual:X.",
+      "capacidad": 300,
+      "tecnologia": "Barra de Sonido",
+      "precio_lista": 1229900,
+      "precio_oferta": 879900
     },
     {
       "fecha": "2026-12-28",
@@ -31920,6 +31972,19 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 1999900,
       "precio_oferta": 1099900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Essentia Sas",
+      "marca": "Jaltech",
+      "sku": "146236603",
+      "nombre": "Teatro En Casa Bluetooth 5.1 Led Jal-2030 135w Rms",
+      "capacidad": 135,
+      "tecnologia": "Teatro / Minicomponente",
+      "precio_lista": 899900,
+      "precio_oferta": 711900
     },
     {
       "fecha": "2026-12-28",
@@ -32094,32 +32159,6 @@
       "fecha": "2026-12-28",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Essentia Sas",
-      "marca": "Jaltech",
-      "sku": "146236603",
-      "nombre": "Teatro En Casa Bluetooth 5.1 Led Jal-2030 135w Rms",
-      "capacidad": 135,
-      "tecnologia": "Teatro / Minicomponente",
-      "precio_lista": 899900,
-      "precio_oferta": 711900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Essentia Sas",
-      "marca": "Jaltech",
-      "sku": "161866144",
-      "nombre": "Teatro En Casa 5.1 JAL-2029 135w Rms Bluetooth Torres Rgb",
-      "capacidad": 135,
-      "tecnologia": "Teatro / Minicomponente",
-      "precio_lista": 1099900,
-      "precio_oferta": 758900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Vipime",
       "marca": "Jaltech",
       "sku": "146955744",
@@ -32252,7 +32291,7 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Idagizi",
       "marca": "JBL",
-      "sku": "154455169",
+      "sku": "154454968",
       "nombre": "Parlante Portátil Inalámbrico Boombox 4 Bluetooth 200W Negro",
       "capacidad": 200,
       "tecnologia": "Parlante / Altavoz",
@@ -32330,6 +32369,19 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
+      "sku": "150563015",
+      "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 999900,
+      "precio_oferta": 629900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "JBL",
       "sku": "150563016",
       "nombre": "Parlante Charge 6 Rojo Bluetooth De 45W Rms",
       "capacidad": 45,
@@ -32343,12 +32395,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
-      "sku": "150563015",
-      "nombre": "Parlante Charge 6 Negro Bluetooth De 45W Rms",
-      "capacidad": 45,
+      "sku": "150563785",
+      "nombre": "Parlante Boombox 4 Azul De 210 W Rms",
+      "capacidad": 210,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 999900,
-      "precio_oferta": 629900
+      "precio_lista": 2649900,
+      "precio_oferta": 1999000
     },
     {
       "fecha": "2026-12-28",
@@ -32362,19 +32414,6 @@
       "tecnologia": "Parlante / Altavoz",
       "precio_lista": 999900,
       "precio_oferta": 679900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
-      "marca": "JBL",
-      "sku": "150563753",
-      "nombre": "Parlante Boombox 4 Camuflado de 210 W Rms",
-      "capacidad": 210,
-      "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 2649900,
-      "precio_oferta": 1999000
     },
     {
       "fecha": "2026-12-28",
@@ -32421,12 +32460,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
-      "sku": "159036778",
-      "nombre": "Parlante Partybox 130 200w Rms Bco +gplay 10mil",
-      "capacidad": 200,
-      "tecnologia": "Torre / Party Speaker",
-      "precio_lista": 1399900,
-      "precio_oferta": 1399900
+      "sku": "159037482",
+      "nombre": "Parlante Charge 6 Negro 45W Rms + Google 10Mil",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 739900,
+      "precio_oferta": 619900
     },
     {
       "fecha": "2026-12-28",
@@ -32447,12 +32486,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
       "marca": "JBL",
-      "sku": "159037482",
-      "nombre": "Parlante Charge 6 Negro 45W Rms + Google 10Mil",
-      "capacidad": 45,
-      "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 739900,
-      "precio_oferta": 619900
+      "sku": "159036778",
+      "nombre": "Parlante Partybox 130 200w Rms Bco +gplay 10mil",
+      "capacidad": 200,
+      "tecnologia": "Torre / Party Speaker",
+      "precio_lista": 1399900,
+      "precio_oferta": 1399900
     },
     {
       "fecha": "2026-12-28",
@@ -32466,19 +32505,6 @@
       "tecnologia": "Barra de Sonido",
       "precio_lista": 899900,
       "precio_oferta": 469900
-    },
-    {
-      "fecha": "2026-12-28",
-      "retailer": "Falabella",
-      "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Tecnooptima",
-      "marca": "JBL",
-      "sku": "161400900",
-      "nombre": "PARLANTE PORTATIL CHARGE ESSENTIAL 2 40W IP7 20HORAS - NEGRO",
-      "capacidad": 40,
-      "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 699900,
-      "precio_oferta": 539900
     },
     {
       "fecha": "2026-12-28",
@@ -32499,12 +32525,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnooptima",
       "marca": "JBL",
-      "sku": "135729089",
-      "nombre": "Parlante portatil Authentics 300 retro 100w 8h BT WiFi",
-      "capacidad": 100,
+      "sku": "161400900",
+      "nombre": "PARLANTE PORTATIL CHARGE ESSENTIAL 2 40W IP7 20HORAS - NEGRO",
+      "capacidad": 40,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 2499900,
-      "precio_oferta": 2347900
+      "precio_lista": 699900,
+      "precio_oferta": 539900
     },
     {
       "fecha": "2026-12-28",
@@ -32525,12 +32551,12 @@
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Tecnooptima",
       "marca": "JBL",
-      "sku": "161309620",
-      "nombre": "Parlante Portatil Charge 6 Bt Resiste Agua 45w Powerbank - ROSA",
-      "capacidad": 45,
+      "sku": "135729089",
+      "nombre": "Parlante portatil Authentics 300 retro 100w 8h BT WiFi",
+      "capacidad": 100,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 999900,
-      "precio_oferta": 755900
+      "precio_lista": 2499900,
+      "precio_oferta": 2347900
     },
     {
       "fecha": "2026-12-28",
@@ -32549,14 +32575,14 @@
       "fecha": "2026-12-28",
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
-      "vendedor": "Homecenter",
+      "vendedor": "Tecnooptima",
       "marca": "JBL",
-      "sku": "150563718",
-      "nombre": "Parlante Portátil Bluetooth Boombox 4 Negro 210W RMS Recargable",
-      "capacidad": 210,
+      "sku": "161309620",
+      "nombre": "Parlante Portatil Charge 6 Bt Resiste Agua 45w Powerbank - ROSA",
+      "capacidad": 45,
       "tecnologia": "Parlante / Altavoz",
-      "precio_lista": 2649900,
-      "precio_oferta": 1999000
+      "precio_lista": 999900,
+      "precio_oferta": 755900
     },
     {
       "fecha": "2026-12-28",
@@ -32615,6 +32641,19 @@
       "retailer": "Falabella",
       "tipo_vendedor": "Marketplace (3P)",
       "vendedor": "Homecenter",
+      "marca": "JBL",
+      "sku": "150563718",
+      "nombre": "Parlante Portátil Bluetooth Boombox 4 Negro 210W RMS Recargable",
+      "capacidad": 210,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 2649900,
+      "precio_oferta": 1999000
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
       "marca": "Xiaomi",
       "sku": "157996023",
       "nombre": "Barra de Sonido 2.1 Bluetooth 300 W Subwoofer 2.1 Canales",
@@ -32648,6 +32687,19 @@
       "tecnologia": "Torre / Party Speaker",
       "precio_lista": 1169900,
       "precio_oferta": 1169900
+    },
+    {
+      "fecha": "2026-12-28",
+      "retailer": "Falabella",
+      "tipo_vendedor": "Marketplace (3P)",
+      "vendedor": "Homecenter",
+      "marca": "JBL",
+      "sku": "151352931",
+      "nombre": "Altavoz Charge 6 Bluetooth Hasta 28 Horas 45W Carga Rápida Negro",
+      "capacidad": 45,
+      "tecnologia": "Parlante / Altavoz",
+      "precio_lista": 899900,
+      "precio_oferta": 619900
     },
     {
       "fecha": "2026-12-28",
