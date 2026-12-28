@@ -13703,6 +13703,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Hometec Store,Remington,120315179,Cepillo Secador de Cabello AS21A Wet2Style Negro + Estuche Portátil,1.0,Secador Cabello,234000.0,192900.0
 2026-12-28,Falabella,Marketplace (3P),Insanto Tec,Vgr,120770182,Máquina Afeitadora Profesional Inalámbrica 331,1.0,Afeitado / Corte,95990.0,95990.0
 2026-12-28,Falabella,Marketplace (3P),Matices Cosmetics,Gama,121597309,Cepillo secador de cabello italy avocado negro,1.0,Secador Cabello,343000.0,343000.0
+2026-12-28,Falabella,Marketplace (3P),El Baratillo,Bopai,121750358,Secador de cabello profesional 4000W BP-5510,4000.0,Secador Cabello,107550.0,71700.0
 2026-12-28,Falabella,Marketplace (3P),El Baratillo,Vgr,121750474,Patillera Perfilador Afeitadora Barbera Inalámbrica V-228,1.0,Afeitado / Corte,109050.0,72700.0
 2026-12-28,Falabella,Marketplace (3P),Strong Machine,Wahl,121836738,Afeitadora Profesional Vanish Negra,1.0,Afeitado / Corte,710000.0,497000.0
 2026-12-28,Falabella,Marketplace (3P),Dayoshop,Dayoshop,122223295,Plancha De Cabello Waer Professional Frizz Wa-2019 110v240v,1.0,Alisado / Moldeado,280000.0,139900.0
@@ -13754,7 +13755,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),K-tienda,Remington,128432765,Secador de Cabello Aguacate y Macadamia D13A Negro,1.0,Secador Cabello,322900.0,189900.0
 2026-12-28,Falabella,Marketplace (3P),Lanzury Importaciones Sas,Lanzury Importaciones,128513158,Maquina Afeitadora Cortadora Pelo Inalambrica - DORADO,1.0,Afeitado / Corte,90000.0,51900.0
 2026-12-28,Falabella,Marketplace (3P),Bet Supplier Sas,Cms Belleza,128631245,Cepillo Secador Para Cabello Profesional CMS Cosmos Lira,1.0,Secador Cabello,319900.0,319900.0
-2026-12-28,Falabella,Marketplace (3P),Tvnovedadestv,Tv Novedades,128673259,Afeitadora Inalámbrica Cara Cuerpo Y Cabello Microtouch Titanium Trim,1.0,Afeitado / Corte,299900.0,99900.0
 2026-12-28,Falabella,Marketplace (3P),Seller Group,BaBylissPRO,128800261,Plancha de Cabello Ionica Digital 32 mm,1.0,Alisado / Moldeado,470000.0,429900.0
 2026-12-28,Falabella,Marketplace (3P),K-tienda,Remington,129396303,Plancha de cabello Wet2Straight S8001 morada,1.0,Alisado / Moldeado,341900.0,200900.0
 2026-12-28,Falabella,Marketplace (3P),Novapunto,Philips,129578213,Recortadora Detalladora One Blade Cuidado Personal Afeitadora,1.0,Afeitado / Corte,489900.0,279900.0
@@ -13867,6 +13867,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Mistioventas,Philips,147542140,Afeitadora Inalámbrica Seco Humedo,1.0,Afeitado / Corte,279900.0,219900.0
 2026-12-28,Falabella,Marketplace (3P),Mistioventas,Philips,147752888,Afeitadora Para Cabeza Hombres Mujeres Lavable,1.0,Afeitado / Corte,649900.0,549900.0
 2026-12-28,Falabella,Marketplace (3P),Jaime Hernandez,Gemei Geemy,147884176,Máquina Afeitadora Geemy 566 3 En 1 Color Azul 220v - 240v,1.0,Afeitado / Corte,119900.0,39900.0
+2026-12-28,Falabella,Marketplace (3P),Tvnovedadestv,Tv Novedades,148304698,Afeitadora Corporal Afeitado Suave Preciso Corpo Liscio,1.0,Afeitado / Corte,199900.0,119900.0
 2026-12-28,Falabella,Marketplace (3P),Distri Global Colombia,Vgr,148447182,Afeitadora Eléctrica Shaver V-377 Titanio 9000 RPM Negra,1.0,Afeitado / Corte,149900.0,149900.0
 2026-12-28,Falabella,Marketplace (3P),Hometec Store,Mertec,148647455,Plancha Para Cabello Humedo y Seco Purple Glow,1.0,Alisado / Moldeado,314900.0,149900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,Remington,148966241,Secador de Cabello Gloss 1900 Watts Motor AC AC9350-110F,1.0,Secador Cabello,314900.0,219900.0
@@ -13874,7 +13875,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Homecenter,Remington,149260342,Secador de Cabello Digital Airvive Aire Iónico EC8930-110F,1.0,Secador Cabello,679900.0,509900.0
 2026-12-28,Falabella,Marketplace (3P),Mega Accesorios,Remington,149683061,Combo Plancha Alisadora+secador De Cabello Rose G,1.0,Secador Cabello,499000.0,339900.0
 2026-12-28,Falabella,Marketplace (3P),Mega Accesorios,Remington,149683067,Secador de Cabello Power Shine Cerámica Turmalina Morado D3190,1.0,Secador Cabello,279900.0,199900.0
-2026-12-28,Falabella,Marketplace (3P),Seller Group,Gama,149922833,Nose & Trimmer Nt 600 Color Negro 110v,1.0,Afeitado / Corte,60000.0,60000.0
 2026-12-28,Falabella,Marketplace (3P),Tecnología Dtech,Sheba,150407208,Afeitadora De Caballero 3 En 1,1.0,Afeitado / Corte,79800.0,49900.0
 2026-12-28,Falabella,Marketplace (3P),Rbdiseno,Waer,150830197,Maquina Afeitadora Para Pelo Wa 2073,1.0,Afeitado / Corte,71280.0,71280.0
 2026-12-28,Falabella,Marketplace (3P),Jaime Hernandez,Vgr,150954546,Afeitadora Shaver 338 Recargable Digital Profesional Dorado 110v,1.0,Afeitado / Corte,189900.0,154900.0
@@ -13890,7 +13890,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Mistioventas,Oral-B,151780257,Afeitadora Norelco Corporal Bodygroomer,1.0,Afeitado / Corte,449000.0,449000.0
 2026-12-28,Falabella,Marketplace (3P),One Pixel Co,BaBylissPRO,151860521,Plancha Para Cabello BabylissPro Nano Titanium Ultra Delgada Maximo Brillo Capilar Profesional,1.0,Alisado / Moldeado,599900.0,389900.0
 2026-12-28,Falabella,Marketplace (3P),Bigmachine,General,152083702,"Afeitadora Shaver V-374 2,5 Horas Uso Continuo Inalámbrica",1.0,Afeitado / Corte,110000.0,98900.0
-2026-12-28,Falabella,Marketplace (3P),Bigmachine,Vgr,152085400,"Afeitadora Shaver V-374 2,5 Horas Uso Continuo Inalámbrica D",1.0,Afeitado / Corte,110000.0,98900.0
 2026-12-28,Falabella,Marketplace (3P),Liamu Tech,Nova,152206357,Secador De Cabello Pro Pro-5501,1.0,Secador Cabello,75000.0,75000.0
 2026-12-28,Falabella,Marketplace (3P),Televentas Colombia,Televentas Com,152439654,Afeitadora Viajera Recargable de Doble Cabezal Rotativo,1.0,Afeitado / Corte,249900.0,179900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,Vgr,152560407,Plancha de Cabello Con Placas de Cerámica,1.0,Alisado / Moldeado,150900.0,150900.0
@@ -13910,6 +13909,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Inversiones Mazugi,Mazugi,154409588,Afeitadora Vintage Pro Recargable Con Accesorios Usb,1.0,Afeitado / Corte,40800.0,35800.0
 2026-12-28,Falabella,Marketplace (3P),Comercializadora Lyfosmart Sas,Vgr,154470025,Afeitadora Profesional V-362 Inalámbrica Azul,1.0,Afeitado / Corte,150000.0,130000.0
 2026-12-28,Falabella,Marketplace (3P),Orrohome,Enchen,154788394,Afeitadora Eléctrica Recargable Portátil,1.0,Afeitado / Corte,189900.0,109900.0
+2026-12-28,Falabella,Marketplace (3P),Orrohome,Enchen,154788400,Máquina Afeitadora Eléctrica 2 en 1 Portátil 8000 RPM,1.0,Afeitado / Corte,189900.0,95900.0
 2026-12-28,Falabella,Marketplace (3P),Home Supplier Sas,Vgr,154936998,AFEITADORA CORTADORA DE PELO TRIMMER INALAMBRICA,1.0,Afeitado / Corte,89900.0,59900.0
 2026-12-28,Falabella,Marketplace (3P),K-tienda,Remington,155154296,Plancha de Cabello FRS8510 Antifrizz Morado,1.0,Alisado / Moldeado,341900.0,200900.0
 2026-12-28,Falabella,Marketplace (3P),Colvenvida,Oral-B,155395815,Afeitadora Norelco Corporal Bodygroomer Negro 110v,1.0,Afeitado / Corte,499900.0,439900.0
@@ -13960,6 +13960,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158030965,Plancha para Cabello Azul Plateado Nano Titanium Iónica BaBylissPRO Profesional,1.0,Alisado / Moldeado,1279900.0,1279900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158030967,Plancha para Cabello Azul Nano Titanium Prima Ionic BaBylissPRO Profesional,1.0,Alisado / Moldeado,1479900.0,1479900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158030983,Plancha para Cabello Azul Nano Titanium Digital BaBylissPRO Profesional,1.0,Alisado / Moldeado,749900.0,749900.0
+2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158030985,Plancha para Cabello Azul Nano Titanium Ultra Sleek BaBylissPRO Profesional,1.0,Alisado / Moldeado,689900.0,689900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158030990,Secador de Cabello 2000 W Azul BaBylissPRO Nano Titanium Iónico Profesional,2000.0,Secador Cabello,499900.0,499900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,Otra,158031001,Plancha para Cabello Blanca Platinum con Styler ghd Profesional,1.0,Alisado / Moldeado,1469900.0,1469900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,Otra,158031004,Plancha para Cabello Negra Platinum Styler ghd Profesional,1.0,Alisado / Moldeado,1469900.0,1469900.0
@@ -13970,7 +13971,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158031030,Plancha para Cabello 1 Pulgada Azul Nano Titanium BaBylissPRO Profesional,1.0,Alisado / Moldeado,1259900.0,1259900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158031031,Plancha para Cabello Azul Nano Titanium Iónica BaBylissPRO Profesional,1.0,Alisado / Moldeado,1279900.0,1279900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,Otra,158031215,Plancha para Cabello Negra Chronos ghd Profesional con Protector Térmico,1.0,Alisado / Moldeado,1879900.0,1879900.0
-2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158031218,Plancha para Cabello Azul Nano Titanium Iónica Digital BaBylissPRO Profesional,1.0,Alisado / Moldeado,909900.0,909900.0
+2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158031221,Plancha para Cabello Azul Nano Titanium U-Styler BaBylissPRO Profesional,1.0,Alisado / Moldeado,1259900.0,1259900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158031223,Plancha para Cabello Azul Nano Titanium Ultra Sleek BaBylissPRO Profesional,1.0,Alisado / Moldeado,799900.0,799900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158031225,Plancha para Cabello Azul Nano Titanium Ultra Sleek BaBylissPRO Profesional,1.0,Alisado / Moldeado,689900.0,689900.0
 2026-12-28,Falabella,Marketplace (3P),Homecenter,BaBylissPRO,158031229,Plancha para Cabello Azul Nano Titanium Ultrafina BaBylissPRO Profesional,1.0,Alisado / Moldeado,909900.0,909900.0
@@ -13982,7 +13983,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Marketplace (3P),Strong Machine,Wahl,158386307,Patillera Inalambrica Color Style Duo,1.0,Afeitado / Corte,533000.0,373100.0
 2026-12-28,Falabella,Marketplace (3P),Matices Cosmetics,Gama,158557630,Plancha de Cabello Titanio Oxy Active LED IHT Bravo,1.0,Alisado / Moldeado,435000.0,435000.0
 2026-12-28,Falabella,Marketplace (3P),Matices Cosmetics,Gama,158557754,Plancha de Cabello Titanio G-Style Duo Oxy Active,1.0,Alisado / Moldeado,543000.0,543000.0
-2026-12-28,Falabella,Marketplace (3P),Matices Cosmetics,Gama,158588048,Secador de Cabello Bravo 90 X8 Professional,1.0,Secador Cabello,434000.0,434000.0
 2026-12-28,Falabella,Marketplace (3P),Matices Cosmetics,Gama,158588105,Secador de Cabello Breeze Blanco,1.0,Secador Cabello,163000.0,163000.0
 2026-12-28,Falabella,Marketplace (3P),French Technology,Remington,158617893,Plancha De Cabello Triple Infusion,1.0,Alisado / Moldeado,260000.0,216000.0
 2026-12-28,Falabella,Marketplace (3P),Inversiones Y Distribuciones J9 Sas,Cms Cosmos,158756638,Plancha De Cabello CMS Rosette Minnie Mouse Digital CMS-0058,1.0,Alisado / Moldeado,354500.0,239700.0
@@ -14058,7 +14058,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Falabella,Directo (1P),Falabella,Gama,9399855,Secador de cabello BECHD0000002318 Número de velocidades 2,1.0,Secador Cabello,259900.0,129900.0
 2026-12-28,Falabella,Directo (1P),Falabella,Gama,9399858,Secador de cabello BECHD0000002197 Número de velocidades 2,1.0,Secador Cabello,349900.0,349900.0
 2026-12-28,Falabella,Directo (1P),Falabella,Remington,980935,"Secador de Cabello 1875W Ideal para Viaje, D5000",1875.0,Secador Cabello,169900.0,149900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,Tesa,204950,Gancho Waterproof Duo metal Pequeño x 1 Und.,1,Cuidado Personal,64900,64900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Tesa,204950,Gancho Waterproof Duo metal Pequeño x 1 Und.,1.0,Cuidado Personal,64900.0,64900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,296149,Plancha para cabello Remington Frizz Therapy S8510,1,Cuidado Personal,309900,309900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,296154,Plancha para el cabello Con Keratina y Aceite de Argan Remington S8599,1,Cuidado Personal,359900,259900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,296156,Secador de Viaje REMINGTON Compacto Plegable 2 Velocidades 1200W D2400,1200,Cuidado Personal,144900,134900
@@ -14073,7 +14073,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Style Stars,3003924,Set X 2 Afeitadora Eléctrica 3 En 1 Recargable E Inalámbrica Dorada,1,Cuidado Personal,179900,124900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Style Stars,3003952,Máquina Afeitadora Eléctrica 3 En 1 Recargable E Inalámbrica Dorada,1,Cuidado Personal,99900,74900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Style Stars,3003953,Máquina Afeitadora Eléctrica 3 En 1 Recargable E Inalámbrica Azul,1,Cuidado Personal,99900,74900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3010407,Afeitadora sin Cable Practica Corte Confortable,1,Cuidado Personal,146900,146900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3010407,Afeitadora sin Cable Practica Corte Confortable,1.0,Cuidado Personal,146900.0,146900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010408,Máquina Afeitadora Depilador Rasuradora Femenina 5 En 1,1,Cuidado Personal,178900,178900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3010409,Maquina Afeitadora Shaver Eléctrica 2 Rodillos Modelo 1,1,Cuidado Personal,280900,280900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010413,Cortadora de Cabello Metalica Con Peines Ajustables,1,Cuidado Personal,178900,178900
@@ -14082,9 +14082,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3010416,Cortadora Profesional Usb - Batería de 800mah y Diseño Único,1,Cuidado Personal,153900,153900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010417,Maquina Con Cuchilla Ajustable y Cable,1,Cuidado Personal,102900,102900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010418,Maquina Cortadora Inalambrica Ajuste Facil,1,Cuidado Personal,177900,177900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010419,Maquina Cortapelos de Alta Velocidad y Precision,1.0,Cuidado Personal,86900.0,86900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010431,Afeitadora Eléctrica Mini Portátil para Afeitado Rápido,1,Cuidado Personal,46900,46900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010432,Afeitadora Portátil para Afeitado Fácil y Rápido,1,Cuidado Personal,46900,46900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010419,Maquina Cortapelos de Alta Velocidad y Precision,1,Cuidado Personal,86900,86900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010431,Afeitadora Eléctrica Mini Portátil para Afeitado Rápido,1.0,Cuidado Personal,46900.0,46900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010432,Afeitadora Portátil para Afeitado Fácil y Rápido,1.0,Cuidado Personal,46900.0,46900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010433,Maquina Afeitadora Depilador Rasuradora Femenina 4 En 1,1,Cuidado Personal,139900,139900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010434,Máquina Afeitadora Depilador Rasuradora Femenina 4 En 1 Modelo 1,1,Cuidado Personal,102900,102900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3010435,Cortadora Pelo Recargable Guia Redondeada,1,Cuidado Personal,116900,116900
@@ -14119,11 +14119,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Revlon,3025811,Rizadora Revlon Con Brillo Y Definición,1,Cuidado Personal,199900,144900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Revlon,3026054,Plancha Revlon Con Infusión de Aceite de Coco,1,Cuidado Personal,231900,164900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Revlon,3026066,Cepillo Secador Voluminizador Revlon Con Tecnología De Titanio,1,Cuidado Personal,323900,214900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026333,Pulidor de Uñas Drill para Uñas Con Pedal,1,Cuidado Personal,216900,216900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026349,Pulidor Portatil Anticallos Disfruta Pies Suaves En Minutos,1,Cuidado Personal,66900,66900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026333,Pulidor de Uñas Drill para Uñas Con Pedal,1.0,Cuidado Personal,216900.0,216900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026349,Pulidor Portatil Anticallos Disfruta Pies Suaves En Minutos,1.0,Cuidado Personal,66900.0,66900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026357,Pulidor de Uñas Electrico Portatil Con Accesorios,1.0,Cuidado Personal,66900.0,66900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026360,Pulidor de Uñas Drill para Bebe Niño,1.0,Cuidado Personal,46900.0,46900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026361,Pulidor de Uñas Drill para Bebe Niña,1,Cuidado Personal,46900,46900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3026361,Pulidor de Uñas Drill para Bebe Niña,1.0,Cuidado Personal,46900.0,46900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3027359,Cepillo Secador Avocado 3D Therapy Infusión Keratina 2000W,2000,Cuidado Personal,69900,69900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3027374,Cepillo Secador Avocado 3D Therapy Infusión Aguacate 2000W,2000,Cuidado Personal,69900,69900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3029051,Secador de Cabello Digital Remington Airvive Aire Iónico EC8930-110F,1,Cuidado Personal,679900,509900
@@ -14134,10 +14134,10 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3030050,Cepillo Secador Remington Gloss Multiestilizador As9350-110f,1,Cuidado Personal,269900,189900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3030051,Plancha Alisadora de Cabello Remington Gloss Turmalina S9350-110F,1,Cuidado Personal,319900,219900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Mertec,3030554,Kit de Corte Mertec Mt-032b 9 Piezas,1,Cuidado Personal,129900,69900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Just Home Collection,3030877,Organizador Baño Cromado 2 Niveles Just Home Collection,1,Cuidado Personal,69900,69900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Just Home Collection,3030877,Organizador Baño Cromado 2 Niveles Just Home Collection,1.0,Cuidado Personal,69900.0,69900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Conair,3031123,Secador de Cabello con Tecnología de Plasma y Cerámica 1875 W Conair,1875,Cuidado Personal,409900,409900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Hatteker,3031240,Máquina de Afeitar Eléctrica Rotativa 3 En 1 Impermeable Negro Hatteker,1,Cuidado Personal,209900,209900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Philips Norelco,3031831,Afeitadora Eléctrica Húmeda y Seca con Tecnología SkinProtect Philips Norelco,1,Cuidado Personal,599900,599900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Philips Norelco,3031831,Afeitadora Eléctrica Húmeda y Seca con Tecnología SkinProtect Philips Norelco,1.0,Cuidado Personal,599900.0,599900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Handsomeface,3032545,Máquina de Afeitar Eléctrica Giratoria 4D Impermeable Recargable Handsomeface,1,Cuidado Personal,229900,229900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Luctry,3032662,Máquina de Afeitar Eléctrica para Cabeza 5D Magnética Impermeable Luctry,1,Cuidado Personal,329900,329900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Mertec,3043198,Plancha Alisadora Mertec Semi Profesional Mt-036p Morado,1,Cuidado Personal,229900,124900
@@ -14146,7 +14146,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wiwu,3046877,Afeitadora Eléctrica Iron Man Wiwu Wi-sh004 3w Ipx7 Inalámbrica,1,Cuidado Personal,291900,291900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wiwu,3046908,Afeitadora 3 En 1 Wiwu Gentleman Wi-sh005 Ipx7 Usb-c 8000rpm,1,Cuidado Personal,298900,298900
 2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,3052654,Combo Aguacate 3 En 1 Cepillo Secador Plancha y Seca,1,Cuidado Personal,227900,159900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3053689,Set de Corte de Cabello y Barba Eléctrico Recargable Usb para Hombre,1,Cuidado Personal,149900,149900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3053689,Set de Corte de Cabello y Barba Eléctrico Recargable Usb para Hombre,1.0,Cuidado Personal,149900.0,149900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Tvnovedades,3056248,Afeitadora Corporal Versatil Afeitado Suave y Preciso Corpo Liscio,1,Cuidado Personal,199900,149900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,3059278,Máquina de Corte Con Cable Draco,1.0,Cuidado Personal,107900.0,107900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,3059279,Secador de Cabello Fancy 3300 Watts,3300.0,Cuidado Personal,140900.0,140900.0
@@ -14159,10 +14159,10 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,3061671,Secador Viajero Trendy Turbox 1.800 Watts,800.0,Cuidado Personal,134900.0,134900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3062416,Combo Plancha de Cabello + Cepillo Secador Remington S8599+ As15a,1,Cuidado Personal,614900,289900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3069824,Rasuradora Eléctrica Recargable Afeitadora Pro Usb Vgr V-331,1,Cuidado Personal,54900,54900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3069825,Máquina Patillera Vgr V-228 Recargable Pantalla Led Barbería Pro,1.0,Cuidado Personal,93900.0,93900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3069825,Máquina Patillera Vgr V-228 Recargable Pantalla Led Barbería Pro,1,Cuidado Personal,93900,93900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3069827,Vgr Afeitadora Eléctrica Rasuradora Recargable V-390 Blackgreen,1,Cuidado Personal,41900,41900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3069828,Maquina Patillera Recargable Trimmer Buda 4 Peines Ws-t99,1,Cuidado Personal,41900,41900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3069829,Depiladora Láser Ipl Permanente Corporal 990.000 Pulsos Unisex,1.0,Cuidado Personal,114900.0,114900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3069829,Depiladora Láser Ipl Permanente Corporal 990.000 Pulsos Unisex,1,Cuidado Personal,114900,114900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3069830,Taladro Pulidor de Uñas Eléctrico 20000 Rpm Mercedes 2000,1,Cuidado Personal,77900,77900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3069832,Máquina de Alta Frecuencia Facial 4 Electrodos Electroterapia,1,Cuidado Personal,74900,74900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3069851,Taladro Pulidor de Uñas Profesional 35.000rpm Lcd Pedal M1,1,Cuidado Personal,270900,270900
@@ -14214,7 +14214,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,3082661,Cepillo Secador Iónico Nt- Termix 1500w,1500.0,Cuidado Personal,249900.0,249900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,3085234,Cepillo Secador Nt- Penta 1800w,1800.0,Cuidado Personal,242900.0,242900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Bigmachine,3090868,Afeitadora Shaver Inalámbrica Remington Doble Cuchilla Pf7320,1,Cuidado Personal,169900,169900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Sokany,3091351,Máquina Cortadora Profesional Multifuncional 3 en 1 Hombre,1,Cuidado Personal,69900,69900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Sokany,3091351,Máquina Cortadora Profesional Multifuncional 3 en 1 Hombre,1.0,Cuidado Personal,69900.0,69900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Shark,3092581,Secador de Cabello Multiestilizador Glam Hd6052s Shark,1,Cuidado Personal,1799900,1399900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,3096820,Plancha de Cabello Infrarroja Milan Turbox,1.0,Cuidado Personal,287900.0,287900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Sokany,3097477,Secador de Pelo 2400 W Profesional Sokany,2400,Cuidado Personal,59900,59900
@@ -14230,7 +14230,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3108123,Secador de Pelo Profesional Specter Wmark 2000w Ng-9106w,2000,Cuidado Personal,549900,549900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Mertec,3108149,Combo Mertec Mini Waflera + Picatodo 1.5 Tazas,1,Cuidado Personal,259900,109900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Mertec,3108150,Combo Mertec Saduchera Grill + Exprimidor de Cítricos Eléctrico y Automático Acero Inoxidable 350ml,1,Cuidado Personal,419900,169900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3109721,Maquina de Afeitar Clipper para Cortes Precisos y Rápidos Set X 4 Unidades,1,Cuidado Personal,172900,172900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3109721,Maquina de Afeitar Clipper para Cortes Precisos y Rápidos Set X 4 Unidades,1.0,Cuidado Personal,172900.0,172900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Titanium,3109750,Secador Iónico Rápido + Plancha Cabello Set X 4 Unidades,1,Cuidado Personal,452900,452900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3109752,Secador Profesional Alta Potencia 3500W Set X 4 Unidades,3500,Cuidado Personal,274900,274900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3109785,Secador Iónico Estilo Rápido. Brillo Saludable Set X 4 Unidades,1,Cuidado Personal,290900,290900
@@ -14239,11 +14239,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3110246,Plancha para Cabello de Cerámica Estilo y Cuidado Capilar Modelo 1 Set X 4 Unidades,1,Cuidado Personal,520900,520900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3110247,Rizador Ondulador Giratorio 20W Negro Set X 4 Unidades,1,Cuidado Personal,391900,391900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110251,Plancha de Cabello Alta Tecnología Max 230°c Set X 4 Unidades,1,Cuidado Personal,413900,413900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110767,Pulidor Anticallos para Pies Portátil Set X 4 Unidades,1,Cuidado Personal,234900,234900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110768,Pulidor de Uñas Drill Eléctrico Set X 4 Unidades,1,Cuidado Personal,201900,201900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110767,Pulidor Anticallos para Pies Portátil Set X 4 Unidades,1.0,Cuidado Personal,234900.0,234900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110768,Pulidor de Uñas Drill Eléctrico Set X 4 Unidades,1.0,Cuidado Personal,201900.0,201900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110770,Pulidor de Uñas Drill con Pedal Set X 4 Unidades,1.0,Cuidado Personal,764900.0,764900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110771,Pulidor de Uñas Drill Eléctrico Modelo 1 Set X 4 Unidades,1,Cuidado Personal,345900,345900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110772,Pulidor de Uñas Eléctrico Portátil con Accesorios Set X 4 Unidades,1,Cuidado Personal,234900,234900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110771,Pulidor de Uñas Drill Eléctrico Modelo 1 Set X 4 Unidades,1.0,Cuidado Personal,345900.0,345900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3110772,Pulidor de Uñas Eléctrico Portátil con Accesorios Set X 4 Unidades,1.0,Cuidado Personal,234900.0,234900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3111196,Maquina Cortadora de Pelo Profesional Wmark 10000rmp Ng-9004,1,Cuidado Personal,289900,289900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3111210,Maquina Cortadora Profesional Inalámbrica Wmark 10000 Rpm Ng-x1 Polar,1,Cuidado Personal,479900,479900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3111224,Maquina Cortadora de Pelo Profesional Wmark 10.000 Rpm Ng-9015,1,Cuidado Personal,339900,339900
@@ -14263,23 +14263,23 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116719,Máquina de Afeitar Profesional Vgr v-906 Cuchillas Cerámica 9000 RPM 110 V,1,Cuidado Personal,199900,199900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116720,Maquina Cortadora Pelo Vgr V-665 Color Camuflado,1,Cuidado Personal,119900,119900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116721,Maquina Cortadora Pelo Vgr V-692 Cuchilla Titanium,1,Cuidado Personal,119900,119900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116723,Combo Cortadora + Patillera Vgr V-885 S2 Motor Bldc 9000 & 8000 Rpm Color Verde,1,Cuidado Personal,749900,749900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116723,Combo Cortadora + Patillera Vgr V-885 S2 Motor Bldc 9000 & 8000 Rpm Color Verde,1.0,Cuidado Personal,749900.0,749900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3116724,Máquina de Afeitar Detalladora ng-339 7000rpm Amarillo Wmark 110 V,1,Cuidado Personal,159900,159900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116725,Combo Patillera Cortadora Vgr v-646 Inalámbrica 10 Peines Barber 110 V,1,Cuidado Personal,169900,169900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116726,Maquina Patillera Vgr V-982 Con Pantalla Color Negro,1,Cuidado Personal,79900,79900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116725,Combo Patillera Cortadora Vgr v-646 Inalámbrica 10 Peines Barber 110 V,1.0,Cuidado Personal,169900.0,169900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116726,Maquina Patillera Vgr V-982 Con Pantalla Color Negro,1.0,Cuidado Personal,79900.0,79900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116727,Cortadora Pelo Trimmer Pro Vgr v-977 Motor Bldc 8000rpm Rojo,1,Cuidado Personal,239900,239900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3116729,Máquina Cortapelo Wmark ng-x1-Plus Motor Vectorial 10.000 RPM,1,Cuidado Personal,479900,479900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3116730,Máquina de Afeitar Wmark Motor Vectorial Magnético 10000rpm Modelo Xt1 110 V,1,Cuidado Personal,479900,479900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Kemei,3116731,Maquina Cortadora de Pelo Kemei Km-1788 8000-9000 Rpm,1,Cuidado Personal,279900,279900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Kemei,3116732,Cortadora de Pelo Inalámbrica Kemei Km-1977 Acero Al Carbono y Recargable,1,Cuidado Personal,179900,179900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Geemy,3116733,Máquina Cortar Cabello y Barba Inalámbrica Geemy Gm-8046 Roja,1,Cuidado Personal,119900,119900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3116734,Soplador Barberia Wmark Tb001 Turbo Jet 130.000 Rmp,1,Cuidado Personal,289900,289900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Kemei,3116732,Cortadora de Pelo Inalámbrica Kemei Km-1977 Acero Al Carbono y Recargable,1.0,Cuidado Personal,179900.0,179900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Geemy,3116733,Máquina Cortar Cabello y Barba Inalámbrica Geemy Gm-8046 Roja,1.0,Cuidado Personal,119900.0,119900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3116734,Soplador Barberia Wmark Tb001 Turbo Jet 130.000 Rmp,1.0,Cuidado Personal,289900.0,289900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wmark,3116735,Combo Maquina y Patillera Wmark Ng-7604kit 8000rpm & 6.500rpm Color Rojo,1.0,Cuidado Personal,359900.0,359900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Kemei,3116736,Maquina Cortadora de Pelo Kemei Km-2373 Con Base de Carga,1,Cuidado Personal,499900,499900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116745,Maquina Patillera Vgr V-857t Cerámica Rotatech Bldc 9000rpm Color Negro,1.0,Cuidado Personal,339900.0,339900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116757,Maquina Patillera Vgr- V-887t Ceramica Rotatech 9000rpm Color Negro,1.0,Cuidado Personal,239900.0,239900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116745,Maquina Patillera Vgr V-857t Cerámica Rotatech Bldc 9000rpm Color Negro,1,Cuidado Personal,339900,339900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr Voyager,3116757,Maquina Patillera Vgr- V-887t Ceramica Rotatech 9000rpm Color Negro,1,Cuidado Personal,239900,239900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gemei,3117302,Afeitadora y Depilador para Nariz  Oídos y Cejas Multifuncional,1,Cuidado Personal,49900,49900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3117305,Máquina Cortapelo para Bebé Recortadora Profesional,1,Cuidado Personal,139900,139900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3117305,Máquina Cortapelo para Bebé Recortadora Profesional,1.0,Cuidado Personal,139900.0,139900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3117306,Trimmer Nasal 2 en 1 para Nariz y Oídos con Cuchillas Afilables,1,Cuidado Personal,89900,89900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3117307,Ondulador de Cabello Fácil de Usar Estilo Salón,1,Cuidado Personal,49900,49900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3117309,Estilizador de Cabello 3D con Secado Potente y Fácil Uso,1,Cuidado Personal,89900,89900
@@ -14290,8 +14290,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vgr,3117324,Patillera Inalámbrica Profesional con Motor Potente y Preciso,1,Cuidado Personal,119900,119900
 2026-12-28,Homecenter,Directo (1P),Homecenter,I-Smart,3117433,Secador de Cabello Hotelero Profesional,1,Cuidado Personal,219900,219900
 2026-12-28,Homecenter,Directo (1P),Homecenter,I-Smart,3117434,Secador de Cabello Nt-panther,1,Cuidado Personal,239900,239900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3117526,Máquina Cortadora de Pelo Inalámbrica para Mascotas Con Cuchillas de Acero,1,Cuidado Personal,129900,129900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Etechy,3119845,Depiladora Eléctrica 4 en 1 Gemei GM-7006 Verde,1,Cuidado Personal,89900,74900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3117526,Máquina Cortadora de Pelo Inalámbrica para Mascotas Con Cuchillas de Acero,1.0,Cuidado Personal,129900.0,129900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Etechy,3119845,Depiladora Eléctrica 4 en 1 Gemei GM-7006 Verde,1.0,Cuidado Personal,89900.0,74900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3125264,Plancha Alisadora de Cabello REMINGTON Aceite Almendras S4807-110F,1,Cuidado Personal,229900,229900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3125266,Secador de Cabello REMINGTON Almond Allure Iónico 1900W D4807-110F,1900,Cuidado Personal,229900,229900
 2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,3126818,Cepillo Secador Multifuncional 6 en 1 Profesional Para Peinado y Secado,1,Cuidado Personal,149900,109900
@@ -14302,17 +14302,17 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3128291,Secador de Cabello Remington D16a110f Ceramic 1875w,1875,Cuidado Personal,319900,129900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3129940,Combo Plancha para Cabello -rizador Encrespador-secador de Cabello 3000 W,3000,Cuidado Personal,189900,189900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wahl,3129945,Afeitadora Depilador Rasuradora de Oídos Nariz y Cejas,1,Cuidado Personal,139900,139900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3129946,Depilador Femenino Removedor Facial Del Bozo,1,Cuidado Personal,49900,49900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3129946,Depilador Femenino Removedor Facial Del Bozo,1.0,Cuidado Personal,49900.0,49900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gemei,3129947,Maquina Afeitadora Eléctrica Recargable 3 En 1,1,Cuidado Personal,69900,69900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3129948,Mini Afeitadora Eléctrica Portátil Doble Cuchilla Suave,1,Cuidado Personal,69900,69900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3129949,Máquina de Boxeo Entrena Como Un Profesional,1,Cuidado Personal,249900,249900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3129949,Máquina de Boxeo Entrena Como Un Profesional,1.0,Cuidado Personal,249900.0,249900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Waer,3129959,Maquina Cortapelos Recargable Define Tu Estilo,1,Cuidado Personal,119900,119900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,3129960,Secador de Cabello Profesional 2400w y Potencia y Estilo,2400,Cuidado Personal,79900,79900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3129966,Maquina Mini Donas Donut Eléctrica,1,Cuidado Personal,149900,149900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3129966,Maquina Mini Donas Donut Eléctrica,1.0,Cuidado Personal,149900.0,149900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3129973,Maquina Laminadora y Cortadora de Pasta Casera Profesional,1.0,Cuidado Personal,149900.0,149900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3129975,Máquina de Coser Eléctrica Con Pedal y Accesorios,1.0,Cuidado Personal,209900.0,209900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Unimarc,3129978,Cepillo Peine Removedor Quita Pelusa y Pelo,1,Cuidado Personal,59900,59900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Keykel,3130054,Máquina Eléctrica para Hamburguesas Sokany,1,Cuidado Personal,159900,159900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Keykel,3130054,Máquina Eléctrica para Hamburguesas Sokany,1.0,Cuidado Personal,159900.0,159900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3131491,Afeitadora Rotativa Inalámbrica Agua Remington WASHUP RC4380-LA,1,Cuidado Personal,309900,299900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3131579,Afeitadora Rotativa Inalámbrica Resistente Agua Remington RC3370-LA,1,Cuidado Personal,249900,249900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,3131581,Afeitadora Rotativa Remington Sensicut Piel Sensible IPX7 RC5390-LA,1,Cuidado Personal,389900,369900
@@ -14335,7 +14335,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,557185,Plancha Alisadora Cabello Húmedo/Seco Remington,1,Cuidado Personal,259900,179900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,576642,Secador de Cabello Profesional Remington Supercare Motor AC D23A,1,Cuidado Personal,259900,169900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,580382,Plancha Alisadora Aguacate Macadamia REMINGTON S9960 - verde,1,Cuidado Personal,244900,164900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Razor-Back,581438,Azada De Jardínería,1,Cuidado Personal,209900,209900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Razor-Back,581438,Azada De Jardínería,1.0,Cuidado Personal,209900.0,209900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,598118,Cepillo de Aire REMINGTON Wet2Style 1200 W Cabello Húmedo y Seco AS15A,1200,Cuidado Personal,254900,159900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,601669,"Kit De Corte Remington Para Barba, Bigote, Nariz y Oídos PG6855A-110F",1,Cuidado Personal,247900,189900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Vivitar,607458,Cepillo De Pelo Voluminizador Alisador Rosa,1,Cuidado Personal,74900,44900
@@ -14346,7 +14346,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625742,Secador de Cabello Turbox Nt-t4 Premium Negro 110v - 120v,1,Cuidado Personal,239900,199900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625743,Secador Profesional Nt- T3 Premium 3900w,3900,Cuidado Personal,259900,239900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625744,Secador Semi Profesional Nt - The Boss 3600w,3600,Cuidado Personal,249900,229900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625745,Secador Semiprofesional Nt- Satory 3000w,3000.0,Cuidado Personal,169900.0,149900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625745,Secador Semiprofesional Nt- Satory 3000w,3000,Cuidado Personal,169900,149900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625748,Secador Profesional Turbox Nt- Spartaco 3900w Ionic Power,3900,Cuidado Personal,299900,264900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625749,Secador Semi Profesional Turbox Nt- Panther 3300 Watts,3300,Cuidado Personal,179900,149900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,625752,Plancha Profesional Nt- Venus Nano Turmalina Premium,1,Cuidado Personal,289900,244900
@@ -14363,7 +14363,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Revlon,638686,Revlon Plancha Alisadora Perfect Smooth Brilliance 1 1/2 Flat Iron,1,Cuidado Personal,273900,273900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Revlon,638696,Revlon Plancha Alisadora Copper Smooth Flat Iron,1,Cuidado Personal,298900,239900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Revlon,638708,Revlon Secador Style & Go Retractable,1,Cuidado Personal,268900,219900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Hyde Tools,640510,Papel Pintado Shavers W/10.160cm Hoja,1,Cuidado Personal,79900,79900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Hyde Tools,640510,Papel Pintado Shavers W/10.160cm Hoja,1.0,Cuidado Personal,79900.0,79900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Revlon,641680,"Rizadora Revlon Pro Collection 1 1/4"" Soft-Feel",1,Cuidado Personal,239900,174900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,644778,Cepillo Secador Aire Caliente Iones Ceramica Ideal para Dar Volumen,1,Cuidado Personal,84900,84900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,644779,Secador Cabello Profesional Qnova 3 Temp 2 Vel Pelo 3500W,3500,Cuidado Personal,76900,76900
@@ -14372,8 +14372,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,644796,Patillera 3En1 Recargable Nariz Oidos Cejas Nasal Patillera Perfila 3107,1,Cuidado Personal,57900,57900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,644799,Maquina Corta Pelo Patillera Barbera Recargable Lcd Vgr V-228 V228,1,Cuidado Personal,122900,122900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Conair,651027,Plancha Cabello Frizz Defense Conair Cs850,1,Cuidado Personal,205900,205900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,654751,Secador Profesional Wolf 3.900w Gonka,900,Cuidado Personal,169900,152900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,654753,Secador Profesional Canyon 3.000w Gonka,1,Cuidado Personal,134900,119900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,654751,Secador Profesional Wolf 3.900w Gonka,900.0,Cuidado Personal,169900.0,152900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,654753,Secador Profesional Canyon 3.000w Gonka,1.0,Cuidado Personal,134900.0,119900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,654755,Plancha Profesional Kyoto Gonka,1,Cuidado Personal,144900,134900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,654756,Plancha Semiprofesional Mirage Gonka,1,Cuidado Personal,159900,144900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,655580,Cepillo Secador Modelado Keratin 3d Pro,1,Cuidado Personal,64900,44900
@@ -14406,14 +14406,14 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,657644,Maquina Afeitadora Progemei Electrica 3 En 1 Gm 572,1,Cuidado Personal,69900,54900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664936,Plancha Profesional Zafiro 2.7 Gonka,1,Cuidado Personal,184900,164900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664938,Secador Semiprofesional Live 3.000w Gonka,1,Cuidado Personal,149900,129900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664939,Secador Profesional Iconic 3.900w Gonka,900,Cuidado Personal,184900,174900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664939,Secador Profesional Iconic 3.900w Gonka,900.0,Cuidado Personal,184900.0,174900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664942,Pinza Rizadora En Turmalina Lazer 25mm Gonka,1.0,Cuidado Personal,129900.0,109900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664978,Plancha Profesional Zafiro 4.5 Gonka,1,Cuidado Personal,189900,169900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664981,Secador Hotelero Sand Blanco Gonka,1,Cuidado Personal,134900,119900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,664982,Secador Semiprofesional Bolt 3.900w Gonka,900,Cuidado Personal,179900,159900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665491,Plancha Profesional Iris Gonka,1,Cuidado Personal,154900,144900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665492,Plancha Semiprofesional Revel Gonka,1,Cuidado Personal,134900,124900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665681,Maquina de Corte Profesional Impact Gonka,1,Cuidado Personal,219900,209900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665681,Maquina de Corte Profesional Impact Gonka,1.0,Cuidado Personal,219900.0,209900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665682,Maquina de Corte Profesional Krono Gonka,1,Cuidado Personal,239900,229900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665683,Maquina de Corte Snake Gonka,1,Cuidado Personal,319900,304900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665684,Maquina Afeitadora Ferro Shaver Gonka,1,Cuidado Personal,219900,199900
@@ -14426,7 +14426,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665697,Timmer Patillera Mini Clear Trimmer Gonka,1,Cuidado Personal,74900,64900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Gonka,665698,Maquina Afeitadora Katana Shaver Gonka,1,Cuidado Personal,169900,159900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wolfox,668106,Máquina para Cortar Cabello 10.5 W Wolfox Con Accesorios WF1664,1,Cuidado Personal,70900,70900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Accusharp,671686,Afilador de Cuchillos Camo Accusharp,1,Cuidado Personal,89900,89900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Accusharp,671686,Afilador de Cuchillos Camo Accusharp,1.0,Cuidado Personal,89900.0,89900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wolfox,673570,2 Máquinas para Cortar Cabello Inalámbrica Wolfox Con Peines,1,Cuidado Personal,116900,116900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Shark,674684,Shark Multi-styler Rizadores de Envoltura Automática,1,Cuidado Personal,1299900,899900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Shark,674718,Shark Multiestilizador Peinado y Secado de Aire,1,Cuidado Personal,1299900,899900
@@ -14436,9 +14436,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wahl,690211,Maquina De Peluquería Wahl Mini T-Pro Plus,1.0,Cuidado Personal,119900.0,119900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wahl,690213,Maquina De Peluquería Wahl T-Pro,1.0,Cuidado Personal,114900.0,114900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,690415,Secador de Cabello REMINGTON ONE 1900 W con Flyaway y Difusor D31A,1900,Cuidado Personal,289900,219900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Sun,690561,Lampara de Uñas Yc-05 Sistema Press On 36w Digital Rosa,1,Cuidado Personal,55900,55900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Blueque,690567,Lámpara De Secado De Uñas Bq-V12 168W Azul,168,Cuidado Personal,153900,153900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Blueque,690572,Drill Para Uñas Uv-301 30000 Rpm Recargable,1,Cuidado Personal,261900,261900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Sun,690561,Lampara de Uñas Yc-05 Sistema Press On 36w Digital Rosa,1.0,Cuidado Personal,55900.0,55900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Blueque,690567,Lámpara De Secado De Uñas Bq-V12 168W Azul,168.0,Cuidado Personal,153900.0,153900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Blueque,690572,Drill Para Uñas Uv-301 30000 Rpm Recargable,1.0,Cuidado Personal,261900.0,261900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Alizz,691422,Pinza Rizadora para Cabello Alizz Curling 25mm Lila,1,Cuidado Personal,194900,174900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Alizz,691423,Pinza Rizadora para Cabello Alizz Curling 19mm Azul,1,Cuidado Personal,199900,179900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Alizz,691431,Pinza Rizadora para Cabello Alizz Curling 25mm Azul,1,Cuidado Personal,199900,189900
@@ -14481,7 +14481,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Tymo,702071,Cepillo Alisador Iónico TYMO Ring Plus con Nano Titanio y Pantalla LED,1,Cuidado Personal,439900,439900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Lange Hair,702077,Cepillo Alisador de Cabello con Tecnología de Iones Negativos,1,Cuidado Personal,289900,289900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,702078,Secador de Pelo Profesional Con Difusor,1,Cuidado Personal,299900,299900
-2026-12-28,Homecenter,Directo (1P),Homecenter,ToiletTree Products,702083,Espejo para Ducha Que No Se Empapa Color Plateado,1,Cuidado Personal,259900,259900
+2026-12-28,Homecenter,Directo (1P),Homecenter,ToiletTree Products,702083,Espejo para Ducha Que No Se Empapa Color Plateado,1.0,Cuidado Personal,259900.0,259900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,702084,Plancha Plana PequeñaCon Diseño para Alcanzar Bordes y Raíz de Cabello,1,Cuidado Personal,269900,269900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,702092,Plancha Plana Tipo Lápiz Alisador de Cabello y Barba,1,Cuidado Personal,269900,269900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,702147,Mini Plancha de Pelo de Cerámica,1,Cuidado Personal,149900,149900
@@ -14498,7 +14498,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,702461,Secador de Pelo Iónico Con Difusor para Cabello,1,Cuidado Personal,289900,289900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,702462,Plancha Plana de Titanio Alisadora Profesional,1,Cuidado Personal,319900,319900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Tymo,702490,Cepillo Iónico Alisador de Cabello,1,Cuidado Personal,329900,329900
-2026-12-28,Homecenter,Directo (1P),Homecenter,ToiletTree Products,702491,Espejo de Ducha Led de Lujo Antiniebla,1,Cuidado Personal,269900,269900
+2026-12-28,Homecenter,Directo (1P),Homecenter,ToiletTree Products,702491,Espejo de Ducha Led de Lujo Antiniebla,1.0,Cuidado Personal,269900.0,269900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,702518,Plancha de Pelo de Titanio 100% Puro Doble Voltaje,1,Cuidado Personal,259900,259900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Lange Hair,702577,Plancha de Pelo de Titanio y Rizador 2 En 1,1,Cuidado Personal,479900,479900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Tymo,702578,Cepillo Rizador,1,Cuidado Personal,329900,329900
@@ -14515,25 +14515,25 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Tymo,702925,Cepillo Secador de Pelo Voluminizador y Estilizador,1,Cuidado Personal,309900,309900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Tymo,702926,Cepillo Alisador Con Antiquemadura,1,Cuidado Personal,329900,329900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Wavytalk,703204,Plancha Plana de Titanio para Cabello con Temperaturas Ajustables,1,Cuidado Personal,259900,259900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705166,Cuchilla de Repuesto Microdentada Dorada Turbox,1,Cuidado Personal,64900,59900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705166,Cuchilla de Repuesto Microdentada Dorada Turbox,1.0,Cuidado Personal,64900.0,59900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705172,Rasuradora Barbera de Afeitar Turbox Madera Clasica037rc,1,Cuidado Personal,54900,49900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705174,Set X3 Cepillos En Madera Turbox,1,Cuidado Personal,79900,69900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705174,Set X3 Cepillos En Madera Turbox,1.0,Cuidado Personal,79900.0,69900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705175,Repuesto Malla y Chuchilla para Nt Titamium Shaver,1,Cuidado Personal,74900,69900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705176,Cuchilla de Repuesto Microdentada Turbox,1,Cuidado Personal,64900,59900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705176,Cuchilla de Repuesto Microdentada Turbox,1.0,Cuidado Personal,64900.0,59900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705178,Cuchilla de Repuesto En Acero Japones Turbox,1,Cuidado Personal,59900,54900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705179,Cuchilla de Repuesto En Grafito Nt Legend Turbox,1,Cuidado Personal,89900,84900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705180,Difusor Universal para Secador 4 Posiciones Con Deposito Turbox,1,Cuidado Personal,69900,59900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705181,Set X4 Cepillos Térmicos E Ionizados Turbox,1,Cuidado Personal,169900,159900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705180,Difusor Universal para Secador 4 Posiciones Con Deposito Turbox,1.0,Cuidado Personal,69900.0,59900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705181,Set X4 Cepillos Térmicos E Ionizados Turbox,1.0,Cuidado Personal,169900.0,159900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705183,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Polis,1,Cuidado Personal,59900,49900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705184,Set X4 Cepillos Térmicos E Ionizados Turbox,1,Cuidado Personal,189900,179900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705185,Set X3 Cepillos Térmicos y Ceramicos Turbox,1,Cuidado Personal,124900,114900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705184,Set X4 Cepillos Térmicos E Ionizados Turbox,1.0,Cuidado Personal,189900.0,179900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705185,Set X3 Cepillos Térmicos y Ceramicos Turbox,1.0,Cuidado Personal,124900.0,114900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705186,Cepillo Plano Cerdas de Jabalí y Nailon Turbox,1,Cuidado Personal,89900,89900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705188,Tijera de Corte Lisa Esculpidora Turbox,1,Cuidado Personal,84900,79900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705189,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Sahara,1.0,Cuidado Personal,54900.0,49900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705188,Tijera de Corte Lisa Esculpidora Turbox,1.0,Cuidado Personal,84900.0,79900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705189,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Sahara,1,Cuidado Personal,54900,49900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705190,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Caravel,1,Cuidado Personal,69900,59900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705195,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Carbon,1,Cuidado Personal,59900,54900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705196,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Chick,1,Cuidado Personal,69900,59900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705197,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Ocean,1,Cuidado Personal,54900,49900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,705197,Kit Tijeras de Corte Profesional Lisa y Entresacadora Turbox Ocean,1.0,Cuidado Personal,54900.0,49900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Triple Clean,707924,Secador de Cabello Hotelero,1,Cuidado Personal,139900,139900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,713786,Cortadora de Cabello Remington Indestructible 15 Piezas HC5850A-110F,1,Cuidado Personal,237900,179900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Generico,715511,Máquina Afeitadora Rasuradora Inalámbrica Profesio Vgr V-331,1,Cuidado Personal,99900,99900
@@ -14557,12 +14557,12 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,715663,Patillera Profesional Turbox Nt-totem 8.000 Rpm,1.0,Cuidado Personal,245900.0,245900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,715665,Maquina de Corte Profesional Turbox Nt-neon 9000 Rpm,1.0,Cuidado Personal,475900.0,475900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,715668,Maquina de Corte Profesional Turbox Nt-bolido Black 7500 Rpm,1.0,Cuidado Personal,428900.0,428900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,Reflekta,722313,Espejo Shaver 35x23 cm Reflekta,1,Cuidado Personal,119900,69900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Taili,727061,Ganchos de Ducha con Ventosa Reutilizable para Afeitar y Accesorios,1,Cuidado Personal,209900,209900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Taili,727132,Ganchos de Ducha con Ventosa Negra para Afeitar Toallas y Accesorios,1,Cuidado Personal,169900,169900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Taili,727615,Ganchos de Ducha con Ventosa Blanca para Afeitar Toallas y Accesorios,1,Cuidado Personal,199900,199900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Essenza,728649,Organizador Baño Essenza Compact,1,Cuidado Personal,64900,64900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Daling,734219,Máquina Cortadora De Pelo Profesional Daling Dl-1625 Inalámbrica,1.0,Cuidado Personal,64900.0,64900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Reflekta,722313,Espejo Shaver 35x23 cm Reflekta,1.0,Cuidado Personal,119900.0,69900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Taili,727061,Ganchos de Ducha con Ventosa Reutilizable para Afeitar y Accesorios,1.0,Cuidado Personal,209900.0,209900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Taili,727132,Ganchos de Ducha con Ventosa Negra para Afeitar Toallas y Accesorios,1.0,Cuidado Personal,169900.0,169900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Taili,727615,Ganchos de Ducha con Ventosa Blanca para Afeitar Toallas y Accesorios,1.0,Cuidado Personal,199900.0,199900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Essenza,728649,Organizador Baño Essenza Compact,1.0,Cuidado Personal,64900.0,64900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Daling,734219,Máquina Cortadora De Pelo Profesional Daling Dl-1625 Inalámbrica,1,Cuidado Personal,64900,64900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Granteva,737843,Gorro Secador de Pelo con Diadema Integrada,1,Cuidado Personal,189900,189900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,739163,Afeitadora Eléctrica Rotativa Remington R5 Cuchillas Grafito R5011,1,Cuidado Personal,354900,229900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,739164,Afeitadora Eléctrica Rotativa Remington R4 Cuchillas Grafito R4011,1,Cuidado Personal,274900,179900
@@ -14571,9 +14571,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,739168,Secador de Cabello REMINGTON Sapphire Luxe 1900 W 2 Velocidades D5805,1900,Cuidado Personal,199900,139900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,739169,Cepillo y Multiestilizador de Aire Remington Sapphire Luxe AS5805 Azul,1,Cuidado Personal,264900,179900
 2026-12-28,Homecenter,Directo (1P),Homecenter,Remington,739172,Afeitadora de Laminas Style Remington Series F1,1,Cuidado Personal,124900,89900
-2026-12-28,Homecenter,Directo (1P),Homecenter,Daling,742347,Máquina Cortadora Profesional 2 En 1 Daling Dl - 1808 Inalámbrica,1.0,Cuidado Personal,52900.0,44900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,744235,Secador de Cabello Nova Negro Set X 6 Unidades,1,Cuidado Personal,226900,226900
-2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,744244,Secador de Cabello Nove Negro Set X 4 Unidades,1.0,Cuidado Personal,158900.0,158900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,Daling,742347,Máquina Cortadora Profesional 2 En 1 Daling Dl - 1808 Inalámbrica,1,Cuidado Personal,52900,44900
+2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,744235,Secador de Cabello Nova Negro Set X 6 Unidades,1.0,Cuidado Personal,226900.0,226900.0
+2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,744244,Secador de Cabello Nove Negro Set X 4 Unidades,1,Cuidado Personal,158900,158900
 2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,744261,Secador de Cabello Nova Negro Set X 3 Unidades,1.0,Cuidado Personal,123900.0,123900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,746100,Maquina Afeitadora Rasuradora Inalambrica Vgr V- 331 Color Negro,1,Cuidado Personal,75900,59900
 2026-12-28,Homecenter,Directo (1P),Homecenter,52 Bits,746106,Maquina Vgr V-332 Peluquera Cortadora de Cabello Color Dorado,1,Cuidado Personal,199900,159900
@@ -14633,7 +14633,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,800133,Trimmer 2 En 1 Turbox Nt Urban 1 Pce,1.0,Cuidado Personal,70900.0,70900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,800134,Trimmer 3 En 1 Turbox Nt Zenit 1 Pce,1.0,Cuidado Personal,73900.0,73900.0
 2026-12-28,Homecenter,Directo (1P),Homecenter,Turbox,800135,Trimmer 2 En 1 Turbox Nt Cut 1 Pce,1.0,Cuidado Personal,45900.0,45900.0
-2026-12-28,Homecenter,Directo (1P),Homecenter,Collezioni,921920,"Cosmetiquero Collezioni Con Luz Led,Cable Tipo C",1,Cuidado Personal,99900,99900
+2026-12-28,Homecenter,Directo (1P),Homecenter,Collezioni,921920,"Cosmetiquero Collezioni Con Luz Led,Cable Tipo C",1.0,Cuidado Personal,99900.0,99900.0
 2026-12-28,Jumbo,Directo (1P),Jumbo,Remington,121685,Afeitadora Indestructible Remington r27a,1.0,Afeitado / Corte,319900.0,219900.0
 2026-12-28,Jumbo,Marketplace (3P),amlcomercializadora,Gemei,20018093,Afeitadora Depilador Rasuradora De Oidos Nariz y Cejas,1.0,Afeitado / Corte,97800.0,48900.0
 2026-12-28,Jumbo,Marketplace (3P),amlcomercializadora,Unimarc,20018096,Maquina Afeitadora Depilador Rasuradora Femenina 4 En 1 Modelo 1,1.0,Afeitado / Corte,199800.0,99900.0
