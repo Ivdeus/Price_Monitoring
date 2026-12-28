@@ -136,9 +136,6 @@ def obtener_mejor_oferta_vtex(sellers, retailer_nombre, precio_minimo=PRECIO_MIN
 def df_a_records_limpios(df):
     return json.loads(df.to_json(orient='records'))
 
-# ---------------------------------------------------------
-# 1. JUMBO COLOMBIA
-# ---------------------------------------------------------
 def scrape_jumbo():
     items_out = []
     seen_skus = set()
@@ -187,14 +184,16 @@ def scrape_jumbo():
                 break
     return items_out
 
-# ---------------------------------------------------------
-# 2. ÉXITO
-# ---------------------------------------------------------
 def scrape_exito():
     items_out = []
     seen_skus = set()
 
-    session = requests.Session(impersonate="chrome")
+    proxy_url = os.environ.get("EXITO_PROXY_URL", "").strip()
+    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
+    if proxies:
+        print("[Exito WM] Usando proxy residencial rotativo (EXITO_PROXY_URL)")
+
+    session = requests.Session(impersonate="chrome124", proxies=proxies)
     exito_headers = {
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
@@ -282,9 +281,6 @@ def scrape_exito():
 
     return items_out
 
-# ---------------------------------------------------------
-# 3. ALKOSTO (Algolia Direct Index)
-# ---------------------------------------------------------
 def scrape_alkosto():
     items_out = []
     seen_skus = set()
@@ -342,9 +338,6 @@ def scrape_alkosto():
         print(f"[Alkosto WM] Error: {e}")
     return items_out
 
-# ---------------------------------------------------------
-# 4. FALABELLA COLOMBIA (__NEXT_DATA__ JSON Extraction)
-# ---------------------------------------------------------
 def scrape_falabella():
     items_out = []
     seen_skus = set()
