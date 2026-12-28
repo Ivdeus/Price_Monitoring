@@ -24,6 +24,8 @@ def scrape_exito_playwright(queries, label="Exito", max_pages=1, page_size=50):
     """
     Extrae items crudos de la API VTEX de Exito usando un navegador Chromium real
     (Playwright) para resolver el reto JS de Cloudflare y reutilizar cf_clearance.
+
+    Acepta `queries` como lista de strings o lista de tuplas (termino, max_pags).
     """
     proxy_url = os.getenv("EXITO_PROXY_URL", "").strip()
     proxy_cfg = _build_playwright_proxy(proxy_url)
@@ -64,8 +66,13 @@ def scrape_exito_playwright(queries, label="Exito", max_pages=1, page_size=50):
             print(f"[{label}] Aviso warm-up Playwright: {e}")
 
         # 2. Consultar la API VTEX desde dentro del mismo navegador
-        for q in queries:
-            for pg in range(max_pages):
+        for entry in queries:
+            if isinstance(entry, (tuple, list)):
+                q, q_max_pages = entry[0], int(entry[1])
+            else:
+                q, q_max_pages = entry, max_pages
+
+            for pg in range(q_max_pages):
                 _from = pg * page_size
                 _to = _from + page_size - 1
                 api_url = (
@@ -82,12 +89,14 @@ def scrape_exito_playwright(queries, label="Exito", max_pages=1, page_size=50):
                         api_url,
                     )
                     status = resp.get("status")
+                    if status == 416:
+                        break
                     if status not in (200, 206):
                         print(f"[{label}] {q} p.{pg} -> HTTP {status}")
                         break
 
                     items = json.loads(resp["text"])
-                    if not items:
+                    if not isinstance(items, list) or not items:
                         print(f"[{label}] {q} p.{pg} -> 0 crudos")
                         break
 
@@ -101,7 +110,7 @@ def scrape_exito_playwright(queries, label="Exito", max_pages=1, page_size=50):
                     print(f"[{label}] {q} p.{pg} -> {len(items)} crudos, {nuevos} nuevos")
                     if len(items) < page_size:
                         break
-                    time.sleep(1.5)
+                    time.sleep(1.2)
                 except Exception as e:
                     print(f"[{label}] Error en {q} p.{pg}: {e}")
                     break
