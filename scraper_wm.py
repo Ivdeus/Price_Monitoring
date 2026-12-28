@@ -185,34 +185,9 @@ def scrape_jumbo():
     return items_out
 
 def scrape_exito():
+    from exito_playwright import scrape_exito_playwright
     items_out = []
     seen_skus = set()
-
-    proxy_url = os.environ.get("EXITO_PROXY_URL", "").strip()
-    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
-    if proxies:
-        print("[Exito WM] Usando proxy residencial rotativo (EXITO_PROXY_URL)")
-
-    session = requests.Session(impersonate="chrome124", proxies=proxies)
-    exito_headers = {
-        "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
-        "Referer": "https://www.exito.com/",
-        "Origin": "https://www.exito.com",
-    }
-
-    try:
-        session.get(
-            "https://www.exito.com/",
-            headers={"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"},
-            verify=False,
-            timeout=20
-        )
-        time.sleep(1.0)
-    except Exception as e:
-        print(f"[Exito WM] Aviso warm-up cookies: {e}")
-
-    base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [
         ("lavadora", 10),
         ("secadora", 6),
@@ -221,65 +196,36 @@ def scrape_exito():
         ("carga frontal", 4),
         ("carga superior", 4),
     ]
-    page_size = 50
-
-    for q_term, max_pags in queries:
-        q_enc = q_term.replace(" ", "%20")
-        for pagina in range(max_pags):
-            desde = pagina * page_size
-            hasta = desde + page_size - 1
-            url = f"{base_url}?ft={q_enc}&_from={desde}&_to={hasta}"
-            try:
-                r = session.get(url, headers=exito_headers, verify=False, timeout=25)
-                if r.status_code in (200, 206):
-                    data = r.json()
-                elif r.status_code == 416:
-                    break
-                else:
-                    print(f"[Exito WM] {q_term} p.{pagina} -> HTTP {r.status_code}")
-                    break
-
-                if not isinstance(data, list) or not data:
-                    break
-
-                agregados = 0
-                for p in data:
-                    titulo = p.get("productName", "")
-                    marca_raw = p.get("brand", "")
-                    if not es_lavadora_valida(titulo, marca_raw):
-                        continue
-                    kg = extraer_kg_vtex(p, titulo)
-                    if not kg:
-                        continue
-                    for item in p.get("items", []):
-                        p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito")
-                        if p_of:
-                            sku_val = str(item.get("itemId") or p.get("productReference") or p.get("productId"))
-                            if sku_val not in seen_skus:
-                                seen_skus.add(sku_val)
-                                items_out.append({
-                                    "fecha": FECHA_HOY,
-                                    "retailer": "Exito",
-                                    "tipo_vendedor": tipo_v,
-                                    "vendedor": vend_nom,
-                                    "marca": normalizar_marca(marca_raw, titulo),
-                                    "sku": sku_val,
-                                    "nombre": titulo.strip(),
-                                    "kg": kg,
-                                    "carga": clasificar_carga(titulo),
-                                    "precio_lista": p_li,
-                                    "precio_oferta": p_of
-                                })
-                                agregados += 1
-                print(f"[Exito WM] {q_term} p.{pagina} -> {len(data)} crudos, {agregados} nuevos")
-                if len(data) < page_size:
-                    break
-                time.sleep(0.8)
-            except Exception as e:
-                print(f"[Exito WM] Error en {q_term} p.{pagina}: {e}")
-                break
-
+    data = scrape_exito_playwright(queries, label="Exito WM")
+    for p in data:
+        titulo = p.get("productName", "")
+        marca_raw = p.get("brand", "")
+        if not es_lavadora_valida(titulo, marca_raw):
+            continue
+        kg = extraer_kg_vtex(p, titulo)
+        if not kg:
+            continue
+        for item in p.get("items", []):
+            p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito")
+            if p_of:
+                sku_val = str(item.get("itemId") or p.get("productReference") or p.get("productId"))
+                if sku_val not in seen_skus:
+                    seen_skus.add(sku_val)
+                    items_out.append({
+                        "fecha": FECHA_HOY,
+                        "retailer": "Exito",
+                        "tipo_vendedor": tipo_v,
+                        "vendedor": vend_nom,
+                        "marca": normalizar_marca(marca_raw, titulo),
+                        "sku": sku_val,
+                        "nombre": titulo.strip(),
+                        "kg": kg,
+                        "carga": clasificar_carga(titulo),
+                        "precio_lista": p_li,
+                        "precio_oferta": p_of
+                    })
     return items_out
+
 
 def scrape_alkosto():
     items_out = []

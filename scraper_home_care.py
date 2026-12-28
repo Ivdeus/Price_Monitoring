@@ -165,73 +165,37 @@ def scrape_jumbo():
     return items_out
 
 def scrape_exito():
+    from exito_playwright import scrape_exito_playwright
     items_out = []
     seen_skus = set()
-
-    proxy_url = os.environ.get("EXITO_PROXY_URL", "").strip()
-    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
-    if proxies:
-        print("[Exito Home Care] Usando proxy residencial rotativo (EXITO_PROXY_URL)")
-
-    session = requests.Session(impersonate="chrome124", proxies=proxies)
-    exito_headers = {
-        "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
-        "Referer": "https://www.exito.com/",
-        "Origin": "https://www.exito.com",
-    }
-    try:
-        session.get("https://www.exito.com/", headers={"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"}, verify=False, timeout=20)
-        time.sleep(0.8)
-    except Exception as e:
-        print(f"[Exito Home Care] Aviso warm-up: {e}")
-
-    base_url = "https://www.exito.com/api/catalog_system/pub/products/search"
     queries = [("aspiradora", 6), ("hidrolavadora", 5), ("plancha vapor", 5), ("purificador aire", 4)]
-    for q_term, max_pags in queries:
-        for pagina in range(max_pags):
-            desde = pagina * 50
-            url = f"{base_url}?ft={q_term.replace(' ', '%20')}&_from={desde}&_to={desde+49}"
-            try:
-                r = session.get(url, headers=exito_headers, verify=False, timeout=25)
-                if r.status_code in (200, 206):
-                    data = r.json()
-                else:
-                    print(f"[Exito Home Care] {q_term} p.{pagina} -> HTTP {r.status_code}")
-                    break
-                if not isinstance(data, list) or not data:
-                    break
-                for p in data:
-                    titulo = p.get("productName", "")
-                    marca_raw = p.get("brand", "")
-                    if not es_home_care_valido(titulo, marca_raw):
-                        continue
-                    for item in p.get("items", []):
-                        p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito", PRECIO_MINIMO)
-                        if p_of:
-                            sku_val = str(item.get("itemId") or p.get("productReference") or p.get("productId"))
-                            if sku_val not in seen_skus:
-                                seen_skus.add(sku_val)
-                                items_out.append({
-                                    "fecha": FECHA_HOY,
-                                    "retailer": "Exito",
-                                    "tipo_vendedor": tipo_v,
-                                    "vendedor": vend_nom,
-                                    "marca": normalizar_marca(marca_raw, titulo),
-                                    "sku": sku_val,
-                                    "nombre": titulo.strip(),
-                                    "capacidad": extraer_capacidad_home_care(titulo),
-                                    "tecnologia": clasificar_subtipo_home_care(titulo),
-                                    "precio_lista": p_li,
-                                    "precio_oferta": p_of
-                                })
-                if len(data) < 50:
-                    break
-                time.sleep(0.7)
-            except Exception as e:
-                print(f"[Exito Home Care] Error en {q_term}: {e}")
-                break
+    data = scrape_exito_playwright(queries, label="Exito Home Care")
+    for p in data:
+        titulo = p.get("productName", "")
+        marca_raw = p.get("brand", "")
+        if not es_home_care_valido(titulo, marca_raw):
+            continue
+        for item in p.get("items", []):
+            p_of, p_li, tipo_v, vend_nom = obtener_mejor_oferta_vtex(item.get("sellers", []), "Exito", PRECIO_MINIMO)
+            if p_of:
+                sku_val = str(item.get("itemId") or p.get("productReference") or p.get("productId"))
+                if sku_val not in seen_skus:
+                    seen_skus.add(sku_val)
+                    items_out.append({
+                        "fecha": FECHA_HOY,
+                        "retailer": "Exito",
+                        "tipo_vendedor": tipo_v,
+                        "vendedor": vend_nom,
+                        "marca": normalizar_marca(marca_raw, titulo),
+                        "sku": sku_val,
+                        "nombre": titulo.strip(),
+                        "capacidad": extraer_capacidad_home_care(titulo),
+                        "tecnologia": clasificar_subtipo_home_care(titulo),
+                        "precio_lista": p_li,
+                        "precio_oferta": p_of
+                    })
     return items_out
+
 
 def scrape_alkosto():
     items_out = []
