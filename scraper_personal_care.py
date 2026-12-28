@@ -165,7 +165,13 @@ def scrape_jumbo():
 def scrape_exito():
     items_out = []
     seen_skus = set()
-    session = requests.Session(impersonate="chrome")
+
+    proxy_url = os.environ.get("EXITO_PROXY_URL", "").strip()
+    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
+    if proxies:
+        print("[Exito Personal Care] Usando proxy residencial rotativo (EXITO_PROXY_URL)")
+
+    session = requests.Session(impersonate="chrome124", proxies=proxies)
     exito_headers = {
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
@@ -189,6 +195,7 @@ def scrape_exito():
                 if r.status_code in (200, 206):
                     data = r.json()
                 else:
+                    print(f"[Exito Personal Care] {q_term} p.{pagina} -> HTTP {r.status_code}")
                     break
                 if not isinstance(data, list) or not data:
                     break
