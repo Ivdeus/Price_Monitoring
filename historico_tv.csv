@@ -1,5 +1,4 @@
 fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,tipo_vendedor,vendedor
-2026-12-28,Alkosto,LG,6921732845438,"TV TCL 55"" Pulgadas 139 cm 55C6K 4K-UHD QD-MINI LED Smart TV Google",55,Mini LED / QNED,2199900,2199900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,6921732845452,"TV TCL 65"" Pulgadas 165 cm 65C6K 4K-UHD QD-MINI LED Smart TV Google",65,Mini LED / QNED,3699900,3699900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,6921732845483,"TV TCL 75"" Pulgadas 190.5 cm 75C6K 4K-UHD QD-MINI LED Smart TV Google",75,Mini LED / QNED,4699900,4699900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,6921732845513,"TV TCL 85"" Pulgadas 215.9 cm 85C6K 4K-UHD QD-MINI LED Smart TV Google",85,Mini LED / QNED,6599900,6599900,Directo (1P),Alkosto
@@ -28,7 +27,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Alkosto,LG,6937574860294,"TV TCL 55"" Pulgadas 139 cm 55A400 4K-UHD QLED TV Smart TV Google",55,QLED,2099900,2099900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,6937574860485,"TV TCL 65"" Pulgadas 165 cm 65A400 4K-UHD QLED TV Smart TV Google",65,QLED,2799900,2799900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,6937574860508,"TV TCL 75"" Pulgadas 190.5 cm 75A400 4K-UHD QLED TV Smart TV Google",75,QLED,3599900,3599900,Directo (1P),Alkosto
-2026-12-28,Alkosto,LG,6937574879524,"TV TCL 55"" Pulgadas 139 cm 55T6C 4K-UHD QLED TV Smart TV Google",55,QLED,1499900,1499900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705191046334,"TV CHALLENGER 65"" Pulgadas 165 cm 65KG290BT 4K-UHD QLED Smart TV Google",65,QLED,2099900,2099900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705191046341,"TV CHALLENGER 58"" Pulgadas 146 cm 58KG290BT 4K-UHD QLED Smart TV Google",58,QLED,1659900,1659900,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,7705191046365,"TV CHALLENGER 43"" Pulgadas 108 cm 43KG90 FHD LED Smart TV Google",43,HD / FHD,899900,899900,Directo (1P),Alkosto
@@ -165,7 +163,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Alkosto,LG,98806096819302,"TV Reacondicionado LG 55"" Pulgadas 139 Cm 55LX7BPSA 4K-UHD QNED Mini LED Smart TV Reacondicionado WebOS Gallery TV con IA",55,Mini LED / QNED,1844990,1844990,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,98806096839263,"TV Reacondicionado LG 50"" Pulgadas 127 Cm 50NU800BPSC NANO 4K-UHD LED Smart TV WebOS con IA",50,4K UHD,1279990,1279990,Directo (1P),Alkosto
 2026-12-28,Alkosto,LG,98806096839270,"TV reacondicionado LG 43"" Pulgadas 109 Cm 43NU800BPSC NANO 4K-UHD LED Smart TV WebOS con IA",43,4K UHD,1109990,1109990,Directo (1P),Alkosto
-2026-12-28,Alkosto,Samsung,98806097978336,"TV reacondicionado SAMSUNG 65"" Pulgadas 165,1 cm 65U8000H 4K-UHD LED Crystal Smart TV con IA",65,4K UHD,1859990,1859990,Directo (1P),Alkosto
 2026-12-28,Alkosto,Samsung,98806099056469,"TV reacondicionado SAMSUNG 48"" Pulgadas 121,92 cm 48S90H 4K-UHD OLED Smart TV con IA",48,OLED,2909990,2909990,Directo (1P),Alkosto
 2026-12-28,Easy,MODUOFI,1042863,"Mesa para Televisor Azhar 42"" ModuOfi",42,HD / FHD,359990,359990,Marketplace (3P),CENCOSUD COLOMBIA S.A.
 2026-12-28,Easy,HYUNDAI,1274882111,"Televisor Qled Smart Fhd 43"" Hyled4326Qg",43,QLED,1099900,919900,Marketplace (3P),Supermercados Jumbo
@@ -740,6 +737,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Samsung,126881082,Televisor 32 Pulgadas Led Hd Smart Tv,32,HD / FHD,1100000,759000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
 2026-12-28,Falabella,LG,129062935,Televisor 50 Pulgadas 4k Con Tdt Smart Tv,50,4K UHD,1799900,1259900,Marketplace (3P),Shopping Online Colombia Sas
 2026-12-28,Falabella,Caixun,129629064,Televisor 55 Uhd 4k Smart Led Karaoke Tv C55VSUG,55,4K UHD,2129000,1689900,Marketplace (3P),Grupo Mansion S.a.s.
+2026-12-28,Falabella,Samsung,132268021,Televisor Smart 70 Pulgadas Crystal UHD 4K - UN70DU7000KXZL,70,4K UHD,3845300,3099500,Marketplace (3P),Jonatan Ocampo Bonilla
 2026-12-28,Falabella,Samsung,132451446,Televisor 65 Pulgadas LED Uhd4K Smart TV UN65DU7000KXZL,65,4K UHD,2485500,2399900,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,Samsung,133089583,Televisor 40 pulgadas Smart TV LED UN40H6000,40,HD / FHD,1600000,1149500,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,LG,133090349,Televisor 32 Pulgadas Smart Tv Netflix Youtube Tdt Incluido2,32,HD / FHD,999900,999900,Marketplace (3P),Shopping Online Colombia Sas
@@ -751,7 +749,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,LG,136049193,Televisor Led Cx24n1 24 Pulgadas Tv Tdt,24,HD / FHD,1000000,1000000,Marketplace (3P),29 Com Sas
 2026-12-28,Falabella,LG,136111472,TV 55 Pulgadas 55U6295 4K-UHD LED Smart TV,55,4K UHD,2740000,2740000,Marketplace (3P),29 Com Sas
 2026-12-28,Falabella,Caixun,136642817,TELEVISOR 65 UHD 4K SMART LED KARAOKE TV C65VSUG,65,4K UHD,3019000,2359900,Marketplace (3P),Grupo Mansion S.a.s.
-2026-12-28,Falabella,Caixun,137094355,"Televisor Smart Tv 43"" Dled Fhd C43vafw Negro",43,HD / FHD,1334900,1334900,Marketplace (3P),Homecenter
 2026-12-28,Falabella,Samsung,138484979,Televisor 58 pulgadas LED Uhd4K Smart TV UN58U8000FKXZL,58,4K UHD,2800000,2099000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
 2026-12-28,Falabella,Challenger,138630307,Televisor 55 UHD Smart TV LED 55BO67 Android,55,4K UHD,2329900,1518800,Marketplace (3P),Electroferia De La Carrera 13 Sas
 2026-12-28,Falabella,LG,139130326,Televisor 55 Pulgadas Smart Tv 4K C55VAUG,55,4K UHD,2240900,1419900,Marketplace (3P),Hometec Store
@@ -785,6 +782,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Samsung,146998289,Televisor Smart TV QLED 43 Pulgadas Q7FA 4K Vision AI,43,QLED,1850000,1375990,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,LG,147213155,Televisor 55 Pulgadas 4K UHD Smart TV UA75,55,4K UHD,3069900,1604900,Marketplace (3P),Hometec Store
 2026-12-28,Falabella,Kalley,147228072,Televisor 65 65GM405 MiniLED QLED Gaming 4K UHD Google TV,65,Mini LED / QNED,5439900,3318900,Marketplace (3P),K-tienda
+2026-12-28,Falabella,Samsung,147430364,Televisor 55 U8500H LED Crystal UHD 4K TDT,55,4K UHD,2708006,1899900,Marketplace (3P),Ts Online
 2026-12-28,Falabella,LG,148300908,"Televisor  65"" Pulgadas Smart TV 4K Ultra HD Nano 65NU850BPSA",65,4K UHD,3000000,2499000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
 2026-12-28,Falabella,Samsung,148305668,Televisor - 55 Pulgadas 4K Ultra HD - Crystal UHD - UN55U8000HKXZL,55,4K UHD,2000000,1799000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
 2026-12-28,Falabella,Samsung,148346001,Televisor 50 pulgadas LED 4K Ultra HD Smart TV UN50U8000FKXZL,50,4K UHD,1900000,1669000,Marketplace (3P),Comercializadora De Tecnologia T & C Tecnology
@@ -829,10 +827,8 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,LG,152072406,"TV 50"" Pulgadas 50S5K FHD QLED Smart TV",50,QLED,2599900,999900,Marketplace (3P),Cell Transit
 2026-12-28,Falabella,LG,152106182,Televisor 65 Pulgadas 4K UHD LED SMART TV UA73,65,4K UHD,3539900,2359900,Marketplace (3P),Hometec Store
 2026-12-28,Falabella,LG,152110824,Televisor 75 Pulgadas UHD 4K Smart Tv 75A6NV,75,4K UHD,2999900,2729900,Marketplace (3P),Hometec Store
-2026-12-28,Falabella,Kalley,152240223,TV 40 FHD QLED Smart TV Google 40GQ200,40,QLED,1370900,874900,Marketplace (3P),K-tienda
 2026-12-28,Falabella,Challenger,152268120,Televisor 32 80 cm LED Google TV HD LED32KG90BT2GOOGLETV,80,HD / FHD,1015000,607900,Marketplace (3P),Distribuidor Oficial Colombia
 2026-12-28,Falabella,Challenger,152338649,Televisor 50 50KG190BT QLED Smart TV Google,50,QLED,2044900,1533900,Marketplace (3P),Marketplace Ten
-2026-12-28,Falabella,Challenger,152339585,Televisor 58 58KG290BT QLED Smart TV Google,58,QLED,2424900,1802900,Marketplace (3P),Marketplace Ten
 2026-12-28,Falabella,Challenger,152340727,Televisor 65 65KG290BT QLED Smart TV Google,65,QLED,3273900,2169900,Marketplace (3P),Marketplace Ten
 2026-12-28,Falabella,LG,152581413,Televisor JLC Smart TV LED 40 Pulgadas HD Google TV y Comando de Voz - Ref. JLC-40A71SGO,40,HD / FHD,1460900,789900,Marketplace (3P),Jlc Electronics
 2026-12-28,Falabella,LG,152581417,"Televisor JLC Smart TV LED 55"" Pulgadas 4K UHD Google TV y Comando de Voz - Ref. JLC-55A71SGO",55,4K UHD,2621900,1399900,Marketplace (3P),Jlc Electronics
@@ -1004,9 +1000,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Fly,160255543,Televisor 43 Smart TV Full HD,43,HD / FHD,1252000,1061000,Marketplace (3P),Electrimotos
 2026-12-28,Falabella,LG,160255545,Televisor 50 Pulgadas Smart TV,50,HD / FHD,1809700,1533600,Marketplace (3P),Electrimotos
 2026-12-28,Falabella,Samsung,160256987,Televisor QLED Smart TV 43 Pulgadas Q7FA 4K Vision AI,43,QLED,2600000,1376900,Marketplace (3P),Tecnologia Y Turismo Del Eje
-2026-12-28,Falabella,Samsung,160291773,"Televisor Smart TV 65"" Crystal UHD 4K UM65U8500HK.",65,4K UHD,3999000,2059000,Marketplace (3P),Atmosfera Tecnológica
 2026-12-28,Falabella,LG,160337132,"Televisor Haier 32"" Pulgadas H32K85FX LED Smart TV Google",32,HD / FHD,789900,789900,Marketplace (3P),Distribuidor Nacional De Electrodomésticos
-2026-12-28,Falabella,TCL,160399967,"Televisor 32"" 32S5K FHD QLED Google TV",32,QLED,990900,717900,Marketplace (3P),Marketplace Ten
 2026-12-28,Falabella,Samsung,160567079,"Televisor 70"" Crystal UHD 4K U8500H",70,4K UHD,3899900,2566900,Marketplace (3P),K-tienda
 2026-12-28,Falabella,LG,160580455,Televisor Nano 65 Pulgadas Smart TV 4K UHD AI webOS 26 65NU850BPSA,65,4K UHD,2999900,2399999,Marketplace (3P),Dmc Distribuidora
 2026-12-28,Falabella,LG,160581326,Televisor Nano 65 Pulgadas Smart TV 4K UHD AI webOS 26 65NU850BPSA,65,4K UHD,2999900,2399900,Marketplace (3P),Leumax Store
@@ -1015,7 +1009,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Samsung,160836673,Televisor 43 pulgadas Crystal UHD 4K Smart UN43U8500 Vision IA,43,4K UHD,2200000,1388500,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,Challenger,160882696,"Televisor 50"" 50KG191 QLED Google TV",50,QLED,1748900,1266900,Marketplace (3P),Marketplace Ten
 2026-12-28,Falabella,LG,160993009,Televisor 40 Pulgadas Full HD Smart TV 40KG90,40,HD / FHD,1299900,839900,Marketplace (3P),Hometec Store
-2026-12-28,Falabella,Samsung,161001708,Televisor Smart TV 65” Mini LED M70H 4K,65,Mini LED / QNED,3499900,2399900,Marketplace (3P),Leumax Store
 2026-12-28,Falabella,Samsung,161003378,Televisor Smart TV 65” Mini LED M70H 4K,65,Mini LED / QNED,3549900,2399900,Marketplace (3P),Dmc Distribuidora
 2026-12-28,Falabella,LG,161087794,Televisor 65 pulgadas Mini LED Uhd4K Smart TV 65C6K IA,65,Mini LED / QNED,4200000,3399500,Marketplace (3P),Tecnologia Y Turismo Del Eje
 2026-12-28,Falabella,Samsung,161269073,Televisor 65” U8500H Crystal UHD 4K Smart TV.,65,4K UHD,2699900,2309900,Marketplace (3P),Ts Online
@@ -1039,6 +1032,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-28,Falabella,Samsung,73298020,Televisor | 70 pulgadas Crystal UHD 4K Ultra HD | UN70U8000FKXZL,70,4K UHD,5299900,5299900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73317210,TCL|43 pulgadas| Smart TV | FHD QLED|43S5K,43,QLED,1899900,949900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73317214,TCL|98 pulgadas|4K UHD|QLED|98P8K,98,QLED,16999900,6999900,Directo (1P),Falabella
+2026-12-28,Falabella,LG,73336579,Televisor | | 55 Pulgadas | 4K UHD (3.840 x 2.160) | LT-55KM958,55,4K UHD,3599900,999900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73336585,Televisor | | 70 Pulgadas | 4K UHD (3.840 x 2.160) | LT-70KM858,70,4K UHD,5299900,2199900,Directo (1P),Falabella
 2026-12-28,Falabella,LG,73336586,Televisor 85 Pulgadas |4K Ultra HD | Mini-Led | LT-85KM958,85,4K UHD,10499900,3899900,Directo (1P),Falabella
 2026-12-28,Falabella,Samsung,73387293,Televisor | | 43 pulgadas | 4K UHD | QLED | QN43Q7FAAKXZL,43,QLED,2399900,2399900,Directo (1P),Falabella
