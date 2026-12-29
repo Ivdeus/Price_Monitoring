@@ -26,12 +26,14 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests curl_cffi beautifulsoup4 pandas pytz playwright
 
-      - name: Instalar Chromium para Playwright
+      - name: Instalar Chromium y xvfb para Playwright
         run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb
           playwright install chromium
           playwright install-deps chromium
 
-      - name: Ejecutar scrapers Core (con Playwright + proxy para Éxito)
+      - name: Ejecutar scrapers Core (con Playwright headed + proxy IPRoyal para Éxito)
         env:
           EXITO_PROXY_URL: ${{ secrets.EXITO_PROXY_URL }}
         run: |
@@ -47,7 +49,7 @@ jobs:
             scraper_audio.py \
             scraper_gaming.py; do
             echo "=== Ejecutando $s ==="
-            python "$s" || FAILED=$((FAILED + 1))
+            xvfb-run -a --server-args="-screen 0 1366x768x24" python "$s" || FAILED=$((FAILED + 1))
           done
           echo "Resumen de Core completado (hubo fallos: $FAILED)"
 
