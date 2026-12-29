@@ -12353,6 +12353,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Alkosto,Electrolux,7861106359705,Lavadora ELECTROLUX Carga Superior 9.5 Kilos EWIW95F6USVG Gris,,,999900.0,999900.0,Directo (1P),Alkosto,10.0,Carga Superior
 2026-12-29,Alkosto,Electrolux,7861106359729,Lavadora ELECTROLUX Carga Superior 12 Kilos EWIW12F6USVG Gris,,,1149900.0,1149900.0,Directo (1P),Alkosto,12.0,Carga Superior
 2026-12-29,Alkosto,Electrolux,7861106359750,Lavadora ELECTROLUX Carga Superior 18 Kilos EWIX18F3ESG Gris,,,1479900.0,1479900.0,Directo (1P),Alkosto,18.0,Carga Superior
+2026-12-29,Alkosto,Electrolux,7861106359767,Lavadora ELECTROLUX Carga Superior 18 Kilos EWIX18F3ESB Negro,,,1499900.0,1499900.0,Directo (1P),Alkosto,18.0,Carga Superior
 2026-12-29,Alkosto,Whirlpool,7891129237308,Lavadora WHIRLPOOL Carga Superior 10 Kilos WWI10ASHLS Plateado,,,1269900.0,1269900.0,Directo (1P),Alkosto,10.0,Carga Superior
 2026-12-29,Alkosto,Whirlpool,7891129237322,Lavadora WHIRLPOOL Carga Superior 12 Kilos WWI12ASHLS Gris,,,1299900.0,1299900.0,Directo (1P),Alkosto,12.0,Carga Superior
 2026-12-29,Alkosto,Electrolux,7909569506356,Lavadora ELECTROLUX Carga Superior 22 Kilos LP22I Negra,,,1859900.0,1859900.0,Directo (1P),Alkosto,22.0,Carga Superior
@@ -12398,7 +12399,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Alkosto,LG,8806096525074,Lavadora LG Carga Superior 23 Kilos WT23NBTX6 Negra,,,2192900.0,2192900.0,Directo (1P),Alkosto,23.0,Carga Superior
 2026-12-29,Alkosto,LG,8806096525166,Lavadora LG Carga Superior 23 Kilos WT23EGTX6 Gris,,,2274500.0,2274500.0,Directo (1P),Alkosto,23.0,Carga Superior
 2026-12-29,Alkosto,LG,8806096530610,Lavadora LG Carga Frontal 25 Kilos WM25VFXS  Gris,,,4274900.0,4274900.0,Directo (1P),Alkosto,25.0,Carga Frontal
-2026-12-29,Alkosto,LG,8806096530627,Lavadora LG Carga Frontal 25 Kilos WM25BFXS  Negro,,,4234900.0,4234900.0,Directo (1P),Alkosto,25.0,Carga Frontal
 2026-12-29,Alkosto,LG,8806096555354,Secadora LG Carga Frontal a gas 22 Kilos DF22SFXS6BK   Gris,,,2899900.0,2899900.0,Directo (1P),Alkosto,22.0,Secadora
 2026-12-29,Alkosto,LG,8806096555361,Secadora LG Carga Frontal a gas 22 Kilos DF22BFXS6BK  Negro,,,2999900.0,2999900.0,Directo (1P),Alkosto,22.0,Secadora
 2026-12-29,Alkosto,LG,8806096621363,Lavadora LG Carga Superior 20 Kilos WT20NBTX6T Negro Brillante,,,1979900.0,1979900.0,Directo (1P),Alkosto,20.0,Carga Superior
@@ -12462,11 +12462,14 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Easy,HACEB,1214030,Lavadora Semiautomática 7Kg/ 15Lb Blanca,7,Semiautomática,1081900,1081900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,7,Semiautomática
 2026-12-29,Easy,MABE,1232219,Lavadora Semiautomática de 7 Kg Blanca Mabe LMD7023PBAB0,7,Semiautomática,1239900,1239900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,7,Semiautomática
 2026-12-29,Easy,MABE,1232247,Lavadora Mabe 9Kg gris LMA9020WGAB0,9,Carga Superior,2000900,2000900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,9,Carga Superior
+2026-12-29,Easy,SAMSUNG,1274882014,Lavadora Samsung Bespoke Carga Superior Ai Wash 19 Kg WA80F19S8BCO Negra,19,Carga Superior,2369900,2199900,Marketplace (3P),Supermercados Jumbo,19,Carga Superior
 2026-12-29,Easy,SAMSUNG,1274882072,Lavadora Secadora Samsung 16Kg WD16T6000GP/CO Inox,16,Lavadora-Secadora,5930900,4092320,Marketplace (3P),Supermercados Jumbo,16,Lavadora-Secadora
 2026-12-29,Easy,SAMSUNG,1274882074,Lavadora Torre Laundry Hub 22 Kg SAMSUNG WH22DBH570GVCO Negro,22,Torre / Centro Lavado,10374900,7054930,Marketplace (3P),Supermercados Jumbo,22,Torre / Centro Lavado
 2026-12-29,Easy,SAMSUNG,1274882076,Lavadora Secadora Samsung 20kg/44lb WD20T6300GP/CO Gris,20,Lavadora-Secadora,6899900,4829930,Marketplace (3P),Supermercados Jumbo,20,Lavadora-Secadora
 2026-12-29,Easy,SAMSUNG,1274882081,Lavadora Samsung Bespoke Carga Superior Ai Wash 21 Kg WA80F21S8BCO Negra,21,Carga Superior,3269900,2812110,Marketplace (3P),Supermercados Jumbo,21,Carga Superior
 2026-12-29,Easy,SAMSUNG,1274882085,Lavadora Samsung Bespoke Carga Superior Ai Wash 13 Kg WA80F13S5BCO Negra,13,Carga Superior,2029900,1799900,Marketplace (3P),Supermercados Jumbo,13,Carga Superior
+2026-12-29,Easy,SAMSUNG,1274882089,Lavadora Samsung Carga Frontal Ai Wash 26 Kg WF26DG8250AVCO Negra,26,Carga Frontal,7279900,4586340,Marketplace (3P),Supermercados Jumbo,26,Carga Frontal
+2026-12-29,Easy,SAMSUNG,1274882090,Lavadora Samsung Bespoke Carga Superior Ai Wash 17 Kg WA80F17S8BCO Negra,17,Carga Superior,2249900,1999900,Marketplace (3P),Supermercados Jumbo,17,Carga Superior
 2026-12-29,Easy,WHIRLPOOL,1274882132,Lavadora Whirlpool Xpert Eco Carga Superior Impeller 19Kg Gris,19,Carga Superior,2971900,1909900,Marketplace (3P),Supermercados Jumbo,19,Carga Superior
 2026-12-29,Easy,WHIRLPOOL,1274882133,Lavadora whirlpool 18kg  wwg18bshla gris,18,Carga Superior,2857900,2857900,Marketplace (3P),Supermercados Jumbo,18,Carga Superior
 2026-12-29,Easy,WHIRLPOOL,1274882134,Lavadora Whirlpool Xpert Eco Carga Superior Impeller 17Kg Gris,17,Carga Superior,2799900,1859900,Marketplace (3P),Supermercados Jumbo,17,Carga Superior
@@ -12526,6 +12529,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Easy,HACEB,1390809,Lavadora Haceb Mizu 18Kilos 39 Libras Digital Negra,18,Carga Superior,2842900,2842900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,18,Carga Superior
 2026-12-29,Easy,HERRAGRO,1407443,Hidrolavadora 1400W/1600 PSI H-4100,1,Carga Superior,532490,532490,Marketplace (3P),CENCOSUD COLOMBIA S.A.,1,Carga Superior
 2026-12-29,Easy,HACEB,1410447,Lavadora 13 kg manual Awüa gris Haceb,13,Carga Superior,2127900,2127900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,13,Carga Superior
+2026-12-29,Easy,HACEB,1416312,Lavadora semi automática Haceb SA 13kg LSA13EVI16A-CC1I blanco,13,Carga Superior,1507900,989900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,13,Carga Superior
 2026-12-29,Easy,MABE,1418908,Lavadora semi automática Mabe propela 11kg blanco,11,Carga Superior,1337900,589900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,11,Carga Superior
 2026-12-29,Easy,MABE,1418909,Lavadora semi automática Mabe propela 13kg blanco,13,Carga Superior,1719900,899900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,13,Carga Superior
 2026-12-29,Easy,MABE,1418910,Lavadora automática Mabe infusor 20kg gris,20,Carga Superior,3010900,3010900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,20,Carga Superior
@@ -12543,7 +12547,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Easy,CHALLENGER,1466388,Lavadora secadora Challenger 14kg/8kg CW8014,14,Lavadora-Secadora,2469900,2469900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,14,Lavadora-Secadora
 2026-12-29,Easy,MABE,1469497,Lavadora Mabe 21kg LMC71200WDAB0 negro,21,Carga Superior,3093900,3093900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,21,Carga Superior
 2026-12-29,Easy,BOSCH,1476729,Hidrolavadora GHP-180 1800PSI 1500W Bosch,1,Carga Superior,799900,799900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,1,Carga Superior
-2026-12-29,Easy,KARCHER,1483524,Hidrolavadora K portátil 1500PSI 1200W Karcher,1,Carga Superior,379900,379900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,1,Carga Superior
+2026-12-29,Easy,KARCHER,1483524,Hidrolavadora K Portátil 1500 PSI 1200 W Karcher,1,Carga Superior,379900,379900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,1,Carga Superior
 2026-12-29,Easy,CHALLENGER,1483792,Lavadora automática Challenger 11 kg CW5711 DMG,11,Carga Superior,1195900,1099900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,11,Carga Superior
 2026-12-29,Easy,MABE,1503177,Lavadora automática Mabe 20kg LMA0220WDGAB0 diamond gray,20,Carga Superior,2617900,1699900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,20,Carga Superior
 2026-12-29,Easy,HACEB,1510430,Lavadora Haceb 22 kg LA22EVI16A-ID1I gris,22,Carga Superior,2725900,2149900,Marketplace (3P),CENCOSUD COLOMBIA S.A.,22,Carga Superior
@@ -12898,7 +12902,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,Electrolux,123874411,Lavadora Digital 95kg 20Lb Carga Superior Gris EWIW95F6USVG,,,1727000.0,1126900.0,Marketplace (3P),Distribuidor Oficial Colombia,9.0,Carga Superior
 2026-12-29,Falabella,Electrolux,123979596,Secadora ELFG7637AT 21kg/46lb Gris a Gas,,,5899900.0,3799000.0,Marketplace (3P),Fantasia Electronica,21.0,Secadora
 2026-12-29,Falabella,Electrolux,124198852,Lavadora 9.5kg Carga Superior Premium Care GRIS EWIW95F6USVG,,,1729000.0,1259900.0,Marketplace (3P),Grupo Mansion S.a.s.,10.0,Carga Superior
-2026-12-29,Falabella,Mabe,124531834,Lavadora Semiautomática Propela 11 Kg Blanca - LMD1123HBAB0,,,1337900.0,629900.0,Marketplace (3P),Mabe,11.0,Semiautomática
 2026-12-29,Falabella,Fischer,125197470,Secadora de Ropa Marca 8Kg Blanco 110 Voltios.,,,699900.0,629900.0,Marketplace (3P),Fischer Colombia / Jose Orlando Gutierrez,8.0,Secadora
 2026-12-29,Falabella,Whirlpool,125786989,Lavadora superior he xpertsystem 19kg bl,,,4169900.0,2679900.0,Marketplace (3P),Whirlpool Colombia S A S,19.0,Carga Superior
 2026-12-29,Falabella,Samsung,126067639,Lavadora 22 Kg Carga Frontal Panel Multicontrol Gris - WF22C6400AP/CO,,,4989000.0,3749900.0,Marketplace (3P),Grupo Mansion S.a.s.,22.0,Carga Frontal
@@ -12957,7 +12960,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,Kalley,136457581,Lavadora Digital K-LD14GE Carga Superior 14 kg,,,2167900.0,1339900.0,Marketplace (3P),K-tienda,14.0,Carga Superior
 2026-12-29,Falabella,Kalley,136457603,Lavadora Digital K-LD16GE Carga Superior 16 kg,,,2407900.0,1499900.0,Marketplace (3P),K-tienda,16.0,Carga Superior
 2026-12-29,Falabella,Electrolux,136643630,Lavadora Automática 9.5 kg: Cuidado Premium para Tu Ropa,,,1768999.0,1366700.0,Marketplace (3P),Innovar,10.0,Carga Superior
-2026-12-29,Falabella,Whirlpool,137100292,Lavadora Carga Superior Xpert Eco 20kg Gris WW20NTAHLA,,,2999900.0,1989900.0,Marketplace (3P),Whirlpool Colombia S A S,20.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,137306749,Lavadora Carga Superior 25Kg 55 libras Impeller Gris 8MWTWLA41WJG,,,3492000.0,2248900.0,Marketplace (3P),Distribuidor Oficial Colombia,25.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,138471785,Lavasecadora 10 Kg Carga Frontal 7MWFC5090KC Gris,,,4189900.0,2596900.0,Marketplace (3P),Electroferia De La Carrera 13 Sas,10.0,Lavadora-Secadora
 2026-12-29,Falabella,Whirlpool,138471789,Lavadora 21 Kilos Carga Frontal 7MWFW5605MC Gris,,,6299900.0,4738900.0,Marketplace (3P),Electroferia De La Carrera 13 Sas,21.0,Carga Frontal
@@ -12990,7 +12992,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,Whirlpool,141487645,Lavadora 28kg62Lb Carga Superior 7MWTW8127LC Gris,,,6229900.0,4778900.0,Marketplace (3P),Electroferia De La Carrera 13 Sas,28.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,141525535,Lavadora 17 Kg Agitador Xpert System Carga Superior,,,2959900.0,1909900.0,Marketplace (3P),Whirlpool Colombia S A S,17.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,141537227,Lavadora Xpert Eco Carga Superior 19 Kgs Impeller Gris Tempest,,,2959900.0,1849900.0,Marketplace (3P),Whirlpool Colombia S A S,19.0,Carga Superior
-2026-12-29,Falabella,Whirlpool,141545626,Lavadora Xpert Eco Carga Superior 19 Kgs Impeller Negro,,,2959900.0,1929900.0,Marketplace (3P),Whirlpool Colombia S A S,19.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,141554583,Lavadora Xpert Eco Carga Superior 20 Kgs Impeller Gris Tempest,,,3019900.0,1979900.0,Marketplace (3P),Whirlpool Colombia S A S,20.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,141558524,Lavadora Xpert Eco Carga Superior 20Kgs Impeller Negro,,,3019900.0,1979900.0,Marketplace (3P),Whirlpool Colombia S A S,20.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,141559268,Lavadora Xpert Dual Carga Superior 17 Kgs Gris Tempest,,,2889900.0,1489900.0,Marketplace (3P),Whirlpool Colombia S A S,17.0,Carga Superior
@@ -13036,7 +13037,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,Otra,146942029,Lavadora Semiautomática Blanca Doble Tina 7 Kgs Induham110V,,,684900.0,684900.0,Marketplace (3P),Homecenter,7.0,Semiautomática
 2026-12-29,Falabella,Whirlpool,148069585,Lavadora 20 kg Xpert Eco carga superior Blanca,,,2969900.0,1799900.0,Marketplace (3P),Whirlpool Colombia S A S,20.0,Carga Superior
 2026-12-29,Falabella,Electrolux,148305143,Lavadora Carga Superior 22kg con Cierre Fácil Negra LP22I,,,3099900.0,1799900.0,Marketplace (3P),Electrolux Group,22.0,Carga Superior
-2026-12-29,Falabella,LG,148529045,Lavadora Carga Superior 23kg Con Ai Dd. 6 Motion. Turbowash Wt23egtx6,,,4459900.0,2274900.0,Marketplace (3P),Homecenter,23.0,Carga Superior
 2026-12-29,Falabella,LG,148529061,Lavadora Secadora 2 En 1 Carga Frontal 16kg Aidd Wd16egnts6p Gris Grafito,,,7799900.0,3818900.0,Marketplace (3P),Homecenter,16.0,Lavadora-Secadora
 2026-12-29,Falabella,LG,148529063,Lavadora Secadora 2 En 1 Carga Frontal 20 Kg Aidd Wd20egnts6p Gris Grafito,,,7799900.0,3999900.0,Marketplace (3P),Homecenter,20.0,Lavadora-Secadora
 2026-12-29,Falabella,Mabe,148744628,Lavadora Aqua Saver Green 20Kg Gray LMA0220WDGAB0,,,2617900.0,1749900.0,Marketplace (3P),Mabe,20.0,Carga Superior
@@ -13081,6 +13081,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,Jlc Electronics,152416398,Lavadora Automática JLC 16 Kg Smart Wash Panel Digital - Ref. JLCW160-2004TPS,,,2621900.0,1349900.0,Marketplace (3P),Jlc Electronics,16.0,Carga Superior
 2026-12-29,Falabella,Jlc Electronics,152416402,Lavadora Automática JLC 17 Kg Smart Wash Panel Digital y Sistema ECO - Ref. JLCW170-2001PS,,,2808900.0,1479900.0,Marketplace (3P),Jlc Electronics,17.0,Carga Superior
 2026-12-29,Falabella,LG,152561668,Secadora a Gas de Carga Frontal – Df22sfxs6b – 22 kg / 48 Lbs – Color Gris – Thinq,,,5754900.0,2699900.0,Marketplace (3P),Homecenter,22.0,Secadora
+2026-12-29,Falabella,Kalley,152563883,Lavadora Carga Superior 22 Kilos K-LD22G Gris,,,2929900.0,1743900.0,Marketplace (3P),K-tienda,22.0,Carga Superior
 2026-12-29,Falabella,Samsung,153126679,Combo Lavadora 26KG y secadora 24KG WF90F26ADSCO y Secadora DV90F24UGSCO,,,12466900.0,12466900.0,Marketplace (3P),Distribuidor Nacional De Electrodomésticos,26.0,Secadora
 2026-12-29,Falabella,LG,153133190,Lavadora Carga Superior 13 Kilos WT13NVTB Negro,,,2899900.0,1412900.0,Marketplace (3P),Hometec Store,13.0,Carga Superior
 2026-12-29,Falabella,Mabe,153536860,Lavadora Carga Superior 20KG LMA0220WDGAB0 Gray,,,2636900.0,2108900.0,Marketplace (3P),Marketplace Ten,20.0,Carga Superior
@@ -13110,7 +13111,6 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,LG,156122112,Lavadora 20kg Carga Superior Motor Inverter Direct ThinQ,,,3699900.0,1923900.0,Marketplace (3P),Lg Tienda Oficial,20.0,Carga Superior
 2026-12-29,Falabella,LG,156122708,Lavadora Secadora 20kg 10Kg Carga Frontal AI DD TurboWash HouseFit,,,7399900.0,3699900.0,Marketplace (3P),Lg Tienda Oficial,20.0,Lavadora-Secadora
 2026-12-29,Falabella,LG,156287806,Lavadora Carga Superior 18kg TurboDrum Samrt Inverter Negro,,,3299900.0,1649900.0,Marketplace (3P),Lg Tienda Oficial,18.0,Carga Superior
-2026-12-29,Falabella,Indurama,156302941,Lavadora Automática 13 Kg Gris - LRI-13DGRI,,,1500000.0,1294200.0,Marketplace (3P),Innovar,13.0,Carga Superior
 2026-12-29,Falabella,LG,156342009,Lavadora 25Kg Carga Superior 25 kg Direct Drive TurboWash,,,5299900.0,2489900.0,Marketplace (3P),Lg Tienda Oficial,25.0,Carga Superior
 2026-12-29,Falabella,LG,156342162,Lavadora 23Kg Carga Superior ThinQ AIDD EasyUnload Gris Grafito,,,4459900.0,2274501.0,Marketplace (3P),Lg Tienda Oficial,23.0,Carga Superior
 2026-12-29,Falabella,Kalley,156359807,Lavadora Carga Superior 12 Kilos K-LD12GE Gris,,,1971216.0,1529900.0,Marketplace (3P),Mega Accesorios,12.0,Carga Superior
@@ -13129,6 +13129,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,LG,157145468,Lavadora 17Kg Carga Superior TurboDrum Smart Inverter Negro,,,1599900.0,1599900.0,Marketplace (3P),Lg Tienda Oficial,17.0,Carga Superior
 2026-12-29,Falabella,LG,157150595,Secadora 22kg A Gas ThinQ Turbosteam Negro,,,5999900.0,2999900.0,Marketplace (3P),Lg Tienda Oficial,22.0,Secadora
 2026-12-29,Falabella,LG,157151767,Lavadora 15Kg carga superior AIDD Motor Direct Drive ThinQ Negro Brillante,,,3149900.0,1759901.0,Marketplace (3P),Lg Tienda Oficial,15.0,Carga Superior
+2026-12-29,Falabella,LG,157152210,Lavadora 19 Kg Carga Superior TurboDrum Silencioso Negro,,,3399900.0,1699900.0,Marketplace (3P),Lg Tienda Oficial,19.0,Carga Superior
 2026-12-29,Falabella,Mabe,157168535,Lavadora Automática TecInverter 17kg Gray LMA7120WDGAB0,,,2022900.0,1549900.0,Marketplace (3P),Mabe,17.0,Carga Superior
 2026-12-29,Falabella,Mabe,157174272,Lavadora Automática TecInverter 19kg Gray LMA9120WDGAB0,,,2260900.0,1719900.0,Marketplace (3P),Mabe,19.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,157293613,Lavadora carga superior 20 Kg Xpert System - Impeller - WW20KNAHLA,,,3019900.0,3019900.0,Marketplace (3P),Whirlpool Colombia S A S,20.0,Carga Superior
@@ -13161,6 +13162,9 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,Westinghouse,159021199,Lavadora Semi Automática Carga Superior 15 Kilos Wwtt15m6usuzx Onix,,,1999900.0,919900.0,Marketplace (3P),Homecenter,15.0,Semiautomática
 2026-12-29,Falabella,Westinghouse,159021242,Lavadora Semi Automática Carga Superior 7 Kilos Wwtt07m6usuzw Blanca,,,999900.0,519900.0,Marketplace (3P),Homecenter,7.0,Semiautomática
 2026-12-29,Falabella,Midea,159326839,Lavadora MT100W200/W-CO Doble Tina 20 kg Blanca,,,1599900.0,1599900.0,Marketplace (3P),Fantasia Electronica,20.0,Carga Superior
+2026-12-29,Falabella,LG,159511201,Lavadora Carga Superior 19 KG WT19OVTB Black,,,2674900.0,1951900.0,Marketplace (3P),Marketplace Ten,19.0,Carga Superior
+2026-12-29,Falabella,LG,159578346,Lavadora Carga Superior 23kg/50lb AIDD WT23EGTX6 Gris Grafito,,,4299900.0,2439900.0,Marketplace (3P),Store Online,23.0,Carga Superior
+2026-12-29,Falabella,Swan,159785936,Lavadora Revolution Doble Tina 15 kg Gris Xn | Sw150-8116,,,1429900.0,1429900.0,Marketplace (3P),Homecenter,15.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,159796466,Lavadora 17 Kilos Carga Superior WW17NNAHLA Negro,,,2239000.0,1828900.0,Marketplace (3P),Electroferia De La Carrera 13 Sas,17.0,Carga Superior
 2026-12-29,Falabella,Electrolux,159796469,Lavadora Semiautomática Doble Tina 14 Kg White-Westinghouse,,,1349900.0,1018900.0,Marketplace (3P),Electroferia De La Carrera 13 Sas,14.0,Semiautomática
 2026-12-29,Falabella,LG,159841668,Lavadora Carga Superior 13 kg WT13NVTB,,,1699900.0,1449900.0,Marketplace (3P),Store Online,13.0,Carga Superior
@@ -13168,12 +13172,11 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Falabella,Mabe,159912294,Lavadora 14 Kg Carga Superior Propela Diamond Gray LMA4120WDGAB0,,,2349000.0,1679900.0,Marketplace (3P),Grupo Mansion S.a.s.,14.0,Carga Superior
 2026-12-29,Falabella,Hyundai,159914752,Lavadora Semiautomática 8 Kg Carga Superior Eficiente HYSA8K,,,1159000.0,739900.0,Marketplace (3P),Grupo Mansion S.a.s.,8.0,Semiautomática
 2026-12-29,Falabella,Haceb,159915267,Lavadora semiautomática 9 Kg blanca,,,780000.0,780000.0,Marketplace (3P),De  Todo Para El Hogar,9.0,Semiautomática
-2026-12-29,Falabella,Whirlpool,159980988,Lavadora Superior 17kgs Smart Action Y Panel Digital - Color Blanco - WW17KBAHLA,,,2529900.0,1969900.0,Marketplace (3P),Whirlpool Colombia S A S,17.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,159989076,Lavadora Secadora Eléctrica 20 kg Xpert Inverter - Color Blanco - 7MWFC6820LW,,,8809900.0,5839900.0,Marketplace (3P),Whirlpool Colombia S A S,20.0,Lavadora-Secadora
 2026-12-29,Falabella,Samsung,159990506,Lavadora 15 kg Carga Superior EcoBubble WA70F15E4CCO,,,2199999.0,1599900.0,Marketplace (3P),Leumax Store,15.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,159991522,Lavadora 25 Kg Superior Xpert System Wi-Fi - Impeller 3D - Color Blanco - 8MWTW2640WJB,,,4759900.0,3169900.0,Marketplace (3P),Whirlpool Colombia S A S,25.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,159991526,Lavadora 22 kg Carga Superior con Agitador 2 en 1 - Color Blanco - 7MWTW5057PW,,,4849900.0,4849900.0,Marketplace (3P),Whirlpool Colombia S A S,22.0,Carga Superior
-2026-12-29,Falabella,Samsung,159991957,Lavadora 15 kg Carga Superior EcoBubble WA70F15E4CCO,,,2199900.0,1599900.0,Marketplace (3P),Dmc Distribuidora,15.0,Carga Superior
+2026-12-29,Falabella,Samsung,159991957,Lavadora 15 kg Carga Superior EcoBubble WA70F15E4CCO,,,2199900.0,1519900.0,Marketplace (3P),Dmc Distribuidora,15.0,Carga Superior
 2026-12-29,Falabella,Whirlpool,160198241,Lavadora 22 Kg Carga Superior Xpert System - Chrome Shadow - 8MWTW2244WSG,,,3269900.0,3269900.0,Marketplace (3P),Whirlpool Colombia S A S,22.0,Carga Superior
 2026-12-29,Falabella,Induham,160332356,Lavadora Semiautomática Doble Tina 13 Kgs Marca Ham13 2009Sk Color Blanco 110V,,,1080000.0,879900.0,Marketplace (3P),Importadora Partes Y Partes,13.0,Semiautomática
 2026-12-29,Falabella,Mabe,160869793,Lavadora Carga Superior 20 Kilos LMA0220WDGAB0 Gris,,,2599900.0,1919900.0,Marketplace (3P),Hometec Store,20.0,Carga Superior
@@ -13254,15 +13257,15 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Homecenter,Whirlpool,299372,Lavadora Whirlpool 18 Kg Carga Superior Automática 7MWTW1805EM,18,Carga Superior,3699900,2449900,Directo (1P),Homecenter,18,Carga Superior
 2026-12-29,Homecenter,E Star,3006108,Lavadora Doble Tina Semiautomática E Star 7 Kg,7,Semiautomática,609900,474900,Directo (1P),Homecenter,7,Semiautomática
 2026-12-29,Homecenter,Challenger,300673,Congelador Vertical 168 Lt CV430 Gris,1.0,Carga Superior,1899900.0,1629900.0,Directo (1P),Homecenter,1.0,Carga Superior
-2026-12-29,Homecenter,EUHOMY,3007650,Secadora Portátil EUHOMY de 1.5 Pies Cúbicos con 850 W y Tambor de Acero,1.0,Secadora,1739900.0,1739900.0,Directo (1P),Homecenter,1.0,Secadora
+2026-12-29,Homecenter,EUHOMY,3007650,Secadora Portátil EUHOMY de 1.5 Pies Cúbicos con 850 W y Tambor de Acero,1,Secadora,1739900,1739900,Directo (1P),Homecenter,1,Secadora
 2026-12-29,Homecenter,EUHOMY,3008040,Lavavajillas Portátil EUHOMY Compacto 6 Modos 5L para RV y Apartamentos,1,Carga Superior,2079900,2079900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-29,Homecenter,Induham,3010831,Lavadora Semiautomática Dobletina 5Kg Induham,5,Semiautomática,662900,662900,Directo (1P),Homecenter,5,Semiautomática
 2026-12-29,Homecenter,Haceb,3014038,Nevera Haceb No Frost 311 Litros Manija Integrada Inverter Negro Esmeralda,1.0,Carga Superior,2494900.0,1649900.0,Directo (1P),Homecenter,1.0,Carga Superior
-2026-12-29,Homecenter,LG,3014493,Lavadora Carga Superior LG 23kg Con Ai Dd. 6 Motion. Turbowash Wt23egtx6,23,Carga Superior,4459900,2274900,Directo (1P),Homecenter,23,Carga Superior
+2026-12-29,Homecenter,LG,3014493,Lavadora Carga Superior LG 23kg Con Ai Dd. 6 Motion. Turbowash Wt23egtx6,23.0,Carga Superior,4459900.0,2274900.0,Directo (1P),Homecenter,23.0,Carga Superior
 2026-12-29,Homecenter,LG,3016440,Lavadora Carga Frontal - 22kg/48lbs - 6 Motion - Color Plata,22.0,Carga Frontal,7639900.0,3199900.0,Directo (1P),Homecenter,22.0,Carga Frontal
 2026-12-29,Homecenter,LG,3016698,Lavadora Carga Frontal -16kg/35lbs - Aidd - Pet Care - Gris Grafito,16,Carga Frontal,7199900,2949900,Directo (1P),Homecenter,16,Carga Frontal
 2026-12-29,Homecenter,Samsung,3021692,Lavadora Samsung Carga Frontal Bespoke AI 26 Kg WF90F26ADSCO con Lavado Inteligente y WiFi,26,Carga Frontal,5429900,4499900,Directo (1P),Homecenter,26,Carga Frontal
-2026-12-29,Homecenter,Samsung,3021851,Secadora Samsung Carga Frontal Bespoke 24 Kilos DV90F24UGSCO Gris con Secado Inteligente,24.0,Secadora,6041900.0,3499900.0,Directo (1P),Homecenter,24.0,Secadora
+2026-12-29,Homecenter,Samsung,3021851,Secadora Samsung Carga Frontal Bespoke 24 Kilos DV90F24UGSCO Gris con Secado Inteligente,24,Secadora,6041900,3499900,Directo (1P),Homecenter,24,Secadora
 2026-12-29,Homecenter,Hisense,3026459,Lavadora Hisense Wt5i2323db 23 kg,23,Carga Superior,3599900,1949900,Directo (1P),Homecenter,23,Carga Superior
 2026-12-29,Homecenter,Mabe,3027846,Nevera No Frost 470 Litros Black Mabe Panel Digital- Rmp470zcc,1.0,Carga Superior,3299900.0,2199900.0,Directo (1P),Homecenter,1.0,Carga Superior
 2026-12-29,Homecenter,LG,3028234,Lavadora Secadora 2 En 1 Carga Frontal 20 Kg Aidd Wd20egnts6p Gris Grafito,20,Lavadora-Secadora,7799900,3999900,Directo (1P),Homecenter,20,Lavadora-Secadora
@@ -13272,8 +13275,8 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Homecenter,Haceb,3030855,Lavadora Carga Superior 18 Kilos Manual LA18EVI16B-CC1HW Negro Haceb,18,Carga Superior,2221900,1729900,Directo (1P),Homecenter,18,Carga Superior
 2026-12-29,Homecenter,Haceb,3030856,Lavadora Carga Superior 20 Kilos Manual Negro LA20EVI16B-CC1HW,20,Carga Superior,2469900,1829900,Directo (1P),Homecenter,20,Carga Superior
 2026-12-29,Homecenter,Mabe,3033302,Lavadora Carga Superior Automática 20 kg Diamond Gray Mabe Lma0220wdgab0,20,Carga Superior,2617900,1699900,Directo (1P),Homecenter,20,Carga Superior
-2026-12-29,Homecenter,LG,3038983,Secadora a Gas de Carga Frontal – Df22sfxs6b – 22 kg / 48 Lbs – Color Gris – Thinq,22.0,Secadora,5754900.0,2699900.0,Directo (1P),Homecenter,22.0,Secadora
-2026-12-29,Homecenter,LG,3038985,Secadora Lg Gas Natural 22 kg Df22bfxs6bk,22.0,Secadora,5994900.0,2879900.0,Directo (1P),Homecenter,22.0,Secadora
+2026-12-29,Homecenter,LG,3038983,Secadora a Gas de Carga Frontal – Df22sfxs6b – 22 kg / 48 Lbs – Color Gris – Thinq,22,Secadora,5754900,2699900,Directo (1P),Homecenter,22,Secadora
+2026-12-29,Homecenter,LG,3038985,Secadora Lg Gas Natural 22 kg Df22bfxs6bk,22,Secadora,5994900,2879900,Directo (1P),Homecenter,22,Secadora
 2026-12-29,Homecenter,Haceb,3039105,Nevecón Haceb Side By Side 621 Litros Manija Integrada Panel Digital Dispensador de Agua Inverter Negro,1.0,Carga Superior,5239900.0,3899900.0,Directo (1P),Homecenter,1.0,Carga Superior
 2026-12-29,Homecenter,Electrolux,3040454,Lavadora  Carga Superior 22 Kilos LS22D Gris Electrolux,22,Carga Superior,2999900,1799900,Directo (1P),Homecenter,22,Carga Superior
 2026-12-29,Homecenter,Electrolux,3040459,Lavavajillas Portátil Electrolux 50 Piezas Ehff10e6msbzg Gris,1,Carga Superior,2989900,1699900,Directo (1P),Homecenter,1,Carga Superior
@@ -13298,7 +13301,7 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Homecenter,LG,3071600,Secadora Lg Gas Carga Frontal 22 kg Turbosteam Df22bfxs6bk Negro,22,Secadora,5999900,2999900,Directo (1P),Homecenter,22,Secadora
 2026-12-29,Homecenter,LG,3071601,Secadora Lg Gas Carga Frontal 22 kg Turbosteam Df22sfxs6bk Gris,22,Secadora,5799900,2899900,Directo (1P),Homecenter,22,Secadora
 2026-12-29,Homecenter,LG,3073170,Lavadora o LG Carga Superior 20 Kg con Inteligencia Artificial Wt20pbtx6t Negro Platin,20,Carga Superior,3699900,1923900,Directo (1P),Homecenter,20,Carga Superior
-2026-12-29,Homecenter,Ge Profile,3076894,Lavavajillas 128 Piezas Pbt865sswfs Acero Inoxidable GE Profile,1,Carga Superior,5239900,3899900,Directo (1P),Homecenter,1,Carga Superior
+2026-12-29,Homecenter,Ge Profile,3076894,Lavavajillas 128 Piezas Pbt865sswfs Acero Inoxidable GE Profile,1.0,Carga Superior,5239900.0,3899900.0,Directo (1P),Homecenter,1.0,Carga Superior
 2026-12-29,Homecenter,Seagtom,3077800,Lavavajillas SEAGTOM Portátil con Tanque de Agua Integrado Blanco,1,Carga Superior,2289900,2289900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-29,Homecenter,Haceb,3078435,Lavadora Carga Superior 14 Kg Digital Gris Coal LA14EVI16B-CC1HW Haceb,14,Carga Superior,1817900,1599900,Directo (1P),Homecenter,14,Carga Superior
 2026-12-29,Homecenter,Ge Profile,3082489,Lavadora Secadora Carga Frontal Eléctrica a 110v 23 Kg Lavado / 12 Kg Secado Diamond Gray Ge Profile Cpac2312nxdg0,23,Lavadora-Secadora,10400900,5959900,Directo (1P),Homecenter,23,Lavadora-Secadora
@@ -13314,17 +13317,17 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Homecenter,LG,3100119,Lavadora LG Carga Superior 25 Kilos Wt25egtx6 Negra,25,Carga Superior,5079900,2949900,Directo (1P),Homecenter,25,Carga Superior
 2026-12-29,Homecenter,Samsung,3102645,Lavadora Samsung 23 Kg Carga Superior Ai Wash Wa70h23spbco Negro Con Inteligencia Artificial,23,Carga Superior,3299900,2449900,Directo (1P),Homecenter,23,Carga Superior
 2026-12-29,Homecenter,Electrolux,3104193,Lavadora Electrolux Carga Superior 14 Kilos Inverter Direct Drive Ewiy14f6xszx Onix,14,Carga Superior,1999900,1399900,Directo (1P),Homecenter,14,Carga Superior
-2026-12-29,Homecenter,Electrolux,3104194,Lavadora Electrolux Carga Superior 15 Kilos Ewiy15f6xszb Gris,15,Carga Superior,2079900,1499900,Directo (1P),Homecenter,15,Carga Superior
+2026-12-29,Homecenter,Electrolux,3104194,Lavadora Electrolux Carga Superior 15 Kilos Ewiy15f6xszb Gris,15.0,Carga Superior,2079900.0,1499900.0,Directo (1P),Homecenter,15.0,Carga Superior
 2026-12-29,Homecenter,Electrolux,3104196,Lavadora Electrolux Carga Superior 24 Kilos Ewiy24f6xszb Negra,24,Carga Superior,3119900,2149900,Directo (1P),Homecenter,24,Carga Superior
-2026-12-29,Homecenter,WESTINGHOUSE,3104197,Lavadora Westinghouse Semi Automática Carga Superior 7 Kilos Wwtt07m6usuzw Blanca,7,Carga Superior,999900,519900,Directo (1P),Homecenter,7,Carga Superior
+2026-12-29,Homecenter,WESTINGHOUSE,3104197,Lavadora Westinghouse Semi Automática Carga Superior 7 Kilos Wwtt07m6usuzw Blanca,7.0,Carga Superior,999900.0,519900.0,Directo (1P),Homecenter,7.0,Carga Superior
 2026-12-29,Homecenter,WESTINGHOUSE,3104198,Lavadora Westinghouse Semi Automática Carga Superior 15 Kilos Wwtt15m6usuzx Onix,15,Carga Superior,1999900,919900,Directo (1P),Homecenter,15,Carga Superior
 2026-12-29,Homecenter,Whirlpool,3104504,Lavadora Whirlpool 22 Kg Carga Superior con Xpert System 8MWTW2244WSG,22,Carga Superior,3269900,2299899,Directo (1P),Homecenter,22,Carga Superior
 2026-12-29,Homecenter,Mabe,3111369,"Lavadora Automática Mabe .Con Panel Digital, 17 Kg Tecinverter Diamond Gray-Lma7120wdgab0",17,Carga Superior,1727350,1549900,Directo (1P),Homecenter,17,Carga Superior
 2026-12-29,Homecenter,Mabe,3111370,Lavadora Automática Mabe Tecinverter 19 Kg Diamond Gray - Lma9120wdgab0,19,Carga Superior,2260900,1799900,Directo (1P),Homecenter,19,Carga Superior
-2026-12-29,Homecenter,Mabe,3112329,Lavadora Automática  Mabe 18 kg Tecinverter Dark Silver - Lma812twbgab0,18,Carga Superior,2260900,1849900,Directo (1P),Homecenter,18,Carga Superior
+2026-12-29,Homecenter,Mabe,3112329,Lavadora Automática  Mabe 18 kg Tecinverter Dark Silver - Lma812twbgab0,18.0,Carga Superior,2260900.0,1849900.0,Directo (1P),Homecenter,18.0,Carga Superior
 2026-12-29,Homecenter,Whirlpool,3116795,"Lavavajillas Whirlpool Compacto En Acero Inoxidable- 8 Servicios,Con Panel Digital  WDPS5118PM",1,Carga Superior,3549900,2499900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-29,Homecenter,Indurama,3117672,Lavadora Carga Superior Indurama Lri-18dgri Capacidad 18 Kilos,18,Carga Superior,2629900,1499900,Directo (1P),Homecenter,18,Carga Superior
-2026-12-29,Homecenter,Empero,3125127,Lavavajillas Bajo Mostrador Mecánico 59x66x83 Cm,1.0,Carga Superior,18649900.0,18649900.0,Directo (1P),Homecenter,1.0,Carga Superior
+2026-12-29,Homecenter,Empero,3125127,Lavavajillas Bajo Mostrador Mecánico 59x66x83 Cm,1,Carga Superior,18649900,18649900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-29,Homecenter,Swan,3125233,Lavadora Swan Revolution Doble Tina 15 kg Gris Xn | Sw150-8116,15,Semiautomática,1429900,1429900,Directo (1P),Homecenter,15,Semiautomática
 2026-12-29,Homecenter,LG,3127407,Lavavajillas de Empotrar Lg 16 Servicios 75 Piezas Gris Ldnph654s,1,Carga Superior,3499900,3244900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-29,Homecenter,LG,3127409,Lavavajillas de Empotrar Lg 16 Servicios 70 Piezas Gris Ldnfc33ls,1,Carga Superior,2399900,2279900,Directo (1P),Homecenter,1,Carga Superior
@@ -13403,8 +13406,8 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Homecenter,Whirlpool,732783,Lavavajillas Whirlpool 12 Servicios de Acero Inoxidable WDF341PAPM,1,Carga Superior,3589900,2809900,Directo (1P),Homecenter,1,Carga Superior
 2026-12-29,Homecenter,Samsung,733328,Lavadora Secadora Samsung 18 kg Speed Shot Carga Frontal Negra Wd18t6000gv/co,18,Lavadora-Secadora,5789900,5789900,Directo (1P),Homecenter,18,Lavadora-Secadora
 2026-12-29,Homecenter,Mabe,740401,Torre de Lavado a Gas Natural 22 kg Blanco Ultracapacity Mclc2240gsbb0,22,Torre / Centro Lavado,7199900,4699900,Directo (1P),Homecenter,22,Torre / Centro Lavado
-2026-12-29,Homecenter,Induham,746591,Lavadora Semiautomática Doble Tina 10 Kgs Marca Induham Ham10-2208Sa Color Blanco 110V,1.0,Semiautomática,840900.0,840900.0,Directo (1P),Homecenter,1.0,Semiautomática
-2026-12-29,Homecenter,Induham,746592,Lavadora Semiautomática Blanca Doble Tina 7 Kgs Induham110V,1,Semiautomática,684900,684900,Directo (1P),Homecenter,1,Semiautomática
+2026-12-29,Homecenter,Induham,746591,Lavadora Semiautomática Doble Tina 10 Kgs Marca Induham Ham10-2208Sa Color Blanco 110V,1,Semiautomática,840900,840900,Directo (1P),Homecenter,1,Semiautomática
+2026-12-29,Homecenter,Induham,746592,Lavadora Semiautomática Blanca Doble Tina 7 Kgs Induham110V,1.0,Semiautomática,684900.0,684900.0,Directo (1P),Homecenter,1.0,Semiautomática
 2026-12-29,Homecenter,Indurama,752222,Lavadora Indurama Lri 13Blsa 13Kg/29 Lb Blanca Semiautomática,13,Semiautomática,1558900,829900,Directo (1P),Homecenter,13,Semiautomática
 2026-12-29,Homecenter,Indurama,752224,Lavadora Indurama Lri 15 Dgri 15Kg/33 Grisiautomática,15,Carga Superior,2398900,1269900,Directo (1P),Homecenter,15,Carga Superior
 2026-12-29,Homecenter,Indurama,752226,Lavadora Indurama Lri 7blsa 7kg/15lb Blanca Semiautomatica,7,Semiautomática,838900,569900,Directo (1P),Homecenter,7,Semiautomática
@@ -13421,12 +13424,13 @@ fecha,retailer,marca,sku,nombre,capacidad,tecnologia,precio_lista,precio_oferta,
 2026-12-29,Homecenter,Haceb,800320,"Nevecón Haceb Negro 560 Litros Con Tecnología Inverter, Manija Externa ,Cuenta Con Panel Digital  SBS60SEMEPDNEINV",1.0,Carga Superior,4371900.0,2699900.0,Directo (1P),Homecenter,1.0,Carga Superior
 2026-12-29,Homecenter,Mabe,800338,Nevecón Side By Side 565 Litros Msl565qmlsp0 Negro,1.0,Carga Superior,5945900.0,2799900.0,Directo (1P),Homecenter,1.0,Carga Superior
 2026-12-29,Homecenter,Volker,898319,Lavadora Semiautomática Volker 7.5 kg VO-WTT070CO,8,Semiautomática,1299900,479900,Directo (1P),Homecenter,8,Semiautomática
-2026-12-29,Homecenter,Generica,CA3187,Combo Nevera Challenger No Frost 266 Litros Lumina CR 266 + Lavadora Challenger Carga Superior 11 Kilos 5711DGM Gris,11.0,Carga Superior,2961800.0,2961800.0,Directo (1P),Homecenter,11.0,Carga Superior
-2026-12-29,Homecenter,Generica,CA3189,Combo Lavadora Carga Superior  Challenger 18 Kg Gris Cw5718Dg + Nevera No Frost Challenger 420 Litros Cra 420,18.0,Carga Superior,3949800.0,3949800.0,Directo (1P),Homecenter,18.0,Carga Superior
+2026-12-29,Homecenter,Generica,CA3185,Combo Nevera Challenger No Frost Tipo Europea 325 Litros Bottom Frezzer CR325 + Lavadora secadora Challenger Carga Frontal Inverter 14 Kg CW 8014SI,14,Lavadora-Secadora,5289800,5289800,Directo (1P),Homecenter,14,Lavadora-Secadora
+2026-12-29,Homecenter,Generica,CA3187,Combo Nevera Challenger No Frost 266 Litros Lumina CR 266 + Lavadora Challenger Carga Superior 11 Kilos 5711DGM Gris,11,Carga Superior,2961800,2961800,Directo (1P),Homecenter,11,Carga Superior
+2026-12-29,Homecenter,Generica,CA3189,Combo Lavadora Carga Superior  Challenger 18 Kg Gris Cw5718Dg + Nevera No Frost Challenger 420 Litros Cra 420,18,Carga Superior,3949800,3949800,Directo (1P),Homecenter,18,Carga Superior
 2026-12-29,Homecenter,Generica,CA3190,Combo Lavadora Challenger Carga Superior Automática CW5713 DG 13Kg Gris + Nevera No Frost Challenger 385 Litros Cra 385,13,Carga Superior,3495800,3495800,Directo (1P),Homecenter,13,Carga Superior
 2026-12-29,Homecenter,Generica,CA3362,Combo Nevera Mabe No Frost 313 Litros Platinum RMA313FXCT + Lavadora Mabe Carga Superior Automática 16 Diamond Gray,1,Carga Superior,4097800,4097800,Directo (1P),Homecenter,1,Carga Superior
-2026-12-29,Homecenter,Generica,CA3363,Combo Nevera Mabe No Frost 470 Litros Black Mabe Panel Digital- Rmp470zcc + Lavadora Mabe Carga Superior Automática 20 kg Diamond Gray  Lma0220wdgab0,20.0,Carga Superior,5917800.0,5917800.0,Directo (1P),Homecenter,20.0,Carga Superior
-2026-12-29,Homecenter,Generica,CA3364,Combo Lavadora Mabe Carga Superior Automática 20 kg Diamond Gray Lma0220wdgab0 + Nevecón Mabe Side By Side 480 Litros Black Steel  Msl480lmlps0,20.0,Carga Superior,7020800.0,7020800.0,Directo (1P),Homecenter,20.0,Carga Superior
+2026-12-29,Homecenter,Generica,CA3363,Combo Nevera Mabe No Frost 470 Litros Black Mabe Panel Digital- Rmp470zcc + Lavadora Mabe Carga Superior Automática 20 kg Diamond Gray  Lma0220wdgab0,20,Carga Superior,5917800,5917800,Directo (1P),Homecenter,20,Carga Superior
+2026-12-29,Homecenter,Generica,CA3364,Combo Lavadora Mabe Carga Superior Automática 20 kg Diamond Gray Lma0220wdgab0 + Nevecón Mabe Side By Side 480 Litros Black Steel  Msl480lmlps0,20,Carga Superior,7020800,7020800,Directo (1P),Homecenter,20,Carga Superior
 2026-12-29,Homecenter,Generica,CA3370,Combo Lavadora Mabe Carga Superior Automática 11 kg Diamond Gray Lma1120wdgab0  + Nevera Mabe No Frost 247 Litros Brutos Grafito  Rma247fxcg,11,Carga Superior,3605800,3605800,Directo (1P),Homecenter,11,Carga Superior
 2026-12-29,Homecenter,Generica,CA3389,Combo Lavadora secadora Challenger Carga Frontal Inverter 14 Kg CW 8014SI + Nevecón Challenger Side By Side 525 Litros Negro Inox Sbs525,14,Lavadora-Secadora,5559800,5559800,Directo (1P),Homecenter,14,Lavadora-Secadora
 2026-12-29,Jumbo,Whirlpool,115199,Lavadora whirlpool 18kg  wwg18bshla gris,,,2857900.0,2857900.0,Directo (1P),Jumbo,18.0,Carga Superior
