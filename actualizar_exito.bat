@@ -1,62 +1,46 @@
 @echo off
-setlocal enabledelayedexpansion
 chcp 65001 >nul
+setlocal
+
 cd /d "C:\Users\ivdeu\Price_Monitoring"
 
-set "LOG=C:\Users\ivdeu\Price_Monitoring\log_actualizacion.txt"
-echo ================================================== >> "%LOG%"
-echo [%date% %time%] INICIO DE ACTUALIZACION >> "%LOG%"
+set "LOG_FILE=%CD%\log_actualizacion.txt"
+echo. >> "%LOG_FILE%"
+echo ================================================== >> "%LOG_FILE%"
+echo Inicio actualizacion local Exito: %date% %time% >> "%LOG_FILE%"
+echo ================================================== >> "%LOG_FILE%"
 
-REM Si usas Anaconda/Miniconda, descomenta la ruta que corresponda:
-REM call "C:\Users\ivdeu\anaconda3\Scripts\activate.bat" base
-
-echo [1/4] Actualizando repositorio local...
-echo [1/4] git pull... >> "%LOG%"
-git pull --rebase --autostash origin main >> "%LOG%" 2>&1
-
-echo [2/4] Ejecutando scrapers por categoria (Core)...
-for %%F in (scraper_ref.py scraper_wm.py scraper_home_care.py scraper_kitchen.py scraper_personal_care.py scraper_tv.py scraper_audio.py scraper_gaming.py) do (
-  if exist "%%F" (
-    echo --- Ejecutando %%F ---
-    echo --- Ejecutando %%F --- >> "%LOG%"
-    python "%%F" >> "%LOG%" 2>&1
-    if errorlevel 1 (
-      echo [ADVERTENCIA] %%F termino con error >> "%LOG%"
-    )
-  )
+if exist "C:\Users\ivdeu\anaconda3\Scripts\activate.bat" (
+    call "C:\Users\ivdeu\anaconda3\Scripts\activate.bat"
+) else if exist "C:\ProgramData\anaconda3\Scripts\activate.bat" (
+    call "C:\ProgramData\anaconda3\Scripts\activate.bat"
 )
 
-echo [3/4] Ejecutando scrapers Pro (Easy + Homecenter)...
-if exist "scraper_homecenter_easy.py" (
-  echo --- Ejecutando scraper_homecenter_easy.py ---
-  echo --- Ejecutando scraper_homecenter_easy.py --- >> "%LOG%"
-  python scraper_homecenter_easy.py >> "%LOG%" 2>&1
-  if errorlevel 1 (
-    echo [ADVERTENCIA] scraper_homecenter_easy.py termino con error >> "%LOG%"
-  )
-)
-rem MELI pausado temporalmente por bloqueo CAPTCHA/403
-rem if exist "scraper_meli.py" python scraper_meli.py >> "%LOG%" 2>&1
+set "SKIP_EXITO=0"
+set "EXITO_PROXY_URL="
+set "PYTHONIOENCODING=utf-8"
+set "PYTHONUNBUFFERED=1"
 
-echo [4/4] Subiendo cambios a GitHub...
-git add historico_*.csv data_dashboard*.json >> "%LOG%" 2>&1
+echo [1/4] Sincronizando con GitHub... >> "%LOG_FILE%"
+git pull --rebase --autostash origin main >> "%LOG_FILE%" 2>&1
+
+echo [2/4] Ejecutando los 8 scrapers locales con Playwright visible... >> "%LOG_FILE%"
+for %%s in (scraper_ref.py scraper_wm.py scraper_home_care.py scraper_kitchen.py scraper_personal_care.py scraper_tv.py scraper_audio.py scraper_gaming.py) do (
+    echo --- Ejecutando %%s --- >> "%LOG_FILE%"
+    python "%%s" >> "%LOG_FILE%" 2>&1
+)
+
+echo [3/4] Guardando CSV y JSON... >> "%LOG_FILE%"
+git add historico_*.csv data_dashboard*.json >> "%LOG_FILE%" 2>&1
 git diff --staged --quiet
-if %errorlevel% equ 0 (
-  echo Sin cambios nuevos para subir.
-  echo Sin cambios nuevos para subir. >> "%LOG%"
-  goto :fin
-)
-
-git commit -m "Actualizacion local diaria por categoria + Pro [skip ci]" >> "%LOG%" 2>&1
-git pull --rebase --autostash -X theirs origin main >> "%LOG%" 2>&1
-git push origin main >> "%LOG%" 2>&1
 if errorlevel 1 (
-  echo [ERROR] Fallo el git push >> "%LOG%"
-  echo [ERROR] Fallo el git push. Revisa %LOG%
-  exit /b 1
+    git commit -m "Actualización automática local Éxito" >> "%LOG_FILE%" 2>&1
+    git pull --rebase --autostash origin main >> "%LOG_FILE%" 2>&1
+    echo [4/4] Subiendo cambios a GitHub... >> "%LOG_FILE%"
+    git push origin main >> "%LOG_FILE%" 2>&1
+) else (
+    echo [4/4] No hubo cambios nuevos para subir. >> "%LOG_FILE%"
 )
 
-:fin
-echo [%date% %time%] Proceso finalizado. >> "%LOG%"
-echo Proceso finalizado. Log guardado en: %LOG%
-exit /b 0
+echo Fin actualizacion local Exito: %date% %time% >> "%LOG_FILE%"
+endlocal
