@@ -1,10 +1,17 @@
 @echo off
 setlocal
 
-cd /d "C:\Users\ivdeu\Price_Monitoring" || exit /b 1
+cd /d "C:\Users\ivdeu\Price_Monitoring" || (
+  echo [ERROR] No existe la carpeta C:\Users\ivdeu\Price_Monitoring
+  exit /b 1
+)
 
 set "LOG=C:\Users\ivdeu\Price_Monitoring\log_actualizacion.txt"
 echo ================================================== >> "%LOG%"
+if errorlevel 1 (
+  echo [ERROR] No se pudo escribir en "%LOG%"
+  exit /b 1
+)
 echo [%date% %time%] INICIO DE ACTUALIZACION >> "%LOG%"
 
 if exist "C:\Users\ivdeu\anaconda3\Scripts\activate.bat" (
