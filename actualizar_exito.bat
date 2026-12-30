@@ -62,6 +62,18 @@ rem if exist "scraper_meli.py" python scraper_meli.py >> "%LOG%" 2>&1
 
 echo [4/4] Subiendo cambios a GitHub...
 git add historico_*.csv data_dashboard*.json >> "%LOG%" 2>&1
+if errorlevel 1 (
+  echo [ADVERTENCIA] git add fallo en el primer intento. Reintentando en 5s...
+  echo [ADVERTENCIA] git add fallo en el primer intento. Reintentando en 5s... >> "%LOG%"
+  ping -n 6 127.0.0.1 >nul
+  git add historico_*.csv data_dashboard*.json >> "%LOG%" 2>&1
+  if errorlevel 1 (
+    echo [ERROR] Fallo git add. Revisa %LOG%
+    echo [ERROR] Fallo git add >> "%LOG%"
+    exit /b 1
+  )
+)
+
 git diff --staged --quiet
 if not errorlevel 1 (
   echo Sin cambios nuevos para subir.
@@ -69,12 +81,24 @@ if not errorlevel 1 (
   goto :fin
 )
 
-git commit -m "Actualizacion local diaria por categoria + Pro [skip ci]" >> "%LOG%" 2>&1
+git commit -m "Actualizacion local diaria por categoria + Pro" >> "%LOG%" 2>&1
+if errorlevel 1 (
+  echo [ERROR] Fallo git commit. Revisa %LOG%
+  echo [ERROR] Fallo git commit >> "%LOG%"
+  exit /b 1
+)
+
 git pull --rebase --autostash -X theirs origin main >> "%LOG%" 2>&1
+if errorlevel 1 (
+  echo [ERROR] Fallo git pull --rebase. Revisa %LOG%
+  echo [ERROR] Fallo git pull --rebase >> "%LOG%"
+  exit /b 1
+)
+
 git push origin main >> "%LOG%" 2>&1
 if errorlevel 1 (
-  echo [ERROR] Fallo el git push >> "%LOG%"
   echo [ERROR] Fallo el git push. Revisa %LOG%
+  echo [ERROR] Fallo el git push >> "%LOG%"
   exit /b 1
 )
 
