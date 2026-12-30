@@ -30622,8 +30622,10 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Alkosto,Directo (1P),Alkosto,Ninja,622356713177,Licuadora NINJA Personal Blendboss DB351PR 1100 watts 760 mililitros Lila y mantequilla,1.0,Licuadora / Extractor,479900.0,479900.0
 2026-12-30,Alkosto,Directo (1P),Alkosto,Whirlpool,7501545507502,Horno Microondas WHIRLPOOL 0.7 Pies WM1807W Blanco,1.0,Microondas,299900.0,299900.0
 2026-12-30,Alkosto,Directo (1P),Alkosto,Whirlpool,7501545507540,Horno Microondas WHIRLPOOL 0.7 Pies WM1807B Negro,1.0,Microondas,259900.0,259900.0
+2026-12-30,Alkosto,Directo (1P),Alkosto,Whirlpool,7501545588204,Horno Microondas y Freidora de Aire WHIRLPOOL 1.0 Pies WM3911D Plateado Acabado Espejo,1.0,Freidora de Aire,799900.0,799900.0
 2026-12-30,Alkosto,Directo (1P),Alkosto,Whirlpool,7501545633287,Horno Microondas WHIRLPOOL 1.1 Pies WM1811B Negro,1.0,Microondas,519900.0,519900.0
 2026-12-30,Alkosto,Directo (1P),Alkosto,Whirlpool,7501545633294,Horno Microondas WHIRLPOOL 1.1 Pies WM1811D Plateado,1.0,Microondas,519900.0,519900.0
+2026-12-30,Alkosto,Directo (1P),Alkosto,Whirlpool,7501545633300,Horno Microondas WHIRLPOOL 1.1 Pies WM2811D Gris,1.0,Microondas,539900.0,539900.0
 2026-12-30,Alkosto,Directo (1P),Alkosto,Mabe,757638379410,Horno Microondas MABE 0.7 Pies HMM07CEBN Negro,1.0,Microondas,368900.0,368900.0
 2026-12-30,Alkosto,Directo (1P),Alkosto,Mabe,757638379441,Horno Microondas MABE 1.1 HMM11NPO Negro,1.0,Microondas,399900.0,399900.0
 2026-12-30,Alkosto,Directo (1P),Alkosto,Mabe,757638435062,Horno Microondas MABE 0.7 HMM07BBW Negro,1.0,Microondas,229900.0,229900.0
@@ -30989,8 +30991,10 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,124828747,Licuadora Profesional con 2 Vasos 1100 Watts,1.0,Licuadora / Extractor,1599900.0,789900.0
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Black+Decker,124844170,"Licuadora Black + Decker DuraPro de 1,25 Lt Vaso Vidrio 10 V BLBD210B",1.2,Licuadora / Extractor,220000.0,115000.0
 2026-12-30,Falabella,Marketplace (3P),Hometec Store,Imusa,124896195,"Freidora De Aire Air Fryer Esencial 3,2 Litros Gris",3.2,Freidora de Aire,481800.0,356900.0
+2026-12-30,Falabella,Marketplace (3P),Real Tex Home,Proctor Silex,125182402,Cafetera 12 tazas 43502 - Negro,1.0,Cafetera,149900.0,149900.0
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Samurai,125194882,Licuadora Optimix Plus 500 Watts 2 Litros Negra 5861022078,2.0,Licuadora / Extractor,159000.0,99000.0
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Oster,125247374,Licuadora Clásica 3 Velocidades 1000 W BLST4655,1.0,Licuadora / Extractor,399000.0,290000.0
+2026-12-30,Falabella,Marketplace (3P),Hometec Store,Mertec,126905582,Freidora de Aire Digital Acero Inoxidable 5 Litros,5.0,Freidora de Aire,379900.0,272900.0
 2026-12-30,Falabella,Marketplace (3P),T & B Group,Vortex,127343334,"Freidora De Aire Plus 3,79 Litros (4Qt) 6 en 1 Air Fryer",3.8,Freidora de Aire,899900.0,607900.0
 2026-12-30,Falabella,Marketplace (3P),Marketplace Ten,Kalley,127694750,Freidora De Aire 6.3 Lt MAF6 Black,6.3,Freidora de Aire,380900.0,245900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,12788171,Licuadora Oster® Clásica 3 Velocidades 700 W,1.0,Licuadora / Extractor,348900.0,348900.0
@@ -31012,6 +31016,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Fantasia Electronica,Oster,129558674,Licuadora BLSTPEG-BRT 800W 1.5L Negro 3 Vel,1.5,Licuadora / Extractor,399900.0,299900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,129753873,Cafetera y Espumador de Una Sola Porción Keurig,1.0,Cafetera,739900.0,739900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,129753950,Cafetera de Una Sola Porción para Keurig K-min,1.0,Cafetera,719900.0,719900.0
+2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,129754020,Cafetera de Una Sola Porción Keuring Preparacion Caliente,1.0,Cafetera,499900.0,499900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,129754042,Cafetera de Vainas K-cup de Una Sola Porción Keurig,1.0,Cafetera,849900.0,849900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,129754067,Cafetera de Una Sola Porción Evergreen Keurig,1.0,Cafetera,609900.0,609900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,129754087,Cafetera de Una Sola Porción,1.0,Cafetera,769900.0,769900.0
@@ -31023,19 +31028,20 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Mi Tata,Oster,130693529,CAFETERA CAFE FRIO R E F . B V S T D C 0 1 G,1.0,Cafetera,280000.0,224000.0
 2026-12-30,Falabella,Marketplace (3P),Mi Tata,Oster,130695426,CAFETERA PRIMALATTE R E F . B V S T E M 6 6 0 3 R,1.0,Cafetera,1400000.0,1220000.0
 2026-12-30,Falabella,Marketplace (3P),52 Bits,One Pixel,130898633,Freidora De Aire Digital 4.5 Lts Air Fryer,4.5,Freidora de Aire,499900.0,368900.0
-2026-12-30,Falabella,Marketplace (3P),Variedades Rausang,Kalley,131738230,Cafetera 8 tazas K-CM100K Blanco,1.0,Cafetera,77900.0,77900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Oster,131832853,Cafetera Programable Pantalla Táctil Jarra de Vidrio de 12 Tazas Color Negro y Acero Inoxidable,1.0,Cafetera,318900.0,219900.0
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Altezza,131886942,Licuadora 2 En 1 de 4 Velocidades Negro ABG-BL,1.0,Licuadora / Extractor,130000.0,90000.0
 2026-12-30,Falabella,Marketplace (3P),Azucena Diaz Ayala,Oster,131924178,Cafetera Espresso R E F . B V S T E M 3 3 0 0,1.0,Cafetera,580000.0,475900.0
+2026-12-30,Falabella,Marketplace (3P),Zac Soluciones Y Servicios,Kalley,132068867,CAFETERA 8 TAZAS K-CM BLANCA,1.0,Cafetera,145000.0,145000.0
+2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,132272482,Licuadora Profesional de 1680 W y Trituradora PowerMax,1.0,Licuadora / Extractor,1299900.0,519900.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,132272788,Licuadora Ultra Profesional Automática de 1800 W Super Potente,1.0,Licuadora / Extractor,1999900.0,999900.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,132584783,Licuadora Recargable Personal Profesional Inalámbrica 532 ml.,1.0,Licuadora / Extractor,649900.0,389900.0
-2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,132584875,Licuadora Personal de 414 ml Rosa,1.0,Licuadora / Extractor,419900.0,159900.0
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Black+Decker,132655877,Cafetera Digital Programable de 12 Tazas Negro CM1110B-LA,1.0,Cafetera,230000.0,144000.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Imusa,133028651,Cafetera Café City 6 Tazas Negr,1.0,Cafetera,144900.0,89900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Imusa,133247653,Freidora De Aire 3.2 Litros Esencial Negro,3.2,Freidora de Aire,509900.0,189900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,133252601,Licuadora Picador 2 En 1 12 Funciones,1.0,Licuadora / Extractor,269900.0,179900.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,133289590,Licuadora Profesional Plus Con Auto Iq 1400 W Ultra Potente,1.0,Licuadora / Extractor,1599900.0,579900.0
 2026-12-30,Falabella,Marketplace (3P),52 Bits,One Pixel,133340930,Mini Licuadora Personal Con Copa Deportiva Recargable,1.0,Licuadora / Extractor,69900.0,49900.0
+2026-12-30,Falabella,Marketplace (3P),Homecenter,Imusa,133409222,"Freidora De Aire Easy Fry Mega 7.5L, Digital",7.5,Freidora de Aire,779900.0,399900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Mertec,133411704,Freidora De Aire Digital 4.2 Litros Con Visor,4.2,Freidora de Aire,319900.0,199900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Imusa,133411752,Licuadora Powermix Glass 2 Velocidades + Función de pulso 550 Watts Negra,1.0,Licuadora / Extractor,219900.0,109900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Home Elements,133413884,Cafetera Coffe Home - Capuchinera,1.0,Cafetera,334900.0,204900.0
@@ -31048,7 +31054,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Elite,135847310,Freidora de Aire Caliente Programable Gourmet,1.0,Freidora de Aire,369900.0,369900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Elite,135847316,Freidora de Aire Caliente Digital Eléctrico Gourmet,1.0,Freidora de Aire,439900.0,439900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,135847384,Freidora de Aire Compacta de 6.0 Cuartos Cosori,1.0,Freidora de Aire,789900.0,789900.0
-2026-12-30,Falabella,Marketplace (3P),Mundial De Mercancias S.a.s.,Bigcenter,136287871,Máquina Espresso La Carimali Nimble 2 Grupos Negra,1.0,Cafetera,22381900.0,13428900.0
+2026-12-30,Falabella,Marketplace (3P),Mundial De Mercancias S.a.s.,Bigcenter,136287871,Máquina Espresso La Carimali Nimble 2 Grupos Negra,1.0,Cafetera,22381900.0,12756900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Holstein Housewares,13633587,Horno con Freidora de Aire Holstein 20 Litros,20.0,Freidora de Aire,649900.0,379900.0
 2026-12-30,Falabella,Marketplace (3P),Continente Sas,Hamilton Beach,136599604,Licuadora para Batidos 50180FG Negra.,1.0,Licuadora / Extractor,149900.0,99900.0
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Oster,136616919,Freidora de Aire Manual de 3.8 Litros Negra CKSTAF38MNS,3.8,Freidora de Aire,299900.0,210000.0
@@ -31085,8 +31091,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,142808054,Freidora Profesional Digital Doble Cesta Doublestack Xl 10L,10.0,Freidora de Aire,2999900.0,1199900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Wurden,142860767,Cafetera Eléctrica W Cm-Capuccino,1.0,Cafetera,599900.0,499900.0
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Home Elements,142869977,Cafetera en Acero Inoxidable de 6 Tazas HECM-9420SS,1.0,Cafetera,145000.0,96000.0
+2026-12-30,Falabella,Marketplace (3P),Lisertec,Kalley,142976138,Cafetera 4 Tazas K-MCM4N Negro,1.0,Cafetera,109900.0,69900.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,143556163,Licuadora Sistema 3 en 1 Pro Con Exprimidor 825 W.,1.0,Licuadora / Extractor,1199900.0,489900.0
-2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Finlandek,143742180,Licuadora SuperTrituradora 8 Velocidades 700 W.,1.0,Licuadora / Extractor,399900.0,229900.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Finlandek,143742578,Licuadora Automática Triturar SopasBatidos Salsa 1200W,1.0,Licuadora / Extractor,1299900.0,589900.0
 2026-12-30,Falabella,Marketplace (3P),52 Bits,One Pixel,143824049,Freidora de Aire Multifuncional Air Fryer Electrica 10 Litros De Vidrio Digital,10.0,Freidora de Aire,499900.0,269900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Imusa,143967929,Freidora de Aire 8.3 Litros Easy Fry Dual Semiprofesional Gris,8.3,Freidora de Aire,899900.0,699900.0
@@ -31096,7 +31102,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Powerxl,144491044,Freidora de Aire 5 Litros Af3052 Negro,5.0,Freidora de Aire,639900.0,229900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,144491049,Freidora de Aire Digital 5.8 Litros Plateado,5.8,Freidora de Aire,599900.0,379900.0
 2026-12-30,Falabella,Marketplace (3P),Huken,Huken,144508823,Licuadora Y Procesador Nutri-Blender 700w Acero Hukën®,1.0,Licuadora / Extractor,559900.0,559900.0
-2026-12-30,Falabella,Marketplace (3P),Variedades Rausang,Kalley,144529740,Cafetera 6 tazas K-CMP1502 Blanco,1.0,Cafetera,70900.0,70900.0
 2026-12-30,Falabella,Marketplace (3P),Mega Accesorios,Oster,144625103,Freidora de aire Manual Recubrimiento Antiadherente 38 lt,38.0,Freidora de Aire,425900.0,233900.0
 2026-12-30,Falabella,Marketplace (3P),Llevame On Line,Sky,144769286,Cafetera Prensa Francesa 1000 Ml Embolo Acero Inoxida,1.0,Cafetera,57800.0,48900.0
 2026-12-30,Falabella,Marketplace (3P),Llevame On Line Colombia,Scala,144769369,Cafetera Prensa Francesa 1000 Ml Embolo Acero Inoxida,1.0,Cafetera,56800.0,48900.0
@@ -31106,7 +31111,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Electroferia De La Carrera 13 Sas,Oster,145180314,Cafetera 12 Tazas 900W BVSTDCS121B Negro,1.0,Cafetera,249900.0,172300.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Hamilton Beach,145256070,Licuadora y Procesador de Alimentos Sistema de Cocina,1.0,Licuadora / Extractor,999900.0,329900.0
 2026-12-30,Falabella,Marketplace (3P),Decoriente Sas,Ninja,145320765,Licuadora TB301 1800W 2 Vasos + Jarra 21L -Negro,21.0,Licuadora / Extractor,834080.0,834080.0
+2026-12-30,Falabella,Marketplace (3P),Zocociotienda,Zococio,145524948,Mini Cafetera Personal Goteo Automática Filtro Reutilizable,1.0,Cafetera,450000.0,418000.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Oster,145651507,"Cafetera de 12 Tazas de Capacidad con Filtro Reutilizable, Botón con Luz de Encendido y Apagado, Función Pausa y Servir, Ventanilla de Agua, Jarra con Medidas, Color Negro",1.0,Cafetera,159900.0,149900.0
+2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,145738900,Freidora Profesional 6 en 1 Digital Doble Cesta Smart Finish 7.5L,7.5,Freidora de Aire,1999900.0,899900.0
 2026-12-30,Falabella,Marketplace (3P),Two Home,Oster,145916038,Freidora de aire 75Lts Digital DiamondForce con ventana Negra,75.0,Freidora de Aire,800000.0,800000.0
 2026-12-30,Falabella,Marketplace (3P),Colmetecno Store,Renahouse,145952524,Freidora De Aire Sin Aceite Air Fryer 35lt 1500W Recetario,35.0,Freidora de Aire,535984.0,334990.0
 2026-12-30,Falabella,Marketplace (3P),Colmetecno Store,Swisshome,146121874,Freidora De Aire Sin Aceite Air Fryer Oven 55L,55.0,Freidora de Aire,679984.0,439990.0
@@ -31133,7 +31140,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),One Pixel Co,Black+Decker,146704586,Licuadora 10 Velocidades Black And Decker 550W Potencia,1.0,Licuadora / Extractor,275900.0,155900.0
 2026-12-30,Falabella,Marketplace (3P),One Pixel Co,One Pixel,146708238,Freidora De Aire Air Fryer 8LTS Pantalla Táctil Sin Aceite,8.0,Freidora de Aire,459900.0,239900.0
 2026-12-30,Falabella,Marketplace (3P),One Pixel Co,One Pixel,146708240,Freidora De Aire Sin Aceite 12 Litros Air Fryer Esential,12.0,Freidora de Aire,459900.0,249900.0
-2026-12-30,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,146748665,"Cafetera - 10 oz, 1050 W",1.0,Cafetera,479900.0,479900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,146748807,Freidora de Aire COSORI 4 en 1,1.0,Freidora de Aire,479900.0,479900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,146748827,Freidora de Aire COSORI Pro LE de 4.73 L,4.7,Freidora de Aire,799900.0,799900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Swisshome,146749288,Freidora de Aire Sin Aceite Led Táctil Air Fryer Oven 5.5lt,5.5,Freidora de Aire,669900.0,464900.0
@@ -31142,14 +31148,12 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,146755512,Vaso para Licuadora Vitamix Ascent Series de 64 oz,1.0,Licuadora / Extractor,1659900.0,1659900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,146755514,Vaso para Licuadora Vitamix Recipiente de Copoliéster Tritan 15255 de 48 oz,1.0,Licuadora / Extractor,1029900.0,1029900.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Hamilton Beach,146823416,Cafetera programable Bold Brew 12 tazas,1.0,Cafetera,168800.0,168800.0
-2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146938172,Licuadora Black+Decker Pica Hielo Blanca,1.0,Licuadora / Extractor,425910.0,425910.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146997411,Licuadora Tricuadora de 800 watts,1.0,Licuadora / Extractor,785930.0,785930.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146997683,Freidora de Aire de 4.5 Litros,4.5,Freidora de Aire,686900.0,686900.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146999249,Freidora de Aire 45L Negra,45.0,Freidora de Aire,595740.0,595740.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,146999931,Freidora de aire PURIFRY 44Lts,44.0,Freidora de Aire,645740.0,645740.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147000409,Freidora de aire PURIFRY 55Lts,55.0,Freidora de Aire,785870.0,785870.0
 2026-12-30,Falabella,Marketplace (3P),Electrolux Group,Electrolux,147028695,Freidora de aire 7L Expert negra EAF180,7.0,Freidora de Aire,849900.0,599900.0
-2026-12-30,Falabella,Marketplace (3P),Comercializadora Sistemas P & A,Black+Decker,147113257,Cafetera Programable Cm1160b Acero Negro,1.0,Cafetera,340000.0,305000.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147134518,Freidora de Aire Blanca Black + Decker 3.5 Litros,3.5,Freidora de Aire,786920.0,786920.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147134918,Freidora de aire PURIFRY 8Lts,8.0,Freidora de Aire,789970.0,789970.0
 2026-12-30,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147143319,Freidora de Aire Purify 26L Fríe y Hornea,26.0,Freidora de Aire,795780.0,795780.0
@@ -31167,7 +31171,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Llevame On Line Colombia,Silver,147813416,Freidora de Aire Original Crest 6 Litros,6.0,Freidora de Aire,349000.0,279000.0
 2026-12-30,Falabella,Marketplace (3P),Colmetecno Store,Colme Technology Home,148120417,Cafetera Prensa Francesa En Acero Inoxidable 1 Litro,1.0,Cafetera,178900.0,144900.0
 2026-12-30,Falabella,Marketplace (3P),Grupo Comercia,Silver,148236766,Freidora De Aire 6 Litros 1400W Digital Táctil Sin Aceite,6.0,Freidora de Aire,329000.0,169900.0
-2026-12-30,Falabella,Marketplace (3P),Pineda Store,Nobelsound,148291696,Freidora De Aire Inteligente 2 Puestos Independientes - 9ltr,1.0,Freidora de Aire,889900.0,539900.0
 2026-12-30,Falabella,Marketplace (3P),Pineda Store,Nobelsound,148291958,Olla Electrica Freidora De Aire Tactil Inteligente 4.5 Litros,4.5,Freidora de Aire,654900.0,396400.0
 2026-12-30,Falabella,Marketplace (3P),Pineda Store,Nobelsound,148292718,Licuadora Y Picatodo Multiusos 2en1 600w 3 Velocidades - Vidrio,1.0,Licuadora / Extractor,364900.0,217500.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Black+Decker,148302719,Freidora de aire PURIFRY 44Lts,44.0,Freidora de Aire,978560.0,978560.0
@@ -31196,6 +31199,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Oster,148766868,Licuadora Control de Perilla Oster® con Vaso de Plástico,1.0,Licuadora / Extractor,159900.0,159900.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Oster,148769309,"Licuadora Oster®, 2 Velocidades más Pulso, con Vaso de Vidrio, Negro",1.0,Licuadora / Extractor,169900.0,169900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Black+Decker,149034859,Cafetera de 12 Tazas Black+Decker Café Craft CM0021-0SDLA Negro,1.0,Cafetera,249900.0,146900.0
+2026-12-30,Falabella,Marketplace (3P),La Máxima,Imusa,149055226,"Licuadora Ultraforce, 10 programas automáticos.",1.0,Licuadora / Extractor,1141970.0,1141970.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Oster,149109067,Cafetera Perfect Brew Muele. Dosifica y Espuma.,1.0,Cafetera,2749900.0,1999900.0
 2026-12-30,Falabella,Marketplace (3P),One Pixel Co,One Pixel,149323707,Freidora De Aire Digital 10L Inteligente Pantalla LED Tactil,10.0,Freidora de Aire,399900.0,259900.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,149331308,Licuadora Profesional 1600W Twisti Auto IQ Motor Alta Densidad,1.0,Licuadora / Extractor,1799900.0,619900.0
@@ -31205,11 +31209,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Krups,149454078,Cafetera Espresso Manual con Molino integrado Precisión,1.0,Cafetera,2999900.0,2499900.0
 2026-12-30,Falabella,Marketplace (3P),Tecnosoluciones.,Universal,149458270,Jarra Cafetera 10-12 Tazas Nueva Original L66700-L66709,1.0,Cafetera,60000.0,60000.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Oster,149576099,"Cafetera 5 Tazas, con Filtro Reutilizable, Botón con Luz de Encendido y Apagado, Color Negro",1.0,Cafetera,89900.0,89900.0
-2026-12-30,Falabella,Marketplace (3P),Idea Colombia S.a.s,De'Longhi,149736880,Cafetera Especialista Arte EVO,1.0,Cafetera,4499900.0,4499900.0
-2026-12-30,Falabella,Marketplace (3P),Two Home,Universal,149821329,Freidora de aire Inox 6.2 Litros Negra,6.2,Freidora de Aire,575000.0,575000.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Black+Decker,150021659,Cafetera 12 tazas Negro,1.0,Cafetera,377860.0,377860.0
 2026-12-30,Falabella,Marketplace (3P),America Store,Imusa,150082235,Licuadora Powermix Glass 2 Velocidades Gris,1.0,Licuadora / Extractor,209900.0,167920.0
-2026-12-30,Falabella,Marketplace (3P),Huken,Huken,150084532,Freidora Aire Style Pro 3.5 L Touch Matte Multifuncion Hukën,3.5,Freidora de Aire,459900.0,459900.0
 2026-12-30,Falabella,Marketplace (3P),Swaai Shop,Sokany,150204419,Licuadora de batidos rápida sk-03031,1.0,Licuadora / Extractor,223600.0,189900.0
 2026-12-30,Falabella,Marketplace (3P),Hometec Store,Oster,150356056,Freidora De Aire Digital 6 itros Diamond Force Ckstaf60wddf,1.0,Freidora de Aire,699900.0,394900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Imusa,150380432,Freidora de Aire Easy Fry Turbo 6 Litros Tecnología Infra-Heat Negro,6.0,Freidora de Aire,649900.0,399900.0
@@ -31238,6 +31239,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,151502985,Licuadora,1.0,Licuadora / Extractor,394970.0,394970.0
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,151502987,Licuadora - Motor Original,1.0,Licuadora / Extractor,164990.0,164990.0
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,151502995,Licuadora Clásica - Modelo 4655 - Vaso Metalico,1.0,Licuadora / Extractor,429990.0,429990.0
+2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,151502997,Licuadora Clasica - Vaso De Vidrio E,1.0,Licuadora / Extractor,349990.0,349990.0
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,151503000,Licuadora Clasica 125 Ltrs Gris,1.0,Licuadora / Extractor,394990.0,394990.0
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,151503002,Licuadora Clasica 125 Ltrs Gris - Vaso De Vidrio E,1.0,Licuadora / Extractor,409990.0,409990.0
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,151503005,Licuadora Clásica Blst4655,1.0,Licuadora / Extractor,439990.0,439990.0
@@ -31256,7 +31258,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,151555592,Licuadora Con Vaso de Vidrio 15 Litros 4 Velocidades + pulso,15.0,Licuadora / Extractor,159900.0,103935.0
 2026-12-30,Falabella,Marketplace (3P),Distribuidor Oficial Colombia,Oster,151773064,Freidora de Aire Digital 6 Litros Negra DiamondForce con Luz Interna,6.0,Freidora de Aire,642000.0,379000.0
 2026-12-30,Falabella,Marketplace (3P),Distribuidor Oficial Colombia,Oster,151773939,Freidora de Aire Digital 4 Litros Negra DiamondForce con Luz Interna,4.0,Freidora de Aire,524000.0,349000.0
-2026-12-30,Falabella,Marketplace (3P),Distribuidor Oficial Colombia,Oster,151774299,"Licuadora 3 Velocidades 1,25 Litros Cromada 2114081",1.2,Licuadora / Extractor,490000.0,269900.0
 2026-12-30,Falabella,Marketplace (3P),America Store,Imusa,151889707,Cafetera Cafe City 6 Tazas 0.9L Color Negro,0.9,Cafetera,144900.0,124614.0
 2026-12-30,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,151907008,"Freidora de Aire Air Fryer 6.5L Inteligente - 100+ Recetas, 7 Modos, 1200W - Negro.",6.5,Freidora de Aire,599900.0,439900.0
 2026-12-30,Falabella,Marketplace (3P),Stiven Universe,Kalley,151909675,Cafetera Percoladora 6 Tazas ✨,1.0,Cafetera,120000.0,105500.0
@@ -31277,9 +31278,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Otra,152558840,Freidora de Aire Sin Aceite Led Táctil Air Fryer Oven 5.5lt Swisshome,5.5,Freidora de Aire,439900.0,439900.0
 2026-12-30,Falabella,Marketplace (3P),Homecenter,Home Elements,152558935,Licuadora Jarra de Vidrio Con Chopper Color Negro 500w,1.0,Licuadora / Extractor,189900.0,99900.0
 2026-12-30,Falabella,Marketplace (3P),Jlc Electronics,Jlc Electronics,152613618,Cafetera Eléctrica Modelo JLC-065 Jarra de Vidrio Filtro Removible,1.0,Cafetera,131900.0,69900.0
+2026-12-30,Falabella,Marketplace (3P),Lz Importaciones,Tecnohogar Js,152644925,Freidora De Aire Ayr Fryer Power Oven Digital,1.0,Freidora de Aire,439899.0,334899.0
 2026-12-30,Falabella,Marketplace (3P),Lz Importaciones,Schaffhausen,152644931,Freidora De Aire Sin Aceite Digital 12 Litros,12.0,Freidora de Aire,403899.0,329899.0
 2026-12-30,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,152729836,Freidora de Aire Smart Air Fryer 6.5L Negra,6.5,Freidora de Aire,530000.0,430000.0
 2026-12-30,Falabella,Marketplace (3P),Tech Market,Nutribullet,153027574,Licuadora Personal Magic Bullet 11 Piezas – Compacta y Multifuncional,1.0,Licuadora / Extractor,399900.0,239900.0
+2026-12-30,Falabella,Marketplace (3P),Llevame On Line,Waer,153137176,Mini Licuadora Doble Vaso Calidad Premium,1.0,Licuadora / Extractor,67000.0,54900.0
 2026-12-30,Falabella,Marketplace (3P),Llevame On Line Colombia,Waer,153137260,Mini Licuadora Doble Vaso Calidad Premium,1.0,Licuadora / Extractor,67000.0,54900.0
 2026-12-30,Falabella,Marketplace (3P),Urbana Tecnologia,Fly,153205932,Freidora de Aire Digital – Capacidad 10 Litros,10.0,Freidora de Aire,297000.0,297000.0
 2026-12-30,Falabella,Marketplace (3P),Variedades Rausang,Oster,153266630,Freidora De Aire Digital Diamondforce 4L,4.0,Freidora de Aire,397900.0,397900.0
@@ -31291,6 +31294,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Ehommer,Universal,153375004,Cafetera Eléctrica de 6 Tazas L65660,1.0,Cafetera,195000.0,142000.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Oster,153382741,"Cafetera Compacta Oster, Prepara 2 Espressos, 15 Bar, Tubo Vapor Y Espumosa para Capuccinos y Lattes",1.0,Cafetera,649800.0,649800.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153384888,Cafetera para Espresso de de 15 Bares.,1.0,Cafetera,939900.0,939900.0
+2026-12-30,Falabella,Marketplace (3P),Homecenter,Ninja,153410077,Cafetera de Goteo con Preparación Fría y Caliente y Jarra Térmica,1.0,Cafetera,2119900.0,2119900.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153420543,Cafetera BrewStation® Dispensadora 12 tazas 47380 Negra,1.0,Cafetera,487900.0,487900.0
 2026-12-30,Falabella,Marketplace (3P),Hometec Store,Imusa,153425713,Licuadora de Mano Quickchef+ Plateada,1.0,Licuadora / Extractor,499900.0,244900.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153465815,Cafetera con Filtro de 12 tazas y Jarra de Vidrio,1.0,Cafetera,277890.0,277890.0
@@ -31302,6 +31306,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Gseb Andean S.a.,Krups,153637632,Cafetera Espressería Evidence One,1.0,Cafetera,4784900.0,3999900.0
 2026-12-30,Falabella,Marketplace (3P),Gseb Andean S.a.,Krups,153638106,Cafetera Espressería Essential Negra,1.0,Cafetera,3224900.0,1899900.0
 2026-12-30,Falabella,Marketplace (3P),Gseb Andean S.a.,Krups,153638288,Cafetera espressería Intuition Preference+ con panel digital,1.0,Cafetera,5499900.0,4999900.0
+2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Options Intimate,153707227,Freidora de Aire y Parrilla 2 en 1 de 8 Litros Option Blanca,8.0,Freidora de Aire,1299900.0,449900.0
 2026-12-30,Falabella,Marketplace (3P),La Máxima,Hamilton Beach,153719477,Cafetera Programable Capacidad para 12 tazas Hamilton Beach®,1.0,Cafetera,399890.0,399890.0
 2026-12-30,Falabella,Marketplace (3P),America Store,Imusa,153739371,Licuadora Infiny Force 10 Velocidades En Vidrio 1.75l,1.8,Licuadora / Extractor,269900.0,215920.0
 2026-12-30,Falabella,Marketplace (3P),Dji Official Store,American Generics,153740597,"Keurig K-Express - Cafetera de una sola porción, opción de preparación fuerte, depósito de 42oz",1.0,Cafetera,899000.0,499000.0
@@ -31355,6 +31360,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,155823119,Freidora De Aire Inteligente De Dos Puestos Familiar,1.0,Freidora de Aire,889900.0,539900.0
 2026-12-30,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,155823152,Olla Electrica Freidora De Aire Tactil Inteligente 4.5 Lts,4.5,Freidora de Aire,654900.0,396400.0
 2026-12-30,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,155823154,Freidora De Aire Inteligente 2 Puestos Independientes - 9ltr,1.0,Freidora de Aire,889900.0,539900.0
+2026-12-30,Falabella,Marketplace (3P),Swar Group,Nobelsound,155823194,Freidora De Aire Digital 4.5l Sin Aceite,4.5,Freidora de Aire,654900.0,396400.0
 2026-12-30,Falabella,Marketplace (3P),Swar Group,Nobelsound,155823197,Freidora De Aire Dual Zone 9L Familiar Acero Inoxidable,9.0,Freidora de Aire,889900.0,539900.0
 2026-12-30,Falabella,Marketplace (3P),Yunata Essentials,Sokany,155842278,Cafetera De Goteo Con Indicador De Nivel De Agua 1v,1.0,Cafetera,234900.0,140900.0
 2026-12-30,Falabella,Marketplace (3P),Todo En Casa A Un Click,Sokany,155842286,Cafetera De Goteo Eléctrica Moderna Para Café Recién Hecho,1.0,Cafetera,234900.0,140900.0
@@ -31372,13 +31378,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Two Home,Oster,156331810,"Freidora de Aire Digital, 6L Recubrimiento DiamondForce, con Ventana y Luz Interna, 10 Programas Automáticos",6.0,Freidora de Aire,550000.0,550000.0
 2026-12-30,Falabella,Marketplace (3P),Two Home,Oster,156332359,"Cafetera, 5 Tazas de Capacidad, con Filtro Reutilizable, Botón con Luz de Encendido y Apagado, Color Negro",1.0,Cafetera,140000.0,140000.0
 2026-12-30,Falabella,Marketplace (3P),Grupo Kallpasapa Sas,Chemex,156341865,Cafetera Jarra Original de Vidrio para 6 Tazas,1.0,Cafetera,386900.0,386900.0
+2026-12-30,Falabella,Marketplace (3P),Togi,Oster,156438200,Licuadora Clásica Cromada - Vaso de Vidrio,1.0,Licuadora / Extractor,434900.0,384900.0
 2026-12-30,Falabella,Marketplace (3P),Macrocell,Xiaomi,156443290,Freidora de Aire 6.5L Digital 1200W Blanca,6.5,Freidora de Aire,499000.0,389000.0
 2026-12-30,Falabella,Marketplace (3P),Azucena Diaz Ayala,Sokany,156467913,LICUADORA 03053,1.0,Licuadora / Extractor,645900.0,544900.0
 2026-12-30,Falabella,Marketplace (3P),Ventas Varias,Black+Decker,156600004,Licuadora Black + Decker Durapro,1.0,Licuadora / Extractor,350000.0,196000.0
 2026-12-30,Falabella,Marketplace (3P),Tecnosoluciones.,Altezza,156743851,Freidora Aire 6.5L AFF-7612B,6.5,Freidora de Aire,280000.0,280000.0
 2026-12-30,Falabella,Marketplace (3P),Two Home,Black+Decker,156753426,Freidora de aire Black+Decker PURIFRY 5.5Lts,5.5,Freidora de Aire,518000.0,518000.0
 2026-12-30,Falabella,Marketplace (3P),Two Home,Black+Decker,156778179,Freidora de aire Black+decker PURIFRY 9Lts doble,9.0,Freidora de Aire,790000.0,790000.0
-2026-12-30,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,156800613,Licuadora Personal Con Vasos Para Smoothies,1.0,Licuadora / Extractor,229900.0,149400.0
 2026-12-30,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,156801192,Mini Licuadora De Bebidas Para Gimnasio,1.0,Licuadora / Extractor,229900.0,149400.0
 2026-12-30,Falabella,Marketplace (3P),Pineda Store,Nobelsound,156822995,Licuadora Turbo 500W Vaso de Vidrio,1.0,Licuadora / Extractor,379900.0,246900.0
 2026-12-30,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,156826853,Licuadora De Vidrio 500w Para Batidos Y Jugos,1.0,Licuadora / Extractor,379900.0,246900.0
@@ -31413,7 +31419,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Aquishop,Kalley,158315894,Cafetera 10 Tazas K-cn10 Negro,1.0,Cafetera,199900.0,113900.0
 2026-12-30,Falabella,Marketplace (3P),Commagicsas,Ninja,158341005,LICUADORA NUTRI-BLADER PRO,1.0,Licuadora / Extractor,519900.0,519900.0
 2026-12-30,Falabella,Marketplace (3P),Xiaomi Autorizado,Xiaomi,158348348,Freidora de Aire Air Fryer 6.5L Inteligente WiFi 1200W Negra,6.5,Freidora de Aire,799900.0,602910.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,15837393,Licuadora Oster® Niquelada 2 Velocidades 550 W,1.0,Licuadora / Extractor,249900.0,219900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,15837393,Licuadora Oster® Niquelada 2 Velocidades 550 W,1.0,Licuadora / Extractor,249900.0,219000.0
 2026-12-30,Falabella,Marketplace (3P),Fantasia Electronica,Midea,158397137,Cafetera De Goteo Digital 12 Tazas Negra Programable,1.0,Cafetera,179900.0,152900.0
 2026-12-30,Falabella,Marketplace (3P),Cova Elegant Sas,Ninja,158444184,SmoothieiQ Licuadora con 3 Funciones 1 200 W CO750BPTLA,1.0,Licuadora / Extractor,506000.0,506000.0
 2026-12-30,Falabella,Marketplace (3P),Mundial De Mercancias S.a.s.,Bigcenter,158461931,Jarra Tetera Hervidor Calentadora De Agua Eléctrica Cocina Contemporánea Café Té en Acero Inoxidable,1.0,Ollas / Hervidor,88900.0,49900.0
@@ -31447,6 +31453,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Electroestufas.,Imusa,159947888,"Tarjeta de Potencia para Freidora Easy Fry XXL 5,6 Litros",5.6,Freidora de Aire,142965.0,142965.0
 2026-12-30,Falabella,Marketplace (3P),Electroestufas.,Imusa,159947932,Suiche para Licuadora Powermix 5 Velocidades,1.0,Licuadora / Extractor,48465.0,48465.0
 2026-12-30,Falabella,Marketplace (3P),Compra Tecnología,Xiaomi,159962644,Freidora de Aire Smart Double Stack Air Fryer 12L con Doble Bandeja y 2800W,12.0,Freidora de Aire,1299900.0,639900.0
+2026-12-30,Falabella,Marketplace (3P),Celuco Tienda,Kalley,159979090,CAFETERA 6 TAZAS K-CMP1502 BLANCO,1.0,Cafetera,124900.0,97300.0
 2026-12-30,Falabella,Marketplace (3P),Todoscomprando,Hamilton Beach,160032924,Horno Tostador Freidora Aire 31323 6 Rebanada,1.0,Freidora de Aire,399900.0,399900.0
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,160046889,Jarra Para Cafetera Oster 12 Tazas Compatible BVSTDC4403,1.0,Cafetera,64900.0,64900.0
 2026-12-30,Falabella,Marketplace (3P),Innova Store,Oster,160047065,Jarra Para Cafetera Oster 12 Tazas Compatible BVSTDCDW12B,1.0,Cafetera,64900.0,64900.0
@@ -31456,23 +31463,23 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254058,Licuadora y Batidora de Inmersión con Jarra Personal,1.0,Licuadora / Extractor,227900.0,193100.0
 2026-12-30,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254185,Cafetera 6 Tazas Negra,1.0,Cafetera,167900.0,113200.0
 2026-12-30,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254192,Cafetera 12 Tazas,1.0,Cafetera,184900.0,134100.0
+2026-12-30,Falabella,Marketplace (3P),Electrimotos,Home Elements,160255204,Freidora de Aire 4 Litros Negra,4.0,Freidora de Aire,429900.0,346000.0
 2026-12-30,Falabella,Marketplace (3P),Inversiones Y Distribuciones J9 Sas,Oster,160280523,"Licuadora Vortex Plus BLSTM2G-BR0 De 1.200 W Y 2,2 L",2.2,Licuadora / Extractor,698900.0,503700.0
 2026-12-30,Falabella,Marketplace (3P),Inversiones Y Distribuciones J9 Sas,Oster,160285379,Freidora De Aire UltraCrisp XL CKSTAF10UW140 10 L 8 En 1,10.0,Freidora de Aire,998000.0,716900.0
 2026-12-30,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,160324472,Freidora de Aire Air Fryer 6.5L,6.5,Freidora de Aire,510000.0,430000.0
 2026-12-30,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,160327263,Freidora de Aire a Vapor Mijia Smart Steam Air Fryer 7L,7.0,Freidora de Aire,999000.0,855000.0
 2026-12-30,Falabella,Marketplace (3P),Pixel Tech Colombia,Xiaomi,160349605,Freidora de Aire Smart Double Stack Air Fryer 12L,12.0,Freidora de Aire,1030000.0,955000.0
 2026-12-30,Falabella,Marketplace (3P),Jesucristo Electro,Ninja,160368397,"Licuadora Profesional Multifuncional con Procesador, Rayador Auto-IQ 1200 W Deluxe Kitchen System",1.0,Licuadora / Extractor,2999900.0,1199900.0
-2026-12-30,Falabella,Marketplace (3P),Hometec Store,Universal,160518675,Cafetera 10 tazas L66750 Inoxidable Negro,1.0,Cafetera,169900.0,129900.0
 2026-12-30,Falabella,Marketplace (3P),Msmart,Schaffhausen,160575422,Freidora De Aire 4.5 Litros Air Fryer 4 Modos,4.5,Freidora de Aire,439900.0,439900.0
 2026-12-30,Falabella,Marketplace (3P),Zenko-tech,Schaffhausen,160586337,Freidora De Aire 4.5 Litros Air Fryer 4 Modos,4.5,Freidora de Aire,439900.0,339900.0
 2026-12-30,Falabella,Marketplace (3P),Xiaomi Autorizado,Xiaomi,160758169,Freidora de Aire Air Fryer 6.5L Inteligente WiFi 1200W Blanca,6.5,Freidora de Aire,799900.0,602910.0
-2026-12-30,Falabella,Marketplace (3P),Thom360,Gener,160821595,Cafetera Scarlett 2.0 Litros,2.0,Cafetera,95000.0,85000.0
 2026-12-30,Falabella,Marketplace (3P),Hometec Store,Oster,160874027,Cafetera 5 tazas 2217254 Negro,1.0,Cafetera,149900.0,94900.0
 2026-12-30,Falabella,Marketplace (3P),E-brands,Home Elements,160986962,Freidora de Aire 8 Litros Megafryer Classic,8.0,Freidora de Aire,499900.0,379900.0
 2026-12-30,Falabella,Marketplace (3P),Pineda Store,Nobelsound,161018503,Licuadora Y Picadora Multiusos 5 Velocidades 2 En 1 - 300 W,1.0,Licuadora / Extractor,214900.0,134100.0
 2026-12-30,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,161018740,Licuadora Y Picadora Multiusos 5 Velocidades 2 En 1 - 300 W,1.0,Licuadora / Extractor,214900.0,134100.0
 2026-12-30,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,161019030,Licuadora Y Picadora Multiusos 5 Velocidades 2 En 1 - 600 W,1.0,Licuadora / Extractor,214900.0,134100.0
 2026-12-30,Falabella,Marketplace (3P),P & N Compustar Ltda,Ninja,161066755,"Licuadora y procesador Deluxe Kitchen System CO905KS de 2,6 L con dos vasos",2.6,Licuadora / Extractor,1144900.0,995900.0
+2026-12-30,Falabella,Marketplace (3P),Ivofid,Nutribullet,161543139,Baby Steam + Blend Vaporera y Licuadora para Bebés Blanco/Azul,1.0,Licuadora / Extractor,656900.0,547900.0
 2026-12-30,Falabella,Marketplace (3P),Inversiones Y Distribuciones J9 Sas,Imusa,161687705,Freidora De Aire - 3.2 Litros,3.2,Freidora de Aire,474000.0,272880.0
 2026-12-30,Falabella,Marketplace (3P),Inversiones Y Distribuciones J9 Sas,Oster,161687711,Freidora De Aire CKSTAF38MNS Manual 3.8 L Antiadherente,3.8,Freidora de Aire,439100.0,284880.0
 2026-12-30,Falabella,Marketplace (3P),Inversiones Y Distribuciones J9 Sas,Kalley,161688378,Cafetera de Goteo K-MCM4N De 4 Tazas 600 W Negra,1.0,Cafetera,151100.0,77640.0
@@ -31492,74 +31499,71 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Marketplace (3P),Varento Market,Black+Decker,162051334,Cafetera de 12 Tazas Café Craft CM0021-0SDLA Negro,1.0,Cafetera,270200.0,270200.0
 2026-12-30,Falabella,Marketplace (3P),Varento Market,Ghidini,162051493,Cafetera Pentaexpress 1420 ml,1.0,Cafetera,345200.0,345200.0
 2026-12-30,Falabella,Marketplace (3P),Varento Market,Ghidini,162051498,Cafetera Solidexpress 1420 ml Tazas,1.0,Cafetera,314300.0,314300.0
-2026-12-30,Falabella,Marketplace (3P),Varento Market,Imusa,162051525,Cafetera Café City 6 Tazas Negr,1.0,Cafetera,183700.0,183700.0
 2026-12-30,Falabella,Marketplace (3P),Varento Market,Imusa,162051562,Cafetera Expreso Súbito 4 Tazas Negro 8010001291,1.0,Cafetera,425400.0,425400.0
 2026-12-30,Falabella,Marketplace (3P),Varento Market,Kalley,162052166,Cafetera 8 Tazas Blanco 750W,1.0,Cafetera,144900.0,144900.0
 2026-12-30,Falabella,Marketplace (3P),Varento Market,Ninja,162071191,Smoothieiq Licuadora 3 Funciones 1 200 W,1.0,Licuadora / Extractor,593000.0,593000.0
-2026-12-30,Falabella,Directo (1P),Falabella,Kitchenaid,22071498,Cafetera con Filtro 12 Tazas con Encendido Programable,1.0,Cafetera,699900.0,469900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Kitchenaid,22071498,Cafetera con Filtro 12 Tazas con Encendido Programable,1.0,Cafetera,699900.0,454900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,27821425,Licuadora Personal Nutri-Blender 1 Velocidad 700 watts PICO BN300,1.0,Licuadora / Extractor,399900.0,299900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,28782766,Licuadora Xpert Series 1100W 3 Velocidades,1.0,Licuadora / Extractor,799900.0,799900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,34672685,Licuadora Nutri Blender Pro Con Auto-IQ 2 Velocidades 1100W BN401,1.0,Licuadora / Extractor,499900.0,449900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,3867146,Licuadora Digital Pulverix de 700 Watts con 6 Cuchillas y Jarra de Vidrio BL1840MS,1.0,Licuadora / Extractor,354900.0,354900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,3867146,Licuadora Digital Pulverix de 700 Watts con 6 Cuchillas y Jarra de Vidrio BL1840MS,1.0,Licuadora / Extractor,354900.0,289900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,4176392,"Licuadora DuraPro 550 Watts con 4 Cuchillas y Jarra de Vidrio, BLBD210",1.0,Licuadora / Extractor,156900.0,99000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Imusa,4219504,Cafetera con Filtro 6 Tazas,1.0,Cafetera,164900.0,99900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,44591181,Cafetera 5 tazas CM0701B Negro,1.0,Cafetera,129900.0,89900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,5200076,"Cafetera Programable con Filtro Permanente y Sistema de Goteo en Vortice, 12 Tazas, CM1331S-LA",1.0,Cafetera,309900.0,230000.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,64224442,Licuadora Oster® Reversible Touch Screen 3 velocidades 1000 W,1.0,Licuadora / Extractor,497900.0,419900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,64224444,Licuadora Oster® 6 Velocidades 800 W,1.0,Licuadora / Extractor,239900.0,219900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,64224442,Licuadora Oster® Reversible Touch Screen 3 velocidades 1000 W,1.0,Licuadora / Extractor,497900.0,419000.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,64224444,Licuadora Oster® 6 Velocidades 800 W,1.0,Licuadora / Extractor,239900.0,219000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Xiaomi,6808513,Licuadora personal mijia,1.0,Licuadora / Extractor,160000.0,160000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Imusa,72788115,Cafetera con filtro Grand Cafe 14 Tasas,1.0,Cafetera,364900.0,199900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Imusa,72826611,"Freidora de Aire sin Aceite 3,2 lt",3.2,Freidora de Aire,509900.0,189900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Imusa,72826611,"Freidora de Aire sin Aceite 3,2 lt",3.2,Freidora de Aire,509900.0,189000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Holstein,72839312,"Freidora de aire con ventana de visualización 7,2 lt",7.2,Freidora de Aire,549900.0,549900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,72911447,Cafetera con filtro 2196292 12 Tazas,1.0,Cafetera,318900.0,219900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Imusa,72915427,Licuadora Profesional Ultraforce 2X Plateada + Picatodo + Molino 1100 W,1.0,Licuadora / Extractor,589900.0,439900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,72936283,Licuadora 600 W 6 velocidades,1.0,Licuadora / Extractor,239900.0,219900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Imusa,72915427,Licuadora Profesional Ultraforce 2X Plateada + Picatodo + Molino 1100 W,1.0,Licuadora / Extractor,589900.0,439000.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,72936283,Licuadora 600 W 6 velocidades,1.0,Licuadora / Extractor,239900.0,219000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,72936284,Licuadora 600 W 3 velocidades,1.0,Licuadora / Extractor,359900.0,359900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,72936292,Licuadora 550 w 2 velocidades,1.0,Licuadora / Extractor,163900.0,163900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,72969432,Licuadora Inteligente Detect Power Pro con 2 Vasos Adicionales | 10 Velocidades | TB301 | Controla Velocidad y Potencia según Tamaño y Tipo de Alimento | Potencia 1800 W,1.0,Licuadora / Extractor,899900.0,599900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Krups,72990995,Cafetera Espresso Manual Divine | 15 Bares | Espumador de leche,1.0,Cafetera,1349900.0,899900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Krups,72990995,Cafetera Espresso Manual Divine | 15 Bares | Espumador de leche,1.0,Cafetera,1349900.0,899000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73012108,"Licuadora Ice Crush, BL0876-1RDLA",1.0,Licuadora / Extractor,189900.0,129900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73012109,"Licuadora Digital, BL0976-1MDLA",1.0,Licuadora / Extractor,279900.0,189000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,73054177,"Freidora de aire Digital, Recubrimiento Diamond Force 6 lt",6.0,Freidora de Aire,478900.0,349900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,73054178,Freidora de aire 4 Litros | Recubrimiento Diamond Force,4.0,Freidora de Aire,298900.0,298900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,73054179,"Freidora de aire Digital, Recubrimiento Diamond Force 4 lt",4.0,Freidora de Aire,359900.0,309900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,73054179,"Freidora de aire Digital, Recubrimiento Diamond Force 4 lt",4.0,Freidora de Aire,359900.0,309000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,73054180,"Freidora de aire Digital, Recubrimiento Diamond Force 7.5 lt",7.5,Freidora de Aire,544900.0,544900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,73054181,"Freidora de aire Manual, Recubrimiento Antiadherente 3.8 lt",3.8,Freidora de Aire,234900.0,219900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,73054181,"Freidora de aire Manual, Recubrimiento Antiadherente 3.8 lt",3.8,Freidora de Aire,234900.0,219000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Kitchenaid,73060995,Licuadora de mano de inmersion 180 W 2 velocidades,1.0,Licuadora / Extractor,379900.0,325900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Holstein,73134778,Licuadoras Housewares 300 W 2 Velocidades,1.0,Licuadora / Extractor,149900.0,80900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73188914,Licuadora Ultraforce Vidrio 1000W 8V,1.0,Licuadora / Extractor,399900.0,229900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73188914,Licuadora Ultraforce Vidrio 1000W 8V,1.0,Licuadora / Extractor,399900.0,229000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Krups,73222866,Cafetera Espresso Intuition Preference+ con panel digital,1.0,Cafetera,5499900.0,4999900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73246749,"Freidora de aire Dual 8,3 lt doble canasta 1510002771",8.3,Freidora de Aire,899900.0,699900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73246749,"Freidora de aire Dual 8,3 lt doble canasta 1510002771",8.3,Freidora de Aire,899900.0,699000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73247769,"Freidora de aire de 4.2 L PURIFRY¿, AFBD42-1BDLA",4.2,Freidora de Aire,459900.0,279000.0
-2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73265333,Licuadora Profesional Ultraforce 2X Negra + Picatodo,1.0,Licuadora / Extractor,569900.0,389900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73265333,Licuadora Profesional Ultraforce 2X Negra + Picatodo,1.0,Licuadora / Extractor,569900.0,349900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Holstein,73268335,Freidora de Aire 6 en 1 | Doble Canasta | 11 Litros | Pantalla Digital | 6 Funciones Preestablecidas | Air Fryer,11.0,Freidora de Aire,499900.0,398900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Holstein,73268336,Freidora de aire con Cesta de Vidrio 5.2 lt incluye Grill Cerámico HP-09207001B,5.2,Freidora de Aire,699900.0,399900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,73269263,Cafetera de Filtro 2217254  5 tz,1.0,Cafetera,119900.0,99900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,73269263,Cafetera de Filtro 2217254  5 tz,1.0,Cafetera,119900.0,99000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Kitchenaid,73297322,Licuadora Pure Power 2L 1700 W 10 Velocidades,2.0,Licuadora / Extractor,699900.0,435900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73297325,Licuadora Ultraforce Cook |10 programas automáticos| 1400 Watts | Capacidad 2 Lt,2.0,Licuadora / Extractor,899900.0,649900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Krups,73325154,Cafetera de Filtro 10 tazas con encendido programable,1.0,Cafetera,624900.0,399000.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,73326153,Cafetera de Filtro 2217256   12 tazas,1.0,Cafetera,159900.0,149900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,73326153,Cafetera de Filtro 2217256   12 tazas,1.0,Cafetera,159900.0,149000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,73330847,Licuadora profesional XTREME MIX |1500 W| 3 velocidades | 3 programas automáticos,1.0,Licuadora / Extractor,760000.0,760000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Hamilton Beach,73349452,"Freidora de aire digital elegante acero inoxidable, capacidad de 5,5 lt",5.5,Freidora de Aire,599900.0,379900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Holstein,73367350,Cafetera de Filtro HH-09101090SS 12 tazas Encendido programable,1.0,Cafetera,149900.0,79900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Oster,73369676,Cafetera de Espresso Perfect Brew | con Molinillo de Muelas | Tubo de Vapor Tempsense | Porta filtro de 58 mm,1.0,Cafetera,2749900.0,2749900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Imusa,73371532,Freidora de Aire Easy Fry Turbo Tecnología Infra Heat 6 Litros,6.0,Freidora de Aire,649900.0,389900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73378542,Freidora de Aire B+D 9lt doble cesta AFBD92,9.0,Freidora de Aire,845900.0,668900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Krups,73406055,Cafetera de Espresso 1&2 tazas,1.0,Cafetera,2999900.0,2499900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Krups,73406055,Cafetera de Espresso 1&2 tazas,1.0,Cafetera,2999900.0,2499000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73474291,Cafetera de Filtro CM0021-0SDLA 12 tazas,1.0,Cafetera,189900.0,146000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73474292,Cafetera de Filtro CM0322-0BDLA 12 Tazas,1.0,Cafetera,219900.0,178000.0
-2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73474293,Air Fyer Freidora de Aire 5.5 lt,5.5,Freidora de Aire,599900.0,599900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73474293,Air Fyer Freidora de Aire 5.5 lt,5.5,Freidora de Aire,599900.0,359900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Holstein,73503522,Freidora De Aire Digital De 8 It,1.0,Freidora de Aire,499900.0,219900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Haceb,73520155,Freidora de aire - Negra 4.2 lt,4.2,Freidora de Aire,356900.0,239900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Haceb,73520156,Freidora de aire - Inox Negra 6 lt,6.0,Freidora de Aire,462900.0,319900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Powerxl,73555236,Air Fyer Freidora de Aire 7.5 lt,7.5,Freidora de Aire,699900.0,439000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black+Decker,73587720,Air Fyer Freidora de Aire 4.2 lt,4.2,Freidora de Aire,439900.0,239900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73596229,Licuadora personal Blendboss 1 Velocidad DB351CY,1.0,Licuadora / Extractor,649900.0,479900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Oster,73598877,Cafetera espresso I 2 Tazas I 2208851,1.0,Cafetera,1299900.0,999900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Oster,73598877,Cafetera espresso I 2 Tazas I 2208851,1.0,Cafetera,1299900.0,999000.0
 2026-12-30,Falabella,Directo (1P),Falabella,Kitchenaid,73610476,Licuadora Pure Power Vaso De Vidrio Porcelain White 1700W,1.0,Licuadora / Extractor,699900.0,499900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Hamilton Beach,73619265,Licuadora PowerBlend Duo 54505J con vaso personal para llevar. 12 funciones 825 watts de potencia,1.0,Licuadora / Extractor,379900.0,224900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73619266,"Licuadora Profesional BN701 | 3 Velocidades | 3 Programas Predeterminados Auto IQ para Smoothies, Helados y Trituración de Hielo | 1400 W | 1,9 litros | Vaso de Tritán |Potencia máxima 1400 W",1.9,Licuadora / Extractor,599900.0,399900.0
-2026-12-30,Falabella,Directo (1P),Falabella,Dreame,73637397,Freidora de Aire PT60,1.0,Freidora de Aire,1499900.0,599900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Dreame,73637397,Freidora de Aire PT60,1.0,Freidora de Aire,1499900.0,549900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73646008,Licuadora Inteligente Detect Power Pro con vaso individual y procesador de alimentos | 10 Velocidades | TB401 | Controla Velocidad y Potencia según Tamaño y Tipo de Alimento,1.0,Licuadora / Extractor,999900.0,699900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73646009,Freidora de aire Pro 4.7 Litros AF141,4.7,Freidora de Aire,599900.0,409900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73662696,"Cafetera Espresso Luxe Café ES601 3 en 1| Molinillo Integrado, Cold Brew y Espumador Automático",1.0,Cafetera,2999900.0,1999900.0
@@ -31571,6 +31575,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73687165,Freidora de aire 9.5 Litros Doublestack XL | Doble Canasta | 6 Programas de Cocción | SL401,9.5,Freidora de Aire,1199900.0,859900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Hamilton Beach,73704045,Cafetera Hb Goteo De 12 Tazas,1.0,Cafetera,199900.0,119900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Hamilton Beach,73704046,Cafetera Hb Programable 12 Tazas,1.0,Cafetera,299900.0,139900.0
+2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73718060,Licuadora personal Blendboss 1 Velocidad DB351CY,1.0,Licuadora / Extractor,649900.0,479900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Ninja,73719063,Freidora de Aire Doble Canasta 7.6 Lt Air Fryer DZ201,7.6,Freidora de Aire,1099900.0,699900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Black And Decker,73754831,Freidora de aire de 8L Purifry,8.0,Freidora de Aire,649900.0,428900.0
 2026-12-30,Falabella,Directo (1P),Falabella,Midea,73769605,Cafetera De Goteo Negra Mecanica 12 Tazas,1.0,Cafetera,149900.0,79900.0
@@ -31587,7 +31592,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bialetti,212778,Cafetera Moka Express 6 Tazas,1,Freidora de Aire,239900,239900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bialetti,214248,Cafetera moka express 12 tazas,1,Freidora de Aire,449900,449900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,215431,Tetera Hervidora De Agua 2.5 Litros Acero,2.5,Freidora de Aire,59900,59900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,234156,Termo Sifón 2.5 Litros Silver Con Maija Airpot Home Collection,2.5,Freidora de Aire,129900,129900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,234156,Termo Sifón 2.5 Litros Silver Con Maija Airpot Home Collection,2.5,Freidora de Aire,129900.0,129900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Recco,242748,Batidora/Licuadora de Inmersión 2 Velocidades Recco,1,Freidora de Aire,139900,89900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Pedrini,271992,Cafetera 6 Taza 45cc Moka Espress Negra Pedrini,1,Freidora de Aire,109900,109900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,282638,Cafetera Prensa Francesa a Presión en Vidrio 1000ml 18x10x11.5cm Negra Just Home Collection,1,Freidora de Aire,54900,54900
@@ -31611,17 +31616,19 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3017651,Cafetera Ninja Individual para Cápsulas y Café Molido Color Azul,1,Freidora de Aire,729900,729900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3017897,Cafetera Ninja de Cápsula y Molido con Espumador Integrado,1,Freidora de Aire,729900,729900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Tastyle,3017991,Cafetera Tastyle para Café Caliente y Frío con Organizador Magnético,1,Freidora de Aire,479900,479900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3018090,Cafetera Ninja de Goteo con Preparación Fría y Caliente y Jarra Térmica,1,Freidora de Aire,2119900,2119900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Tastyle,3018197,Cafetera Tastyle Individual con Espumador Desmontable y Tanque de Gran Capacidad,1,Freidora de Aire,529900,529900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,301828,Termo 1.9Lt Sifon Oslo Acero,1.9,Freidora de Aire,64900,64900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,301828,Termo 1.9Lt Sifon Oslo Acero,1.9,Freidora de Aire,64900.0,64900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Generic,3018425,Cafetera K Café de Cápsula con Espumador Integrado Generic,1,Freidora de Aire,1309900,1309900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Chulux,3018712,Cafetera Individual CHULUX Compacta con Apagado Automático y Diseño Portátil,1,Freidora de Aire,369900,369900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Lavazza,3018754,Cafetera Espresso Lavazza Classy Plus con Vaporizador y Cápsulas Incluidas,1,Freidora de Aire,2609900,2609900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,3020386,Cafetera Black and Decker de Goteo Individual Compacta CM618,1,Freidora de Aire,299900,299900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Chulux,3020561,Cafetera CHULUX de Cápsula Individual Compacta con Apagado Automático,1,Freidora de Aire,529900,529900
 2026-12-30,Homecenter,Directo (1P),Homecenter,On Off,3021374,Tetera Silvadora On Off,1,Freidora de Aire,69900,69900
-2026-12-30,Homecenter,Directo (1P),Homecenter,On Off,3021448,Hervidor Electrico,1,Freidora de Aire,149900,149900
+2026-12-30,Homecenter,Directo (1P),Homecenter,On Off,3021448,Hervidor Electrico,1.0,Freidora de Aire,149900.0,149900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,ENERGY PLUS,3021870,Set X2 Picnic Infantil Con Vajilla Frutas Cafetera Juguetes,1,Freidora de Aire,124900,99900
 2026-12-30,Homecenter,Directo (1P),Homecenter,ENERGY PLUS,3021872,Set X2 Picnic Infantil Con Vajilla Frutas Cafetera Juguetes,1,Freidora de Aire,124900,99900
-2026-12-30,Homecenter,Directo (1P),Homecenter,ENERGY PLUS,3021874,Set X2 Picnic Infantil Con Vajilla Frutas Cafetera Juguetes,1,Freidora de Aire,124900,99900
+2026-12-30,Homecenter,Directo (1P),Homecenter,ENERGY PLUS,3021874,Set X2 Picnic Infantil Con Vajilla Frutas Cafetera Juguetes,1.0,Freidora de Aire,124900.0,99900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3025499,Licuadora Inteligente Ninja 1700 Watts Tb400 Con Procesador y 2 Vasos,1,Freidora de Aire,999900,799900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Krups,3025500,Cafetera Espresso Manual con Molino integrado KRUPS Precisión,1,Freidora de Aire,2999900,2499900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,3025501,Cafetera Expreso Imusa Súbito 4 Tazas Negro 8010001291,1,Freidora de Aire,344900,269900
@@ -31642,155 +31649,200 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Haceb,3043927,Chocotera Jarra en Acero Inoxidable 600 ml Haceb,1,Freidora de Aire,248900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Home Elements,3044138,Horno Tostador 9l Negro 800w,9.0,Freidora de Aire,289900,154900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,304614,Cafetera Imusa Café City 6 Tazas Negr,1,Freidora de Aire,144900,89900
-2026-12-30,Homecenter,Directo (1P),Homecenter,PHILIPS,3048194,Botella Filtrante Cooler Philips En Acero Inoxidable 550 ml Azul,1,Freidora de Aire,194900,104900
+2026-12-30,Homecenter,Directo (1P),Homecenter,PHILIPS,3048194,Botella Filtrante Cooler Philips En Acero Inoxidable 550 ml Azul,1.0,Freidora de Aire,194900.0,104900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3048530,Termo Botella Térmica 700ml Buffer Frio Caliente Acero Inox,1,Freidora de Aire,99900,84900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050579,Termo Botella Agua Térmica Inoxidable Buffer + 4 Tapas,1,Freidora de Aire,114900,99900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050580,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900,99900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050581,Termo Botella Térmica 1.2 Lt Buffer Acero Inoxidable + Tapas,1.2,Freidora de Aire,149900,99900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050583,Termo Botella Térmica 1.2 Lt Buffer Acero Inoxidable + Tapas,1.2,Freidora de Aire,109990,99900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050590,Termo Botella Agua Térmica Buffer Acero Inoxidable +4 Tapas,1,Freidora de Aire,104900,84900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Uruyen,3050629,Vaso Térmico de Café 380ml Push Dark Bleu,1,Freidora de Aire,74900,74900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051768,Termo Botella Agua Térmica Acero Inoxidable Buffer + 4 Tapas Set X2,1,Freidora de Aire,219900,149900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051778,Botella Térmica Termo Buffer Bebidas Calientes Frias 710 ml,1,Freidora de Aire,109900,84900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051784,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900,99990
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051787,Termo Botella Térmica Agua 1lt Buffer Acero Inox + 2 Tapas,1.0,Freidora de Aire,109900,99900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051790,Mug Vaso Termo Agua Cafe 700ml Buffer Acero Inox + Tapas,1,Freidora de Aire,89900,79900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050556,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900,99900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050557,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900,99900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050579,Termo Botella Agua Térmica Inoxidable Buffer + 4 Tapas,1.0,Freidora de Aire,114900.0,99900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050580,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900.0,99900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050581,Termo Botella Térmica 1.2 Lt Buffer Acero Inoxidable + Tapas,1.2,Freidora de Aire,149900.0,99900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050583,Termo Botella Térmica 1.2 Lt Buffer Acero Inoxidable + Tapas,1.2,Freidora de Aire,109990.0,99900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050590,Termo Botella Agua Térmica Buffer Acero Inoxidable +4 Tapas,1.0,Freidora de Aire,104900.0,84900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050592,Termo Botella Agua Térmica Buffer Acero Inoxidable +4 Tapas,1,Freidora de Aire,104900,84900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050601,Termo Botella Agua Térmica Buffer Acero Inoxidable +4 Tapas,1,Freidora de Aire,104900,84900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050612,Termo Botella Agua Térmica Inoxidable Buffer + 4 Tapas,1,Freidora de Aire,114900,99900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3050622,Termo Botella Agua Térmica Inoxidable Buffer + 4 Tapas,1,Freidora de Aire,114900,99900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Uruyen,3050629,Vaso Térmico de Café 380ml Push Dark Bleu,1.0,Freidora de Aire,74900.0,74900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051731,Termo Vaso Térmico con Pitillo 1.2 Lt Buffer Acero Inox,1.2,Freidora de Aire,159900,94900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051768,Termo Botella Agua Térmica Acero Inoxidable Buffer + 4 Tapas Set X2,1.0,Freidora de Aire,219900.0,149900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051778,Botella Térmica Termo Buffer Bebidas Calientes Frias 710 ml,1.0,Freidora de Aire,109900.0,84900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051784,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900.0,99990.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051787,Termo Botella Térmica Agua 1lt Buffer Acero Inox + 2 Tapas,1.0,Freidora de Aire,109900.0,99900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3051790,Mug Vaso Termo Agua Cafe 700ml Buffer Acero Inox + Tapas,1.0,Freidora de Aire,89900.0,79900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Baristico,3051809,Cafetera Moka Italiana Blanca 3 Tazas (aluminio + Mango Plástico),1,Freidora de Aire,74900,64900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,3052096,Cafetera Prensa Francesa de Lujo de Acero Inoxidable,1,Freidora de Aire,139900,139900
 2026-12-30,Homecenter,Directo (1P),Homecenter,52 Bits,3052662,Tetera Hervidora para Estufa Profesional 350 ml Negro,1,Freidora de Aire,129900,84900
 2026-12-30,Homecenter,Directo (1P),Homecenter,52 Bits,3052663,Tetera Hervidora para Estufa Profesional Mango Madera,1,Freidora de Aire,159900,74900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055281,Termo Vaso Mug Térmico Café 1 Lt Buffer Acero Inoxidable Color Sage Green,1.0,Freidora de Aire,119900,89900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055284,Mug Vaso Termo para Agua Café 700ml Buffer en Acero Inoxidable + Tapas Negro,1,Freidora de Aire,89900,79900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055288,Mug Vaso Termo para Agua Café 700ml Buffer en Acero Inoxidable + Tapas Ice Leopard,1,Freidora de Aire,89900,79900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055281,Termo Vaso Mug Térmico Café 1 Lt Buffer Acero Inoxidable Color Sage Green,1.0,Freidora de Aire,119900.0,89900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055284,Mug Vaso Termo para Agua Café 700ml Buffer en Acero Inoxidable + Tapas Negro,1.0,Freidora de Aire,89900.0,79900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055288,Mug Vaso Termo para Agua Café 700ml Buffer en Acero Inoxidable + Tapas Ice Leopard,1.0,Freidora de Aire,89900.0,79900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055289,Mug Vaso Termo para Agua Café 700ml Buffer en Acero Inoxidable + Tapas Ivory,1,Freidora de Aire,89900,79900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3055294,Mug Vaso Termo para Agua Café 570ml Buffer en Acero Inoxidable + Tapas Pinky Leopard,1,Freidora de Aire,79900,74900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oster,3055624,Licuadora Portátil Gomax 590 ml para Batidos y Smoothies con Tecnología Anti Atasco y Tapas a Prueba de Derrames Recargable USB Tipo C  Azul Oster,1,Freidora de Aire,279900,279900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Thermos,3058409,Tarro Infantil Termo Acero Inox Aislado con Cuchara Funtainer,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Twbdmkc,3059322,Botella Aislada de Acero Inoxidable con Diseño Moderno,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Iron Infidel,3059324,Botella de Agua Aislada de Acero Inoxidable con Pitillo y Funda de Alta Visibilidad,1,Freidora de Aire,429900,429900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Iron Infidel,3059324,Botella de Agua Aislada de Acero Inoxidable con Pitillo y Funda de Alta Visibilidad,1.0,Freidora de Aire,429900.0,429900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Zak Designs,3059326,Botella de Agua de Acero Inoxidable con Pitillo Plegable para Niños,1,Freidora de Aire,159900,159900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059336,Botella de Agua Aislada de Acero Inoxidable con Triple Pared Color Almendra,1,Freidora de Aire,359900,359900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059336,Botella de Agua Aislada de Acero Inoxidable con Triple Pared Color Almendra,1.0,Freidora de Aire,359900.0,359900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bottle Bottle,3059338,Botella de Agua Deportiva Aislada de Acero Inoxidable con Pitillo y Porta Pastillas,1,Freidora de Aire,259900,259900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059339,Botella de Agua Deportiva Aislada de Acero Inoxidable con Boquilla y Agarre,1,Freidora de Aire,199900,199900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059340,Botella de Agua Deportiva Aislada de Triple Pared con Boquilla Antifugas,1,Freidora de Aire,399900,399900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059339,Botella de Agua Deportiva Aislada de Acero Inoxidable con Boquilla y Agarre,1.0,Freidora de Aire,199900.0,199900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059340,Botella de Agua Deportiva Aislada de Triple Pared con Boquilla Antifugas,1.0,Freidora de Aire,399900.0,399900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sluxke,3059341,Botella de Agua Aislada de Acero Inoxidable con Pitillo y Correa Extraíble,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oggi,3059344,Botella de Agua Aislada de Acero Inoxidable para Bebidas Calientes y Frías,1,Freidora de Aire,189900,189900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buzio,3059345,Botella de Agua Aislada de Acero Inoxidable con Triple Aislamiento y Pitillo,1,Freidora de Aire,259900,259900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Honogo,3059349,Botella de Agua Deportiva Aislada de Acero Inoxidable con Pitillo y Boquilla,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buzio,3059345,Botella de Agua Aislada de Acero Inoxidable con Triple Aislamiento y Pitillo,1.0,Freidora de Aire,259900.0,259900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Honogo,3059349,Botella de Agua Deportiva Aislada de Acero Inoxidable con Pitillo y Boquilla,1.0,Freidora de Aire,209900.0,209900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Auuxva,3059350,Botella de Agua Deportiva Aislada de Acero Inoxidable con Pitillo Antifugas,1,Freidora de Aire,279900,279900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059351,Botella de Agua Aislada de Acero Inoxidable con Pitillo Color Negro,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Custom,3059353,Botella de Agua Personalizada para Niños de Acero Inoxidable con Pitillo y Agarradera,1,Freidora de Aire,179900,179900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Aiivow,3059359,Botella de Agua Aislada de Acero Inoxidable con Pitillo y 2 Tapas Color Verde Negro,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Aiivow,3059359,Botella de Agua Aislada de Acero Inoxidable con Pitillo y 2 Tapas Color Verde Negro,1.0,Freidora de Aire,189900.0,189900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sursip,3059361,Botella de Agua de Gran Capacidad Aislada de Acero Inoxidable con Pitillo,1,Freidora de Aire,349900,349900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Honogo,3059366,Botella de Agua Deportiva de Acero Inoxidable con Doble Pared,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059367,Botella de Agua Deportiva de Acero Inoxidable con Agarradera Paracord,1,Freidora de Aire,199900,199900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Honogo,3059366,Botella de Agua Deportiva de Acero Inoxidable con Doble Pared,1.0,Freidora de Aire,209900.0,209900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059367,Botella de Agua Deportiva de Acero Inoxidable con Agarradera Paracord,1.0,Freidora de Aire,199900.0,199900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Campus Colors,3059384,Botella de Agua Deportiva con Aislamiento y Tapa Giratoria,1,Freidora de Aire,299900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Zak Designs,3059388,Botella de Agua Infantil con Pitillo y Agarradera de Transporte,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Zak Designs,3059388,Botella de Agua Infantil con Pitillo y Agarradera de Transporte,1.0,Freidora de Aire,179900.0,179900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Honogo,3059389,Botella de Agua Deportiva con Pitillo y Doble Pared Aislada,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Trebo,3059392,Botella de Agua Deportiva con Pitillo y Gran Capacidad Aislada al Vacío,1,Freidora de Aire,249900,249900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bottle Bottle,3059398,Botella Aislada de Acero Inoxidable con Pitillo y Agarradero,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Oggi,3059390,Botella de Agua para Viaje con Aislamiento y Doble Pared Térmica,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Trebo,3059392,Botella de Agua Deportiva con Pitillo y Gran Capacidad Aislada al Vacío,1.0,Freidora de Aire,249900.0,249900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bivo,3059396,Botella Deportiva de Acero Inoxidable con Boquilla de Alto Flujo Aislada,1,Freidora de Aire,379900,379900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bottle Bottle,3059398,Botella Aislada de Acero Inoxidable con Pitillo y Agarradero,1.0,Freidora de Aire,209900.0,209900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bottle Bottle,3059403,Botella Deportiva Aislada de Gran Capacidad con Compartimento Oculto,1,Freidora de Aire,229900,229900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hydraful,3059410,Jarra Deportiva de Acero Inoxidable de Gran Capacidad,1,Freidora de Aire,399900,399900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059412,Botella Infantil Aislada de Acero Inoxidable con Pitillo,1,Freidora de Aire,149900,149900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bambaw,3059414,Botella Reutilizable de Acero Inoxidable para Hidratación Constante,1,Freidora de Aire,199900,199900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bivo,3059416,Botella de Agua Deportiva de Acero Inoxidable para Ciclismo con Flujo Rápido,1,Freidora de Aire,379900,379900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Purefly,3059419,Botella de Agua Personalizada para Niños con Pitillo Multicolor,1,Freidora de Aire,229900,229900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Rhinoshield,3059423,Botella de Agua Aislada Magnética con Agarradero Azul Medianoche,1,Freidora de Aire,319900,319900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Fahrmosis,3059426,Botella Deportiva Aislada con Correa y Tapas Intercambiables,1,Freidora de Aire,219900,219900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hydraful,3059429,Botella de Agua Deportiva de Acero Inoxidable con Triple Aislamiento,1,Freidora de Aire,359900,359900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059431,Botella de Agua Infantil de Acero Inoxidable con Pitillo y Agarradera,1,Freidora de Aire,149900,149900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059431,Botella de Agua Infantil de Acero Inoxidable con Pitillo y Agarradera,1.0,Freidora de Aire,149900.0,149900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Volhoply,3059433,Botella de Agua Infantil de Acero Inoxidable con Popote y Agarradera,1,Freidora de Aire,149900,149900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bottle Bottle,3059435,Botella de Agua Aislada con Tapa de Doble Uso Gris,1,Freidora de Aire,289900,289900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bottle Bottle,3059436,Botella de Agua Aislada con Tapa de Doble Uso Azul,1,Freidora de Aire,289900,289900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bottle Bottle,3059436,Botella de Agua Aislada con Tapa de Doble Uso Azul,1.0,Freidora de Aire,289900.0,289900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Rhinoshield,3059437,Botella de Agua Aislada Magnética con Agarradero Blanco,1,Freidora de Aire,449900,449900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Silver Buffalo,3059440,Botella de Agua de Acero Inoxidable Hello Kitty Piñas y Limonada,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Silver Buffalo,3059440,Botella de Agua de Acero Inoxidable Hello Kitty Piñas y Limonada,1.0,Freidora de Aire,179900.0,179900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Yopay,3059442,Botellas de Agua Deportivas de Acero Inoxidable Reutilizables Plateadas,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Tiibo,3059449,Botella de Agua Aislada para Ciclismo con Boquilla Cepillado,1,Freidora de Aire,299900,299900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Powcan,3059453,Botella de Agua Térmica con Pitillo y Boquilla Color Caballero Oscuro,1,Freidora de Aire,199900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Rockbros,3059455,Botella Deportiva Aislada Versátil con Pitillo y Agarradero Negro,1,Freidora de Aire,189900,189900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Iron Infidel,3059462,Botella Térmica de Acero Inoxidable Naranja con Funda Extraíble y Mango de Paracord,1,Freidora de Aire,449900,449900
-2026-12-30,Homecenter,Directo (1P),Homecenter,YETTASBIN,3059470,Botella Deportiva Aislada con Pitillo Diseño Graffiti Colorido,1,Freidora de Aire,259900,259900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Powcan,3059476,Botella Aislada de Gran Capacidad para Hidratación Prolongada,1,Freidora de Aire,289900,289900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Puma,3059479,Botella Aislada de Acero Inoxidable en Color Rosa para Hidratación Diaria,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059487,Juego de Botellas Reutilizables de Acero con Aislamiento y Boca Estrecha,1,Freidora de Aire,459900,459900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059488,Botellas Aisladas de Acero Inoxidable de Doble Pared para Hidratación Diaria,1,Freidora de Aire,529900,529900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Aiivow,3059490,Botella Aislada de Acero Inoxidable con Doble Tapa para Uso Deportivo,1,Freidora de Aire,189900,189900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Trebo,3059493,Botella de Agua Trebo Aislada Azul Cian Antiderrames,1,Freidora de Aire,289900,289900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bofemgt,3059495,Botella Deportiva de Acero Inoxidable Pickleball con Aislamiento al Vacío,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Votagoo Gear,3059460,Botella Táctica de Acero Inoxidable Negra con Aislamiento de Doble Pared,1,Freidora de Aire,349900,349900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Iron Infidel,3059462,Botella Térmica de Acero Inoxidable Naranja con Funda Extraíble y Mango de Paracord,1.0,Freidora de Aire,449900.0,449900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,YETTASBIN,3059470,Botella Deportiva Aislada con Pitillo Diseño Graffiti Colorido,1.0,Freidora de Aire,259900.0,259900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Powcan,3059476,Botella Aislada de Gran Capacidad para Hidratación Prolongada,1.0,Freidora de Aire,289900.0,289900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Puma,3059479,Botella Aislada de Acero Inoxidable en Color Rosa para Hidratación Diaria,1.0,Freidora de Aire,209900.0,209900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059487,Juego de Botellas Reutilizables de Acero con Aislamiento y Boca Estrecha,1.0,Freidora de Aire,459900.0,459900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059488,Botellas Aisladas de Acero Inoxidable de Doble Pared para Hidratación Diaria,1.0,Freidora de Aire,529900.0,529900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Aiivow,3059490,Botella Aislada de Acero Inoxidable con Doble Tapa para Uso Deportivo,1.0,Freidora de Aire,189900.0,189900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Trebo,3059493,Botella de Agua Trebo Aislada Azul Cian Antiderrames,1.0,Freidora de Aire,289900.0,289900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bofemgt,3059495,Botella Deportiva de Acero Inoxidable Pickleball con Aislamiento al Vacío,1.0,Freidora de Aire,209900.0,209900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Twbdmkc,3059506,Botella de Agua Aislada Estilo con Pitillo Antiderrames,1,Freidora de Aire,179900,179900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059507,Botella de Agua Takeya Aislada Alpine con Boquilla Antiderrames,1,Freidora de Aire,299900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059508,Juego de Botellas Reutilizables de Acero con Aislamiento y Diseño Elegante,1,Freidora de Aire,519900,519900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Hqhzaha,3059509,Botella Deportiva Aislada con Diseño de Beisbol y Boca Ancha,1,Freidora de Aire,249900,249900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Twbdmkc,3059518,Botella Deportiva Aislada con Pitillo Ideal para Regalo de Papá,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059507,Botella de Agua Takeya Aislada Alpine con Boquilla Antiderrames,1.0,Freidora de Aire,299900.0,299900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059508,Juego de Botellas Reutilizables de Acero con Aislamiento y Diseño Elegante,1.0,Freidora de Aire,519900.0,519900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Hqhzaha,3059509,Botella Deportiva Aislada con Diseño de Beisbol y Boca Ancha,1.0,Freidora de Aire,249900.0,249900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Lyyguanyoo,3059515,Botellas Deportivas Lyyguanyoo de Acero Inoxidable Plateado Antiderrames,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Twbdmkc,3059518,Botella Deportiva Aislada con Pitillo Ideal para Regalo de Papá,1.0,Freidora de Aire,179900.0,179900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Custom,3059522,Botella Infantil Aislada Personalizada para Agua con Pitillo en Diseño Colorido,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Rhythmfit,3059526,Botella Deportiva Infantil Aislada Resistente con Calcomanías de Fútbol,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059531,Botella Deportiva Aislada con Pitillo Triple Pared Color Carmesí,1,Freidora de Aire,299900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059533,Botella Deportiva Aislada con Boquilla Triple Pared,1,Freidora de Aire,359900,359900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059535,Botella Deportiva Aislada con Boquilla Triple Pared Color Carmesí,1,Freidora de Aire,359900,359900
-2026-12-30,Homecenter,Directo (1P),Homecenter,M Yescustom,3059557,Botella Personalizada de Acero Inoxidable Style20 con Doble Aislamiento,1,Freidora de Aire,169900,169900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059531,Botella Deportiva Aislada con Pitillo Triple Pared Color Carmesí,1.0,Freidora de Aire,299900.0,299900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059533,Botella Deportiva Aislada con Boquilla Triple Pared,1.0,Freidora de Aire,359900.0,359900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Takeya,3059535,Botella Deportiva Aislada con Boquilla Triple Pared Color Carmesí,1.0,Freidora de Aire,359900.0,359900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Custom,3059553,Botella Infantil Aislada Personalizada para Agua con Pitillo en Diseño Creativo,1,Freidora de Aire,169900,169900
+2026-12-30,Homecenter,Directo (1P),Homecenter,M Yescustom,3059557,Botella Personalizada de Acero Inoxidable Style20 con Doble Aislamiento,1.0,Freidora de Aire,169900.0,169900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Custom,3059562,Botella Infantil Aislada Personalizada para Agua con Pitillo Color Fantasía,1,Freidora de Aire,179900,179900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059622,Botellas Deportivas Aisladas para Agua en Color Púrpura Lavanda,1,Freidora de Aire,479900,479900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bokon,3059622,Botellas Deportivas Aisladas para Agua en Color Púrpura Lavanda,1.0,Freidora de Aire,479900.0,479900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3059797,Cafetera Ninja Capsulas y Café Molido Pb051,1,Freidora de Aire,599900,469900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3060568,Filtro para Cafetera Pq*500-48-101e - 25 cm,1,Freidora de Aire,79900,79900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3060569,Filtro para Cafetera X500 - 51-145 - 35 cm,1,Freidora de Aire,229900,229900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3060570,Filtro para Cafetera X500-54-250/001a - 45 cm,1,Freidora de Aire,344900,344900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,3061346,Combo Exprimidor de Jugos 1 Litro  Blanco  + Sandwichera 2 Puestos  Black+decker Cj625+sm24520,1.0,Freidora de Aire,259900,129900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061836,Taza Térmica de Acero Inoxidable con Tapa Deslizante a Prueba de Fugas,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Copco,3061840,Termo para Líquidos Copco Cone de Plástico 470 ml,1,Freidora de Aire,199900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Copco,3061845,Termo para Líquidos Copco Cone de Plástico 470 ml,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Raymylo,3061860,Termo para Líquidos RAYMYLO de Acero Inoxidable 355 ml Frío 9 h,1,Freidora de Aire,149900,149900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Stanley,3061869,Termo para Líquidos Stanley de Acero Inoxidable 295 ml Apilable,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Madflow,3061867,Termo para Líquidos MADFLOW de Acero Inoxidable para Mate con 2 Bombillas,1,Freidora de Aire,299900,299900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Stanley,3061869,Termo para Líquidos Stanley de Acero Inoxidable 295 ml Apilable,1.0,Freidora de Aire,209900.0,209900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061880,Taza Térmica de Acero Inoxidable con Tapa Deslizante a Prueba de Fugas,1,Freidora de Aire,159900,159900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061882,Taza Térmica Ello de Acero Inoxidable con Agarradero y Tapa Deslizante,1,Freidora de Aire,189900,189900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bjpkpk,3061885,Termo para Líquidos BJPKPK de Acero Inoxidable 740 ml con Asa,1,Freidora de Aire,189900,189900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Nextmug By Nextboom,3061905,Vaso Térmico Nextmug con Control de Temperatura Ultra,1,Freidora de Aire,939900,939900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,3061887,Taza de Viaje de Acero Inoxidable Keurig para Café y Bebidas Calientes,1,Freidora de Aire,199900,199900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Nextmug By Nextboom,3061905,Vaso Térmico Nextmug con Control de Temperatura Ultra,1.0,Freidora de Aire,939900.0,939900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3061923,Termo para Líquidos Elemental Summit de Acero Inoxidable 470 ml,1,Freidora de Aire,259900,259900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061925,Termo para Líquidos de Acero Inoxidable 470 ml Isotérmico,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3061931,Termo para Líquidos Elemental Recess de Acero Inoxidable 295 ml Pack de 2,1,Freidora de Aire,289900,289900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Chillout Life,3061933,Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Deslizante,1,Freidora de Aire,229900,229900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Gemful,3061935,Taza Térmica de Acero Inoxidable para Café con Tapa Segura y Agarre Antideslizante,1,Freidora de Aire,159900,159900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3061936,Termo para Líquidos Elemental de Acero Inoxidable 295 ml,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3061936,Termo para Líquidos Elemental de Acero Inoxidable 295 ml,1.0,Freidora de Aire,209900.0,209900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Gemful,3061939,Taza Térmica de Acero Inoxidable para Café con Tapa a Prueba de Fugas,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Stanley,3061945,Termo para Líquidos Stanley de Acero Inoxidable 355 ml,1,Freidora de Aire,239900,239900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Wacaco,3061947,Termo para Líquidos WACACO Octaroma Lungo de Acero Inoxidable 300 ml,1,Freidora de Aire,219900,219900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Zojirushi,3061952,Taza Térmica de Acero Inoxidable Zojirushi Colección Pac Man,1,Freidora de Aire,229900,229900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Stanley,3061956,Taza Térmica de Acero Inoxidable Stanley para Bebidas Calientes y Frías,1,Freidora de Aire,269900,269900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061957,Termo para Líquidos Ello Miri de Acero Inoxidable 470 ml Caliente 5 h,1,Freidora de Aire,199900,199900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Stanley,3061956,Taza Térmica de Acero Inoxidable Stanley para Bebidas Calientes y Frías,1.0,Freidora de Aire,269900.0,269900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061957,Termo para Líquidos Ello Miri de Acero Inoxidable 470 ml Caliente 5 h,1.0,Freidora de Aire,199900.0,199900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061961,Termo para Líquidos Ello Jones de Acero Inoxidable 325 ml Caliente 3 h Frío 8 h,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061969,Taza Térmica de Acero Inoxidable Ello con Tapa Deslizante a Prueba de Fugas,1,Freidora de Aire,199900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,RTIC,3061971,Termo para Líquidos RTIC de Acero Inoxidable con Cerámica 590 ml,1,Freidora de Aire,199900,199900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bjpkpk,3061977,Taza Térmica de Acero Inoxidable para Café con Agarradero y 2 Tapas,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3061974,Taza Térmica de Acero Inoxidable Ello con Agarradero y Tapa Deslizante,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bjpkpk,3061976,Termo para Líquidos BJPKPK de Acero Inoxidable 740 ml con Asa,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bjpkpk,3061977,Taza Térmica de Acero Inoxidable para Café con Agarradero y 2 Tapas,1.0,Freidora de Aire,179900.0,179900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Youke Ola,3062000,Termo para Líquidos YOUKE OLA de Acero Inoxidable 355 ml Pack de 16 con Asa,1,Freidora de Aire,579900,579900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062001,Termo para Líquidos KXIAOCHEN de Acero Inoxidable 415 ml para Niños Frías 24 h,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Paladone,3062005,Termo para Líquidos Paladone Astro Bot de Acero Inoxidable 600 ml,1,Freidora de Aire,199900,199900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Nextmug By Nextboom,3062010,Taza de Viaje Autocalentante Nextmug Ultra Color Gris Medidas 10 oz,1,Freidora de Aire,939900,939900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Reduce,3062016,Termo para Líquidos REDUCE GoGo's de Plástico 355 ml Pack de 5 para Niños,1,Freidora de Aire,239900,239900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3062033,Termo para Líquidos Elemental Summit de Acero Inoxidable 470 ml,1,Freidora de Aire,239900,239900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3062039,Termo para Líquidos Elemental Recess de Acero Inoxidable 295 ml,1,Freidora de Aire,239900,239900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062041,Termo para Líquidos KXIAOCHEN de Acero Inoxidable 415 ml para Niños Frías 24 h,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3062039,Termo para Líquidos Elemental Recess de Acero Inoxidable 295 ml,1.0,Freidora de Aire,239900.0,239900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062041,Termo para Líquidos KXIAOCHEN de Acero Inoxidable 415 ml para Niños Frías 24 h,1.0,Freidora de Aire,209900.0,209900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Onebttl,3062049,Termo para Líquidos Onebttl de Acero Inoxidable 355 ml,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3062050,Termo para Líquidos Elemental Recess de Acero Inoxidable 295 ml,1,Freidora de Aire,239900,239900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Gemful,3062051,Termo para Líquidos GEMFUL de Acero Inoxidable 510 ml,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Onebttl,3062054,Taza Térmica de Acero Inoxidable para Café con Diseño de Regalo Divertido,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Paladone,3062064,Termo para Líquidos Paladone Minecraft Axolotl de Acero Inoxidable 900 ml,1,Freidora de Aire,289900,289900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Corkcicle,3062065,Termo para Líquidos Corkcicle de Acero Inoxidable 470 ml Triple Aislamiento,1,Freidora de Aire,349900,349900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Vegond,3062068,Termo para Líquidos VEGOND de Acero Inoxidable 415 ml con Asa,1,Freidora de Aire,169900,169900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062067,Termo para Líquidos KXIAOCHEN de Acero Inoxidable 590 ml con Asa,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Vegond,3062068,Termo para Líquidos VEGOND de Acero Inoxidable 415 ml con Asa,1.0,Freidora de Aire,169900.0,169900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062070,Termo para Líquidos KXIAOCHEN de Acero Inoxidable 415 ml para Niños Frías 24 h,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hwawhin,3062071,Termo para Líquidos Hwawhin de Acero Inoxidable 500 ml con Tapa Flip,1,Freidora de Aire,159900,159900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Swig Life,3062072,Termo para Líquidos Swig Life de Acero Inoxidable 530 ml con Asa y Tapa,1,Freidora de Aire,349900,349900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Hwawhin,3062074,Termo para Líquidos Hwawhin de Acero Inoxidable 500 ml con Tapa Flip,1,Freidora de Aire,169900,169900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3062087,Termo para Líquidos Ello Magnet de Acero Inoxidable 530 ml Caliente 5 h,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Hwawhin,3062074,Termo para Líquidos Hwawhin de Acero Inoxidable 500 ml con Tapa Flip,1.0,Freidora de Aire,169900.0,169900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ello,3062087,Termo para Líquidos Ello Magnet de Acero Inoxidable 530 ml Caliente 5 h,1.0,Freidora de Aire,189900.0,189900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Onebttl,3062091,Termo para Líquidos de Acero Inoxidable 500 ml Isotérmico,1,Freidora de Aire,239900,239900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Raymylo,3062092,Taza Térmica de Acero Inoxidable para Café con Tapa Deslizante Desmontable,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Qemauua,3062093,Termo para Líquidos QEMAUUA de Acero Inoxidable 500 ml con Tapa Flip,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Tervis,3062094,Termo para Líquidos Tervis Cardinals de Tritan 710 ml,1,Freidora de Aire,189900,189900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062095,Termo para Líquidos KXIAOCHEN de Acero Inoxidable 590 ml con Asa,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062095,Termo para Líquidos KXIAOCHEN de Acero Inoxidable 590 ml con Asa,1.0,Freidora de Aire,179900.0,179900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Wacaco,3062100,Termo para Líquidos WACACO Octaroma de Acero Inoxidable 180 ml,1,Freidora de Aire,199900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Swig Life,3062101,Termo para Líquidos Swig Life de Acero Inoxidable 1.18 L con Tapa y Pitillo,18.0,Freidora de Aire,339900,339900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Vegond,3062103,Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Segura,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Domicare,3062105,Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Deslizante,1,Freidora de Aire,199900,199900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Cafezi,3062107,Termo para Líquidos Cafezi de Acero Inoxidable con Cerámica 235 ml Pack de 2,1,Freidora de Aire,249900,249900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Cafezi,3062107,Termo para Líquidos Cafezi de Acero Inoxidable con Cerámica 235 ml Pack de 2,1.0,Freidora de Aire,249900.0,249900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Greens Steel,3062110,Termo para Líquidos Greens Steel de Acero Inoxidable 480 ml,1,Freidora de Aire,189900,189900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Volcarock,3062111,Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Deslizante,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Baodaadan,3062113,Termo para Líquidos Baodaadan de Acero Inoxidable 355 ml,1,Freidora de Aire,149900,149900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Chillout Life,3062114,Termo para Líquidos Chillout Life de Acero Inoxidable 470 ml Pack de 2,1,Freidora de Aire,229900,229900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Baodaadan,3062118,Termo para Líquidos Baodaadan de Acero Inoxidable 355 ml,1,Freidora de Aire,149900,149900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Cafezi,3062119,Termo para Líquidos Cafezi de Acero Inoxidable con Cerámica 180 ml Pack de 2 con Asa,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Madflow,3062120,Termo para Líquidos MADFLOW de Acero Inoxidable para Mate con 2 Bombillas,1,Freidora de Aire,299900,299900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Madflow,3062120,Termo para Líquidos MADFLOW de Acero Inoxidable para Mate con 2 Bombillas,1.0,Freidora de Aire,299900.0,299900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Onebttl,3062121,Termo para Líquidos Onebttl de Acero Inoxidable 590 ml,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Swig Life,3062125,Termo para Líquidos Swig Life de Acero Inoxidable 1.18 L con Tapa y Pitillo,18.0,Freidora de Aire,389900,389900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Swig Life,3062125,Termo para Líquidos Swig Life de Acero Inoxidable 1.18 L con Tapa y Pitillo,18.0,Freidora de Aire,389900.0,389900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Raymylo,3062127,Vaso Térmico de Acero Inoxidable para Café con Tapa Deslizante Desmontable,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Madflow,3062129,Termo para Líquidos MADFLOW de Acero Inoxidable para Mate con 2 Bombillas,1,Freidora de Aire,299900,299900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Nymphfable,3062133,Vaso Térmico de Acero Inoxidable con Tapa Abatible y Pitillo Metálico,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Vegond,3062134,Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Segura,1,Freidora de Aire,149900,149900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Nymphfable,3062136,Termo para Líquidos NymphFable Pavo Real de Acero Inoxidable 590 ml con Pitillo,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Chillout Life,3062141,Termo para Líquidos Chillout Life de Acero Inoxidable 470 ml Pack de 2,1,Freidora de Aire,229900,229900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Yawbay,3062142,Taza Térmica de Acero Inoxidable para Café con Tapa de Bebida en 360 Grados,1,Freidora de Aire,179900,179900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Madflow,3062145,Termo para Líquidos MADFLOW de Acero Inoxidable para Mate con 2 Bombillas,1,Freidora de Aire,299900,299900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Madflow,3062145,Termo para Líquidos MADFLOW de Acero Inoxidable para Mate con 2 Bombillas,1.0,Freidora de Aire,299900.0,299900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Cafezi,3062146,Termo para Líquidos Cafezi de Acero Inoxidable con Cerámica 180 ml Pack de 2 con Asa,1,Freidora de Aire,189900,189900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Mnzz,3062150,Taza Térmica de Acero Inoxidable con Agitación Magnética y Agarradero,1,Freidora de Aire,209900,209900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kxiaochen,3062149,Taza Térmica de Acero Inoxidable para Café con Agarradero y Tapa Deslizante,1,Freidora de Aire,199900,199900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Mnzz,3062150,Taza Térmica de Acero Inoxidable con Agitación Magnética y Agarradero,1.0,Freidora de Aire,209900.0,209900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bjpkpk,3062153,Termo para Líquidos BJPKPK de Acero Inoxidable 740 ml con Asa,1,Freidora de Aire,179900,179900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Wacaco,3062154,Termo para Líquidos WACACO Octaroma de Acero Inoxidable 180 ml,1,Freidora de Aire,199900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Raymylo,3062159,Vaso Térmico de Acero Inoxidable para Café con Tapa Deslizante Desmontable,1,Freidora de Aire,169900,169900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Yawbay,3062160,Termo para Líquidos Yawbay de Acero Inoxidable 470 ml con Tapa 360°,1,Freidora de Aire,199900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Locknlock,3062161,Termo para Líquidos LocknLock Metro de Acero Inoxidable 590 ml Caliente 5 h Frío 27 h,1,Freidora de Aire,189900,189900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Mabe,3062411,Horno Microondas Blanco 0.7 Pc Puerta en Vidrio Negra Hmm07bbw Mabe,1,Freidora de Aire,279900,219900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Mabe,3062412,Horno Microondas 0.7 Pc Gris Mabe Hmm07sjw,1,Freidora de Aire,416900,249900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Mabe,3062413,Horno Microondas 1.1 Pc Gris Mabe Hmm11sjw,1,Freidora de Aire,449900,429900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Mabe,3062414,Horno Microondas 1.5 Pc Gris Mabe Hmm15sjw,1,Freidora de Aire,549900,529900
 2026-12-30,Homecenter,Directo (1P),Homecenter,PowerXL,3062415,Freidora de Aire Airmax de 7.5 Litros PowerXL Af4082-0bpla,7.5,Freidora de Aire,699900,439900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,3063154,Combo Licuadora Vaso Vidrio Powermix Glass 5 Velocidades + Cafetera City 6 Tazas,1,Freidora de Aire,274900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Customgiftsnow,3064534,Botella de Agua Deportiva de Acero Inoxidable con Pitillo,1,Freidora de Aire,199900,199900
@@ -31815,11 +31867,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Trek Leaf,3064562,Botella Deportiva Aislada con Pitillo Color Agua Profunda,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,The Crafty Engineer,3064563,Botella Infantil Aislada con Tapa de Apertura Rápida y Diseño Floral,1,Freidora de Aire,249900,249900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ztar,3064566,Botella Deportiva Aislada con Soporte Magnético Color Rosa Rubor,1,Freidora de Aire,309900,309900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ztar,3064567,Botella Deportiva Aislada con Soporte Magnético Color Brillante Rosa,1,Freidora de Aire,309900,309900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Discount Promos,3064569,Botella Aislada Personalizable Estilo Cola en Color Rojo,1,Freidora de Aire,779900,779900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Magvortex,3064570,Botella Aislada para Aventuras con Boquilla en Color Blanco,1,Freidora de Aire,269900,269900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Pcscer,3064572,Botella Térmica de Acero Inoxidable con Boca Ancha en Color Negro,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Magvortex,3064575,Botella Aislada para Aventuras con Boquilla en Color Amarillo,1,Freidora de Aire,269900,269900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Magvortex,3064576,Botella Aislada para Aventuras con Boquilla en Color Morado,1,Freidora de Aire,269900,269900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ztar,3064577,Botella Deportiva Aislada con Soporte Magnético en Color Gris,1,Freidora de Aire,309900,309900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ztar,3064578,Botella Deportiva Aislada con Soporte Magnético en Color Turquesa Oscuro,1,Freidora de Aire,309900,309900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ztar,3064579,Botella Deportiva Aislada con Soporte Magnético en Color Negro,1,Freidora de Aire,309900,309900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sandjest,3064584,Botella Infantil Aislada con Pitillo Diseño Cocodrilo,1,Freidora de Aire,189900,189900
@@ -31829,72 +31883,101 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Decorvo,3064590,Termo Deportivo de Acero Inoxidable con Pitillo en Color Lavanda,1,Freidora de Aire,309900,309900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sandjest,3064591,Botella Infantil Aislada con Pitillo Diseño Mariposa,1,Freidora de Aire,199900,199900
 2026-12-30,Homecenter,Directo (1P),Homecenter,The Memory Company,3064592,Botella Deportiva Aislada con Diseño de Equipo en Colores del Equipo,1,Freidora de Aire,219900,219900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Asobu,3064593,Botella Deportiva Aislada con Pitillo en Color Blanco,1,Freidora de Aire,269900,269900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Interestprint,3064595,Botella Infantil Personalizable con Pitillo Diseño Arcoíris,1,Freidora de Aire,219900,219900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Interestprint,3064596,Botella Infantil Personalizable con Pitillo Diseño Dinosaurio,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Zylsic,3064598,Botella Deportiva con Aislamiento Diseño Calabaza en Colores,1,Freidora de Aire,269900,269900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Nurdewn,3064599,Botella Aislada Estilo Calabaza de Acero Inoxidable Color Negro,1,Freidora de Aire,259900,259900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Discount Promos,3064600,Botella Aislada Personalizable Estilo Clásico en Color Plata,1,Freidora de Aire,779900,779900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Logo Brands,3064602,Botella Infantil Aislada con Boquilla de Silicona en Color Rojo,1,Freidora de Aire,269900,269900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Selerdon,3064604,Botella Deportiva Aislada con Pitillo Diseño Capibara en Color Multicolor,1,Freidora de Aire,259900,259900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kawagebo Kamp,3064605,Botella Deportiva Aislada con Pitillo y Funda Táctica en Color Negro,1,Freidora de Aire,359900,359900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sandjest,3064606,Botella Infantil Aislada con Pitillo Diseño Construcción,1,Freidora de Aire,199900,199900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kearscupra,3064608,Botella Deportiva Aislada con Pitillo Diseño Champiñón,1,Freidora de Aire,249900,249900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sandjest,3064609,Botella Infantil Aislada con Pitillo Diseño Transporte,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Kimitimi,3064610,Botella Infantil Aislada con Pitillo Diseño Astronauta,1,Freidora de Aire,169900,169900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Kimitimi,3064611,Botella Infantil Aislada con Pitillo Diseño Arcoíris Rosa,1,Freidora de Aire,159900,159900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kimitimi,3064611,Botella Infantil Aislada con Pitillo Diseño Arcoíris Rosa,1.0,Freidora de Aire,159900.0,159900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kimitimi,3064612,Botella Infantil Aislada con Pitillo Diseño Dinosaurio,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sabobo,3064614,Botella Deportiva Aislada con Pitillo Diseño Rana y Hongo,1,Freidora de Aire,229900,229900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Meway,3064617,Botella Aislada Personalizable de Acero Inoxidable en Color Negro,1,Freidora de Aire,2469900,2469900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Meway,3064618,Botella Aislada Personalizable de Acero Inoxidable en Color Rosado,1,Freidora de Aire,219900,219900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Meway,3064619,Botella Aislada Personalizable de Acero Inoxidable en Color Verde Militar,1,Freidora de Aire,219900,219900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Asobu,3064622,Botella Deportiva Aislada con Pitillo en Color Verde,1,Freidora de Aire,299900,299900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Magvortex,3064623,Botella Aislada para Aventuras con Boquilla en Color Azul,1,Freidora de Aire,269900,269900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kimitimi,3064624,Botella Infantil Aislada con Pitillo Diseño Arcoíris Blanco,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Selerdon,3064625,Botella Deportiva Aislada con Pitillo Diseño Tren Artístico en Color Multicolor,1,Freidora de Aire,259900,259900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Sabobo,3064627,Botella Deportiva Aislada con Pitillo Diseño Gato,1,Freidora de Aire,229900,229900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Meway,3064629,Botella Aislada Personalizable de Acero Inoxidable en Color Blanco,1,Freidora de Aire,219900,219900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Selerdon,3064630,Botella Deportiva Aislada con Pitillo Diseño Azul Profundo Multicolor,1,Freidora de Aire,259900,259900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Xmeasecos,3064631,Botella Infantil Personalizable con Pitillo Diseño Multicolor,1,Freidora de Aire,229900,229900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Asobu,3064632,Botella Deportiva Aislada con Pitillo en Color Melocotón,1,Freidora de Aire,299900,299900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Nurdewn,3064634,Botella Aislada Estilo Calabaza Color Negro Oscuro,1,Freidora de Aire,259900,259900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Batorkpl,3064635,Botella Deportiva Aislada Personalizable Diseño Animadora en Color Multicolor,1,Freidora de Aire,299900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Koodee,3064636,Botella Deportiva Aislada con Pitillo Color Rojo Rosa,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Koodee,3064636,Botella Deportiva Aislada con Pitillo Color Rojo Rosa,1.0,Freidora de Aire,189900.0,189900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Plezucigiar,3064643,Botella Aislada Personalizable con Pitillo Diseño Multicolor Elegante,1,Freidora de Aire,199900,199900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Decorvo,3064646,Botella Deportiva Aislada de Acero Inoxidable Diseño Universitario,1,Freidora de Aire,309900,309900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Decorvo,3064646,Botella Deportiva Aislada de Acero Inoxidable Diseño Universitario,1.0,Freidora de Aire,309900.0,309900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Kimitimi,3064648,Botella Infantil Aislada con Pitillo Diseño Consola,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Selerdon,3064649,Botella Deportiva Aislada con Pitillo Diseño Multicolor Astronómico,1,Freidora de Aire,259900,259900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sandjest,3064650,Botella Infantil Aislada con Pitillo Diseño Oso,1,Freidora de Aire,179900,179900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Trek Leaf,3064651,Botella Deportiva Aislada con Pitillo en Color Rosa Suave,1,Freidora de Aire,229900,229900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Discount Promos,3064652,Botella Aislada Personalizable Estilo Profesional Color Plata,1,Freidora de Aire,629900,629900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Lecehivo,3064653,Set de Botellas Deportivas de Acero Inoxidable Color Plateado,1,Freidora de Aire,389900,389900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Chandler,3065562,Botella Térmica de Acero Inoxidable Color Azul para Bebidas Calientes y Frías,1,Freidora de Aire,209900,209900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3065588,Botella Térmica de Acero Inoxidable Color Verde Bosque con Tapa de Bambú,1,Freidora de Aire,249900,249900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Liquid Hardware,3065523,Botella Térmica de Acero Inoxidable con Tapa Magnética Color Azul Profundo,1,Freidora de Aire,269900,269900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Fafaxoxo,3065549,Botella Térmica de Acero Inoxidable Color Gradiente Azul Rosa,1,Freidora de Aire,229900,229900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Chandler,3065562,Botella Térmica de Acero Inoxidable Color Azul para Bebidas Calientes y Frías,1.0,Freidora de Aire,209900.0,209900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3065588,Botella Térmica de Acero Inoxidable Color Verde Bosque con Tapa de Bambú,1.0,Freidora de Aire,249900.0,249900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Fafaxoxo,3065695,Botella Térmica de Acero Inoxidable Color Gradiente Morado Rosa Rojo,1,Freidora de Aire,229900,229900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Simple Modern,3065713,Botella Infantil Aislada con Pitillo y Agarre Color Frambuesa Vibrante,1,Freidora de Aire,189900,189900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Chugjug,3065725,Botella Deportiva Aislada con Pitillo y Correa Color Verde Neón,1,Freidora de Aire,269900,269900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Discount Promos,3065727,Set de Botellas Térmicas Personalizables Color Blanco y Negro,1,Freidora de Aire,529900,529900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Chandler,3065815,Botella Térmica de Acero Inoxidable Color Rosado para Bebidas Calientes y Frías,1,Freidora de Aire,209900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Amvra,3065818,Botella Térmica de Acero Inoxidable Color Azul Marino con Tapa de Agarre,1,Freidora de Aire,219900,219900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Owala,3065836,Botella Deportiva Aislada con Pitillo Integrado Color Azul Mezclilla,1,Freidora de Aire,269900,269900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Bloomhouse,3065867,Set de Botellas Térmicas de Acero Inoxidable Color Verde Bosque,1,Freidora de Aire,249900,249900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Owala,3065836,Botella Deportiva Aislada con Pitillo Integrado Color Azul Mezclilla,1.0,Freidora de Aire,269900.0,269900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bloomhouse,3065867,Set de Botellas Térmicas de Acero Inoxidable Color Verde Bosque,1.0,Freidora de Aire,249900.0,249900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Outsider,3065875,Botella Térmica de Acero Inoxidable Color Verde Bosque para Uso Exterior,1,Freidora de Aire,269900,269900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Liquid Hardware,3065877,Botella Térmica de Acero Inoxidable Color Nuez Madera con Tapa Magnética,1,Freidora de Aire,269900,269900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Liquid Hardware,3065968,Botella Térmica de Acero Inoxidable Color Azul Alpino con Tapa Magnética,1,Freidora de Aire,269900,269900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Hydro Flask,3065970,Botella Térmica de Acero Inoxidable Color Verde Agave con Tapa Flex Sip,1,Freidora de Aire,259900,259900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Coifer,3065996,Botella Térmica de Acero Inoxidable Color Púrpura Intenso con Agarradero,1,Freidora de Aire,149900,149900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Outsider,3066117,Botella Térmica de Acero Inoxidable Color Blanco para Uso Exterior,1,Freidora de Aire,269900,269900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Liquid Hardware,3066164,Botella Térmica de Acero Inoxidable Diseño Multicolor Derretido,1,Freidora de Aire,269900,269900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Coifer,3066166,Botella Térmica de Acero Inoxidable Color Rosa Pastel con Agarradero,1,Freidora de Aire,229900,229900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Kalvin By Vivora,3066583,Botella Térmica de Acero Inoxidable Color Gris Carbón con Agarradero Metálico,1,Freidora de Aire,299900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Lars Nysom,3066741,Botella Térmica de Acero Inoxidable Color Rosa Rubor,1,Freidora de Aire,289900,289900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Kalvin By Vivora,3066792,Botella Térmica de Acero Inoxidable Color Blanco Glaciar con Agarradero Metálico,1,Freidora de Aire,299900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Thermos,3067410,Termo para Bebidas de Acero Inoxidable 2 L Thermos,2.0,Freidora de Aire,309900,309900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Bjpkpk,3065891,Botella Térmica de Acero Inoxidable Color Rosa Vibrante con Agarradero,1,Freidora de Aire,259900,259900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Contigo,3065957,Botella Térmica de Acero Inoxidable Color Negro Regaliz con Tapa Autoseal,1,Freidora de Aire,369900,369900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Liquid Hardware,3065968,Botella Térmica de Acero Inoxidable Color Azul Alpino con Tapa Magnética,1.0,Freidora de Aire,269900.0,269900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Hydro Flask,3065970,Botella Térmica de Acero Inoxidable Color Verde Agave con Tapa Flex Sip,1.0,Freidora de Aire,259900.0,259900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Coifer,3065996,Botella Térmica de Acero Inoxidable Color Púrpura Intenso con Agarradero,1.0,Freidora de Aire,149900.0,149900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Fafaxoxo,3066112,Botella Térmica de Acero Inoxidable Color Blanco Suave,1,Freidora de Aire,229900,229900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Outsider,3066116,Botella Térmica de Acero Inoxidable Color Negro para Uso Exterior,1,Freidora de Aire,249900,249900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Outsider,3066117,Botella Térmica de Acero Inoxidable Color Blanco para Uso Exterior,1.0,Freidora de Aire,269900.0,269900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Liquid Hardware,3066164,Botella Térmica de Acero Inoxidable Diseño Multicolor Derretido,1.0,Freidora de Aire,269900.0,269900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Coifer,3066166,Botella Térmica de Acero Inoxidable Color Rosa Pastel con Agarradero,1.0,Freidora de Aire,229900.0,229900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Elemental,3066174,Botella Térmica de Acero Inoxidable Color Celeste Suave con Tapa de Bambú,1,Freidora de Aire,249900,249900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kalvin By Vivora,3066583,Botella Térmica de Acero Inoxidable Color Gris Carbón con Agarradero Metálico,1.0,Freidora de Aire,299900.0,299900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Lars Nysom,3066741,Botella Térmica de Acero Inoxidable Color Rosa Rubor,1.0,Freidora de Aire,289900.0,289900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Kalvin By Vivora,3066792,Botella Térmica de Acero Inoxidable Color Blanco Glaciar con Agarradero Metálico,1.0,Freidora de Aire,299900.0,299900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Thermos,3067410,Termo para Bebidas de Acero Inoxidable 2 L Thermos,2.0,Freidora de Aire,309900.0,309900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,MR. COFFEE,3067413,Cafetera de Goteo 12 Tazas Negra Hamilton Beach,1,Freidora de Aire,299900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Thermos,3067418,Dispensador Térmico de Bebidas 1.9 L Acero Inoxidable Thermos,1.9,Freidora de Aire,219900,219900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Thermos,3067418,Dispensador Térmico de Bebidas 1.9 L Acero Inoxidable Thermos,1.9,Freidora de Aire,219900.0,219900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Cuisinart,3067424,Cafetera de Goteo 12 Tazas con Servicio Individual Hamilton Beach,1,Freidora de Aire,1389900,1389900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Us Stove,3067432,Tetera de Hierro Fundido 2.84 L Negra US Stove,84.0,Freidora de Aire,329900,329900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Primula,3067433,Tetera Silbadora de Acero Inoxidable 2.37 L Roja Primula,37.0,Freidora de Aire,239900,239900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Primula,3067434,Tetera Silbadora de Acero Inoxidable 2.37 L Gunmetal Primula,37.0,Freidora de Aire,229900,229900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3068044,Termo Botella Térmica 1.2 Lt Buffer Acero Inoxidable + Tapas,1.2,Freidora de Aire,149900,99900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3068052,Termo Botella Agua Térmica Buffer Acero Inox +4 Tapas Set X2,1,Freidora de Aire,199900,129900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3068044,Termo Botella Térmica 1.2 Lt Buffer Acero Inoxidable + Tapas,1.2,Freidora de Aire,149900.0,99900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3068052,Termo Botella Agua Térmica Buffer Acero Inox +4 Tapas Set X2,1.0,Freidora de Aire,199900.0,129900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3068054,Termo Botella Térmica 700ml Buffer Tapa Pitillo Acero Inox,1,Freidora de Aire,99900,84900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3068060,Termo Botella Térmica 1.2 Lt Buffer Acero Inoxidable + Tapas,1.2,Freidora de Aire,149900,99900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3068893,Pison de Cafe Asso Coffee Negro 5041001,1,Freidora de Aire,284900,284900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3068897,Tapete para Pison y Portafiltro-2085779,1,Freidora de Aire,264900,264900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3069447,Cafetera de Goteo Orion Cma200-110v 60hz,1,Freidora de Aire,2684900,2684900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3069448,Termo de Cafe Talsa 2.5l 30025tr25slv,2.5,Freidora de Aire,499900,499900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3069448,Termo de Cafe Talsa 2.5l 30025tr25slv,2.5,Freidora de Aire,499900.0,499900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oster,3069771,Cafetera Espresso Perfect Brew Compacta para Café Espresso Capuchino Flat White y Latte Con Bomba Italiana de 15 Bar Tubo de Vapor de Acero Inoxidable para Arte Latte Oster,1,Freidora de Aire,1299900,999900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Talsa,3070671,Horno Microondas 120v60hz1ph - Em025f4t,1,Freidora de Aire,2144900,2144900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3070753,Termo Botella Térmica 700ml Buffer Frio Caliente Acero Inox,1,Freidora de Aire,99900,84900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3070757,Termo Botella Térmica Agua 1lt Buffer Acero Inox + 2 Tapas,1.0,Freidora de Aire,109900,99900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3070759,Vaso Shaker Batidor Proteínas Buffer Acero Inoxidable,1,Freidora de Aire,109900,79900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3070764,Termo Botella Térmica con Mango Buffer Acero Inoxidable,1,Freidora de Aire,99900,74900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3070765,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900,99900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3070764,Termo Botella Térmica con Mango Buffer Acero Inoxidable,1.0,Freidora de Aire,99900.0,74900.0
+2026-12-30,Homecenter,Directo (1P),Homecenter,Buffer,3070765,Termo Botella Térmica Agua Acero Inoxidable Buffer 1l +tapas,1.0,Freidora de Aire,119900.0,99900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,3070816,Licuadora Profesional Ultraforce 2x Plateada 1100 Watts 2 litros + Picatodo + Molino,2.0,Freidora de Aire,589900,439900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bergner,3070876,Cafetera Francesa 800ml Cemento,1,Freidora de Aire,69900,69900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,3071238,"Licuadora Black+Decker Jarra De 1.25 Litros Ice Crush, 8 velocidades 900w Bl2209gbb",25.0,Freidora de Aire,239900,129900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,3071241,Freidora de Aire Black+Decker de 4.2 Litros PURIFRY - AFBD42-3BDLA,4.2,Freidora de Aire,439900,239900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Inox De Colombia,307275,Cafetera 1.5 Litros 18x23cm Multiusos Acero Quirúrgico Inox de Colombia,1.5,Freidora de Aire,369900,369900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,3075745,Jarra de Acero Inoxidable Barista 350 ml Triple Clean Set X 3 Unidades,1,Freidora de Aire,83000,83000
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,3076237,Cafetera Programable Black+Decker 12 Tazas 1000 Watts CM0423-0SDLA,1,Freidora de Aire,589900,488900
 2026-12-30,Homecenter,Directo (1P),Homecenter,KitchenAid,3076240,Licuadora Vaso de Vidrio 1.8 Litros Pure Power Vaso de Vidrio Porcelain White KitchenAid,1.8,Freidora de Aire,699900,499900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,3077459,Máquina de Espresso Black+Decker 1.8 Litros Café crema Em0412-1sdla,1.8,Freidora de Aire,1099900,759900
@@ -31922,7 +32005,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Breville,3077891,Cafetera Nespresso Cápsulas 600 ml Compatible Con Cápsulas Nespresso Original Calentamiento Rápido En 25 Segundos Essenza Mini,1,Freidora de Aire,1309900,1309900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Breville,3077892,"Cafetera Breville Espresso Manual 1,7 L Molido de Café Con Espumador de Leche y Control PID The Infuser",1.7,Freidora de Aire,4129900,4129900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Gaggia,3077894,"Cafetera Gaggia Espresso Semiautomática 1,4 L Molido de Café y Vainas ESE Con Espumador de Leche Pannarello Carezza De Luxe",1.4,Freidora de Aire,2489900,2489900
-2026-12-30,Homecenter,Directo (1P),Homecenter,INSTANT POT,3077913,Freidora de Aire 7.6 L con Pantalla Digital y Ventana Transparente Instant Pot,7.6,Freidora de Aire,1099900,1099900
+2026-12-30,Homecenter,Directo (1P),Homecenter,INSTANT POT,3077913,Freidora de Aire 7.6 L con Pantalla Digital y Ventana Transparente Instant Pot,7.6,Freidora de Aire,1099900.0,1099900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Breville,3077920,Cafetera Breville Espresso 2 l Café Molido con Molinillo BES876BSS,2.0,Freidora de Aire,4599900,4599900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Rancilio,3077937,"Cafetera Rancilio Espresso Semiautomática 0,3 L Molido de Café Con Electroválvula De 3 Vías Silvia M V6",1,Freidora de Aire,6099900,6099900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,3078384,Cafetera Individual Con Taza Térmica Black&Decker Cm618,1,Freidora de Aire,139900,139900
@@ -31931,6 +32014,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Bravetto,3087335,Máquina de Espresso Automática 3.5 litros Bravetto,3.5,Freidora de Aire,7469900,4364900
 2026-12-30,Homecenter,Directo (1P),Homecenter,52 Bits,3089112,Cafetera Espresso 20 Bar 1.5 Litros con Capuchinador 850W CM-3120 Beige,1.5,Freidora de Aire,789900,559900
 2026-12-30,Homecenter,Directo (1P),Homecenter,KitchenAid,3090822,Cafetera Espresso 4 Tazas Pantalla Color 2.4''  Kitchenaid,1,Freidora de Aire,4199900,3999900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,3091674,Freidora de Aire Imusa Negra Extra Superficie 4 Litros Digital,4.0,Freidora de Aire,599900,449900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,3091677,Freidora Imusa Easy Fry Turbo Infrared 7 Litros,7.0,Freidora de Aire,699900,499900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3092588,Freidoras de Aire 4.7 Litros 4 En 1 Af141laa Ninja,4.7,Freidora de Aire,699900,409900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Panasonic,3092590,Horno Microondas Negro 20 Litros 1100w  Nn-sb43qsrph Panasonic,20.0,Freidora de Aire,549900,339900
@@ -31950,7 +32034,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Home Elements,3099111,Cafetera Home Elements Eléctrica 12 Tazas Jarra de Vidrio,1,Freidora de Aire,209900,114900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3099567,Cafetera Ninja Espresso Luxe 2 Litros Molino Integrado Es601laa,2.0,Freidora de Aire,2999900,2099900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3099572,"Licuadora Ninja Profesional Compacta 3 Funciones  2,1 Litros 1100 Watts",2.1,Freidora de Aire,899900,599900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3100446,Freidora de Aire Ninja 9.5 Litros Doble Canasta  6 funciones de cocción Sl401laa,9.5,Freidora de Aire,1199900,899900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3100446,Freidora de Aire Ninja 9.5 Litros Doble Canasta  6 funciones de cocción Sl401laa,9.5,Freidora de Aire,1199900.0,899900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3100448,Freidora de Aire Ninja Crispi 1.4 y 3.8 Litros 4 Funciones Fn101laagy,3.8,Freidora de Aire,799900,599900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Chef Master,3102559,Greca Cafetera 9 Tazas Acero Inoxidable Espresso de Estufa,1,Freidora de Aire,139900,109900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Chef Master,3102560,Set X2 Greca Cafetera 9 Tazas Acero Inoxdable Espresso de Estufa,1,Freidora de Aire,239900,169900
@@ -31967,9 +32051,9 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Tecnohogarjs,3109603,Cafetera Multi Cápsulas Café Molido 3 En 1 Nespresso Digital,1,Freidora de Aire,999900,999900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oster,3109861,"Freidora de Aire Oster 8 En 1 Gris ,1700 W, de 10 Litros, Diamondforce Con Separador y Rejilla de Cocción Ultracrisp Xl",10.0,Freidora de Aire,749900,599900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3111000,"Freidora de Aire En Vidrio Crispi Ninja, 5.7 Litros Pro 6 En 1,Vidrio Resistente al Choque Térmico,Con Base Modular Desmontable, As101dg",5.7,Freidora de Aire,1299900,1099900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3111366,"Freidora de Aire Ninja 2 Canastas 7.6 Litros, Cuenta con 6 Programas- Dz 201laa",7.6,Freidora de Aire,1299900,699900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3111366,"Freidora de Aire Ninja 2 Canastas 7.6 Litros, Cuenta con 6 Programas- Dz 201laa",7.6,Freidora de Aire,1299900.0,699900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,3111458,Jarra Cuello de Cisne Café/té Blanca,1,Freidora de Aire,89900,89900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,3111459,Termo Jarra para Café 1.5 Litros Doble Capa Acero,1.5,Freidora de Aire,69900,69900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,3111459,Termo Jarra para Café 1.5 Litros Doble Capa Acero,1.5,Freidora de Aire,69900.0,69900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,3111461,Jarra Hervidora Cuello de Cisne Acero 1 Litro,1.0,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,3111466,Jarra Cuello de Cisne Café/té Negra,1,Freidora de Aire,89900,89900
 2026-12-30,Homecenter,Directo (1P),Homecenter,MR. COFFEE,3113182,Máquina de Espresso Mr. Coffee Café Barista 3 en 1 15 Bar,1,Freidora de Aire,1439900,1439900
@@ -31978,7 +32062,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Cuisinart,3113188,Freidora de Aire Cuisinart 4.26 L 1600 W Negra,26.0,Freidora de Aire,729900,729900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hamilton Beach,3113193,Freidora Eléctrica Hamilton Beach 1.89 L 1500 W Acero Inoxidable,89.0,Freidora de Aire,359900,359900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Unimarc,3117277,Prensa Francesa Facil de Usar para Un Cafe Intenso,1,Freidora de Aire,59900,59900
-2026-12-30,Homecenter,Directo (1P),Homecenter,On Off,3117279,Termo Bomba de 3l En Doble Pared de Acero Conserva Hasta 8 Horas Base Giratoria,3.0,Freidora de Aire,109900,109900
+2026-12-30,Homecenter,Directo (1P),Homecenter,On Off,3117279,Termo Bomba de 3l En Doble Pared de Acero Conserva Hasta 8 Horas Base Giratoria,3.0,Freidora de Aire,109900.0,109900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,On Off,3117662,Cafetera de 12 Tazas en Vidrio Antigoteo D2 1200 Ml Acero de 900 Watts de Potencia Garantía de 1 Año Tazón Apto para Llevar Al Fogón de Luz y de Gas,1,Freidora de Aire,159900,159900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Kw,3119327,Tazas Medidoras Platicas Set X 9 Unidades,1,Freidora de Aire,89900,89900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Sokany,3119804,Horno Eléctrico con Asador y Cafetera 3 en 1 Sokany SK-145,1,Freidora de Aire,239900,239900
@@ -31994,6 +32078,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Unimarc,3122688,Cafetera de Aluminio para Un Cafe Perfecto En Minutos,1,Freidora de Aire,139900,139900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Universal,3122749,Tetera 2.5l Acero Inoxidable 201,2.5,Freidora de Aire,109900,99900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Universal,3124039,Cafetera Eléctrica Universal 600 ML Plástico Negro,1,Freidora de Aire,169900,169900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Universal,3124449,Cafetera Eléctrica Universal Institucional para 40 Tazas de 6 Litros,6.0,Freidora de Aire,459900,459900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Universal,3124466,Cafetera Prensa Francesa Vidrio 600ml,1,Freidora de Aire,109900,94900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,3125255,"Licuadora Profesional Ninja 2.1 Litros Incluye Vaso Individual de 700 ml para Batidos Personales, Duo Auto-iq Bn750laa",2.1,Freidora de Aire,799900,499900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black & Decker House,3125319,Cafetera Térmica Black+Decker de 12 Tazas Jarra de Acero Inoxidable,1,Freidora de Aire,569900,569900
@@ -32016,6 +32101,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,446608,Licuadora Black+Decker 1.25 Litros DuraPro 550W 10 Vel BLBD210GB,25.0,Freidora de Aire,156900,99900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,448745,"Cafetera Imusa Perfecta 6 Tazas Acero Inoxidable , Con Jarra De Vidrio 600ml",1,Freidora de Aire,164900,119900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,451194,Cafetera Percoladora Black+Decker 40 Tazas Aluminio Cepillado CMU4010,1,Freidora de Aire,399900,219900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Veramorest,452524,Termo - Vaso en Acero Inoxidable Azul,1,Freidora de Aire,74900,74900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Fuller Machinery,456353,Máquina de Café Goteo X2 Jarras,1,Freidora de Aire,1999900,1629900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,459070,"Licuadora Imusa Powermix Plus, 5 Velocidades, 2L, 550 Watts, Negra",2.0,Freidora de Aire,169900,99900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,459572,Licuadora BLACK+DECKER Pulverix 700 Watts con 6 cuchillas BL1140MS,1,Freidora de Aire,289900,229900
@@ -32028,6 +32114,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,495757,Licuadora 1.25 Lts 8 Velocidades Powermix Gris,25.0,Freidora de Aire,234900,109900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oster,511434,"Licuadora con Control de Perilla Oster, Vaso de Vidrio 1.5 Litros, Color Plateado",1.5,Freidora de Aire,249900,219900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oster,517132,Licuadora Clásica con Perilla Ergonómica Oster Vaso de Vidrio 1.25 Litros Cromada,25.0,Freidora de Aire,348900,319900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,522813,Termo Sifon 1.9Lt Oslo Negro,1.9,Freidora de Aire,59900,59900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Electrolux,526648,Horno Microondas 0.7 Pies EMDO20S3GSLUG Gris Electrolux,1,Freidora de Aire,529900,259900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Electrolux,526649,Horno Microondas  0.9 Pies EMDO25S3GSLUG Gris Electrolux,1,Freidora de Aire,549900,369900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Electrolux,526650,Horno Microondas1.0 Pies EMDO30G3GSLUG Grill Gris Electrolux,1,Freidora de Aire,649900,449900
@@ -32062,12 +32149,14 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hamilton Beach,688179,"Cafetera Espresso Hamilton Beach de 15 Bares,",1,Freidora de Aire,959900,499900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hamilton Beach,688182,Máquina de Café Expreso Compatible con Capsulas Hamilton Beach,1,Freidora de Aire,1499900,1499900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hamilton Beach,688183,Cafetera Caliente y Helada Una Sola Porción Hamilton Beach,1,Freidora de Aire,589900,589900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Hydro Flask,688295,Botella de Agua de Boca Estándar de Acero Inoxidable,1,Freidora de Aire,299900,299900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688368,Cafetera de Una Sola Porción para Keurig K-min,1,Freidora de Aire,719900,719900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688395,Mini Cafetera para Capsulas para Tazas de 6 a 1,1,Freidora de Aire,609900,609900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688396,Cafetera de Una Sola Porción Evergreen Keurig,1,Freidora de Aire,609900,609900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Hamilton Beach,688405,Cafetera de Una Sola Porción Hamilton Beach,1,Freidora de Aire,769900,769900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688416,Mini Cafetera para Capsulas para Tazas de 6 a 1,1,Freidora de Aire,579900,579900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688417,Mini Cafetera para Capsulas para Tazas de 6 a 1,1,Freidora de Aire,569900,569900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688589,Cafetera de Una Sola Porción Keuring Preparacion Caliente,1,Freidora de Aire,499900,499900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688593,Cafeteria Keurig K50 Tamano Cervecero,1,Freidora de Aire,709900,709900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688594,Cafetera K-slim para Capsulas K-cup Keurig,1,Freidora de Aire,969900,969900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688597,Cafetera de Capsulas K-cup de Una Sola Porción Keurig,1,Freidora de Aire,579900,579900
@@ -32076,12 +32165,12 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688603,Cafetera de Capsulas K-cup de Servicio Único Keurig,1,Freidora de Aire,539900,539900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688604,Cafetera Individual Stefer K-cup Pod 8 a 12 Oz,1,Freidora de Aire,789900,789900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688610,Cafetera y Espumador de Una Sola Porción Keurig,1,Freidora de Aire,739900,739900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Hydro Flask,688615,Botella de Agua de Boca Ancha de Acero Inoxidable,1,Freidora de Aire,339900,339900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Hydro Flask,688615,Botella de Agua de Boca Ancha de Acero Inoxidable,1.0,Freidora de Aire,339900.0,339900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Keurig,688616,Cafetera K-cup Pod Comercial Una Taza Keurigk1,1,Freidora de Aire,3169900,3169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,689491,"Cafetera Imusa Grand Café Programable 14 Tazas ,1.8 Litros Negra",1.8,Freidora de Aire,364900,249900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Krups,689747,Espresseria Evidence One Gris 2.3 Litros,2.3,Freidora de Aire,4784900,3999900
 2026-12-30,Homecenter,Directo (1P),Homecenter,LG,690410,Horno Microondas Neochef Capacidad 30 Litros Negro,30.0,Freidora de Aire,899900,483900
-2026-12-30,Homecenter,Directo (1P),Homecenter,LG,690412,Horno Microondas Neochef Slim Capacidad 20 Litros Negro,20.0,Freidora de Aire,799900,447900
+2026-12-30,Homecenter,Directo (1P),Homecenter,LG,690412,Horno Microondas Neochef Slim Capacidad 20 Litros Negro,20.0,Freidora de Aire,799900.0,447900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oster,696136,Cafetera Programable Oster Pantalla Táctil Jarra de Vidrio de 12 Tazas Color Negro y Acero Inoxidable,1,Freidora de Aire,318900,219900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Haceb,696137,Máquina de Café Con Molino Integrado Negra,1,Freidora de Aire,2461900,1699900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Haceb,696138,Máquina de Café Con Molino Integrado Inoxidable,1,Freidora de Aire,2461900,1699900
@@ -32091,10 +32180,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Oster,703791,"Cafetera para Espresso Perfect Brew Máxima Oster Tecnología Thermoblock Doble y 2 Bombas de Presión, 15 Bares, Espresso, Latte, Incluye Accesorios Profesionales, Acero Inoxidable",1,Freidora de Aire,3849900,2999000
 2026-12-30,Homecenter,Directo (1P),Homecenter,Gsi Outdoors,704384,Cafetera para Camping 14 Tazas de Acero Inoxidable,1,Freidora de Aire,619900,619900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Home Elements,706840,Combo 1 Cafetera 6 Tazas + 1 Termo Doble Pared 0.5 Litros Home Elements,0.5,Freidora de Aire,299900,119900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Imusa,712918,"Freidora De Aire Imusa Easy Fry Mega 7.5L, Digital",7.5,Freidora de Aire,779900,399900
 2026-12-30,Homecenter,Directo (1P),Homecenter,52 Bits,713410,Freidora De Aire Digital 8 Litros Sin Aceite Air Fryer,8.0,Freidora de Aire,399900,254900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Ninja,719516,Licuadora 1800 Watts Blendsense para Batidos,1,Freidora de Aire,699900,599900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Haceb,722253,Horno Microondas Haceb 20 Litros Blanco Cuenta Con 12 programas 1100 Watts,20.0,Freidora de Aire,410900,299900
-2026-12-30,Homecenter,Directo (1P),Homecenter,ZULAY KITCHEN,723062,Máquina Manual de Café Expreso con Molinillo y Espumador de Leche,1,Freidora de Aire,1969900,1969900
+2026-12-30,Homecenter,Directo (1P),Homecenter,ZULAY KITCHEN,723062,Máquina Manual de Café Expreso con Molinillo y Espumador de Leche,1.0,Freidora de Aire,1969900.0,1969900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Aeropress,727027,Cafetera Portátil Pequeña para Acampar,1,Freidora de Aire,559900,559900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Gsi Outdoors,727432,Cafetera Gsi Outdoors Ultralight Java Drip,1,Freidora de Aire,169900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Stanley,731063,Prensa Francesa Stanley Classic Vacuum de 48 Oz,1,Freidora de Aire,499900,499900
@@ -32131,10 +32221,11 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,RONGBEST,747006,Hervidor Eléctrico Gooseneck con 6 Temperaturas,1,Freidora de Aire,359900,359900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Summit Appliance,747038,Microondas Empotrado Summit OTR24,1,Freidora de Aire,2369900,2369900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Cuisinart,747078,Hervidor Eléctrico Doble Pared Cuisinart Soho,1,Freidora de Aire,389900,389900
-2026-12-30,Homecenter,Directo (1P),Homecenter,TOSHIBA,747092,Microondas Toshiba con Sensor Inteligente,1,Freidora de Aire,1859900,1859900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Emerson,747088,Horno Microondas Emerson MWI1212SS,1,Freidora de Aire,1119900,1119900
+2026-12-30,Homecenter,Directo (1P),Homecenter,TOSHIBA,747092,Microondas Toshiba con Sensor Inteligente,1.0,Freidora de Aire,1859900.0,1859900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,GE,747098,Microondas GE GCHK07N1WBB Con 6 Programas de Cocción,1,Freidora de Aire,1579900,1579900
 2026-12-30,Homecenter,Directo (1P),Homecenter,TOSHIBA,747187,Horno Microondas Toshiba 1100W,1,Freidora de Aire,1309900,1309900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Zephyr,747195,Microondas de Cajón Zephyr,1,Freidora de Aire,11349900,11349900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Zephyr,747195,Microondas de Cajón Zephyr,1.0,Freidora de Aire,11349900.0,11349900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Cosmo,747201,Microondas sobre la Estufa Cosmo,1,Freidora de Aire,3249900,3249900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,747204,Microondas Digital Black and Decker,1,Freidora de Aire,869900,869900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Magic Chef,747206,Microondas Magic Chef 1100W: 10 Niveles,1,Freidora de Aire,1509900,1509900
@@ -32153,6 +32244,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,782469,Freidora de aire BLACK+DECKER Purifry de 5.5 Litros AFBD62-1BDLA,5.5,Freidora de Aire,599900,359900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Krups,782477,Cafetera Espressería Krups Sensation Semiautomática 1.7 Litros,1.7,Freidora de Aire,3999900,2699900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Triple Clean,782876,Cafetera Tipo Italiana 450 Ml,1,Freidora de Aire,59900,59900
+2026-12-30,Homecenter,Directo (1P),Homecenter,52 Bits,787624,Termo de Acero Inoxidable de 30 Onzas Doble Pared con Tapa Y Pajita Azul,1,Freidora de Aire,99900,69900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Home Elements,789487,Combo Desayuno Cafetera 6 Tazas + Sanduchera 2 Puestos Negro Home Elements,1,Freidora de Aire,267900,267900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Home Elements,790434,Cafetera hervidora 2 en 1 Negro Home Elements,1,Freidora de Aire,149900,149900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Black And Decker,791323,Freidora de Aire Digital  Black+Decker  8 Litros 1800 Watts AFBD82-1BDLA,8.0,Freidora de Aire,654900,429900
@@ -32164,7 +32256,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-30,Homecenter,Directo (1P),Homecenter,Nespresso,800324,"Cafetera Inissia 0,7 Litros Con Espumador de Leche Negro",0.7,Freidora de Aire,791900,553900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Tecnohogarjs,801558,Maquina para Cafe Expreso Capuchino 20bar Renahouse + Regalo,1,Freidora de Aire,779900,779900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,871849,Tetera 3 Litros Acero Negro Mango Madera,3.0,Freidora de Aire,79900,59900
-2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,871982,Jarra Termo 2.5 Litros Acero,2.5,Freidora de Aire,79900,79900
+2026-12-30,Homecenter,Directo (1P),Homecenter,Just Home Collection,871982,Jarra Termo 2.5 Litros Acero,2.5,Freidora de Aire,79900.0,79900.0
 2026-12-30,Homecenter,Directo (1P),Homecenter,Recco,900426,Freidora Con Aceite 3 Litros Acero,3.0,Freidora de Aire,199900,169900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Recco,900481,Microondas O.7 Pc Digital Negro,1,Freidora de Aire,399900,209900
 2026-12-30,Homecenter,Directo (1P),Homecenter,Recco,900482,Horno Microondas 0.7pc Blanco Mecánico,1,Freidora de Aire,267900,199900
