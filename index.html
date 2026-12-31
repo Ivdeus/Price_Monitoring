@@ -1143,32 +1143,32 @@
           : (item.tecnologia || '—');
 
         return `
-          <tr class="hover:bg-slate-50 transition">
-            <td class="py-3 px-4">
-              <span class="text-xs font-bold px-2.5 py-1 rounded-md ${storeColors[item.retailer] || 'bg-slate-100 text-slate-700'}">${item.retailer}</span>
-              <div class="mt-1">
-                ${is3P
-                  ? `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-purple-100 text-purple-800" title="${item.vendedor}">3P · ${item.vendedor}</span>`
-                  : `<span class="text-[10px] text-slate-400">${t('direct_1p_label')}</span>`}
-              </div>
-            </td>
-            <td class="py-3 px-4 font-semibold text-slate-800">${item.marca}</td>
-            <td class="py-3 px-4">
-              <div class="font-medium text-slate-900">${item.nombre}</div>
-              <div class="text-xs text-slate-400">SKU: ${item.sku}</div>
-            </td>
-            <td class="py-3 px-4 text-center"><span class="px-2 py-0.5 bg-slate-100 rounded font-semibold text-slate-700">${item.cap} ${u}</span></td>
-            <td class="py-3 px-4 text-xs text-slate-600">${techCell}</td>
-            <td class="py-3 px-4 text-right text-slate-400 line-through text-xs">${dcto > 0 ? fmtCOP(pLista) : '—'}</td>
-            <td class="py-3 px-4 text-right">
-              <span class="font-bold text-slate-900">${fmtCOP(pOferta)}</span>
-              ${dcto > 0 ? `<span class="ml-1 text-xs font-semibold text-emerald-600">-${dcto}%</span>` : ''}
-            </td>
-            <td class="py-3 px-4 text-right text-xs font-medium text-blue-700">${fmtCOP(ppu)}/${u}</td>
-            <td class="py-3 px-4 text-center">
-              <button onclick="verHistoricoSKU('${item.retailer}', '${item.sku}')" class="px-2.5 py-1 text-xs rounded bg-slate-100 hover:bg-blue-100 text-slate-700 hover:text-blue-700 transition">${t('btn_view_curve')}</button>
-            </td>
-          </tr>`;
+        <tr class="hover:bg-slate-50 transition">
+          <td class="py-3 px-4">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-md ${storeColors[item.retailer] || 'bg-slate-100 text-slate-700'}">${item.retailer}</span>
+            <div class="mt-1">
+              ${is3P
+                ? `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-purple-100 text-purple-800" title="${item.vendedor}">3P · ${item.vendedor}</span>`
+                : `<span class="text-[10px] text-slate-400">${t('direct_1p_label')}</span>`}
+            </div>
+          </td>
+          <td class="py-3 px-4 font-semibold text-slate-800">${item.marca}</td>
+          <td class="py-3 px-4">
+            <div class="font-medium text-slate-900">${item.nombre}</div>
+            <div class="text-xs text-slate-400">SKU: ${item.sku}</div>
+          </td>
+          <td class="py-3 px-4 text-center"><span class="px-2 py-0.5 bg-slate-100 rounded font-semibold text-slate-700">${item.cap} ${u}</span></td>
+          <td class="py-3 px-4 text-xs text-slate-600">${techCell}</td>
+          <td class="py-3 px-4 text-right text-slate-400 line-through text-xs">${dcto > 0 ? fmtCOP(pLista) : '—'}</td>
+          <td class="py-3 px-4 text-right">
+            <span class="font-bold text-slate-900">${fmtCOP(pOferta)}</span>
+            ${dcto > 0 ? `<span class="ml-1 text-xs font-semibold text-emerald-600">-${dcto}%</span>` : ''}
+          </td>
+          <td class="py-3 px-4 text-right text-xs font-medium text-blue-700">${fmtCOP(ppu)}/${u}</td>
+          <td class="py-3 px-4 text-center">
+            <button onclick="verHistoricoSKU('${item.retailer}', '${item.sku}')" class="px-2.5 py-1 text-xs rounded bg-slate-100 hover:bg-blue-100 text-slate-700 hover:text-blue-700 transition">${t('btn_view_curve')}</button>
+          </td>
+        </tr>`;
       }).join('');
 
       if (total > rowsLimit) {
@@ -1195,29 +1195,29 @@
         const items = grupos[capVal].sort((a, b) => a.precio_oferta - b.precio_oferta);
         const minP = items[0].precio_oferta;
         return `
-          <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
-            <div class="flex justify-between items-center border-b border-slate-100 pb-2 mb-3">
-              <h4 class="font-bold text-slate-900">${ct.capCardTitle(capVal)}</h4>
-              <span class="text-xs text-slate-500">${t('capacity_card_options', items.length)}</span>
-            </div>
-            <div class="space-y-2">
-              ${items.map((it, idx) => {
-                const diff = idx === 0 ? t('best_price') : `+${(((it.precio_oferta - minP) / minP) * 100).toFixed(1)}%`;
-                const sellerTag = it.tipo_vendedor === 'Marketplace (3P)' ? ` (3P: ${it.vendedor})` : '';
-                return `
-                  <div class="flex items-center justify-between text-xs p-2 rounded-lg ${idx === 0 ? 'bg-emerald-50 border border-emerald-200' : 'bg-slate-50'}">
-                    <div class="pr-2">
-                      <span class="font-bold text-slate-800">${it.marca}</span> · <span class="text-slate-600">${it.retailer}${sellerTag}</span>
-                      <div class="text-slate-500 truncate max-w-xs">${it.nombre}</div>
-                    </div>
-                    <div class="text-right shrink-0">
-                      <div class="font-bold text-slate-900">${fmtCOP(it.precio_oferta)}</div>
-                      <span class="text-[10px] font-bold ${idx === 0 ? 'text-emerald-700' : 'text-slate-500'}">${diff}</span>
-                    </div>
-                  </div>`;
-              }).join('')}
-            </div>
-          </div>`;
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <div class="flex justify-between items-center border-b border-slate-100 pb-2 mb-3">
+            <h4 class="font-bold text-slate-900">${ct.capCardTitle(capVal)}</h4>
+            <span class="text-xs text-slate-500">${t('capacity_card_options', items.length)}</span>
+          </div>
+          <div class="space-y-2">
+            ${items.map((it, idx) => {
+              const diff = idx === 0 ? t('best_price') : `+${(((it.precio_oferta - minP) / minP) * 100).toFixed(1)}%`;
+              const sellerTag = it.tipo_vendedor === 'Marketplace (3P)' ? ` (3P: ${it.vendedor})` : '';
+              return `
+              <div class="flex items-center justify-between text-xs p-2 rounded-lg ${idx === 0 ? 'bg-emerald-50 border border-emerald-200' : 'bg-slate-50'}">
+                <div class="pr-2">
+                  <span class="font-bold text-slate-800">${it.marca}</span> · <span class="text-slate-600">${it.retailer}${sellerTag}</span>
+                  <div class="text-slate-500 truncate max-w-xs">${it.nombre}</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="font-bold text-slate-900">${fmtCOP(it.precio_oferta)}</div>
+                  <span class="text-[10px] font-bold ${idx === 0 ? 'text-emerald-700' : 'text-slate-500'}">${diff}</span>
+                </div>
+              </div>`;
+            }).join('')}
+          </div>
+        </div>`;
       }).join('');
     }
 
