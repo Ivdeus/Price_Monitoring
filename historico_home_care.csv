@@ -19115,385 +19115,318 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Easy,Marketplace (3P),CENCOSUD COLOMBIA S.A.,FERRENOVO,1531780,Aspiradora inalámbrica FN-23368 2 en 1 seco/húmedo Ferrenovo,1,Cuidado del Hogar,169900,169900
 2026-12-31,Easy,Marketplace (3P),CENCOSUD COLOMBIA S.A.,KARCHER,1535727,Combo hidrolavadora K2 MX 1600PSI + Aspiradora liquidos y sólidos WDL1 Karcher,1,Cuidado del Hogar,799900,799900
 2026-12-31,Easy,Marketplace (3P),CENCOSUD COLOMBIA S.A.,FERRENOVO,1546531,Hidrolavadora portátil FN-23504 400W + 2 baterías recargables + maletín Ferrenovo,400,Cuidado del Hogar,169900,129900
-2026-12-31,Falabella,Marketplace (3P),52 Bits,One Pixel,118314610,Aspiradora Para Carro Linterna Y Compresor,1.0,Aspiradora,130900.0,98800.0
-2026-12-31,Falabella,Marketplace (3P),Shopping Online Colombia Sas,Renahouse,118314729,Plancha A Vapor Para Ropa Portatil Vertical Pegable Steamer,1.0,Planchado / Vapor,199900.0,144900.0
-2026-12-31,Falabella,Marketplace (3P),52 Bits,One Pixel,118315717,Aspiradora A Vapor Multifuncional Mop X5,1.0,Aspiradora,299900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,118574288,Aspiradora para Polvo y Líquido de 10 Litros 1200W Black+Decker BDWD10-B3,1200.0,Aspiradora,654900.0,292900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Electrolux,118638097,Aspiradora ABS02 Smart Azul,1.0,Aspiradora,299900.0,299900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Elite,118638150,Aspiradora para Seco y Húmedo de 1.5 Hp 3.7 Litros Azul,1.0,Aspiradora,179900.0,179900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,T-Fal,118639165,Plancha Vertical a Vapor 110 V Access Steam Force Blanco,1.0,Planchado / Vapor,339900.0,259900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Karcher,118639244,Aspiradora Pro 30Lts 1400W,1400.0,Aspiradora,1189900.0,1189900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Home Elements,118645967,Plancha A Vapor Vertical Con Accesorios,1.0,Planchado / Vapor,164900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Karcher,118646481,Aspiradora Seco Húmedo 17 Litros 1000 Watts WD3,1.0,Aspiradora,819900.0,749900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,T-Fal,118647401,Plancha a Vapor 110 V Ultragliss Plus Durilium Vino tinto,1.0,Planchado / Vapor,329900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Oster,118649375,Plancha de Vapor con Suela Antiadherente Ligera Color Verde,1.0,Planchado / Vapor,79900.0,74900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Electrolux,118649601,Aspiradora PTE10 Cyclone Power Gris,1.0,Aspiradora,259900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Electrolux,118649933,Aspiradora Vertical 1 Lts Powerspeed Gris/Azul,1.0,Aspiradora,279900.0,119900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,118650847,Plancha de vapor BLACK+DECKER Impact con suela de ceramica IR3001,1.0,Planchado / Vapor,294900.0,249900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Recco,118652154,Plancha a Vapor base Cerámica 1500 Watts RPV-STIRO15 Azul,1.0,Planchado / Vapor,79900.0,59900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Karcher,118652568,Aspiradora Seco Húmedo 15 Litros 1200 Watts WD1,1.0,Aspiradora,569900.0,499900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,T-Fal,118654698,Plancha a Vapor Express Steam Negro/Azul,1.0,Planchado / Vapor,299900.0,159900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Dapac,118658887,Aspiradora Ultra Silenciosa Seco 15lts 8 Amperios D1000,1.0,Aspiradora,1249900.0,1249900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Wurden,118667489,Plancha a Vapor base Cerámica 2000 Watts WIR-KLEID20 Azul,1.0,Planchado / Vapor,109900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Simoniz,118866903,Aspiradora Ultra Full Equipo,1.0,Aspiradora,87900.0,87900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black And White,118877024,Aspiradora Inalámbrica Recargable 6L 18V 200W Black&White,200.0,Aspiradora,699900.0,328900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black And White,119156084,Aspiradora Inalámbrica 7.5L Seco/Húmedo 18V 150W Black&White,150.0,Aspiradora,799900.0,375900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black And White,119196041,Aspiradora Inalámbrica Extensible 0.3L 18V 185W Black&White,185.0,Aspiradora,499900.0,281900.0
-2026-12-31,Falabella,Marketplace (3P),Home Elements,Home Elements,119369872,Plancha a Vapor Vertical y Accesorios Home Eelements,1.0,Planchado / Vapor,143900.0,143900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119402226,Aspiradora Industrial De 12 Galones En Acero Inoxidable,1.0,Aspiradora,1046900.0,1046900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119402234,Aspiradora Sopladora 23LT Sólidos Líquidos,1.0,Aspiradora,519900.0,519900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119404717,Aspiradora Industrial De 16 Galones En Acero Inoxidable,1.0,Aspiradora,1260900.0,1260900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,119407463,Plancha de Vapor  Black+Decker  2 en 1 Vaporizadora Vertical HGS500-LA,1.0,Planchado / Vapor,249900.0,199900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119407622,Aspiradora De 4 Galones Para Sólidos Y Líquidos 3 Hp,1.0,Aspiradora,355900.0,355900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,119411924,Plancha De Vapor Black+Decker Suela De Titanio y Turmalina D3035,1.0,Planchado / Vapor,279900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Karcher,119412576,Aspiradora Seco/húmedo 18 Lts 1200w,1200.0,Aspiradora,499900.0,479900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119413659,Aspiradora y Sopladora de 5 Galones Para Sólidos y Líquidos,1.0,Aspiradora,543900.0,543900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119415441,Aspiradora de 12 Galones Para Sólidos y Líquidos 5 Hp,1.0,Aspiradora,716900.0,716900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,119416088,Aspiradora Vertical 1020 W para Pelo de Mascotas,1020.0,Aspiradora,1699900.0,1699900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Shop-Vac,119417623,Aspiradora 6 Galones 3hp,1.0,Aspiradora,499900.0,369900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119417944,Aspiradora Sopladora 11LT Sólidos Líquidos,1.0,Aspiradora,369900.0,369900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,119418129,"Aspiradora En Acero Inoxidable De 5 Galones, Sólidos Y Liquidos",1.0,Aspiradora,589900.0,589900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,119747406,Aspiradora Vertical con Cable 1450W 2 en 1 Filtro HEPA Azul STK14,1450.0,Aspiradora,279900.0,119900.0
-2026-12-31,Falabella,Marketplace (3P),Ultra En Linea,Truper,119843871,Aspiradora Sopladora 3.700 W De 45 L Para Sólidos Y Líquidos,700.0,Aspiradora,908000.0,908000.0
-2026-12-31,Falabella,Marketplace (3P),Hometec Store,Oster,120233429,Plancha a Vapor Ligera Verde Gcstbs3803,1.0,Planchado / Vapor,113900.0,69900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,120297265,Aspiradora Vertical Inalámbrica 2 en 1 Boquilla Pet Hasta 45min Dorado ERG26,1.0,Aspiradora,939900.0,669900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,120297936,Aspiradora Agua y Polvo 1300W 20L Función Soplado Amarillo GT30N,1300.0,Aspiradora,559900.0,329900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,120423217,Aspiradora tanque 1800W Rojo EAS31,1800.0,Aspiradora,669900.0,669900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,120474262,Aspiradora Vertical Inalámbrica 2 en 1 Filtrado Cyclonic Hasta 30 min Blanco ERG21,1.0,Aspiradora,644900.0,379900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,121041308,Aspiradora Vertical Inalámbrica 2 en 1 Luz LED Frontal Hasta 30min Negra ERG24N,1.0,Aspiradora,739900.0,459900.0
-2026-12-31,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,121496016,Aspiradora Para Carro Inalambrica Recargable Portatil,1.0,Aspiradora,218990.0,119990.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Vacmaster,122389389,Aspiradora Húmedo y Seco 37.9 L con Soplador Desmontable,1.0,Aspiradora,689900.0,689900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Salav,122389837,Plancha a Vapor 1800 W Blanco,1800.0,Planchado / Vapor,1369900.0,1369900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Salav,122400425,Plancha a Vapor 1800 W Azul,1800.0,Planchado / Vapor,1349900.0,1349900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,122410265,Aspiradora De Secos/Humedos 5.5 Cf 37.85 L Negra,1.0,Aspiradora,599900.0,599900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Karcher,122411180,Aspiradora Profesional Seco-húmedo 70 Litros NT70/2 ME,1.0,Aspiradora,3454900.0,3454900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,122411407,Aspiradora de Mano Inalámbrica 14.4 V para Pelo de Mascotas,1.0,Aspiradora,609900.0,609900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Salav,122414204,Plancha a Vapor 1000w Negro,1000.0,Planchado / Vapor,379900.0,379900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,122423900,Aspiradora Inalámbrica 2 en 1 14.4 V,1.0,Aspiradora,879900.0,879900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Electrolux,122433628,Aspiradora Sonic 1400W con Bolsa 1.5 Litros 3010CJG,1400.0,Aspiradora,499900.0,259900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,122433986,Aspiradora de Secos/Húmedos 2.5 Cf 9.46 L Negra,1.0,Aspiradora,449900.0,449900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,122434580,Aspiradora de mano para Carro Inalámbrica 8 V Blanca Black+Decker,1.0,Aspiradora,199900.0,199900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,122445901,Aspiradora de Secos/Húmedos 5.5 Cf 45.42 L Negra,1.0,Aspiradora,949900.0,949900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Us Stove,122447322,Aspiradora para Cenizas 24.6 L 2.5 HP Metal Negro,1.0,Aspiradora,549900.0,549900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Richpower,122456361,Aspiradora para Cenizas 11.4 L con Función de Soplado PowerSmith,1.0,Aspiradora,619900.0,619900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Truper,122457613,Aspiradora y Sopladora de 16 Galones para Sólidos y Líquidos,1.0,Aspiradora,1112900.0,1112900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,122737866,Aspiradora con Bolsa 1400W 12L Triple Filtrado Azul SON10,1400.0,Aspiradora,499900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),52 Bits,One Pixel,122744660,Aspiradora De Mano Inalambrica Portatil Recargable,1.0,Aspiradora,90000.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),52 Bits,One Pixel,122745213,Aspiradora Para Carro Inalambrica Recargable Portatil,1.0,Aspiradora,90000.0,79900.0
-2026-12-31,Falabella,Marketplace (3P),Marcopolo Tools,Black & White,122747683,Aspiradora Inalámbrica Recargable 6L 18V 200W,200.0,Aspiradora,699900.0,349900.0
-2026-12-31,Falabella,Marketplace (3P),Ferretodo Cali,Toolcraft,122879159,Aspiradora 3 hp 3 galones para líquidos y solidos tc5442,1.0,Aspiradora,344900.0,279850.0
-2026-12-31,Falabella,Marketplace (3P),Ultra En Linea,Toolcraft,123201126,Aspiradora 6 Galones 3.000 W Sólidos Y Líquidos,0.0,Aspiradora,533900.0,533900.0
-2026-12-31,Falabella,Marketplace (3P),Ultra En Linea,Toolcraft,123201130,Aspiradora 12 Galones 4.100 W Sólidos Y Líquidos,100.0,Aspiradora,933200.0,933200.0
-2026-12-31,Falabella,Marketplace (3P),Ultra En Linea,Toolcraft,123201132,Aspiradora 3 Galones 2.250 W Sólidos Y Líquidos,250.0,Aspiradora,358300.0,358300.0
-2026-12-31,Falabella,Marketplace (3P),Marcopolo Tools,Black & White,123364676,Aspiradora Inalambrica Recargable 75L SecoHumedo 18V 150W,150.0,Aspiradora,799900.0,399900.0
-2026-12-31,Falabella,Marketplace (3P),Marcopolo Tools,Black & White,123421379,Aspiradora Inalambrica Recargable 15L SecoHumedo 18V 300W,300.0,Aspiradora,849900.0,499900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,123422678,Aspiradora Vertical con Cable 1000W 2 en 1 Filtro HEPA Negra STK12,1000.0,Aspiradora,249900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Insanto Tec,Black+Decker,124704554,Plancha De Vapor Black Decker Golpe De Vapor Azul Irbd300,1.0,Planchado / Vapor,139000.0,139000.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Autostyle,125176573,Aspiradora Autos 12v Luz Led 450ml R6613,1.0,Aspiradora,64900.0,64900.0
-2026-12-31,Falabella,Marketplace (3P),Grupo Mansion S.a.s.,Electrolux,126023348,Plancha A Vapor Stem Line Azul SIV12,1.0,Planchado / Vapor,219000.0,219000.0
-2026-12-31,Falabella,Marketplace (3P),Atrial Sas,Truper,126282921,"Aspiradora de sólidos y líquidos de 3 gal, plástica,",1.0,Aspiradora,380400.0,380400.0
-2026-12-31,Falabella,Marketplace (3P),Atrial Sas,Truper,126283906,"Aspiradora de sólidos y líquidos de 6 gal, plástica,",1.0,Aspiradora,420000.0,420000.0
-2026-12-31,Falabella,Marketplace (3P),Atrial Sas,Truper,126284987,"Aspiradora de sólidos y líquidos de 12 gal, plástica,",1.0,Aspiradora,800003.0,800003.0
-2026-12-31,Falabella,Marketplace (3P),Atrial Sas,Truper,126285279,Aspiradora de sólidos y líquidos de 5 gal en acero inoxidable,1.0,Aspiradora,783465.0,783465.0
-2026-12-31,Falabella,Marketplace (3P),Atrial Sas,Truper,126285558,Aspiradora de 16gal en acero inoxidable sólidos-líquidos,1.0,Aspiradora,1456423.0,1456423.0
-2026-12-31,Falabella,Directo (1P),Falabella,Oster,12788175,Plancha a Vapor GCSTBS5001 Azul Niebla Antiadherente,1.0,Planchado / Vapor,95900.0,89000.0
-2026-12-31,Falabella,Marketplace (3P),Tecnohogarjs,Tecnohogar Js,128065589,Plancha A Vapor Tobi Portátil Para Viaje Y Hogar Steamer,1.0,Planchado / Vapor,163990.0,89990.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Toolcraft,128174052,Aspiradora 12 Galones Líquidos y Sólidos 5.5Hp,1.0,Aspiradora,776900.0,628900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Autostyle,128177409,Aspiradora 450ml 3.7vol R6657,1.0,Aspiradora,149900.0,149900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Salav,128211405,Plancha a Vapor Retro Is900 Esmeralda,1.0,Planchado / Vapor,489900.0,489900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Salav,128215867,Plancha a Vapor Retro Is900 Perla,1.0,Planchado / Vapor,489900.0,489900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,128216222,Plancha De Vapor Black Decker Vitessa Serie Avanzada,1.0,Planchado / Vapor,269900.0,269900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,128222243,Plancha a Vapor Black+Decker 1100 W Aluminio Apagado Automático,1100.0,Planchado / Vapor,279900.0,279900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Salav,128223181,Plancha a Vapor Retro Is900 Titanium,1.0,Planchado / Vapor,519900.0,519900.0
-2026-12-31,Falabella,Marketplace (3P),Jesucristo Electro,Sankey,129011547,Aspiradora Profesional Seco y Húmedo con Soplador 20 Litros,1.0,Aspiradora,999900.0,419900.0
-2026-12-31,Falabella,Marketplace (3P),Variedades Rausang,Kalley,129112163,Aspiradora Ciclónica K-vcc12 1200w,1200.0,Aspiradora,260900.0,260900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,129753876,Aspiradora de Deposito 9 Amperios Zing,1.0,Aspiradora,739900.0,739900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,129753877,Aspiradora Inalámbrica Ligera de 200 W,200.0,Aspiradora,1279900.0,1279900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,129753882,Aspiradora Sin Bolsa de Varios Ciclos para Pisos y Alfombras,1.0,Aspiradora,1349900.0,1349900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,129753912,Plancha de Vapor con Cable,1.0,Planchado / Vapor,359900.0,359900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,129753946,Aspiradora Ligera Sin Bolsa con Herramientas,1.0,Aspiradora,319900.0,319900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Shark,129753999,Robot Aspirador con Cepillo Autolimpiador Av2001 Ai,1.0,Robot Aspirador,3589900.0,3589900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,129754099,Aspiradora de Deposito Zing,1.0,Aspiradora,689900.0,689900.0
-2026-12-31,Falabella,Marketplace (3P),Home Elements,Home Elements,129901497,PLANCHA A VAPOR Y SECO ANTIADHERENTE HEPV268A,1.0,Planchado / Vapor,164101.0,164101.0
-2026-12-31,Falabella,Marketplace (3P),Mi Tata,Oster,130687013,PLANCHA DE VAPOR LIGERA,1.0,Planchado / Vapor,110000.0,90000.0
-2026-12-31,Falabella,Marketplace (3P),Mi Tata,Oster,130687102,PLANCHA A VAPOR,1.0,Planchado / Vapor,130000.0,112000.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Imusa,133028579,Plancha a Vapor Essential 1160 Watts,1.0,Planchado / Vapor,102900.0,54900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,133252683,Aspiradora Inalambrica Black+Decker Con Bateria de Litio HLVA325J10-B3,1.0,Aspiradora,319900.0,242900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Einhell,133407984,Aspiradora Eléctrica 30 L Inox Seco - Húmedo,1.0,Aspiradora,685900.0,612900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bauker,133908920,Aspiradora 20 Litros 1000w Pro,1000.0,Aspiradora,499900.0,499900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Ubermann,133909008,Aspiradora 30 Lt 1400w Pro,1400.0,Aspiradora,599900.0,599900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Ubermann,133909059,Aspiradora 60 Litros 1800w Pro,1800.0,Aspiradora,1499900.0,1259900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,133953401,Aspiradora de Mano Inalámbrica 8V 19W Gris Blanco Black+Decker,1.0,Aspiradora,429900.0,429900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Home Elements,133956844,Plancha a Vapor y Seco Antiadherente,1.0,Planchado / Vapor,159900.0,84900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Wurden,134249825,Aspiradora Tambor Trommel15,1.0,Aspiradora,249900.0,199900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Wurden,134249835,Aspiradora Arrastre Wvc-starkenpro,1.0,Aspiradora,599900.0,399900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Recco,134249842,Aspiradora Arrastre Rasp-2140,1.0,Aspiradora,299900.0,129900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Wurden,134249847,Aspiradora Arrastre Starken2180,1.0,Aspiradora,399900.0,219900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Wurden,134249849,Aspiradora Ciclónica Easyclean20,1.0,Aspiradora,499900.0,299900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Wurden,134249851,Aspiradora Vertical Wvc-sauber24,1.0,Aspiradora,599900.0,299900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Wurden,134249862,Aspiradora Vertical Wvc-v12,1.0,Aspiradora,399900.0,269900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,LG,135815172,Aspiradora de Pie Delgada con Cable Apta para Pelo de Mascota,1.0,Aspiradora,839900.0,839900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,135815194,Aspiradora Canister Hard Floor Expert Con Filtro Multinivel,1.0,Aspiradora,1379900.0,1379900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Einhell,137954062,Aspiradora Eléctrica 20 L Inox Seco - Húmedo,1.0,Aspiradora,546900.0,389900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Eureka,138004720,Aspiradora Compacta Whirlwind sin Bolsa para Pisos y Alfombras,1.0,Aspiradora,589900.0,589900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Eureka,138004754,Aspiradora Whirlwind Compacta con Gran Potencia para Todo Tipo de Piso,1.0,Aspiradora,629900.0,629900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Eureka,138004822,Aspiradora WhirlWind de Gran Capacidad para Pisos y Alfombras,1.0,Aspiradora,589900.0,589900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Ego,138004852,Aspiradora Portátil Power+ para Auto y Taller con Alta Capacidad,1.0,Aspiradora,2399900.0,2399900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Eureka,138004942,Aspiradora 3670M Compacta y Potente para Todo Tipo de Piso,1.0,Aspiradora,579900.0,579900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Shark,138004944,Aspiradora Rocket Deluxe Pro para Mascotas con Gran Capacidad y Luz LED,1.0,Aspiradora,1379900.0,1379900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,138004990,Aspiradora Vertical Giratoria Sin Bolsa,1.0,Aspiradora,1269900.0,1269900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Eureka,138004996,Aspiradora de Trineo con Bolsa y Gran Potencia para Múltiples Superficies,1.0,Aspiradora,589900.0,589900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Bissell,138005022,Aspiradora para Aspiradoras,1.0,Aspiradora,1619900.0,1619900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,True And Tidy,138189097,Plancha a Vapor Portátil Blanco,1.0,Planchado / Vapor,349900.0,349900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,True And Tidy,138189099,Plancha a Vapor Portátil Negro,1.0,Planchado / Vapor,349900.0,349900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,North,138197896,Aspiradora Húmedo/Seco 24.948L,1.0,Aspiradora,1429900.0,1429900.0
-2026-12-31,Falabella,Marketplace (3P),Karcher,Karcher,138419523,Aspiradora 3 en 1 agua y polvo WDL1s 12L,1.0,Aspiradora,499900.0,369900.0
-2026-12-31,Falabella,Marketplace (3P),Variedades Rausang,Oster,138452690,Plancha De Vapor Ligera Oster® Gcstbs3801 Color Rosa Pálido 110v,1.0,Planchado / Vapor,67900.0,67900.0
-2026-12-31,Falabella,Marketplace (3P),52 Bits,One Pixel,140219100,Aspiradora Inalambrica 2 En 1 Para El Hogar,1.0,Aspiradora,149900.0,99900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Surtek,140594062,Aspiradora Sopladora 2.5 Gal 2 Hp Sólidos y Líquidos,1.0,Aspiradora,432900.0,432900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Surtek,140594064,Aspiradora Sopladora 6 Gal 4 Hp Sólidos y Líquidos,1.0,Aspiradora,636900.0,636900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Karcher,140600029,Aspiradora Robot de Limpieza RCV 1 310 ml,1.0,Robot Aspirador,519900.0,469900.0
-2026-12-31,Falabella,Marketplace (3P),Karcher,Karcher,141219851,Aspiradora vertical 2 en 1 VCL1 stick,1.0,Aspiradora,299900.0,159900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,141337899,Aspiradora con Bolsa 1800W 3L Compacto Filtro Hepa Azul EQP40,1800.0,Aspiradora,599900.0,409900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,141520793,Aspiradora Vertical Inalámbrica 2 en 1 Cyclonic Hasta 30 min Azul ERG019,1.0,Aspiradora,599900.0,279900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,141535253,Aspiradora con Bolsa 1600W 3L Compacto Filtro Hepa Blanco EQP30,1600.0,Aspiradora,549900.0,319900.0
-2026-12-31,Falabella,Marketplace (3P),Home Elements,Home Elements,142351000,PLANCHA A VAPOR Y SECO CERAMIC STEAM HEPV279G,1.0,Planchado / Vapor,122900.0,122900.0
-2026-12-31,Falabella,Marketplace (3P),Home Elements,Home Elements,143090278,PLANCHA A VAPOR CANTIADHERENTE HEPV277AT,1.0,Planchado / Vapor,99900.0,99900.0
-2026-12-31,Falabella,Marketplace (3P),Ferreteria Electroventas,Emtop,143174423,ASPIRADORA 800W120V 12LTS SECOHUMEDO+ACCESORIOS SUPER,1.0,Aspiradora,334600.0,334600.0
-2026-12-31,Falabella,Marketplace (3P),Mega Shop Tv,Energy Plus,143244062,Aspiradora Sopladora Portátil para Carro y Teclado Recargable Verde,1.0,Aspiradora,259900.0,141900.0
-2026-12-31,Falabella,Marketplace (3P),Mega Shop Tv,Energy Plus,144035729,Plancha a Vapor Vertical Portátil 1155W Elimina Arrugas Ropa,1155.0,Planchado / Vapor,379900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,144131344,Plancha A Vapor Black+Decker TrueGlide 1200W Golpe De Vapor IRBD365,1200.0,Planchado / Vapor,89900.0,76900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,144132479,Plancha a Vapor  Black+Decker  Cable Retráctil 1200 Watts ICR004B-LA,1.0,Planchado / Vapor,169900.0,119900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,52 Bits,144544334,Aspiradora Portátil Inalámbrica Vertical Color Blanco,1.0,Aspiradora,169900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Llevame On Line Colombia,Clear,145116521,Aspiradora Original De Mano Antiácaros UV Recargable,1.0,Aspiradora,179000.0,139900.0
-2026-12-31,Falabella,Marketplace (3P),Llevame On Line,Clear,145116941,Aspiradora Antiacaros UV Recargable,1.0,Aspiradora,189000.0,139000.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,145341308,Plancha de Vapor Con Suela Antiadherente Extra-glide?,1.0,Planchado / Vapor,99900.0,59900.0
-2026-12-31,Falabella,Marketplace (3P),Mega Accesorios,Black+Decker,145541280,Plancha a Vapor Con Cable Retráctil Icr004b-la,1.0,Planchado / Vapor,225000.0,149900.0
-2026-12-31,Falabella,Marketplace (3P),Mega Accesorios,Black+Decker,145541282,Plancha de vapor Black + Decker Suela de titanio y turmalina D3035,1.0,Planchado / Vapor,325900.0,258900.0
-2026-12-31,Falabella,Marketplace (3P),Two Home,Universal,145564249,Plancha a vapor Esencial,1.0,Planchado / Vapor,190000.0,190000.0
-2026-12-31,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,145591031,Robot Aspiradora Vacuum E5 Barre Aspira Trapea 3en1 App Mi Home Alexa Google.,1.0,Robot Aspirador,799900.0,519900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,145651519,Plancha a Vapor Black+Decker  TrueGlide Cerámica 1200 Watts IRBD352,1.0,Planchado / Vapor,89900.0,51900.0
-2026-12-31,Falabella,Marketplace (3P),Two Home,Black+Decker,145915041,Plancha de Vapor SmartSteam con Suela Cerámica,1.0,Planchado / Vapor,230000.0,230000.0
-2026-12-31,Falabella,Marketplace (3P),Triple Clean Sas,Triple Clean,146345122,Aspiradora vertical potente 600 w,600.0,Aspiradora,132000.0,127000.0
-2026-12-31,Falabella,Marketplace (3P),One Pixel Co,One Pixel,146642058,Aspiradora De Mano Portatil Recargable Aspiradora Multiusos,1.0,Aspiradora,159900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Uyustools,146734903,Aspiradora Polvo y Agua 20 Litros 1200w,1200.0,Aspiradora,472900.0,360900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,T-Fal,146750017,Plancha a Vapor 1500 Watts con cable Retráctil Suela Cerámica,1.0,Planchado / Vapor,179900.0,139900.0
-2026-12-31,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,146928343,Aspiradora Trapeadora Inteligente Robot Vacuum S40C 5000Pa Navegación Láser LDS.,1.0,Robot Aspirador,1199900.0,799900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,147023158,Aspiradora Vertical Inalámbrica 3 en 1 Ciclónica Hasta 30min Gris PTEC100,1.0,Aspiradora,749900.0,399900.0
-2026-12-31,Falabella,Marketplace (3P),Todo Todo,Black+Decker,147391982,Plancha de Vapor Black + Decker Golpe de Vapor Azul,1.0,Planchado / Vapor,273790.0,273790.0
-2026-12-31,Falabella,Marketplace (3P),Tecnopolis Store.,Oster,147839762,Plancha vertical Vapor Ropa Telas Marca Original,1.0,Planchado / Vapor,320000.0,255000.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,147848026,Aspiradora robot 4 en 1 Azul Oscuro ERB44,1.0,Robot Aspirador,899900.0,519900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,147848201,Aspiradora robot 4 en 1 Laser Gris ERB62,1.0,Robot Aspirador,1149900.0,749900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,147855089,Aspiradora robot 4 en 1 Laser Urban Gris ERB80,1.0,Robot Aspirador,1799900.0,1299900.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Oster,148449755,Plancha de Vapor Ligera Oster® Fácil de Manejar Rosada,1.0,Planchado / Vapor,58800.0,58800.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Oster,148453443,Plancha de Vapor Oster® con Suela Antiadherente LigeraVerde,1.0,Planchado / Vapor,58800.0,58800.0
-2026-12-31,Falabella,Marketplace (3P),Pineda Store,Nobelsound,148454070,Plancha De Vapor Para Ropa Con Placa De Cerámica,1.0,Planchado / Vapor,149900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Grupo Comercia,Kalley,148752357,Plancha a Vapor 1200W Antigoteo Tanque 300ml Ropa Perfecta,1200.0,Planchado / Vapor,125800.0,85900.0
-2026-12-31,Falabella,Marketplace (3P),Grupo Comercia,Kalley,148761566,Plancha a Vapor 1000W Antiadherente Temperatura Ajustable,1000.0,Planchado / Vapor,98000.0,69000.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Electrolux,149034868,Aspiradora Trapeadora Robot 4 en 1 con estación de descarga ERB80 Gris,1.0,Robot Aspirador,1799900.0,1399900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Electrolux,149034878,Aspiradora Vertical Inalámbrica Ptec100 150 Watts,1.0,Aspiradora,599900.0,449990.0
-2026-12-31,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Xiaomi,149115143,Aspiradora Robot Vacuum S40C LiDAR Barre y Trapea + Mapeo Preciso + App,1.0,Robot Aspirador,1399900.0,689900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,149420936,Plancha a Vapor Durathon Antiadherente 19701,1.0,Planchado / Vapor,229900.0,99900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,149421017,Plancha de Vapor Vertical 1500 Watts Blanco,1.0,Planchado / Vapor,599900.0,449900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Shark,149421023,Aspiradora Inalámbrica 180 Watts Clean & Empty Sistema Vaciado Automático Bu3120,1.0,Aspiradora,1999900.0,1199900.0
-2026-12-31,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,149423571,"Plancha a Vapor Extralite con 19 salidas de vapor, 3 niveles de temperatura, superficie en aluminio con recubrimiento antiadherente",1.0,Planchado / Vapor,93900.0,56340.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,T-Fal,149454080,Aspiradora Trapeadora X-clean 4 Inalámbrica Función 2 En 1 para Suelos Duros,1.0,Aspiradora,1999900.0,1699900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Tvnovedades,149599145,Aspiradora e Infladora Portátil Easy Touch Max Airflow,1.0,Aspiradora,299900.0,199900.0
-2026-12-31,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,150053677,Aspiradora y Trapeadora Inteligente Robot Vacuum H40 con Estación 10000Pa 5200mAh.,1.0,Robot Aspirador,1999900.0,1299900.0
-2026-12-31,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,150216596,Robot Vacuum S40 Aspiradora Y Trapeadora con 10000Pa.,1.0,Robot Aspirador,1299900.0,899900.0
-2026-12-31,Falabella,Marketplace (3P),Continente Sas,Conair,150298022,Plancha de Vapor Portátil para Ropa Vertical Glide Light 105,1.0,Planchado / Vapor,159900.0,159900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,150440243,Aspiradora de Mano HOTO 15000Pa Bomba de Bicicleta Compacta y Ligera,1.0,Aspiradora,579900.0,579900.0
-2026-12-31,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,150460926,Plancha a vapor Gris,1.0,Planchado / Vapor,129900.0,77940.0
-2026-12-31,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,150476479,ASPIRADORA 2 EN 1,1.0,Aspiradora,209900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Black+Decker,150481028,Plancha de vapor 2 en 1 vaporizadora vertical,1.0,Planchado / Vapor,273890.0,273890.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Black+Decker,150495248,Plancha de vapor Trueglide I,1.0,Planchado / Vapor,232800.0,232800.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Black+Decker,150504039,Plancha de vapor cable retractil,1.0,Planchado / Vapor,244950.0,244950.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Black+Decker,150504218,Plancha de vapor Suela de titanio y turmalina,1.0,Planchado / Vapor,377860.0,377860.0
-2026-12-31,Falabella,Marketplace (3P),Compra Tecnología,Xiaomi,150960052,Aspiradora Robot Vacuum S40 Pro 15 000 Pa,1.0,Robot Aspirador,1799900.0,1169900.0
-2026-12-31,Falabella,Marketplace (3P),Variedades Rausang,Home Elements,151499343,Plancha a Vapor y seco,1.0,Planchado / Vapor,91900.0,91900.0
-2026-12-31,Falabella,Marketplace (3P),Variedades Rausang,Home Elements,151501231,Plancha a vapor y seco,1.0,Planchado / Vapor,73900.0,73900.0
-2026-12-31,Falabella,Marketplace (3P),Landers Y Cia S.a.s,Universal,151559906,Plancha a vapor Colors Antiadherente marca,1.0,Planchado / Vapor,99900.0,99900.0
-2026-12-31,Falabella,Marketplace (3P),Mi Tata,Oster,151573047,Plancha de Vapor AeroGlide,1.0,Planchado / Vapor,225000.0,178000.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,151887209,Plancha a Vapor Black+Decker Quartz Glide 1700 Watts IR2823-0NDLA,1.0,Planchado / Vapor,289900.0,249900.0
-2026-12-31,Falabella,Marketplace (3P),One Pixel Co,One Pixel,152205045,Aspiradora Inalámbrica Para El Hogar Con Pantalla Led Multiciclonica / ...,1.0,Aspiradora,259900.0,165900.0
-2026-12-31,Falabella,Marketplace (3P),Jd Market Sas,Xiaomi,152228487,Robot Vacuum S40 Pro Aspiradora Y Trapeadora con 15000Pa.,1.0,Robot Aspirador,1999900.0,1449900.0
-2026-12-31,Falabella,Marketplace (3P),Variedades Rausang,Oster,152557256,Plancha A Vapor Verde,1.0,Planchado / Vapor,70900.0,70900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Home Elements,152558938,Plancha a Vapor y Seco Ceramic Steam,1.0,Planchado / Vapor,139900.0,74900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153322895,Plancha A Vapor Portátil HiLIFE De Gran Capacidad Para Viaje Y Hogar,1.0,Planchado / Vapor,239900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Conair,153322900,Plancha A Vapor Turbo ExtremeSteam 2 En 1 De Alta Potencia Para Hogar,1.0,Planchado / Vapor,429900.0,429900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Conair,153322907,Plancha A Vapor Turbo ExtremeSteam De Alta Potencia Para Hogar,1.0,Planchado / Vapor,389900.0,389900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153322909,Plancha A Vapor HiLIFE Portátil De Gran Capacidad Con Calentamiento Rápido,1.0,Planchado / Vapor,289900.0,289900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153322917,Plancha A Vapor Rolipo Portátil De Gran Capacidad Con Calentamiento Rápido,1.0,Planchado / Vapor,279900.0,279900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153322924,Plancha A Vapor Portátil Blesgam De Calentamiento Rápido Para Viaje Y Hogar,1.0,Planchado / Vapor,229900.0,229900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153322927,Mini Plancha A Vapor Portátil Piomatic Con Doble Voltaje Para Viaje Y Hogar,1.0,Planchado / Vapor,209900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153322932,Plancha A Vapor Beautural Portátil De Gran Capacidad Para Hogar Y Viaje,1.0,Planchado / Vapor,269900.0,269900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153322933,Plancha A Vapor HiLIFE Portátil De Gran Capacidad Para Viaje Y Hogar,1.0,Planchado / Vapor,239900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,153322941,Plancha A Vapor Black+Decker Compacta Con Suela De Acero Inoxidable,1.0,Planchado / Vapor,309900.0,309900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153323141,Plancha A Vapor Nori Portátil 3 En 1 Con Ajustes De Tela Y Función De Vapor,1.0,Planchado / Vapor,619900.0,619900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,153323145,Plancha A Vapor Black+Decker Compacta Con Suela Antiadherente Y Apagado Automático,1.0,Planchado / Vapor,209900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,153411391,"Aspiradora Sin Bolsa 1500W 1,8L Boquilla 2 en 1 Azul ABS05",1500.0,Aspiradora,349900.0,219900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,153412166,Aspiradora Sin Bolsa 2200W 2L Boquilla Para Mascotas Gris EAS41,2200.0,Aspiradora,669900.0,479900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Hamilton Beach,153493573,Plancha De Vapor Con Cable Retráctil Y Suela De Acero,1.0,Planchado / Vapor,299900.0,299900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,153493585,Plancha De Vapor Profesional BLACK+DECKER Allure Con Suela De Acero Inoxidable,1.0,Planchado / Vapor,359900.0,359900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153493601,Plancha A Vapor Portátil De Calentamiento Rápido Para Viaje Y Hogar,1.0,Planchado / Vapor,289900.0,289900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153493607,Plancha A Vapor AUAUY Plegable 2 En 1 Con Mango Giratorio Para Viaje,1.0,Planchado / Vapor,249900.0,249900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153493613,Plancha A Vapor Portátil Calentamiento Rápido Para Hogar Y Viaje,1.0,Planchado / Vapor,209900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153493615,Plancha A Vapor Portátil Calentamiento Rápido Para Hogar Y Viaje,1.0,Planchado / Vapor,199900.0,199900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,153493789,Plancha de Vapor con Cable Retráctil y Suela de Acero Inoxidable Azul,1.0,Planchado / Vapor,299900.0,299900.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Truper,154015077,Aspiradora de sólidos y líquidos 16 galones,1.0,Aspiradora,1760000.0,1408000.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Truper,154036398,"Aspiradora de sólidos y líquidos, 3 gal, plástica,",1.0,Aspiradora,367500.0,294900.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Pretul,154037782,Aspiradora para Auto 12 voltios,1.0,Aspiradora,127500.0,102000.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Truper,154042067,"Aspiradora de sólidos y líquidos, 16 gal, plástica,",1.0,Aspiradora,1270000.0,1016000.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Truper,154044275,Aspiradora de sólidos y liquidos 5 gal acero inoxidable,1.0,Aspiradora,820000.0,656000.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Truper,154045941,Aspiradora de sólidos y líquidos 12 gal acero inox,1.0,Aspiradora,1489000.0,1191000.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Truper,154046116,Aspiradora de sólidos y líquidos 12 gal plástica,1.0,Aspiradora,1093000.0,875000.0
-2026-12-31,Falabella,Marketplace (3P),Togi,Oster,154353360,Plancha de vapor ligera GCSTBS3803,1.0,Planchado / Vapor,134900.0,84900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,154451981,Aspiradora Agua y Polvo 1800W 20L Función Soplado Acero Inoxidable GT20I,1800.0,Aspiradora,579900.0,419900.0
-2026-12-31,Falabella,Marketplace (3P),Galaxitel Electronics,Truper,154615341,Aspiradora de sólidos y líquidos 6 gal plástica,1.0,Aspiradora,590000.0,531000.0
-2026-12-31,Falabella,Marketplace (3P),Comprando Ando,Dreame,154657978,Aspiradora en Seco Y Húmedo H60 GT Color Negro,1.0,Aspiradora,1479900.0,1479900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Recco,154842950,Plancha a Vapor 1800 Watts Azul Rp-3000c,1.0,Planchado / Vapor,99900.0,49900.0
-2026-12-31,Falabella,Marketplace (3P),Compra Tecnología,Xiaomi,154848878,Aspiradora Robot X iaomi H50 10000pa,1.0,Robot Aspirador,2199900.0,1479900.0
-2026-12-31,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Xiaomi,154917675,Aspiradora Robot H50 10000pa Autovaciado,1.0,Robot Aspirador,2109900.0,1474900.0
-2026-12-31,Falabella,Marketplace (3P),S & N Bienes Y Servicios Sas,Xiaomi,154918014,Robot Vacuum H50 PRO Aspiradora Inteligente Autovaciado 15000Pa WiFi Mapeo Láser y Trapeado,1.0,Robot Aspirador,2999900.0,2094900.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Oster,155512328,"Plancha de Vapor Oster, AeroGlide Max S7800, Verde Oscuro, GCSTAC7802",1.0,Planchado / Vapor,168700.0,168700.0
-2026-12-31,Falabella,Marketplace (3P),Gseb Andean S.a.,T-Fal,155536100,Plancha De Vapor Ultragliss Plus con Suela Durilium Airglide,1.0,Planchado / Vapor,329900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),Triple Clean Sas,Sokany,155682471,Plancha A Vapor 1800 W.,1800.0,Planchado / Vapor,92000.0,82000.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Electrolux,155772776,Aspiradora Inalámbrica Barredora Erg019 Azul V,1.0,Aspiradora,599900.0,299900.0
-2026-12-31,Falabella,Marketplace (3P),Yunata Essentials,Nobelsound,155823502,Plancha De Vapor Con Placa De Cerámica Antiadherente,1.0,Planchado / Vapor,149900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,155823514,Plancha De Vapor Para Ropa Con Placa De Cerámica Moderna,1.0,Planchado / Vapor,149900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Swar Group,Nobelsound,155823531,Plancha De Vapor Para Ropa Placa Cerámica Antiadherente,1.0,Planchado / Vapor,149900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),River Technology Sas,Xiaomi,155849344,Aspiradora Robot Vacuum H50 10.000 Pa Trapeo,1.0,Robot Aspirador,2299900.0,1649900.0
-2026-12-31,Falabella,Marketplace (3P),Variedades Rausang,Kalley,155854671,Aspiradora K-VC21N MagicDuo 2 en 1 Negro,1.0,Aspiradora,130900.0,130900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,156093754,Plancha de Vapor de Viaje Portátil 2 en 1 con Calentamiento Rápido y Doble Voltaje,1.0,Planchado / Vapor,359900.0,359900.0
-2026-12-31,Falabella,Marketplace (3P),Gseb Andean S.a.,T-Fal,156184309,Plancha de vapor Steam Essential FV1050X0,1.0,Planchado / Vapor,102900.0,69900.0
-2026-12-31,Falabella,Marketplace (3P),Togi,Oster,156297397,"Plancha de Vapor, AeroGlide S7200, Azul Oscuro, REF. GCSTAC7201",1.0,Planchado / Vapor,315900.0,187900.0
-2026-12-31,Falabella,Marketplace (3P),Two Home,Oster,156309066,"Plancha de Vapor Pressxpress, Suela Cerámica con Partículas de Diamante",1.0,Planchado / Vapor,370000.0,370000.0
-2026-12-31,Falabella,Marketplace (3P),Two Home,Oster,156309381,"Plancha de Vapor de Cerámica Oster®, Compacta, Turquesa,",1.0,Planchado / Vapor,290000.0,290000.0
-2026-12-31,Falabella,Marketplace (3P),Smartbuy,Xiaomi,156323791,Aspiradora Vacuum Cleaner G20 Lite US,1.0,Aspiradora,542900.0,426900.0
-2026-12-31,Falabella,Marketplace (3P),Togi,Sokany,156504208,"Plancha De Vapor Sokany, Temperatura Ajustable SK-11041",1.0,Planchado / Vapor,125900.0,67900.0
-2026-12-31,Falabella,Marketplace (3P),Nexsa S.a.s.,Be Connected Experiences,156550368,Aspiradora de Mano Inalámbrica BE-113B 70W Portátil Recargable para Carro y Hogar,1.0,Aspiradora,108900.0,108900.0
-2026-12-31,Falabella,Marketplace (3P),Pineda Store,Nobelsound,156679624,Plancha De Vapor Con Cabeza Flexible,1.0,Planchado / Vapor,254900.0,158000.0
-2026-12-31,Falabella,Marketplace (3P),Todo En Casa A Un Click,Nobelsound,156780372,Plancha a Vapor Horizontal para Prendas y Ropa,1.0,Planchado / Vapor,134900.0,91700.0
-2026-12-31,Falabella,Marketplace (3P),Two Home,Universal,156804927,Plancha a vapor vertical Plus,1.0,Planchado / Vapor,190000.0,190000.0
-2026-12-31,Falabella,Marketplace (3P),Kepler X,Black+Decker,157112201,Plancha de Vapor Black & Decker TrueGlide Colors,1.0,Planchado / Vapor,200000.0,200000.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Fujita,157233562,Aspiradora Multiusos para Húmedo y Seco 1.200w Fja402d,200.0,Aspiradora,469900.0,411900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,157273537,Aspiradora Trapeadora Inalámbrica 3 en 1 Autolimpieza Azul EMC2500,1.0,Aspiradora,1999900.0,1399900.0
-2026-12-31,Falabella,Marketplace (3P),One Pixel Co,One Pixel,157564996,Aspiradora De Tambor Industrial Con Accesorios Y Ruedas Electrica / ...,1.0,Aspiradora,399900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),Magic Hogar,American Generics,157627505,Plancha a Vapor Portátil 1500W con Depósito de Agua,1500.0,Planchado / Vapor,99900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Tienda Oficial Dreame,Dreame,157658267,Aspiradora en Seco Y Húmedo H60 GT Color Negro,1.0,Aspiradora,2699900.0,1399900.0
-2026-12-31,Falabella,Marketplace (3P),Tienda Oficial Dreame,Dreame,157658304,Aspiradora Robot Vacuum D20 Ultra Succión 13.000pa,1.0,Robot Aspirador,2799900.0,2199900.0
-2026-12-31,Falabella,Marketplace (3P),Tienda Oficial Dreame,Dreame,157658306,Combo Aspiradora Robot X50 Ultra Complete Succión 20.000pa mas Secador Glory Mix,1.0,Robot Aspirador,7999900.0,4899900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Shark,158026812,Aspiradora Robot 2 en 1 Autovaciado 60 Días HEPA Autorrecarga Agua 30 Días Mopa Autolimpiante RV2820ZEWH,1.0,Robot Aspirador,6139900.0,6139900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158026878,Plancha a Vapor Steam and Go 1500 W Vertical Apagado Automático,1500.0,Planchado / Vapor,819900.0,819900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Shark,158028137,Aspiradora Clean & Empty Inalámbrica Vaciado Automático 500x Menos Polvo HEPA 99.97% Ajuste Automático Suelos 40 min,1.0,Aspiradora,2819900.0,2819900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158028250,Plancha a Vapor WellMall 1550W 2 en 1 Tanque 1.1L B0G6J9MQLC,1550.0,Planchado / Vapor,679900.0,679900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158028454,Plancha a Vapor DRFLASH 1400W 2 en 1 al Vacío Pantalla LED B0GKNXC54C,1400.0,Planchado / Vapor,499900.0,499900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Rowenta,158030427,Plancha a Vapor 1875W 3 en 1 Removedor de Pelusa B0FHC14W96,1875.0,Planchado / Vapor,719900.0,719900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Reemix,158030591,Plancha a Vapor 1200W de Mano Plegable Antifugas B0CJQW1C2T,1200.0,Planchado / Vapor,229900.0,229900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158030684,Plancha a Vapor BEAUTURAL 1200W de Mano Placa de Aluminio Termostática B0FFMRW72X,1200.0,Planchado / Vapor,239900.0,239900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158030893,Plancha a Vapor HiLIFE 700W Portátil de Mano Tanque 240ml B0GFNBBBJX,700.0,Planchado / Vapor,209900.0,209900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158030917,Plancha a Vapor Newbealer 1200W Doble Voltaje Plegable B0CFLKJDY5,1200.0,Planchado / Vapor,389900.0,389900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158030953,Plancha a Vapor nesmar 1200W 2 en 1 Ultraligera G5,1200.0,Planchado / Vapor,279900.0,279900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158030970,Plancha a Vapor BTOBTYD 1200W 2 en 1 de Viaje Cabezal Giratorio 90 Grados B0GJDWZ4DS,1200.0,Planchado / Vapor,269900.0,269900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Otra,158030973,Plancha a Vapor hulmay 1200W Mini de Viaje Calentamiento 10 Segundos B0BZ42TJVT,1200.0,Planchado / Vapor,299900.0,299900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Black+Decker,158032790,Plancha de Vapor BLACK+DECKER Set&Style Cerámica 1200W IR2023-1GDLA,1200.0,Planchado / Vapor,209900.0,149900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Dyson,158033125,Aspiradora Dyson V8 Inalámbrica 115AW 2 Modos Cabezal Motorbar Herramienta Tornillo Pelo Filtración 99.99% 40 min,1.0,Aspiradora,2619900.0,2619900.0
-2026-12-31,Falabella,Marketplace (3P),Homecenter,Shark,158033137,Aspiradora PowerPro Flex Pet Plus Inalámbrica HiperVelocidad MultiFLEX FloorDetect HEPA 99.97% 50 min FurFins LED,1.0,Aspiradora,2269900.0,2269900.0
-2026-12-31,Falabella,Marketplace (3P),Hometec Store,Home Elements,158099580,Plancha a Vapor Azul 250531,1.0,Planchado / Vapor,139900.0,139900.0
-2026-12-31,Falabella,Marketplace (3P),Jesucristo Electro,Sankey,158196883,Plancha a Vapor Verde 1200W PV‑107,1200.0,Planchado / Vapor,299900.0,119900.0
-2026-12-31,Falabella,Marketplace (3P),Jesucristo Electro,Sankey,158204113,Plancha a Vapor Evapora 1200W – Suela Cerámica PV-110M,1200.0,Planchado / Vapor,299900.0,129900.0
-2026-12-31,Falabella,Marketplace (3P),Jesucristo Electro,Sankey,158219022,Plancha a Vapor Azul 1200W PV-112B – Suela Cerámica,1200.0,Planchado / Vapor,299900.0,119900.0
-2026-12-31,Falabella,Marketplace (3P),Maquitodo Sas,Elite,158223689,"Aspiradora Sopladora Seco/humedo 9,5 Lts Vc2525p",1.0,Aspiradora,289900.0,249900.0
-2026-12-31,Falabella,Marketplace (3P),Macrocell,Xiaomi,158296964,Robot Aspirador Vacuum H50 Pro Blanco,1.0,Robot Aspirador,2899000.0,2099000.0
-2026-12-31,Falabella,Marketplace (3P),Commagicsas,Ninja,158348073,Aspiradora de mano SHARK inalámbrica CH951 UltraCyclone™ Pet Pro+ Negra,1.0,Aspiradora,399900.0,399900.0
-2026-12-31,Falabella,Marketplace (3P),Aquishopco,Oster,158559967,"Plancha De Vapor Ligera Oster, Antiadherente, Gcstbs3803",1.0,Planchado / Vapor,169900.0,94900.0
-2026-12-31,Falabella,Marketplace (3P),Aquishop,Oster,158560136,"Plancha De Vapor Ligera Oster, Antiadherente, Gcstbs3803",1.0,Planchado / Vapor,159900.0,89900.0
-2026-12-31,Falabella,Marketplace (3P),Ecommerce Elite Sas,Elite,158696672,Aspiradora de Mano 3 en 1 Recargable Multiusos,1.0,Aspiradora,75000.0,55000.0
-2026-12-31,Falabella,Marketplace (3P),Continente Sas,Hamilton Beach,158873428,Plancha a Vapor Duramic 14110 Suela de Cerámica Rosada,1.0,Planchado / Vapor,99900.0,99900.0
-2026-12-31,Falabella,Marketplace (3P),Magic Hogar,American Generics,158877960,PLANCHA A VAPOR PORTATIL,1.0,Planchado / Vapor,90900.0,69900.0
-2026-12-31,Falabella,Marketplace (3P),Tienda Oficial Dreame,Dreame,159454783,"Aspiradora Robot D20 Air Plus con 20.000 Pa de Succión, Base de Vaciado Automático",1.0,Robot Aspirador,2099900.0,1499900.0
-2026-12-31,Falabella,Marketplace (3P),Jrp Distribuciones,Electrolux,159517554,Aspiradora Vertical Pte10 3 En 1,1.0,Aspiradora,300000.0,300000.0
-2026-12-31,Falabella,Marketplace (3P),Jrp Distribuciones,Electrolux,159518153,"Aspiradora Sin Bolsa 1500W 1,8L Boquilla 2 en 1 Azul ABS05",1500.0,Aspiradora,350000.0,350000.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,160192655,Aspiradora Vertical Cable 1200W 2 en 1 Filtro HEPA y Tecnología ThermoControl Gris STK20,1200.0,Aspiradora,179900.0,99900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,160193014,Aspiradora Vertical Cable 1250W 2 en 1 Filtro HEPA y Tecnología ThermoControl Azul STK21,1250.0,Aspiradora,189900.0,119900.0
-2026-12-31,Falabella,Marketplace (3P),Electrolux Group,Electrolux,160193757,Aspiradora Vertical Cable 1800W 2 en 1 Filtro HEPA y boquilla Pet Gris STK26,1800.0,Aspiradora,355900.0,259900.0
-2026-12-31,Falabella,Marketplace (3P),Electrimotos,Fly,160254659,Plancha de Vapor PL-10 1800W,1800.0,Planchado / Vapor,81900.0,69400.0
-2026-12-31,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254668,Plancha a Vapor y Seco Ceramic Steam Jet,1.0,Planchado / Vapor,135900.0,107200.0
-2026-12-31,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254670,Plancha a Vapor con Antiadherente,1.0,Planchado / Vapor,106100.0,82000.0
-2026-12-31,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254672,Plancha a Vapor y Seco Antiadherente,1.0,Planchado / Vapor,145900.0,118200.0
-2026-12-31,Falabella,Marketplace (3P),Electrimotos,Home Elements,160254678,Plancha a Vapor Vertical y Accesorios,1.0,Planchado / Vapor,261400.0,221500.0
-2026-12-31,Falabella,Marketplace (3P),Tienda Oficial Dreame,Dreame,160322103,Aspiradora de Mano Inalámbrica E10 14.000 Pa,1.0,Aspiradora,799900.0,399900.0
-2026-12-31,Falabella,Marketplace (3P),Maquinas Dreamtex Sas,Silver Star,160662280,Plancha A Vapor Es-85af 1000w,1000.0,Planchado / Vapor,899000.0,709000.0
-2026-12-31,Falabella,Marketplace (3P),Triple Clean Sas,Sokany,161205559,Plancha A Vapor Portátil Sk-11046 Blanco,1.0,Planchado / Vapor,109000.0,99000.0
-2026-12-31,Falabella,Marketplace (3P),Tienda Oficial Dreame,Dreame,161239709,Combo Aspiradora Robot X50 Ultra Complete Succión 20.000 - Blanca mas Secador Glory Mix,1.0,Robot Aspirador,7999900.0,4999900.0
-2026-12-31,Falabella,Marketplace (3P),Comprando Ando,Xiaomi,161376770,Aspiradora Robot Robot Vacuum H50 Pro Base Autovaciado y Lavado de Mopas 15000Pa Blanca,1.0,Robot Aspirador,2859900.0,2199900.0
-2026-12-31,Falabella,Marketplace (3P),Ivofid,Black+Decker,161514375,Aspiradora de Mano Inalámbrica Dustbuster 8V HNVC215B10 Blanca,1.0,Aspiradora,289900.0,219900.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,161932672,Aspiradora Black Decker Power Pro Verde,1.0,Aspiradora,627600.0,627600.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Shark,161932680,Aspiradora Mano Inalámbrica Ch951 Pro Negra,1.0,Aspiradora,526300.0,526300.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Kalley,161932682,Aspiradora Magicduo 2 1 Negro,1.0,Aspiradora,215300.0,215300.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Electrolux,161932685,Aspiradora Inalámbrica Barredora Azul,1.0,Aspiradora,488200.0,488200.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Kalley,161932695,Aspiradora Ciclónica Azul,1.0,Aspiradora,341100.0,341100.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Kalley,161932696,Aspiradora Azul 1000W,1000.0,Aspiradora,356700.0,356700.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,161932701,Aspiradora Black Decker 1800 W Rojo,1800.0,Aspiradora,472800.0,472800.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Karcher,161932718,Aspiradora Vc1 Blanco,1.0,Aspiradora,658500.0,658500.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Kalley,161932746,Aspiradora Robótica Trapeadora 2 1 Negro,1.0,Aspiradora,767000.0,767000.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Kalley,161932759,Aspiradora Robótica 2 1 Negro,1.0,Aspiradora,990100.0,990100.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,161965779,Aspiradora Vehículo 12V Compacta,1.0,Aspiradora,255700.0,255700.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Simoniz,161965834,Aspiradora 12 V Nano Full Equipo,1.0,Aspiradora,184500.0,184500.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Karcher,161965838,Aspiradora Vertical 1000 Watts VCL2,1.0,Aspiradora,456900.0,456900.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Karcher,161965839,Aspiradora Vertical 2 En 1 1000 Watts Blanco,1.0,Aspiradora,275700.0,275700.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,161965863,"Aspiradora Inalambrica Dustbuster , HLWVA325J21-B3",1.0,Aspiradora,460000.0,460000.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Karcher,161965912,Aspiradora Sin Bolsa Vcl3 Cyclonic 1000w Blanco,1000.0,Aspiradora,542800.0,542800.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Stanley,161965950,Aspiradora 23l 12,1.0,Aspiradora,471300.0,471300.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Karcher,161965953,Aspiradora Seco Húmedo 15 Litros 1200 Watts WD1,1.0,Aspiradora,757000.0,757000.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Shark,161965972,Aspiradora Liviana Hv301 Gris,1.0,Aspiradora,757000.0,757000.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Shark,161966007,Aspiradora de Mano Inalámbrica Negro Ch951,1.0,Aspiradora,457000.0,457000.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Electrolux,161966033,Aspiradora Vertical Inalámbrica Ptec100 150 Watts,1.0,Aspiradora,685700.0,685700.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Electrolux,161966049,Aspiradora Gris 2200 Watts Eas41,1.0,Aspiradora,728500.0,728500.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Electrolux,161966091,Aspiradora PTE10 Cyclone Power Gris,1.0,Aspiradora,342800.0,342800.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,162030429,Plancha a Vapor Quartz Glide 1700 Watts IR2823-0NDLA,1.0,Planchado / Vapor,418400.0,418400.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,162030431,Plancha A Vapor TrueGlide 1200W Golpe De Vapor IRBD365,1200.0,Planchado / Vapor,163300.0,163300.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,T-Fal,162030433,Plancha a Vapor 110 V Ultragliss Plus Durilium Vino tinto,1.0,Planchado / Vapor,395000.0,395000.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Hamilton Beach,162030441,Plancha a Vapor Durathon Antiadherente 19701,1.0,Planchado / Vapor,198400.0,198400.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,162030444,Plancha a Vapor Cable Retráctil 1200 Watts ICR004B-LA,1.0,Planchado / Vapor,231600.0,231600.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Imusa,162030448,Plancha a Vapor Essential 1160 Watts,1.0,Planchado / Vapor,142900.0,142900.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Black+Decker,162030454,Plancha de Vapor 2 en 1 Vaporizadora Vertical HGS500-LA,1.0,Planchado / Vapor,360500.0,360500.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Hamilton Beach,162030491,Plancha de Vapor Con Suela Antiadherente Extra-glide,1.0,Planchado / Vapor,137300.0,137300.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Stanley,162055376,Aspiradora Portátil Mojado Seco 19 L,1.0,Aspiradora,372600.0,372600.0
-2026-12-31,Falabella,Marketplace (3P),Varento Market,Shop Vac,162055392,Aspiradora Sólidos Líquidos 37.9 L,1.0,Aspiradora,633900.0,633900.0
-2026-12-31,Falabella,Marketplace (3P),La Máxima,Oster,162082827,"Plancha de Vapor Pressxpress, con Suela de Cerámica con Partículas de Diamante, 1700 W de Potencia",1700.0,Planchado / Vapor,249900.0,249900.0
-2026-12-31,Falabella,Marketplace (3P),Tecnoventas Colombia,Dkasa,162276930,Plancha a Vapor Simplicity Practik para Ropa,1.0,Planchado / Vapor,150000.0,150000.0
-2026-12-31,Falabella,Directo (1P),Falabella,T-Fal,17680907,Plancha a Vapor Easy Steam Cerámica,1.0,Planchado / Vapor,146900.0,99000.0
-2026-12-31,Falabella,Directo (1P),Falabella,Oster,19808717,Plancha de vapor ligera GCSTBS3803 Verde Antiadherente,1.0,Planchado / Vapor,79900.0,74000.0
-2026-12-31,Falabella,Directo (1P),Falabella,T-Fal,20317697,Plancha a Vapor Easy Steam Antiadherente,1.0,Planchado / Vapor,117900.0,82900.0
-2026-12-31,Falabella,Directo (1P),Falabella,T-Fal,20318415,Plancha a vapor Express Steam Antiadherente,1.0,Planchado / Vapor,299900.0,159000.0
-2026-12-31,Falabella,Directo (1P),Falabella,T-Fal,27498539,Plancha a Vapor Ultragliss Plus 1800W Antiadherente,1800.0,Planchado / Vapor,329900.0,219900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Black+Decker,3371464,Plancha a Vapor Black & Decker Impact Azul,1.0,Planchado / Vapor,294900.0,294900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Black+Decker,3607131,"Aspiradora con Filtro HEPA, y Bolsa de Tela Lavable, VCBD603",1.0,Aspiradora,409900.0,293900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Black+Decker,3607132,Plancha a Vapor Black and Decker Titanio Rosada,1.0,Planchado / Vapor,279900.0,239900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Black+Decker,3867149,Aspiradora Power Pro con Succión Continua y Filtro Lavable de 2.5 Litros VCBD8530,1.0,Aspiradora,469900.0,398900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Dyson,68083033,"Aspiradora inalámbrica V15 Detect Amarillo/Níquel 230W, aspiradora sin cable con luz que revela polvo microscópico, aspiradora inteligente",230.0,Aspiradora,4489900.0,4489900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Shark,72928637,Aspiradora Vertical Rocket Pet Liviana Multifuncional HV301,1.0,Aspiradora,799900.0,499900.0
-2026-12-31,Falabella,Directo (1P),Falabella,T-Fal,72954420,Plancha De Vapor Essential Azul con Suela Antiadherente,1.0,Planchado / Vapor,102900.0,69000.0
-2026-12-31,Falabella,Directo (1P),Falabella,Xiaomi,73052549,Aspiradora Robot Vacuum S20,1.0,Robot Aspirador,1299900.0,999900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Xiaomi,73174024,Aspiradora robot Robot Vacuum E5 Bl,1.0,Robot Aspirador,599900.0,529900.0
-2026-12-31,Falabella,Directo (1P),Falabella,T-Fal,73434283,"Aspiradora Trapeadora X-Clean 4 Inalámbrica, función 2 en 1 para suelos duros",1.0,Aspiradora,1999900.0,1699000.0
-2026-12-31,Falabella,Directo (1P),Falabella,Xiaomi,73532377,Aspiradora robot Robot Vacuum S40Pro US,1.0,Robot Aspirador,1999900.0,1599900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Oster,73542380,"Vapor uso horizontal Plancha de Vapor, AeroGlide Max S7800 Antiadherente",1.0,Planchado / Vapor,199900.0,189000.0
-2026-12-31,Falabella,Directo (1P),Falabella,Shark,73596231,Aspiradora De Mano Inalámbrica Ultracyclone Pet Pro+ Ch951,1.0,Aspiradora,399900.0,289900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Xiaomi,73610541,Aspiradora robots Vacuum H40 US,1.0,Robot Aspirador,1799900.0,1499900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Dreame,73637399,Aspiradora de vapor 2en1 N20,1.0,Aspiradora,1499900.0,899900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Dreame,73637401,Aspiradora E10 Car Vacumm,1.0,Aspiradora,799900.0,329900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Dreame,73637404,Robot Aspirador X50 Ultra Complete,1.0,Robot Aspirador,7999900.0,4699900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Dreame,73637406,Aspiradora humedo/seco H60 GT,1.0,Aspiradora,2999900.0,1199900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Dreame,73785326,Robot Aspirador X50 Ultra Complete,1.0,Robot Aspirador,7999900.0,4699900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Wurden,881569540,Plancha a vapor inalámbrica | Suela de Cerámica | 2200 W | Antiadherente,2200.0,Planchado / Vapor,149900.0,109900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Recco,881653701,Plancha a Vapor Azul,1.0,Planchado / Vapor,119900.0,49900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Wurden,883335299,"Aspiradora vertical inalámbrica 2 en 1, tecnología Self-stand.",1.0,Aspiradora,599900.0,299900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Recco,883335303,"Aspiradora de arrastre de 2Lts de capacidad, bolsa de tela re-utilizable y 4.2 mts de cable.",1.0,Aspiradora,229900.0,109900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Wurden,883349956,Aspiradora de Arrastre WVC-STARKEN3200 3Lt,1.0,Aspiradora,349900.0,229900.0
-2026-12-31,Falabella,Directo (1P),Falabella,Wurden,883403550,"Aspiradora de arrastre Wurden, ciclónica sin bolsa de fácil limpieza, 5 mts de cable.",1.0,Aspiradora,399900.0,99900.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dirt Devil,100005446,Aspiradora Simpli-Stik,1.0,Aspiradora,278990.0,269990.0
+2026-12-31,Exito,Marketplace (3P),ultra en linea,Pretul,100015712,"Aspiradora Para Auto 12 V, Pretul",1.0,Aspiradora,106700.0,88799.0
+2026-12-31,Exito,Marketplace (3P),nuvi tecno,Tobi Traveller,100022292,Plancha A Vapor Tobi Traveler Viajera Portátil Vertical,1.0,Planchado / Vapor,71900.0,46410.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Hamilton Beach,100029682,Plancha De Vapor Hamilton Beach 1500 W Ref. 11550,1500.0,Planchado / Vapor,1299900.0,689900.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Hamilton Beach,100064284,Plancha Vertical Vaporizador Ropa Hamilton Beach,1.0,Planchado / Vapor,1494900.0,649900.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hamilton Beach,100096572,Plancha de Vapor Durathon Hamilton Beach con Cable,1.0,Planchado / Vapor,367550.0,319550.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Hamilton Beach,100116567,Plancha de Vapor Vertical Hamilton Beach 11550,1.0,Planchado / Vapor,1299900.0,619900.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hamilton Beach,100130197,Plancha A Vapor Durathon 19800 Azul,1.0,Planchado / Vapor,340550.0,295550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hamilton Beach,100130199,Hamilton Beach Plancha De Vapor Con Cable Retráctil,1.0,Planchado / Vapor,249550.0,216550.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Hamilton Beach,100149120,Plancha A Vapor Hamilton Beach Ref 14210r Negro,1.0,Planchado / Vapor,919800.0,919800.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Black & Decker,100152483,Plancha A Vapor Black And Decker Ir1922,1.0,Planchado / Vapor,372980.0,372980.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Hamilton Beach,100157219,Plancha Vaporizador 2 En 1 Hamilton Beach 14525 - Negro,1.0,Planchado / Vapor,987500.0,987500.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hamilton Beach,100161355,Plancha de Vapor 2 en 1 Hamilton Beach 14525 con vapor,1.0,Planchado / Vapor,277550.0,240550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,American Generics,100399198,Purificador de aire LEVOIT,1.0,Calidad de Aire,617990.0,599990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,American Generics,100449039,Aspiradora Shark WANDVAC NV803,1.0,Aspiradora,534990.0,518990.0
+2026-12-31,Exito,Marketplace (3P),kalley,Kalley,100724580,Aspiradora Ciclónica Kalley K Vcc12,1.0,Aspiradora,349900.0,199900.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Homedics,100892414,Purificador De Aire Homedics  Ap-Dt10wt De Escritorio Total Clean,1.0,Calidad de Aire,630990.0,611990.0
+2026-12-31,Exito,Marketplace (3P),innovation zone1,Ckeyin,101017578,500 Ml Humidificador De Aroma De Aire Purificador De Niebla,1.0,Calidad de Aire,240000.0,109937.0
+2026-12-31,Exito,Marketplace (3P),innovation zone1,Renahouse,101093447,Plancha A Vapor Para Ropa Portatil Vertical Plegable Steamer Renahouse,1.0,Planchado / Vapor,209999.0,129687.0
+2026-12-31,Exito,Marketplace (3P),Electrolux Group,Electrolux,101151017,Aspiradora Tanque Electrolux 1800W Roja EAS31,1800.0,Aspiradora,669900.0,459900.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Black+Decker,101156574,Aspiradora De Mano Black+Decker Dustbuster,1.0,Aspiradora,410990.0,398990.0
+2026-12-31,Exito,Marketplace (3P),innovation zone1,Renahouse,101521533,Plancha A Vapor Renahouse Rh 71 Vertical Portátil,1.0,Planchado / Vapor,199999.0,117894.0
+2026-12-31,Exito,Marketplace (3P),mundotex,Forza Tech,101642429,"Aspiradora Para Vehículo 4 En 1: Compresor Aire, Lintera, Medidor Presión Y Aspiradora Seco/Húmedo!!!",1.0,Aspiradora,152677.0,66777.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Pure Clean,101662556,Piezas De Repuesto Para Aspiradora Robot De Gran Capacidad,1.0,Robot Aspirador,144990.0,139990.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Conair,101750323,Plancha Vaporizador Vertical De Ropa Conair Cuida Tu Ropa,1.0,Planchado / Vapor,1799900.0,649900.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Medify Air,101795198,Purificador De Aire Con Filtro Hepa Negro Con Cable Medify,1.0,Calidad de Aire,676990.0,656990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dorisilk,101881873,Dorisilk Plancha De Vapor Para El Cabello,1.0,Planchado / Vapor,295990.0,286990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Starument,101885516,Aspiradora Inalámbrica Con Batería Starument,1.0,Aspiradora,380990.0,368990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Iimii,101918018,Mini Plancha De Vapor Suela Antiadherente Y Diseño Compacto Iimii,1.0,Planchado / Vapor,201990.0,195990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Movtip,101943964,Mini Purificador De Aire Portable 500Ml Movtip Gris,1.0,Calidad de Aire,150990.0,145990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Chi,101944684,Plancha De Vapor Chi Cerámica Infundida 1700 Vatios Cable Retráctil Apagado Automático,1.0,Planchado / Vapor,495990.0,480990.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Wurden,101993283,Aspiradora De Arrastre Wurden Wvc Probat1400,1.0,Aspiradora,999900.0,399900.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Recco,102005072,Aspiradora De Arrastre Recco Rasp W017,1.0,Aspiradora,599900.0,219900.0
+2026-12-31,Exito,Marketplace (3P),variedades rausang,Kalley,102009487,Plancha Vaporizador Vertical Kalley K Mpv1500a 1500W Cabezal Con Cepillo,1500.0,Planchado / Vapor,166900.0,115900.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Levoit,102043187,Levoit Purificador De Aire Para El Hogar Filtro Hepa,1.0,Calidad de Aire,395990.0,383990.0
+2026-12-31,Exito,Marketplace (3P),ts online,Oster,102057701,Plancha De Vapor Ligera Oster® Gcstbs3801,1.0,Planchado / Vapor,150900.0,58800.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Crane,102089942,Purificador De Aire Crane,1.0,Calidad de Aire,978990.0,949990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Crane,102089949,Purificador De Aire De Grúa Con Filtro Crane,1.0,Calidad de Aire,336990.0,326990.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Nou Home,102114420,Plancha Vertical Vaporizadora Nuo Home,1.0,Planchado / Vapor,999900.0,389900.0
+2026-12-31,Exito,Marketplace (3P),mundotex,Brookstone,102218905,Aspiradora Para Carro Brookstone 12V Turbina,1.0,Aspiradora,251793.0,165893.0
+2026-12-31,Exito,Marketplace (3P),mundotex,Vacuum Cleaner,102231053,Aspiradora Carro,1.0,Aspiradora,171358.0,85458.0
+2026-12-31,Exito,Marketplace (3P),realtex,Chi,102291036,Plancha De Vapor Profesional Chi 13104,1.0,Planchado / Vapor,500000.0,399000.0
+2026-12-31,Exito,Marketplace (3P),realtex,Chi,102291045,Plancha De Vapor 2 En 1 Chi 13108,1.0,Planchado / Vapor,616680.0,513900.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Oster,102336207,Plancha A Vapor Oster Antiadherente Gcstbs5001 Niebla Azul,1.0,Planchado / Vapor,358900.0,79900.0
+2026-12-31,Exito,Marketplace (3P),jesucristo electro,Nou Home,102381777,Plancha Vertical A Vapor Profesional Nuo Home,1.0,Planchado / Vapor,1399900.0,649900.0
+2026-12-31,Exito,Marketplace (3P),dale clic shop,Corona Landers,102388861,Plancha A Vapor Corono L95550,1.0,Planchado / Vapor,106400.0,63900.0
+2026-12-31,Exito,Marketplace (3P),dale clic shop,Oster,102430448,Plancha De Vapor Ligera Oster® Gcstbs3803 Verde,1.0,Planchado / Vapor,113200.0,68900.0
+2026-12-31,Exito,Marketplace (3P),tienda cucarachitos,Qcarachitos,102570507,Aspiradora Portátil De Mano 2 En 1,1.0,Aspiradora,199900.0,149900.0
+2026-12-31,Exito,Marketplace (3P),global ventas,Magnux,102788368,Aspiradora Portátil Hogar Y Automóvil Recargable,1.0,Aspiradora,299900.0,89900.0
+2026-12-31,Exito,Marketplace (3P),marcopolo tools,Black&White,102823508,Aspiradora Extensible Manual Inalambrica Recargable 03L 18V 185W,185.0,Aspiradora,499900.0,299900.0
+2026-12-31,Exito,Marketplace (3P),marcopolo tools,Black&White,102823533,Aspiradora Inalambrica Recargable 6L 18V 200W,200.0,Aspiradora,699900.0,349900.0
+2026-12-31,Exito,Marketplace (3P),nuvi tecno,Tobi,102850453,Plancha Vertical A Vapor Portatil Viajera,1.0,Planchado / Vapor,120004.0,48290.0
+2026-12-31,Exito,Marketplace (3P),kalley,Kalley,103260698,Aspiradora Trapeadora Robótica Kalley K Marb Negro,1.0,Aspiradora,659900.0,454900.0
+2026-12-31,Exito,Marketplace (3P),all original import,Clevast,103262194,Deshumidificador Eléctrico Absorbente De Humedad Portátil Silencioso Hogar Oficina,1.0,Calidad de Aire,600000.0,299990.0
+2026-12-31,Exito,Marketplace (3P),ultra en linea,Surtek,103270089,Surtek Aspiradora 2.5 Gal 2Hp,1.0,Aspiradora,480500.0,389397.0
+2026-12-31,Exito,Marketplace (3P),ultra en linea,Surtek,103270195,Surtek Aspiradora 6 Gal 4Hp,1.0,Aspiradora,709800.0,575297.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Sokany,103454735,Plancha A Vapor De Ropa Sokany,1.0,Planchado / Vapor,419860.0,419860.0
+2026-12-31,Exito,Marketplace (3P),la minima,Black & Decker,103462933,Plancha A Vapor Azul Ir1851 Black And Decker 09996,1.0,Planchado / Vapor,387600.0,387600.0
+2026-12-31,Exito,Marketplace (3P),qp technology,Domoticol,103508582,Purificador De Aire Domoticol Ip50pro,1.0,Calidad de Aire,1499900.0,899900.0
+2026-12-31,Exito,Marketplace (3P),qp technology,Domoticol,103508586,Purificador De Aire Domoticol Ip20pro,1.0,Calidad de Aire,699900.0,399900.0
+2026-12-31,Exito,Marketplace (3P),qp technology,Domoticol,103508612,Purificador De Aire Domoticol Ip20,1.0,Calidad de Aire,599900.0,349900.0
+2026-12-31,Exito,Marketplace (3P),qp technology,Domoticol,103524286,Aspiradora Inteligente Domoticol Robotina,1.0,Robot Aspirador,1499900.0,749900.0
+2026-12-31,Exito,Marketplace (3P),jkassem marketplace,Dym,103597773,Sopladora Aspiradora Electrica 6 Velocidades Variable 620 Wt,1.0,Aspiradora,342936.0,299000.0
+2026-12-31,Exito,Marketplace (3P),jkassem marketplace,Ferton,103598499,Aspiradora Sopladora Computacion Mantenimiento,1.0,Aspiradora,249282.0,207735.0
+2026-12-31,Exito,Marketplace (3P),merkealo,Merkealo,103665119,Robot Aspiradora Negro,1.0,Robot Aspirador,499900.0,399900.0
+2026-12-31,Exito,Marketplace (3P),compra online,Xiaomi,103681725,Aspiradora Xiaomi Mi Robot Vacuum S20 Negro,1.0,Robot Aspirador,2699900.0,619900.0
+2026-12-31,Exito,Marketplace (3P),river technology,Xiaomi,103689394,Xiaomi Robot Vacuum S20+ Aspiradora Trapeadora Inteligente,1.0,Robot Aspirador,1989900.0,1189900.0
+2026-12-31,Exito,Marketplace (3P),idmc,Eureka,103691043,Aspiradora Trapeadora Robot Inteligente Ner450 Eureka App,1.0,Robot Aspirador,1899990.0,1129990.0
+2026-12-31,Exito,Marketplace (3P),master bro,Emtop,103745993,"Aspiradora/Sopladora Acero 1400W (30L), Emtop",1400.0,Aspiradora,942900.0,504900.0
+2026-12-31,Exito,Marketplace (3P),refashionclothescol,Goveelife,103748280,Purificador De Aire Inteligente Smart Para El Hogar Filtro Hepa Con Alexa H7126,1.0,Calidad de Aire,399500.0,283897.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dirt Devil,103974351,Aspiradora De Mano Dirt Devil Escorpion Quick Flip,1.0,Aspiradora,332990.0,322990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dirt Devil,103974352,Aspiradora De Mano Dirt Devil Quickflip Bd30225,1.0,Aspiradora,421990.0,408990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Hoover,103974394,Aspiradora De Mano Inalámbrica Hoover Dust Chaser Bh57010,1.0,Aspiradora,284990.0,275990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Metrovac,103974409,Aspiradora De Mano Metrovac 70 Cfmespumaespuma75 Db,1.0,Aspiradora,1555550.0,1352550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Koolatron,103974419,Aspiradora De Mano Para Carro De 12V,1.0,Aspiradora,428550.0,372550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104055922,Aspiradora Inalámbrica Shark Clean & Empty Bu3521 Con Base De Autovaciado Blanca,1.0,Aspiradora,2611550.0,2270550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104055927,"Aspiradora De Mano Aeroslim Bissell, Color Titanio",1.0,Aspiradora,373550.0,324550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Black+Decker,104055942,Aspiradora De Mano Inalámbrica Black+Decker Hlva320j26 Color,1.0,Aspiradora,693550.0,602550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Metropolitan Vacuum,104055944,Aspiradora De Mano Evolution Metropolitan,1.0,Aspiradora,809990.0,785990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Black & Decker,104055949,Aspiradora De Mano Dustbuster Black & Decker Inhalambrico,1.0,Aspiradora,330990.0,320990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Black+Decker,104055952,Aspiradora De Mano Black+Decker Dustbuster Hhvi325jr22 Color,1.0,Aspiradora,529990.0,513990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Black+Decker,104055954,Aspiradora De Mano Black+Decker Classic Modelo,1.0,Aspiradora,373550.0,324550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104055976,"Aspiradora Vertical Shark Navigator Sin Bolsa, Color Azul",1.0,Aspiradora,1136550.0,987550.0
+2026-12-31,Exito,Marketplace (3P),variedades rausang,Home Elements,104140666,Plancha A Vapor Y Seco Antiadherente Home Elements,1.0,Planchado / Vapor,105900.0,92900.0
+2026-12-31,Exito,Marketplace (3P),ultra en linea,Toolcraft,104168425,Sopladora Aspiradora Trituradora Eléctrica 1440 W Toolcraft,1440.0,Aspiradora,338600.0,264974.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dyson,104221599,Aspiradora Robot Dyson 360 Vis Nav,1.0,Robot Aspirador,2169990.0,2105990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Shark,104221609,Aspiradora Portátil Shark De 1 Galón Para Húmedo/Seco,1.0,Aspiradora,807990.0,783990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dyson,104232047,Aspiradora Inalámbrica Dyson V15s Detect Submarine,1.0,Aspiradora,5605990.0,5441990.0
+2026-12-31,Exito,Marketplace (3P),megashop tv,Energy Plus,104322630,Aspiradora Sopladora Portátil Para Carro Y Teclado Recargable,1.0,Aspiradora,259900.0,149900.0
+2026-12-31,Exito,Marketplace (3P),nuvi tecno,Styler,104470373,Plancha A Vapor Keratina Y Argán Profesional 450F°,1.0,Planchado / Vapor,250000.0,132360.0
+2026-12-31,Exito,Marketplace (3P),evolutech tbh,Energy Plus,104532722,Plancha A Vapor Vertical Portátil 1155W Elimina Arrugas Ropa,1155.0,Planchado / Vapor,86471.0,86470.0
+2026-12-31,Exito,Marketplace (3P),yaxa,iRobot,104541007,Aspiradora Robótica Irobot Roomba Plus 405 Negro,1.0,Robot Aspirador,4294990.0,4168990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bobsweep,104541008,Aspiradora Robótica Bobsweep Ultravision,1.0,Aspiradora,2015550.0,1752550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104541014,Aspiradora Inalámbrica Crosswave Hydrosteam Titanio Con,1.0,Aspiradora,3230550.0,2808550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Ecovacs,104541016,Aspiradora Robótica Ecovacs Deebot X2 Omni Negro,1.0,Aspiradora,8294990.0,8052990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,iRobot,104541024,Aspiradora Robot Irobot Roomba Negra,1.0,Robot Aspirador,1804990.0,1751990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Shark,104541028,Aspiradora Robótica Shark Matrix Negra,1.0,Aspiradora,4019990.0,3901990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Roborock,104541031,Aspiradora Roborock Qr 798 10000Pa Blanco,1.0,Aspiradora,4680550.0,4069550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Roborock,104541032,Aspiradora Roborock S8 Maxv Blanco,1.0,Aspiradora,16411550.0,14270550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Roborock,104541035,Aspiradora Robótica Roborock Blanco,1.0,Aspiradora,2486550.0,2161550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Shark,104541043,Aspiradora Cableada Shark Powerdetect,1.0,Aspiradora,1721990.0,1670990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104541046,Aspiradora Bissell Crosswave Omnifind Negro,1.0,Aspiradora,2152550.0,1871550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Irobot,104541048,Aspiradora Robot Irobot Negra,1.0,Robot Aspirador,5757990.0,5589990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Ecovacs,104541050,Aspiradora Robótica Ecovacs Negro,1.0,Aspiradora,9140990.0,8873990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Stanley,104541051,Aspiradora Stanley 10 Gal Portátil Negro,1.0,Aspiradora,992550.0,862550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Ecovacs,104541053,Aspiradora Robótica Ecovacs X8 Pro Omni Negro,1.0,Aspiradora,5139990.0,4989990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bobsweep,104541056,Aspiradora Robótica Bobsweep Ultravision,1.0,Aspiradora,10086550.0,8770550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Ecovacs,104541064,Aspiradora Robótica Ecovacs T50 Omni Negro,1.0,Aspiradora,2374990.0,2304990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bobsweep,104541066,Aspiradora Robótica Bobsweep Ultravision,1.0,Aspiradora,5387550.0,4684550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,iRobot,104541067,Aspiradora Irobot Roomba 105 Negro,1.0,Robot Aspirador,2572550.0,2236550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Stanley,104541071,Aspiradora Stanley De 5 Galones Para Húmedo / Seco De,1.0,Aspiradora,388990.0,376990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,iRobot,104541072,Aspiradora Robótica Irobot Roomba,1.0,Robot Aspirador,1878990.0,1823990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Eufy,104541077,Aspiradora Eufy X10 Pro Omni Blanca,1.0,Aspiradora,6402990.0,6215990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dyson,104544637,Aspiradora Inalámbrica Dyson V8 6 Con Accesorios,1.0,Aspiradora,2794990.0,2712990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dyson,104544645,Aspiradora Inalámbrica Dyson V11 Plus,1.0,Aspiradora,3647990.0,3540990.0
+2026-12-31,Exito,Marketplace (3P),comercial la cabrera,Sparco,104547228,Aspiradora Y Sopladora Inalámbrica Escobillas Sparco Spv1309,1.0,Aspiradora,249000.0,182900.0
+2026-12-31,Exito,Marketplace (3P),evolutech tbh,Clear,104557680,Aspiradora De Mano Antiácaros Inalámbrica Limpieza Uv Recargable,1.0,Aspiradora,89000.0,88999.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Steamfast,104598110,Aspiradora A Vapor Steamfast Blanca,1.0,Aspiradora,1020990.0,990990.0
+2026-12-31,Exito,Marketplace (3P),atrial,Truper,104683410,"Aspiradora Para Auto, 20V, 1 Batería 2Ah, Max",1.0,Aspiradora,544747.0,453956.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Performance Tool,104741550,Aspiradora Portátil W50012 12V Con Accesorios,1.0,Aspiradora,423550.0,367550.0
+2026-12-31,Exito,Marketplace (3P),dmc distribuidora,Xiaomi,104741553,Aspiradora Robot Xiaomi S40c Blanca,1.0,Robot Aspirador,1099900.0,629900.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Dirt Devil,104741583,Aspiradora Vertical Dirt Devil Multi Superficie Sin Bolsa,1.0,Aspiradora,808550.0,702550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Supersonic,104742070,Aspiradora Portátil Supersonic Sc 810Hv 7.4 V,1.0,Aspiradora,226990.0,219990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Stalwart,104742071,Aspiradora Portátil Stalwart Car Vacuum 12 V,1.0,Aspiradora,321550.0,279550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Dirt Devil,104742078,Aspiradora Portátil Dirt Devil 4V Express Bd30008,1.0,Aspiradora,363550.0,315550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104742088,Aspiradora Vertical Inalámbrica Bissell Powerlifter Ion Pet,1.0,Aspiradora,855550.0,743550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Bissell,104742091,Aspiradora Vertical Bissell Featherweight Powerbrush 2773A,1.0,Aspiradora,400990.0,388990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Tineco,104742098,Aspiradora Vertical Inalámbrica Tineco Pwrhero 11 Zt,1.0,Aspiradora,1455550.0,1265550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Tineco,104742104,Aspiradora Inalámbrica D E11'' Por Tineco,1.0,Aspiradora,1149550.0,999550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Dirt Devil,104742108,Aspiradora Vertical Inalámbrica Dirt Devil Bd57010v,1.0,Aspiradora,1102550.0,958550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Stalwart,104742120,Aspiradora De Taller Stalwart 5.5 Gal,1.0,Aspiradora,601990.0,583990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742123,Aspiradora Vertical Inalámbrica Shark Powerdetect Ip1250,1.0,Aspiradora,3180550.0,2765550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742124,Aspiradora Vertical Inalámbrica Shark Clean & Empty Bu3120,1.0,Aspiradora,2608550.0,2267550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742127,Aspiradora Vertical Inalámbrica Shark Pet Pro Iz240,1.0,Aspiradora,1569550.0,1364550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104742130,Aspiradora Vertical Bissell Crosswave Hard Floor Expert,1.0,Aspiradora,1369550.0,1190550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742131,Aspiradora Vertical Con Cable Shark Ultralight Pet Pro,1.0,Aspiradora,1497550.0,1301550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742134,Aspiradora Vertical Con Cable Shark Stratos Ultralight,1.0,Aspiradora,2334550.0,2029550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742136,Aspiradora Vertical Inalámbrica Shark Pro Wz531h,1.0,Aspiradora,3186550.0,2770550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Tineco,104742141,Aspiradora Portátil Tineco Go Spot Para Alfombras Y,1.0,Aspiradora,478550.0,415550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104742145,Aspiradora Vertical Bissell Crosswave Hard Floor Expert,1.0,Aspiradora,1259550.0,1094550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742150,Aspiradora Shark Hydrovac Messmaster Portátil Con Cable Vs100,1.0,Aspiradora,902550.0,784550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hoover,104742151,Aspiradora Hoover Cleanslate Xl De Limpieza Profunda,1.0,Aspiradora,1053550.0,915550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Eureka,104742166,Aspiradora Vertical Power Speed Eureka Neu185,1.0,Aspiradora,725550.0,630550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104742170,Aspiradora Multiusos Bissell Crosswave Hydrosteam Plus 3513,1.0,Aspiradora,2880550.0,2504550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hoover,104742174,Aspiradora Fregadora Compacta Hoover Powerdash Pet Para,1.0,Aspiradora,929550.0,807550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742179,Aspiradora Robot Shark Matrix Rv2303 Con Estación De,1.0,Robot Aspirador,2211550.0,1922550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104742180,Aspiradora Multiusos Bissell Crosswave Hydrosteam Plus 3513,1.0,Aspiradora,2753550.0,2393550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,104742189,Aspiradora Vertical Sin Bolsa Bissell Powerlifter Pet Rewind,1.0,Aspiradora,1455550.0,1265550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742196,Aspiradora Vertical Shark Navigator Swivel Pro Nv150,1.0,Aspiradora,1323550.0,1150550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hoover,104742200,Aspiradora Vertical Hoover Powerscrub Xl Fh68010,1.0,Aspiradora,1400550.0,1217550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742201,Aspiradora Vertical Con Cepillo Autolimpiante Az2000 Shark Vertex,1.0,Aspiradora,3469550.0,3016550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742202,Aspiradora Lift Away De Vacío Vertical Nv380 Por Shark,1.0,Aspiradora,1458550.0,1267550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104742217,Aspiradora Vertical Shark Rotator Nv752,1.0,Aspiradora,2641550.0,2296550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Ionvac,104746023,"Aspiradora Portátil Ionvac Tzumi, 7441",1.0,Aspiradora,265550.0,230550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Richpower,104746041,Aspiradora De Cenizas Powersmith Pavc101,1.0,Aspiradora,739990.0,717990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Pocket Vac,104746073,Aspiradora Portátil Pocket Vac Recargable Con Funda De,1.0,Aspiradora,189550.0,164550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Pen Gear,104754262,Aspiradora Portátil Pg Compact Desk Vacuum,1.0,Aspiradora,244550.0,212550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Black+Decker,104754765,Aspiradora Vertical Inalámbrica Black Decker Powerseries Extreme,1.0,Aspiradora,1319990.0,1280990.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Black+Decker,104754774,Aspiradora Portátil Black+Decker Dustbuster 7.2 V,1.0,Aspiradora,450550.0,391550.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Unitec,104766852,"Aspiradora De Vacío De Aire, Rojo, Quick Spiff",1.0,Aspiradora,475990.0,461990.0
+2026-12-31,Exito,Marketplace (3P),3 tiendas,Tecnohogarjs,104785191,Aspiradora Inalámbrica Vertical Aspirador Recargable Potente Negro,1.0,Aspiradora,87298.0,87298.0
+2026-12-31,Exito,Marketplace (3P),kalley,Kalley,104802952,Aspiradora 3 En 1 Wet & Dry Kalley,1.0,Aspiradora,469900.0,299900.0
+2026-12-31,Exito,Marketplace (3P),electrotecno,Goveelife,104852099,Mini Purificador De Aire Inteligente Goveelife Para Dormitor Blanco,1.0,Calidad de Aire,343900.0,279900.0
+2026-12-31,Exito,Marketplace (3P),innovation zone1,Clean,104872781,Robot Aspiradora Barrido Trapeador No Generico,1.0,Robot Aspirador,99999.0,58935.0
+2026-12-31,Exito,Marketplace (3P),repares,Ingco,104875893,Aspiradora Inalmabrica 20V 0.5Lt Ingco Cvli201261,1.0,Aspiradora,138442.0,124597.0
+2026-12-31,Exito,Marketplace (3P),repares,Ingco,104875939,Aspiradora Hogar 110V 1400W Ingco Uvc14301,1400.0,Aspiradora,602344.0,542109.0
+2026-12-31,Exito,Marketplace (3P),compra online,Xiaomi,104892114,Aspiradora Xiaomi Robot Vacuum S40pro Us,1.0,Robot Aspirador,1799900.0,1149900.0
+2026-12-31,Exito,Marketplace (3P),variedades rausang,Home Elements,104893654,Plancha A Vapor Con Base Tipo Cobre,1.0,Planchado / Vapor,122900.0,112900.0
+2026-12-31,Exito,Marketplace (3P),variedades rausang,Home Elements,104893659,Plancha A Vapor Y Seco,1.0,Planchado / Vapor,83900.0,73900.0
+2026-12-31,Exito,Marketplace (3P),innova store,Innova,104902392,Aspiradora Trapeadora Robot De Limpieza,1.0,Robot Aspirador,399990.0,379990.0
+2026-12-31,Exito,Marketplace (3P),idmc,K6,104916232,Aspiradora Inalámbrica Kx Portátil Recargable,1.0,Aspiradora,99990.0,67990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Eureka,104916647,"Aspiradora Eureka 2 En 1 Trapeadora Y Aspiradora 450W Multi S Superficies, Limpieza Eficiente Suelos Duros Y Alfombras",450.0,Aspiradora,1530990.0,1485990.0
+2026-12-31,Exito,Marketplace (3P),megashop tv,Energy Plus,104948271,Set X2 Aspiradora Auto Doble Batería Inalámbrica Portátil,1.0,Aspiradora,639800.0,287900.0
+2026-12-31,Exito,Marketplace (3P),megashop tv,Energy Plus,104948281,Aspiradora Auto Doble Batería Inalámbrica Portátil Potente,1.0,Aspiradora,319900.0,179900.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Panasonic,104956644,Plancha De Vapor Panasonic 1500 W Suela Cerámica Apagado Automático Ergonomía,1500.0,Planchado / Vapor,253990.0,245990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Singer,104956649,Plancha De Vapor Singer Acero Inoxidable 1800 W Vaporizador Vertical Apagado Automático,1800.0,Planchado / Vapor,471990.0,457990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Chi,104956650,Plancha De Vapor Chi Cerámica Impregnada De Lava 1700 Vatios Cable Xl 3.05 M Apagado Automático,1.0,Planchado / Vapor,430990.0,417990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Groupe Seb,104956651,Plancha De Vapor Groupe Seb Suela Acero Inoxidable 1850 Vatios Apagado Automático Cobre,1.0,Planchado / Vapor,828990.0,803990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Black+Decker,104956652,Plancha De Vapor Black+Decker Suela Acero Inoxidable Turquesa Control De Vapor Inteligente,1.0,Planchado / Vapor,276990.0,267990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Rowenta,104956663,Plancha De Vapor Rowenta Suela Acero Inoxidable 1775 Vatios 430 Orificios Microvapor,1.0,Planchado / Vapor,759990.0,736990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Black+Decker,104956665,Plancha De Vapor Black+Decker Suela Antiadherente Tecnología Smartsteam Color Verde,1.0,Planchado / Vapor,271990.0,263990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Reliable,104956667,Plancha De Vapor Reliable Ligera 1800W Diseño Ergonómico Mango De Corcho,1800.0,Planchado / Vapor,5647990.0,5482990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Rowenta,104956671,Plancha De Vapor Rowenta Acero Inoxidable 1725 Vatios 380 Agujeros Negro,1.0,Planchado / Vapor,420990.0,407990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Groupe Seb,104956674,Plancha De Vapor Groupe Seb Acero Inoxidable 1800 W 400 Microagujeros Pantalla Digital,1800.0,Planchado / Vapor,629990.0,610990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Groupe Seb,104956676,Plancha De Vapor Groupe Seb Portátil 1000 Vatios Suela Acero Inoxidable Ligera Para Viaje,1.0,Planchado / Vapor,388990.0,376990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Groupe Seb,104956678,Plancha De Vapor Groupe Seb Azul 1750 Vatios Suela Micro Steam 400 Hd,1.0,Planchado / Vapor,518990.0,502990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Utopia Home,104957193,Plancha De Vapor Utopia Home 1200W Suela Antiadherente Control De Vapor Ajustable Azul,1200.0,Planchado / Vapor,171990.0,166990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Wupyi,104957194,Plancha De Vapor Wupyi Industrial 110 V 300 W Suela Laminada 3 L,300.0,Planchado / Vapor,621990.0,602990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Pursteam,104957198,Plancha De Vapor Pursteam 1750 W Suela Cerámica Vapor Ajustable Anticalco Antigoteo,1750.0,Planchado / Vapor,430990.0,417990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Star Elite Inc,104957202,Plancha De Vapor Star Elite Inc Doble Voltaje Compacta Suela Antiadherente Bolsa De Viaje Blanco Turquesa,1.0,Planchado / Vapor,199990.0,193990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Star Elite Inc,104957207,Plancha De Vapor Star Elite Inc 1400 W Antiadherente Control Variable De Vapor Cable Retráctil 2.44 M,1400.0,Planchado / Vapor,286990.0,277990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Laurastar,104957208,Plancha De Vapor Laurastar 3 En 1 Portátil Rojo Purifica Y Elimina Ácaros 5 Minutos,1.0,Planchado / Vapor,6565990.0,6373990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Namco Mfg,104957209,Plancha De Vapor Namco Depósito Transparente Función Rápida Eliminación De Manchas,1.0,Planchado / Vapor,1055990.0,1024990.0
+2026-12-31,Exito,Marketplace (3P),super electro jyf online,Oster,104970170,Plancha A Vapor Oster 110V Verde,1.0,Planchado / Vapor,99900.0,58800.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,104999967,Aspiradora Robot Shark Navigator Rv2100ae Autovaciado,1.0,Robot Aspirador,2702550.0,2349550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,iRobot,104999974,Aspiradora Robot Irobot Roomba 1020 Combo Con Trapeador,1.0,Robot Aspirador,3233550.0,2811550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Inse,105004856,Aspiradora Inalámbrica Inse Batería Recargable De 2200 Mah,1.0,Aspiradora,656550.0,570550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Kanfuaq,105004857,Aspiradora Vertical Inalámbrica Kanfuaq 38000Pa 400W Verde,400.0,Aspiradora,622550.0,540550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Roboevo,105004863,Aspiradora Robot Roboevo G20 Con Trapeador Wifi Alexa,1.0,Robot Aspirador,672550.0,584550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Lazyswan,105004864,Aspiradora Vertical Lazyswan Recargable Autoportante Para Mascotas,1.0,Aspiradora,706550.0,613550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Lazyswan,105004867,Aspiradora Vertical Lazyswan Recargable Autoportante 50 Minutos Negra,1.0,Aspiradora,680550.0,591550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hosaud,105004880,Aspiradora Vertical Inalámbrica Hosaud 45000Pa 550W Azul,550.0,Aspiradora,700550.0,608550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Hosaud,105004889,Aspiradora Vertical Inalámbrica Hosaud 45Kpa Morada,1.0,Aspiradora,594550.0,516550.0
+2026-12-31,Exito,Marketplace (3P),america store,Dyson,105017134,Aspiradora Inalambrica Dyson V8 Absolute Plata/Níquel,1.0,Aspiradora,2829900.0,2122425.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Aeitto,105038672,Purificador De Aire Para Habitación Grande Hasta 2600 Pies² Con Filtro Lavable Y Pantalla,1.0,Calidad de Aire,980550.0,852550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Aeitto,105038675,Purificador De Aire Aeitto Hepa Para Habitación Grande Hasta 2400 Pies² Con Pantalla Pm2.5,1.0,Calidad de Aire,945550.0,821550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Aeitto,105038680,Purificador De Aire Aeitto Hap603 Para Habitación Grande Hasta 2400 Pies² Con Filtro,1.0,Calidad de Aire,925550.0,804550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Aeitto,105038686,Purificador De Aire Para Habitación Grande Hasta 1800 Pies² Con Monitor De Calidad De Aire,1.0,Calidad de Aire,650550.0,565550.0
+2026-12-31,Exito,Marketplace (3P),compra online,Xiaomi,105044056,Aspiradora Robot Xiaomi Vacuum H50 10000 Pa,1.0,Robot Aspirador,2199900.0,1419900.0
+2026-12-31,Exito,Marketplace (3P),megaccesorios,Sokany,105075831,Plancha A Vapor De Tela Portátil De Calentamiento Rápido De 30 Segundos,1.0,Planchado / Vapor,135600.0,125000.0
+2026-12-31,Exito,Marketplace (3P),marketusa,Black+Decker,105079961,Aspiradora Black+Decker Húmeda Y Seca 4 Litros,1.0,Aspiradora,389900.0,279900.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Vevor,105080465,Purificador De Aire Vevor 550 Cfm Con Filtración De 3 Etapas,1.0,Calidad de Aire,2429990.0,2358990.0
+2026-12-31,Exito,Marketplace (3P),pixel tech,Xiaomi,105080994,Aspiradora Xiaomi Vacuum Cleaner G20 Max,1.0,Aspiradora,1500000.0,1280000.0
+2026-12-31,Exito,Marketplace (3P),pine store,Nobelsound,105101246,Plancha De Vapor Para Ropa Con Placa De Cerámica Moderna,1.0,Planchado / Vapor,149900.0,89900.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,105133503,Aspiradora De Alfombras Portátil Bissell Little Green Hydrosteam,1.0,Aspiradora,1885550.0,1639550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Bissell,105133523,Aspiradora Portátil Bissell Little Green,1.0,Aspiradora,703550.0,611550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,105143255,Purificador De Aire Shark Breatheclear Hp162 Hepa Para 750 Pies² Dove,1.0,Calidad de Aire,2784550.0,2420550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,105143280,Purificador De Aire Shark Breatheclear Max Hp362 Hepa Para 1650 Pies² Dove,1.0,Calidad de Aire,2819550.0,2451550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,105143289,Purificador De Aire Shark Breatheclear Max Pet Pro Hepa Para 1650 Pies²,1.0,Calidad de Aire,4016550.0,3492550.0
+2026-12-31,Exito,Marketplace (3P),simaro co,Shark,105143305,Purificador De Aire Shark Max Hp200 Con Filtro Hepa Nanoseal Para 1000 Pies²,1.0,Calidad de Aire,2241550.0,1948550.0
+2026-12-31,Exito,Marketplace (3P),pine store,Nobel Sound,105177596,Plancha De Vapor Nobelsound Con Cabeza Flexible,1.0,Planchado / Vapor,254900.0,158000.0
+2026-12-31,Exito,Marketplace (3P),pine store,Nobelsound,105178654,Plancha De Vapor Vertical Portátil 1000W,1000.0,Planchado / Vapor,234900.0,152600.0
+2026-12-31,Exito,Marketplace (3P),eurolux,Lux Eurolux,105193010,Cepillo Aspiradora Lux Intelligence,1.0,Aspiradora,265000.0,235000.0
+2026-12-31,Exito,Marketplace (3P),ultra en linea,Truper,105197455,Aspiradora Inalámbrica 20V 7.5L Truper Pro Sin Batería,1.0,Aspiradora,453200.0,394196.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Dritz,105224944,Plancha De Vapor De Viaje Dritz Mighty Mini Para Costura Y Manualidades De Doble Voltaje,1.0,Planchado / Vapor,231990.0,224990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Laurastar,105224947,Plancha De Vapor Laurastar Lift Blanca 3 En 1 Con Vapor Continuo Y Purificador Textil,1.0,Planchado / Vapor,5118990.0,4968990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Honeywell,105224968,Purificador De Aire Honeywell Hpa250b Allergen Plus Hepa Con Sensor De Cov,1.0,Calidad de Aire,4892990.0,4749990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Honeywell,105224971,Purificador De Aire Honeywell Hpa180 Hepa Con Modo Automático Para Áreas De 92 M²,1.0,Calidad de Aire,1392990.0,1351990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Homedics,105224973,Purificador De Aire Inteligente Homedics Ap T200 4 En 1 De Torre Con Hepa Y Uv C,1.0,Calidad de Aire,1575990.0,1529990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Megawise,105224974,Purificador De Aire Megawise Epi810 Compacto Con Filtro Hepa De 3 Etapas Y 4 Velocidades,1.0,Calidad de Aire,190990.0,184990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,LG,105224980,Purificador De Aire Lg Puricare 360 As601hbb0 Con Filtro Hepa Nanofiber Y Wifi,1.0,Calidad de Aire,2235990.0,2169990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Nuwave,105224981,Purificador De Aire Nuwave Oxypure Zero E500 47361 Con 6 Velocidades Y Wi Fi,1.0,Calidad de Aire,3080990.0,2990990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Nuwave,105224983,Purificador De Aire Nuwave Forever 47268 Con Filtros Lavables Para Áreas De 186 M²,1.0,Calidad de Aire,3867990.0,3754990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Consew,105228136,Plancha De Vapor Por Gravedad Consew Ces 300 Negra Con Dial De Temperatura,1.0,Planchado / Vapor,1076990.0,1044990.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Mooongem,105228137,Purificador De Aire Mooongem K2 Con Luz Nocturna Y 3 Velocidades,1.0,Calidad de Aire,345600.0,250989.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Proctor Silex Commercial,105228139,Plancha De Vapor Proctor Silex Commercial 17515 Con Suela Antiadherente Blanca,1.0,Planchado / Vapor,342990.0,332990.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Wein,105228140,Purificador De Aire Personal Wein As300 Recargable Por Usb,1.0,Calidad de Aire,765000.0,515989.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Pursonic,105228142,"Purificador De Aire Portátil Pursonic Ap200 Con Filtro True Hepa, Usb Y Luz Nocturna",1.0,Calidad de Aire,220990.0,213990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Travergo,105228143,Plancha De Vapor De Viaje Travergo Tr1730 Blanca Con Bolsa De Transporte Y Voltaje Convertible,1.0,Planchado / Vapor,204990.0,198990.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Blueair,105228144,Purificador De Aire Blueair Petair Para Mascotas Con Hepa H13 Y Succión De Pelo Para 120 M²,1.0,Calidad de Aire,3260000.0,2628989.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Delletir,105228146,Purificador De Aire Delletir Epi810 True Hepa De Sobremesa 4 Velocidades,1.0,Calidad de Aire,658000.0,476989.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Oion,105228154,"Purificador De Aire Oion B 1000 Iónico Sin Filtros Con Uv C Y Luz Nocturna 7,5 W",1.0,Calidad de Aire,652000.0,431989.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Deepcrush,105228156,Mini Plancha De Vapor De Mano Deepcrush Con Mango Giratorio 180° 2 En 1 Blanca,1.0,Planchado / Vapor,123990.0,119990.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Mooka Family,105228161,Purificador De Aire Mooka Family Kj203f 142 Hepa De 4 Etapas Para Áreas De 100 M² Blanco,1.0,Calidad de Aire,765000.0,500989.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Voopnu,105228163,Purificador De Aire Voopnu Dh Jhd08 H13 Con Pantalla De Pm2.5 Blanco,1.0,Calidad de Aire,652000.0,406989.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Airfree,105228167,Purificador De Aire Airfree P3000 Plus Sin Filtro Con Tecnología Tss Y Modo Boost,1.0,Calidad de Aire,1196990.0,1161990.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Airdog,105228173,Purificador De Aire Airdog X3 Con Filtro Lavable Tpa Y Pantalla Aqi,1.0,Calidad de Aire,3650000.0,3161990.0
+2026-12-31,Exito,Marketplace (3P),akiha ecommerce home marketplace-catalog,Perfectaire,105228175,Purificador De Aire Perfectaire 1Papuv27 Con Luz Uv Y Filtro Hepa,1.0,Calidad de Aire,1150990.0,852989.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Sheglam,105240790,"Plancha De Vapor Sheglam Sgh Sip 01 De Cerámica 3,8 Cm Con Pantalla Lcd",1.0,Planchado / Vapor,472990.0,458990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Rzh,105257606,"Plancha De Vapor Rzh Profesional De Titanio Y Cerámica 3,2 Cm Con Peine Extraíble Blanca",1.0,Planchado / Vapor,616990.0,598990.0
+2026-12-31,Exito,Marketplace (3P),yaxa,Forlifa,105257612,"Plancha De Vapor Forlifa Fl7001 De Cerámica 3,8 Cm 2 En 1 Con Infrarrojo Y Apagado Automático",1.0,Planchado / Vapor,348990.0,337990.0
+2026-12-31,Exito,Marketplace (3P),all original import,Pthraouta,105329016,Deshumidificador Y Purificador Eléctrico Portátil 3Lt Absorbente De Humedad Purificador Aire 88M2 Hogar Oficina H10,1.0,Calidad de Aire,745300.0,409900.0
+2026-12-31,Exito,Marketplace (3P),dmc distribuidora,Shark,105546201,Aspiradora Robot Shark Navigator Av2120,1.0,Robot Aspirador,1399900.0,999900.0
+2026-12-31,Exito,Marketplace (3P),bigcenter,Bravetto,105700608,Aspiradora Vertical Portátil 6 En 1 300W,300.0,Aspiradora,933900.0,559900.0
+2026-12-31,Exito,Marketplace (3P),electrotecno,Goveelife,105722852,Goveelife Mini Purificador De Aire Para Dormitorio Purifica White,1.0,Calidad de Aire,279900.0,239900.0
+2026-12-31,Exito,Marketplace (3P),Electrolux Group,Electrolux,123943593,Aspiradora Robot Inteligente Pure i9.2 Electrolux,1.0,Robot Aspirador,3299900.0,1899900.0
+2026-12-31,Exito,Marketplace (3P),More Products,Ferrenovo,124323698,Sopladora/Aspiradora 400W,400.0,Aspiradora,89900.0,62900.0
+2026-12-31,Exito,Marketplace (3P),jd market,Xiaomi,124347543,Aspiradora Robot Xiaomi H50 Pro 15.000 Pa,1.0,Robot Aspirador,3999900.0,2199900.0
+2026-12-31,Exito,Marketplace (3P),TecnoHogarJS,Tecnohogarjs,124380387,Aspiradora Inalámbrica Vertical Aspirador Recargable Potente,1.0,Aspiradora,147990.0,95990.0
+2026-12-31,Exito,Marketplace (3P),TecnoHogarJS,Tecnohogarjs,124380421,Plancha Vertical De Vapor Para Ropa Viajera Portátil,1.0,Planchado / Vapor,189990.0,114990.0
+2026-12-31,Exito,Marketplace (3P),TecnoHogarJS,Tecnohogarjs,124381427,Plancha A Vapor Tobi Portátil Para Viaje Y Hogar Steamer,1.0,Planchado / Vapor,82990.0,61990.0
+2026-12-31,Exito,Marketplace (3P),TecnoHogarJS,Tecnohogarjs,124381576,Aspiradora Para Carro Inalambrica Recargable Portatil,1.0,Aspiradora,250990.0,134990.0
+2026-12-31,Exito,Marketplace (3P),a3mobiles,Fly,124390621,Plancha A Vapor Para Ropa Sokany SK-3072,1.0,Planchado / Vapor,125000.0,100000.0
+2026-12-31,Exito,Marketplace (3P),a3mobiles,Generica,124401613,Tendedero de Ropa Plegable de 3 Niveles + Plancha A Vapor Para Ropa,1.0,Planchado / Vapor,290857.0,203600.0
+2026-12-31,Exito,Marketplace (3P),a3mobiles,Generica,124401634,Organizador para Ropa Sucia + Tendedero de 3 Niveles + Plancha a Vapor Sokany,1.0,Planchado / Vapor,375000.0,262500.0
+2026-12-31,Exito,Marketplace (3P),More Products,Vta+,124401862,Purificador De Aire Atmy Ideal Para Mascotas,1.0,Calidad de Aire,649900.0,489900.0
+2026-12-31,Exito,Marketplace (3P),Electrolux Group,Electrolux,124487839,Kit Performance para Aspiradora Robot ERB62 (A30500701),1.0,Robot Aspirador,49900.0,49900.0
+2026-12-31,Exito,Marketplace (3P),Electrolux Group,Electrolux,124487841,Kit performance para aspiradora Robot ERB44 (A30500601),1.0,Robot Aspirador,49900.0,49900.0
+2026-12-31,Exito,Marketplace (3P),VMI_KARCHER,Karcher,1295350,Aspiradora Profesional KARCHER NT 48/1,1.0,Aspiradora,2615000.0,2615000.0
+2026-12-31,Exito,Marketplace (3P),VMI_KARCHER,Karcher,1295352,Aspiradora Profesional KARCHER NT70/2 Me,1.0,Aspiradora,3290900.0,3290900.0
+2026-12-31,Exito,Directo (1P),Exito,Black & Decker,1337378,Plancha a vapor BLACK & DECKER Cerámica morado D3035CL,1.0,Planchado / Vapor,279900.0,240900.0
+2026-12-31,Exito,Directo (1P),Exito,Black & Decker,1380938,ASPIRADORA  DE 1800 WATTS BLACK & DECKER VCBD603,1.0,Aspiradora,389900.0,292900.0
+2026-12-31,Exito,Directo (1P),Exito,Black & Decker,1492623,ASPIRADORA 3LTS BLACK & DECKER VCBD8090,1.0,Aspiradora,659900.0,395900.0
+2026-12-31,Exito,Directo (1P),Exito,Kalley,1507994,ASPIRADORA 2 EN 1 KALLEY KVC21N,1.0,Aspiradora,259900.0,109900.0
+2026-12-31,Exito,Directo (1P),Exito,iRobot,1513295,Aspiradora Barredora Roomba IROBOT R960,1.0,Robot Aspirador,3099900.0,3099900.0
+2026-12-31,Exito,Directo (1P),Exito,Oster,1777959,Purificador De Aire Filtro Tru OSTER 2116379,1.0,Calidad de Aire,352500.0,352500.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Oster,3022809,Plancha de vapor OSTER Antiadherente Ligera Facil de manejar Rosado 2122068,1.0,Planchado / Vapor,182970.0,59900.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Oster,3024108,Plancha de vapor OSTER Antiadherente Ligera Facil de manejar Verde 2122070,1.0,Planchado / Vapor,93800.0,57900.0
+2026-12-31,Exito,Directo (1P),Exito,Oster,3041420,Plancha de vapor OSTER Antiadherente Vapor continuo Seleccionador 2140005,1.0,Planchado / Vapor,95900.0,89900.0
+2026-12-31,Exito,Marketplace (3P),importacionesjyc,T-Fal,3050685,Plancha de vapor TFAL Antiadherente Azul FV1940X0,1.0,Planchado / Vapor,150000.0,80000.0
+2026-12-31,Exito,Directo (1P),Exito,Universal,3054170,Aspiradora Easy Clean UNIVERSAL L88455,1.0,Aspiradora,714900.0,714900.0
+2026-12-31,Exito,Directo (1P),Exito,T-Fal,3087762,Plancha de vapor TFAL Durilium Azul FV2882X0,1.0,Planchado / Vapor,299900.0,199900.0
+2026-12-31,Exito,Directo (1P),Exito,T-Fal,3107775,Plancha de vapor TFAL Durilium Vinotinto FV6811X0,1.0,Planchado / Vapor,329900.0,219900.0
+2026-12-31,Exito,Marketplace (3P),super electro jyf online,Black & Decker,3253481,PLANCHA DE VAPOR BLACK & DECKER   IRBD300,1.0,Planchado / Vapor,99900.0,65900.0
+2026-12-31,Exito,Marketplace (3P),dale clic shop,Black & Decker,3269307,Plancha A Vapor En Ceramica BLACK & DECKER IR1850,1.0,Planchado / Vapor,6749900.0,5000000.0
+2026-12-31,Exito,Directo (1P),Exito,Karcher,3274469,Aspiradora 3 en 1 KARCHER WD1 Classic,1.0,Aspiradora,569900.0,490114.0
+2026-12-31,Exito,Marketplace (3P),VMI_KARCHER,Karcher,3274470,Aspiradora 3 en 1 KARCHER WD3 V17,1.0,Aspiradora,819900.0,746109.0
+2026-12-31,Exito,Directo (1P),Exito,Black & Decker,3290175,Plancha De Vapor BLACK & DECKER   HGS500LA,1.0,Planchado / Vapor,249900.0,209900.0
+2026-12-31,Exito,Directo (1P),Exito,T-Fal,3341795,Plancha de vapor TFAL Antiadherente Azul FV1010X0,1.0,Planchado / Vapor,91900.0,91900.0
+2026-12-31,Exito,Directo (1P),Exito,Xiaomi,3462503,Aspiradora Mi Robot Vacuum E10 XIAOMI Aspiradora Robot Vacuum E10,1.0,Robot Aspirador,1599900.0,1099900.0
+2026-12-31,Exito,Directo (1P),Exito,Universal,3536637,Aspiradora Basic 2 en 1 UNIVERSAL L88462,1.0,Aspiradora,209900.0,209900.0
+2026-12-31,Exito,Directo (1P),Exito,Goodyear,3549785,Aspiradora Portátil De Gran Potencia GOODYEAR 9190121764,1.0,Aspiradora,69610.0,69610.0
+2026-12-31,Exito,Directo (1P),Exito,T-Fal,3586592,Plancha de vapor TFAL Cerámica Navy FV2833X0,1.0,Planchado / Vapor,196900.0,119900.0
+2026-12-31,Exito,Directo (1P),Exito,Universal,3616445,Plancha a vapor UNIVERSAL Antiadherente Gris L95485,1.0,Planchado / Vapor,99900.0,99900.0
+2026-12-31,Exito,Directo (1P),Exito,Electrolux,3657202,Aspiradora de Bolsa EQP40 1800W ELECTROLUX EQP40,1800.0,Aspiradora,599900.0,407932.0
+2026-12-31,Exito,Directo (1P),Exito,Electrolux,3657206,Plancha a Vapor y Seco ELECTROLUX Cerámica VERDE PINO ESI80,1.0,Planchado / Vapor,279900.0,223920.0
+2026-12-31,Exito,Directo (1P),Exito,Black & Decker,3733664,Plancha de Vapor BLACK & DECKER Cerámica azul IR1920,1.0,Planchado / Vapor,149900.0,55900.0
+2026-12-31,Exito,Directo (1P),Exito,Simoniz,3750059,Aspiradora Mini SIMONIZ 209150,1.0,Aspiradora,84300.0,84300.0
+2026-12-31,Exito,Directo (1P),Exito,Electrolux,3775216,Aspiradora Barredora Inalambrica PTEC100 ELECTROLUX PTEC100,1.0,Aspiradora,749900.0,442441.0
+2026-12-31,Exito,Directo (1P),Exito,Karcher,3776299,Aspiradora Y Cortadora De Pelo  Pet Clean  KARCHER 9.301148.0,1.0,Aspiradora,599900.0,499900.0
+2026-12-31,Exito,Directo (1P),Exito,Simoniz,3803518,Aspiradora Inalámbrica  Mega Tech SIMONIZ 209147,1.0,Aspiradora,140900.0,140900.0
+2026-12-31,Exito,Directo (1P),Exito,Oster,3815258,Plancha de vapor OSTER Cerámica AeroGlide Golpe de Vapor 2226866,1.0,Planchado / Vapor,139900.0,129900.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Oster,3815259,Plancha de vapor OSTER Cerámica AeroGlide Max Golpe de Vapor 2226871,1.0,Planchado / Vapor,759800.0,168800.0
+2026-12-31,Exito,Directo (1P),Exito,T-Fal,3830961,Aspiradora Inalámbrica XFORCE FLEX 13.60 TFAL 2211401474,1.0,Aspiradora,1999900.0,1799900.0
+2026-12-31,Exito,Marketplace (3P),la maxima mayorista,Oster,3831952,Plancha de vapor OSTER Cerámica Pressxpress Particulas 2191393,1.0,Planchado / Vapor,829900.0,228800.0
+2026-12-31,Exito,Marketplace (3P),electrojaponesa,Oster,3831953,Plancha de vapor OSTER Cerámica Compacta Azul Turquesa 2140144,1.0,Planchado / Vapor,219000.0,86900.0
+2026-12-31,Exito,Directo (1P),Exito,Kalley,3842848,Aspiradora Ciclónica Inalambrica KALLEY KVCW,1.0,Aspiradora,899900.0,359900.0
+2026-12-31,Exito,Directo (1P),Exito,Dreame,3848174,Aspiradora Robot D20 Ultra DREAME 1069289,1.0,Robot Aspirador,3699900.0,1899900.0
+2026-12-31,Exito,Directo (1P),Exito,Dreame,3848175,Aspiradora Robot X50 Ultra Complete DREAME 1069297,1.0,Robot Aspirador,7999900.0,4699900.0
+2026-12-31,Exito,Marketplace (3P),variedades rausang,Universal,806721,Plancha a vapor UNIVERSAL   L82320,1.0,Planchado / Vapor,82900.0,72900.0
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,189526,Filtro Entrada de Agua para Hidrolavadoras,1,Cuidado del Hogar,82900,82900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Bestway,236219,Kit Limpieza Piscina Con Varios Conectores,1,Cuidado del Hogar,219900,219900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ergo,259073,Manguera 10 m Acople Rapido Hidrolavadora Verde,1,Cuidado del Hogar,69900,69900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,265157,Cepillo Universal Lavado Autos Hidrolavadora K2-K5,1,Cuidado del Hogar,75900,75900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,265161,Boquilla Aplicación Espuma FJ3 Hidrolavadoras K2 a K5,1,Cuidado del Hogar,75900,75900
@@ -19525,6 +19458,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Lefant,3017358,Robot Aspirador Lefant M210 con Control Inteligente y Bajo Ruido,1,Cuidado del Hogar,829900,829900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Narwal,3017526,Robot Aspirador y Trapeador Narwal Freo X Plus con Succión Avanzada y Navegación Precisa,1,Cuidado del Hogar,2929900,2929900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Irobot,3017605,Aspiradora Robot y Trapeador con Base de Autolimpieza,1,Cuidado del Hogar,5009900,5009900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Afloia,3017621,Kit De Aseo Para Perros Con Aspiradora De Pelo Bajo Ruido Y 6 Accesorios,1,Cuidado del Hogar,559900,559900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Shark,3017742,Aspiradora Robot y Trapeador con Navegación Láser y Control por Voz,1,Cuidado del Hogar,4359900,4359900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Eureka,3017744,Aspiradora Robot y Trapeador con Base de Autovaciado Sin Bolsa Eureka,1,Cuidado del Hogar,1789900,1789900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Irobot,3017990,Robot Aspirador Y Trapeador iRobot Roomba Plus 405 Con Base AutoWash y WIFI,1,Cuidado del Hogar,4859900,4859900
@@ -19533,6 +19467,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Roborock,3018086,Aspiradora Robot Roborock Qrevo S5V con Navegación Inteligente y Trapeado Avanzado,1,Cuidado del Hogar,7199900,7199900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Pwshymi,3018320,Mini Aspiradora Robot Pwshymi con Carga USB y Filtro Eficiente,1,Cuidado del Hogar,319900,319900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Eureka,3018343,Aspiradora Robot Eureka NER650 con Mapeo Inteligente y Control por Voz,1,Cuidado del Hogar,1019900,1019900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Fmart,3019834,Robot Limpiador de Ventanas con Succión Inteligente y Atomización Ultrasónica,1,Cuidado del Hogar,739900,739900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Shark,3019884,Aspiradora Robot Inteligente con Base Autovaciante y Navegación Precisa,1,Cuidado del Hogar,1599900,1599900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Irobot,3020451,Robot Aspirador Roomba con Trapeador y Vaciado Automático Inteligente,1,Cuidado del Hogar,3499900,3499900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bird,3025154,Sopladora Aspiradora Inalámbrica Doble Batería 48V GFJ-001,1,Cuidado del Hogar,117900,97900
@@ -19552,19 +19487,27 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,3038143,Aspiradora y Limpiador de Muebles 5 En 1 Se4 Karcher,1,Cuidado del Hogar,1799900,1799900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,3038360,Combo Hidrolavadora K4 Co 1885 Psi 360 L/h + Aspiradora Robotintelligent Rcv 1,1,Cuidado del Hogar,1699900,1389900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,3040616,Articulación para Tubo de Pulverizador de Alta Presion,1,Cuidado del Hogar,1056900,1056900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,3041603,Limpiador Vertical BISSELL TurboClean para Alfombras con Fórmula Pro Max,1,Cuidado del Hogar,1019900,1019900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Uyustools,3042381,Hidrolavadora 2000W 165bar 6.0l/min Uyustools,2000,Cuidado del Hogar,1194900,910900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Uyustools,3042396,Hidrolavadora 1800W 150bar 5.5l/min Uyustools,1800,Cuidado del Hogar,679900,488900
 2026-12-31,Homecenter,Directo (1P),Homecenter,52 Bits,3043417,Soplador y Aspiradora Potente Portátil Doble Batería,1,Cuidado del Hogar,189900,119900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,3043650,Hidrolavadora 1300w 1600 Psi + Atornillador 4V Pivote y Luz B+D,1300,Cuidado del Hogar,699900,479900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Hoover,3043662,Limpiadora De Alfombras Y Tapicería Hoover CleanSlate XL Con Kit Automotriz,1,Cuidado del Hogar,1459900,1459900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,3043700,Limpiador De Alfombras Bissell Revolution HydroSteam Con Tecnología De Vapor Profundo,1,Cuidado del Hogar,2509900,2509900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Yueidung,3043732,Limpiador A Vapor Portátil Para Limpieza Profunda En Hogar Cocina Y Automóvil,1,Cuidado del Hogar,329900,329900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Hoover,3043759,Limpiador Portátil Hoover ONEPWR CleanSlate Inalámbrico Para Alfombras Y Tapicería,1,Cuidado del Hogar,2239900,2239900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,3043764,Limpiador De Manchas Portátil Con Fórmula Oxy Para Alfombras Tapicería Y Automóvil,1,Cuidado del Hogar,1749900,1749900
 2026-12-31,Homecenter,Directo (1P),Homecenter,ENERGY PLUS,3044692,Hidrolavadora Portátil Inalámbrica 2 Baterías Alta Presión,1,Cuidado del Hogar,209900,139900
 2026-12-31,Homecenter,Directo (1P),Homecenter,ENERGY PLUS,3044693,Set X 2 Hidrolavadora Inalámbrica 2 Baterías Alta Presión,1,Cuidado del Hogar,404900,249900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Hoover,3044870,Aspiradora Portátil Hoover Para Alfombras Y Tapicería Con Tecnología Autolimpiante,1,Cuidado del Hogar,769900,769900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Polti,3044918,Limpiador a Vapor 58 PSI con 10 Accesorios Polti Vaporetto Smart 100,1,Cuidado del Hogar,3139900,3139900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Triple Clean,3045319,Máquina Aspiradora y Limpiadora de Tapicería Potencia 800 W,800,Cuidado del Hogar,509900,509900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052900,Aspiradora de Mano Inalámbrica Plegable con Alta Potencia para Automóvil,1,Cuidado del Hogar,349900,349900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052903,Aspiradora de Mano Inalámbrica Compacta con Alta Succión para Coche,1,Cuidado del Hogar,269900,269900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052929,Aspiradora de Mano con Alta Succión y Función Multifunción para Coche,1,Cuidado del Hogar,319900,319900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052937,Aspiradora de Mano Inalámbrica Portátil con Carga USB para Coche,1,Cuidado del Hogar,309900,309900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052952,Aspiradora de Mano Inalámbrica Compacta con Potente Succión para Coche,1,Cuidado del Hogar,349900,349900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052981,Colector de Polvo Compacto de Alta Eficiencia para Taller y Hogar,1,Cuidado del Hogar,269900,269900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052995,Aspiradora de Mano con Cable Compacta Plateada para Coche y Hogar,1,Cuidado del Hogar,269900,269900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3052998,Aspiradora de Mano con Cable y Fuerte Succión para Limpieza Vehicular,1,Cuidado del Hogar,269900,269900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3053009,Aspiradora de Mano Inalámbrica Portátil con Carga USB para Coche,1,Cuidado del Hogar,309900,309900
@@ -19656,11 +19599,14 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Nadaly,3093605,Aspiradora NADALY N16 Vertical Inalámbrica 550W 45kPa 65 Min LED Diagnóstico Antienredos 8 en 1,550,Cuidado del Hogar,799900,799900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Irobot,3093651,Aspiradora Robot iRobot 2 en 1 Sistema 4 Etapas 3 Niveles Succión Navegación Filas Ordenadas Reacondicionado Roomba Combo Essential,1,Cuidado del Hogar,659900,659900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Eufy,3093666,"Aspiradora Robot eufy 2 en 1 Succión 30.000 Pa Agua Electrolizada 99,99% Filtración 5 Capas Estación 12 en 1 Omni S2",1,Cuidado del Hogar,6659900,6659900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,3093708,Aspiradora Lavadora BISSELL ProHeat 2X Revolution Pet Limpieza Profunda Mascotas Naranja,1,Cuidado del Hogar,2029900,2029900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Irobot,3093787,Aspiradora Robot iRobot 2 en 1 Succión 20.000 Pa SmartScrub Autovaciado 90 Días DualClean Elevable LiDAR Roomba Plus 415X,1,Cuidado del Hogar,4129900,4129900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tineco,3093810,Aspiradora Lavadora Tineco CARPET ONE Cruiser 130 W Limpieza Profunda Autolimpiante Blanco y negro,130,Cuidado del Hogar,3649900,3649900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,3093815,"Aspiradora Robot Bissell 2 en 1 NeverTangle LiDAR 360React HEPA 99,97% Autovaciado 8 Semanas FlexClean FurForce 4270L",1,Cuidado del Hogar,4259900,4259900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Irobot,3093868,Aspiradora Robot iRobot Succión 70x LiDAR ClearView Sistema 3 Etapas Limpieza por Habitaciones Spot Cleaning Roomba 105X,1,Cuidado del Hogar,1789900,1789900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ecovacs,3093964,Aspiradora Robot ECOVACS 2 en 1 Succión 24.800 Pa OZMO Roller 2.0 Triple Elevación ZeroTangle 3.0 DEEBOT T80S Omni,1,Cuidado del Hogar,5039900,5039900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Kilgone,3093995,Aspiradora Robot Kilgone 2 en 1 Succión Ciclónica 2.300 Pa Sin Cepillo Giratorio Ultra Delgada Silenciosa Gris G20,1,Cuidado del Hogar,2729900,2729900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,3094006,Aspiradora Lavadora BISSELL ProHeat 2X Revolution Pet Limpieza Profunda Negro y verde,1,Cuidado del Hogar,2159900,2159900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Keromee,3094011,Aspiradora de Mano KEROMEE Bastón Mini 2 en 1 120W 8kPa Antienredos Pelo Mascotas 30 Min,120,Cuidado del Hogar,449900,449900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Tikom,3094033,Aspiradora Robot Tikom 2 en 1 Succión 6.000 Pa Autovaciado 90 Días LiDAR 5 Mapas WiFi Doble Banda L8000 Plus,1,Cuidado del Hogar,1819900,1819900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Irobot,3094036,Aspiradora Robot iRobot 2 en 1 Succión 175x PowerSpin AutoWash 75 Días PerfectEdge LiDAR 3D Roomba Max 705 Combo,1,Cuidado del Hogar,8879900,8879900
@@ -19680,15 +19626,20 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ferre Equipos,3094799,Hidrolavadora Eléctrica Modelo Lt-390 1800 PSI 6 L/Min 2.5HP Ferre Equipos,1,Cuidado del Hogar,1429900,1274900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ferre Equipos,3094801,Hidrolavadora de Alta Presión Eléctrica Lt-590 10 L/Min 3000 PSI 6.5 HP con Carro Ferre Equipos,1,Cuidado del Hogar,2699900,2407900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ferre Equipos,3094802,Hidrolavadora Alta Presión Eléctrica Lt-810b 3600 PSI 15 L/Min 7HP Ferre Equipos,1,Cuidado del Hogar,2229900,1982900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Kadskan,3095535,Robot Limpiador de Ventanas KADSKAN Succión 5600 Pa Rociador de Agua Automático Interior y Exterior HCR-10,1,Cuidado del Hogar,519900,519900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Mlonausz,3095761,Lava Alfombra Mlonausz Comercial 40L 3 en 1 Extractor de Aspiradora Plata/Negro DR2021,1,Cuidado del Hogar,2989900,2989900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Toqeebot,3096038,Aspiradora TOQEEBOT Robot 4 en 1 Succión 4500 Pa Estación de Autovaciado 2.5L SL61 PRO,1,Cuidado del Hogar,1469900,1469900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Hogardenme,3096092,Aspiradora HOgardenME Robot 3 en 1 Barrido y Trapeado en Húmedo Sensores Anticaída Rosa,1,Cuidado del Hogar,189900,189900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Be Connected Experiences,3097057,Aspiradora Vertical Inalámbrica Be-106a – 25kpa de Succión y Batería Desmontable para Limpieza sin Límites,1,Cuidado del Hogar,769900,769900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Be Connected Experiences,3097058,Aspiradora de Mano Inalámbrica Be-113b (blanco) – 70w Portátil para Carro y Hogar,1,Cuidado del Hogar,129900,129900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,3097895,Combo Hogar Aspiradora de Mano+ Batidora inalámbrica Black+decker HLVA325J10 de Inmersion,1,Cuidado del Hogar,459900,279900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Electrolux,3099568,Aspiradora Electrolux 3 Litros 1800w Eqp40 Azul,1800,Cuidado del Hogar,469900,409900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,3099570,Aspiradora Trapeadora Inalámbrica Karcher Fcv3,1,Cuidado del Hogar,2199900,1799900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Triple Clean,3100553,Robot Limpiavidrios Eléctrico,1,Cuidado del Hogar,479900,479900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3101335,Hidrolavadora Eléctrica 2300 PSI 6.8 L Min 1900 W 4 Boquillas,1900,Cuidado del Hogar,1519900,1519900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generico,3101434,Hidrolavadora Eléctrica 2300 PSI 6.8 L Min 1900 W 4 Boquillas,1900,Cuidado del Hogar,1519900,1519900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Einhell,3102276,Hidrolavadora Portátil Inalámbrica Hypresso 36/105 270 L/Min 36 V + 2 Baterías 2.5Ah + 2 Cargadores Einhell,1,Cuidado del Hogar,1319900,1112900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Einhell,3102277,Ventilador Inalámbrico Brushless Einhell Ge-cf 18/320 P Li + Batería 2.5ah + Cargador,1,Cuidado del Hogar,689900,424900
 2026-12-31,Homecenter,Directo (1P),Homecenter,T-Fal,3104202,Aspiradora Vertical Inalámbrica T-fal X-PERT 8.80 Limpieza potente 250 W,250,Cuidado del Hogar,899900,799900
 2026-12-31,Homecenter,Directo (1P),Homecenter,T-Fal,3104203,Aspiradora Vertical Inalámbrica T-FAL X-FORCE FLEX 10.80 Limpieza Potente 300 W,300,Cuidado del Hogar,1299900,999900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Truper,3106112,Manguera Reforzada Truper 25 Metros 3 Capas Más Acoples Rápidos Hidrolavadora.,1,Cuidado del Hogar,119900,119900
@@ -19712,7 +19663,6 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Electrolux,3106805,Aspiradora Barredora Inalámbrica Con Mopa Electrolux 110 V Emc2500 Azul,1,Cuidado del Hogar,1999900,1539900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Wolfox,3108128,Hidrolavadora Vertical Eléctrica 1450PSI 4.6 L/min 1300W Wolfox Ipx5,1300,Cuidado del Hogar,349900,349900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Makita,3108166,Pistola Hidrolavadora 18V 348PSI 5Lt/min+1 Batería 3ah + Cargador Makita,1,Cuidado del Hogar,838900,699900
-2026-12-31,Homecenter,Directo (1P),Homecenter,BON AUGURE,3108478,Mesa de Centro Diseño Acanalado Bon Augure Gris 110.00 x 42.80 x 54.99 cm,1,Cuidado del Hogar,1209900,1209900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,3111310,Hidrolavadora 10.8V - 217.5PSI 2.5Lt/min Go Clean Karcher,1,Cuidado del Hogar,259900,259900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Dewalt,3113155,Hidrolavadora Eléctrica DEWALT 3000 PSI 1.1 GPM,1,Cuidado del Hogar,3289900,3289900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell Homecar,3113156,Aspiradora Vertical Inalámbrica BISSELL PowerClean 0.4 L 200 W,200,Cuidado del Hogar,1479900,1479900
@@ -19731,6 +19681,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,3118123,Hidrolavadora a Gasolina HD 6/15 G Classic 2900 PSI 600 L/h Motor G200FA Karcher,1,Cuidado del Hogar,5176900,5176900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,3118137,Hidrolavadora Eléctrica HD 8/18-4m 4.6 kW 220 V 3915 PSI 760 L/h Karcher,1,Cuidado del Hogar,9956900,9956900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Sokany,3119830,Aspiradora de Alta Potencia Sokany 2000W SK-13014,2000,Cuidado del Hogar,399900,399900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Einhell,3120326,Barredora Inalámbrica Einhell 18v Alto Rendimiento 610mm + Kit 4ah,1,Cuidado del Hogar,919900,731900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Polywood,3123302,Aspiradora Portátil de Mano 800W para Polvo Seco Vevor,800,Cuidado del Hogar,389900,389900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Polywood,3123564,Aspiradora Robot con Navegación LDS 2700 Pa y Trapeado Jinshoushi,1,Cuidado del Hogar,2109900,2109900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Polywood,3123570,Aspiradora Robot 22000 Pa con Autovaciado y Trapeado Roborock,1,Cuidado del Hogar,6849900,6849900
@@ -19778,6 +19729,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,3134434,Hidrolavadora Eléctrica 1300 W 1600 PSI BLACK + DECKER,1300,Cuidado del Hogar,669900,669900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Forney,3134492,"Kit de pistola, lanza y boquillas conexión rápida para hidrolavadora",1,Cuidado del Hogar,339900,339900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Forney,3134500,Limpiador de superficies para hidrolavadora de 40.64 cm Forney,1,Cuidado del Hogar,369900,369900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,3135977,"Trapeador de Vapor Vaporizador de Piso y de Mano Black+Decker, Limpiador de Vapor Multiusos Con 6 Accesorios Bhsm15fx08",1,Cuidado del Hogar,799900,699900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,3135978,Aspiradora de Mano Inalámbrica Black+Decker 12v Azul Sin Bolsa Hhvi320jr02,1,Cuidado del Hogar,299900,279900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,3135979,Aspiradora de Mano Inalámbrica Quickclean Black+Decker 3.6v Roja Sin Bolsa Hnvc115jb06,1,Cuidado del Hogar,189900,159900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,3135980,Aspiradora de Mano Inalámbrica para Mascotas Black+Decker 20v Max Gris Sin Bolsa Hhvk515jp07,1,Cuidado del Hogar,499900,449900
@@ -19817,17 +19769,28 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,401901,Aspiradora para Polvo y Líquido de 10 Litros 1200W Black+Decker BDWD10-B3,1200,Cuidado del Hogar,654900,292900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,405217,Aspiradora Black+Decker Power Pro Filtro Lavable 2.5 Litros VCBD8530,1,Cuidado del Hogar,469900,379900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Makita,420475,Aspiradora de Mano Inalámbrica 18 V 0.75 L con Batería y Cargador Makita,1,Cuidado del Hogar,1699900,1699900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,433798,Sopladora Aspiradora y Trituradora de Hojas Black+Decker BEBL7000 VACPACK? De 12 Ah,1,Cuidado del Hogar,659900,659900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,433801,Sopladora Aspiradora y Trituradora Eléctrica Black+Decker BV3100,1,Cuidado del Hogar,379900,379900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,435468,Bolsa Aspiradora Karcher Nt65 X5 Und,1,Cuidado del Hogar,85900,85900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,435477,Bolsa Aspiradora Karcher Cv30 X 8 Und,1,Cuidado del Hogar,64900,64900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,435686,Aspiradora Vehículo 12V Compacta,1,Cuidado del Hogar,119900,119900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,435687,null,1,Cuidado del Hogar,188900,188900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441194,Pad para piso 17 pulgadas 3m clor blanco x5,1,Cuidado del Hogar,144900,144900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441195,Pad Para Piso 17 Pulgadas 3m Color Rojo X 5,1,Cuidado del Hogar,144900,144900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441196,Filtro AspiradoraKarcher Wd3250/WD3/A2204/NT30,1,Cuidado del Hogar,63900,63900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441199,Filtro Cartucho Aspiradora Hidrodapac 1 Pieza,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441202,Filtro Intermedio Aspiradora Karcher Ds5500-5800,1,Cuidado del Hogar,69900,69900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441203,Filtro Cónico para Aspiradora Uz867-Uz865,1,Cuidado del Hogar,64900,64900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441204,Filtro Cónico para Aspiradoras De 60-80 Litros,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441205,Filtro Cartucho Aspiradora Acuaclean 1 Pieza,1,Cuidado del Hogar,79900,79900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441212,Cepillo Brilladora Ind Porta Pad 17 Pulgadas,1,Cuidado del Hogar,135900,135900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441213,Cepillo Brilladora Ind Porta Pad 20 Pulgadas,1,Cuidado del Hogar,145900,145900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441214,Cepillo Brilladora Ind Cerda Dura 20 Pulgadas,1,Cuidado del Hogar,145900,145900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441222,Pad Para Piso 17 Pulgadas 3m Color Cafe X 5,1,Cuidado del Hogar,144900,144900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441223,Cepillo Brilladora Ind Cerda Dura 17 Pulgadas,1,Cuidado del Hogar,135900,135900
+2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,441224,Pad Para Piso 17 Pulgadas 3m Color Negro X5,1,Cuidado del Hogar,144900,144900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Discover,448321,Aspiradora Especial Para Carros Cordón 3Mts 12V,1,Cuidado del Hogar,70900,60900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Intakta Steam Plus,509320,Generador de Vapor 110V,1,Cuidado del Hogar,6151900,6151900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And White,509925,Hidrolavadora Eléctrica 1305PSI 1200W Black&white,1200,Cuidado del Hogar,449900,249900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Makita,514300,Hidrolavadora Eléctrica Makita 1450psi 6lt/Min 1300w,1300,Cuidado del Hogar,549900,379900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Elite,522116,Hidrolavadora Eléctrica 1700W 1600PSI 7.0Lt/Min Elite,1700,Cuidado del Hogar,419900,411900
@@ -19864,8 +19827,14 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Truper,572854,Sopladora Aspiradora Y Trituradora Eléctrica de 1.440 W,440,Cuidado del Hogar,407900,407900
 2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577170,Cepillo Profesional para Aspiradora Vacmaster V2FB con Cerdas de Plástico,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577460,Bolsa para Filtro Recol de Polvo para Aspiradora Capacidad de 30 A 38 L,1,Cuidado del Hogar,69900,69900
+2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577463,Retenedor para Filtro Cartucho Estandar,1,Cuidado del Hogar,69900,69900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Richpower,577470,Filtro De Repuesto para Aspiradora De Ceniza Powersmith,1,Cuidado del Hogar,69900,69900
+2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577495,Vara de Extensión de 3.17 cm X 48.26 cm,1,Cuidado del Hogar,69900,69900
+2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577498,Bolsa para Filtro Recol de Polvo Alta Eficiencia Capacidad de 19 A 23 L,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577499,Bolsa para Filtro Recol de Polvo para Aspiradora Capacidad de 45 A 60 L,1,Cuidado del Hogar,89900,89900
+2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577500,Manguera con Adaptador de 3.17 X 1.82 M,1,Cuidado del Hogar,79900,79900
+2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577539,Bolsa para Filtro Recol de Polvo Alta Eficiencia Capacidad de 45 A 60 L,1,Cuidado del Hogar,139900,139900
+2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577544,Manguera Encastre Univ de 6.35 cm X 2.13 M,1,Cuidado del Hogar,99900,99900
 2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577552,Aspiradora Húmedo y Seco 60.6 L 6.5 HP Vacmaster Beast Series,1,Cuidado del Hogar,949900,949900
 2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,577976,Aspiradora Húmedo y Seco 18.9 L 6 HP con Función de Soplado Vacmaster,1,Cuidado del Hogar,569900,569900
 2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,578028,Aspiradora Húmedo y Seco 37.9 L con Soplador Desmontable Vacmaster,1,Cuidado del Hogar,689900,689900
@@ -19886,6 +19855,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,579462,Boquilla de Conexion Rapida X5 Piezas,1,Cuidado del Hogar,219900,219900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,579485,Aspiradora de mano para Carro Inalámbrica 8 V Blanca Black+Decker,1,Cuidado del Hogar,199900,199900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,579501,Aspiradora Bissell Vertical 528 W Aspira y Lava CrossWave,528,Cuidado del Hogar,1339900,1339900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Pixart,579518,Correa En V Fhp De 1.58 X 218.44 Cm,1,Cuidado del Hogar,69900,69900
 2026-12-31,Homecenter,Directo (1P),Homecenter,MI-T-M,579586,Acoplamiento Atornillado Hembra de 3/8 X M22,1,Cuidado del Hogar,69900,69900
 2026-12-31,Homecenter,Directo (1P),Homecenter,MI-T-M,579587,Acoplamiento Atornillado Macho de 3/8 X M22,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,579603,Filtro De Repuesto Black Decker Modelo BSVF1 Para Aspiradoras Powerseries Extreme,1,Cuidado del Hogar,119900,119900
@@ -19913,6 +19883,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,591239,Limpiador de Superficies 38.10 cm a Gas,1,Cuidado del Hogar,529900,529900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Dewalt,591459,Hidrolavadora Inalámbrica 20 V 550 PSI Dewalt,1,Cuidado del Hogar,789900,789900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,597026,Aspiradora Manual Inal 20V + Bat 2.0 Ah,1,Cuidado del Hogar,449900,405900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,597643,Filtro Cartucho Karcher Wd1,1,Cuidado del Hogar,74990,74990
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,597714,Hidrolavadora Eléctrica 6 L/min 1300W 1600 PSI Manguera 5 Metros Black+Decker,1300,Cuidado del Hogar,597900,303900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Black And Decker,597715,Hidrolavadora 1700W 1800 PSI Black And Decker,1700,Cuidado del Hogar,889900,553900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Elite,598028,Aspiradora 2.5 Gal 2.5 Hp Tanque Poly-Húmedo Seco-Sopladora 110V 60Hz,1,Cuidado del Hogar,316900,240900
@@ -19925,11 +19896,13 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Makita,599665,Aspiradora de Mano Inalámbrica 18 V 2 Ah con Batería y Cargador Makita,1,Cuidado del Hogar,1669900,1669900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,600509,Aspiradora Bissell Vertical 720 W Lava Alfombras Turbo Pet XL,720,Cuidado del Hogar,1149900,1149900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,600526,Aspiradora Manual Bissell Inalámbrica de 7 Voltios con Filtro Dual,1,Cuidado del Hogar,329900,329900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Jed Pool Tools,604623,Barrefondo Triangular para Piscina Vinilo 27.94 cm,1,Cuidado del Hogar,109900,109900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Kreg,604773,Sistema Estabilizador de Sujeción para 720 / 520 Pro,1,Cuidado del Hogar,409900,409900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Toolcraft,606928,Espumadora para Hidrolavadora 1 Litro Toolcraft,1,Cuidado del Hogar,89900,85900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Toolcraft,608311,Aspiradora 12 Galones Líquidos y Sólidos 5.5Hp,1,Cuidado del Hogar,776900,628900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,613656,Aspiradora Seco/húmedo 18 Lts 1200w Karcher,1200,Cuidado del Hogar,499900,479900
 2026-12-31,Homecenter,Directo (1P),Homecenter,DAPAC,613978,Secador De Alfombras Y Pisos 925,1,Cuidado del Hogar,1289900,1289900
+2026-12-31,Homecenter,Directo (1P),Homecenter,VACMASTER,615323,Boquilla para Limpiar Pisos de 3.17 cm,1,Cuidado del Hogar,69900,69900
 2026-12-31,Homecenter,Directo (1P),Homecenter,MI-T-M,621457,Hidrolavadora con Correa de Transmisión de 389 Cc,1,Cuidado del Hogar,14219900,14219900
 2026-12-31,Homecenter,Directo (1P),Homecenter,MI-T-M,621523,Hidrolavadora de 3000 Psi Y 8.71 Lpm,1,Cuidado del Hogar,4399900,4399900
 2026-12-31,Homecenter,Directo (1P),Homecenter,MI-T-M,621878,Hidrolavadora a Gasolina 3200 psi 9.1 L/min 212 cc Mi-T-M,1,Cuidado del Hogar,4129900,4129900
@@ -20059,8 +20032,39 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,739451,Aspiradora Robot Con Limpieza En Húmedo Rcv 3,1,Cuidado del Hogar,1726900,1726900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,740404,Aspiradora Robot de Limpieza RCV 1 310 ml,1,Cuidado del Hogar,519900,469900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Cleaning Gun,745966,Hidrolavadora Batería 48V Inalámbrica Boquilla Metálica Cleaning Gun-,1,Cuidado del Hogar,126900,70900
+2026-12-31,Homecenter,Directo (1P),Homecenter,U.S. Pool Supply,764780,Limpiador Automático Octopus para Piscinas Enterradas,1,Cuidado del Hogar,1259900,1259900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bissell,764869,Aspiradora y Mopa a Vapor Bissell PowerFresh 2 en 1,1,Cuidado del Hogar,1429900,1429900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Ferton,769073,Sopladora/Aspiradora Eléctrica Profesional Ferton 500W 13000 RPM 6 Velocidades,500,Cuidado del Hogar,158900,126900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Fujita,770765,"Sopladora, Aspiradora y Trituradora A Gasolina Semiprofesional De 25.4  Cc 1.5 Hp 2 Tiempos - Fujita",1,Cuidado del Hogar,939900,939900
 2026-12-31,Homecenter,Directo (1P),Homecenter,52 Bits,771238,Hidrolavadora Inalámbrica Pistola de Lavado Alta Presión Color Negro 52 Bits,1,Cuidado del Hogar,189900,99900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773903,"Pad Diamantado Estándar Amarillo 17"" 3# - 430 Mm",1,Cuidado del Hogar,239900,239900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773907,"Pad Diamantado Estándar Blanco 17"" 2# - 430 Mm",1,Cuidado del Hogar,239900,239900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773908,"Pad Diamantado Estándar Blanco 7"" 2# - 180 Mm",1,Cuidado del Hogar,63900,63900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773909,"Pad Diamantado Estándar Rojo 17"" 1# - 430 Mm",1,Cuidado del Hogar,239900,239900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773910,"Pad Diamantado Estándar Rojo 9"" 1# - 230 Mm",1,Cuidado del Hogar,92900,92900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773911,"Pad Hi Performance Gris 20"" 6# - 500mm",1,Cuidado del Hogar,439900,439900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773912,"Pad Diamantado Estándar Amarillo 9"" 3# - 230 Mm",1,Cuidado del Hogar,92900,92900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773914,"Pad Diamantado Estándar Blanco 9"" 2# - 230 Mm",1,Cuidado del Hogar,92900,92900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773919,"Pad Xpink Hi Performance 20"" 4# - 500mm",1,Cuidado del Hogar,439900,439900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773920,"Pad Xpink Hi Performance 9"" 4# - 230mm",1,Cuidado del Hogar,130900,130900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773921,"Pad Xpink Hi Performance 7"" 4# - 180mm",1,Cuidado del Hogar,92900,92900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773922,"Pad Xblu Hi Performance 17"" 3# - 430mm",1,Cuidado del Hogar,349900,349900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773923,"Pad Xblu Hi Performance 7"" 3# - 180mm",1,Cuidado del Hogar,92900,92900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773924,"Pad Xnaranja Hi Performance 20"" 2# - 500mm",1,Cuidado del Hogar,439900,439900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773925,"Pad Hi Performance Gris 17"" 6# -430mm",1,Cuidado del Hogar,349900,349900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773926,"Pad Xpink Hi Performance 17"" 4# - 430mm",1,Cuidado del Hogar,349900,349900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773927,"Pad Xblu Hi Performance 20"" 3# - 500mm",1,Cuidado del Hogar,439900,439900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773928,"Pad Xblu Hi Performance 9"" 3# - 230mm",1,Cuidado del Hogar,130900,130900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773929,"Pad Xnaranja Hi Performance 7"" 2# - 180mm",1,Cuidado del Hogar,92900,92900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773930,"Pad Xred Hi Performance 20"" 1# - 500mm",1,Cuidado del Hogar,439900,439900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773931,"Pad Vinotinto 20"" 0# - 500mm",1,Cuidado del Hogar,439900,439900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773934,"Pad Xnaranja Hi Performance 17"" 2# - 430mm",1,Cuidado del Hogar,349900,349900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773935,"Pad Xnaranja Hi Performance 9"" 2# - 230mm",1,Cuidado del Hogar,130900,130900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773936,"Pad Xred Hi Performance 17"" 1# - 430mm",1,Cuidado del Hogar,349900,349900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773937,"Pad Xred Hi Performance 9"" 1# - 230mm",1,Cuidado del Hogar,130900,130900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773938,"Pad Xred Hi Performance 7"" 1# - 180mm",1,Cuidado del Hogar,92900,92900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773939,"Pad Vinotinto 9"" 0# - 230 Mm",1,Cuidado del Hogar,130900,130900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Tecnovap,773940,"Pad Vinotinto 7"" 0# - 180mm",1,Cuidado del Hogar,92900,92900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Greenworks,777323,Lavadora a Presión Greenworks 2700PSI 2.3GPM con Cañón de Espuma,1,Cuidado del Hogar,4799900,4799900
 2026-12-31,Homecenter,Directo (1P),Homecenter,janz,777343,Limpiador de Superficies JANZ Acero Inoxidable 4000 PSI 4 Ruedas,1,Cuidado del Hogar,349900,349900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karcher,781527,Hidrolavadora 1700psi 6.3lt/Min + Aspiradora Vertical Vcl 1 1000 W Karcher,1000,Cuidado del Hogar,1199900,949900
@@ -20074,6 +20078,8 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,52 Bits,784660,Aspiradora Portátil Inalámbrica Mulrifuncional Recargable Color Negro,1,Cuidado del Hogar,149900,94900
 2026-12-31,Homecenter,Directo (1P),Homecenter,52 Bits,784665,Aspiradora Portátil Inalámbrica Vertical Color Blanco,1,Cuidado del Hogar,169900,89900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ferton,786270,Sopladora / Aspiradora 400W 1 Velocidad Ferton,400,Cuidado del Hogar,125900,106900
+2026-12-31,Homecenter,Directo (1P),Homecenter,MUNDOLUX,788250,Rotoclean Polichadora Piedra Italy 900W 500 RPM- 4500 RPM Mundolux,900,Cuidado del Hogar,1664900,1585900
+2026-12-31,Homecenter,Directo (1P),Homecenter,MUNDOLUX,788278,Hidrolimpiador de Pisos Alta Presión Mundolux,1,Cuidado del Hogar,2084900,2034900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Uyustools,788317,Aspiradora Polvo Liquido 10 Litros Uyustools,1,Cuidado del Hogar,368900,262900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bosch,788974,Hidrolavadora 1500w 1800 Psi 300 L/H Ghp 180 Bosch,1500,Cuidado del Hogar,797900,684900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ferton,791510,Hidrolavadora Inalámbrica a Batería Litio 20 V 4.0 Ah 38 Bar 3.5 L/min Jabonera Ferton,1,Cuidado del Hogar,351900,351900
@@ -20107,6 +20113,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ubermann,905571,Filtro Tela Aspiradora 60 Litros Ubermann,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ubermann,905572,Manguera Aspiradora 20 Y 30 Litros Ubermann,1,Cuidado del Hogar,99900,99900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Ubermann,905574,Boquilla Aspiradora T 20y30 Litros Ubermann,1,Cuidado del Hogar,89900,89900
+2026-12-31,Homecenter,Directo (1P),Homecenter,Ubermann,905575,Filtro Lavable 20 Y 30 Litros Ubermann,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Stanley,906939,Manguera Aspiradora 23l Stanley,1,Cuidado del Hogar,79900,79900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Stanley,906946,Aspiradora 23l 12 Stanley,1,Cuidado del Hogar,299900,239900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Karson,907080,Hidrolavadora Inalámbrica Karson 18V 145psi 3lt/Min,1,Cuidado del Hogar,199900,189900
@@ -20125,6 +20132,7 @@ fecha,retailer,tipo_vendedor,vendedor,marca,sku,nombre,capacidad,tecnologia,prec
 2026-12-31,Homecenter,Directo (1P),Homecenter,Bauker,915769,Hidrolavadora 20V Bauker,1,Cuidado del Hogar,249900,249900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Stanley,917477,Aspiradora 15 Litros 850w Stanley,850,Cuidado del Hogar,249900,199900
 2026-12-31,Homecenter,Directo (1P),Homecenter,Generica,CA3173,Combo Aspiradora Vertical 2 En 1 1000 Watts Blanco Karcher + Aspiradora Para Mascotas Pet Cleaner Filtro Hepa 300 Watts Blanco,1000,Cuidado del Hogar,749800,749800
+2026-12-31,Homecenter,Directo (1P),Homecenter,Generica,CA3453,"Combo Aspiradora Inalámbrica T-Fal X-FORCE FLEX 12.60, 350 Watts, Batería 45min, Accesorio Mascota + Cafetera Automática Compacta KRUPS Coffee Crush Experience Black +, Con Molinillo, Cold Brew y Espumador, 1,8 litros",350,Cuidado del Hogar,3899800,3899800
 2026-12-31,Jumbo,Marketplace (3P),easycolombia,Stanley,20012001,Sopladora STPT600 Aspiradora 600W 16000RPM,600.0,Aspiradora,359490.0,359490.0
 2026-12-31,Jumbo,Marketplace (3P),moreproducts,Ferrenovo,20015083,ASPIRADORA INALÁMBRICA BATERÍA EN LITIO RECARGABLE FERRENOVO,1.0,Aspiradora,129900.0,84400.0
 2026-12-31,Jumbo,Marketplace (3P),amlcomercializadora,Tobi,20018793,Plancha Vertical A Vapor Portatil Viajera,1.0,Planchado / Vapor,211800.0,105900.0
