@@ -29405,7 +29405,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Alkosto,Panasonic,7896067229231,Nevera PANASONIC No Frost Congelador Inferior 401 Litros NR-BB41 Inverter Black Glass,401,Congelador,2799900,2799900,Directo (1P),Alkosto
 2027-01-01,Alkosto,Panasonic,7896067229248,Nevera PANASONIC No Frost Congelador Inferior 464 Litros NR-BB65 Inverter Black Glass,464,Congelador,3499900,3499900,Directo (1P),Alkosto
 2027-01-01,Alkosto,Electrolux,7909569413999,Congelador Vertical ELECTROLUX 168 Litros EFUY16P3HVG Gris,168,Congelador,1649900,1649900,Directo (1P),Alkosto
-2027-01-01,Alkosto,Electrolux,7909569416327,Nevera ELECTROLUX No Frost Congelador Inferior 294 Litros ERBA29V3HVG Gris,294,Congelador,1769900,1769900,Directo (1P),Alkosto
 2027-01-01,Alkosto,Electrolux,7909569416334,Nevera ELECTROLUX No Frost Congelador Inferior 294 Litros ERBA29V3HVB Negro,294,Congelador,1869900,1869900,Directo (1P),Alkosto
 2027-01-01,Alkosto,Electrolux,7909569446737,Nevera ELECTROLUX  No Frost Congelador Inferior 323 Litros ERBB32N3HXB Negro,323,Congelador,2679900,2679900,Directo (1P),Alkosto
 2027-01-01,Alkosto,Electrolux,7909569447451,Nevecón ELECTROLUX FrenchDoor Inverter 421 Litros ERQU40E3HWS Gris,421,Nevecón,3189900,3189900,Directo (1P),Alkosto
@@ -30514,7 +30513,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Exito,Haceb,954558,Nevera HACEB   86 Litros   NEV AP 87L,86,Convencional,848900,848900,Directo (1P),Exito
 2027-01-01,Exito,Samsung,955893,Nevecón SAMSUNG Tipo Europeo 682 litros   RF263BEAES,682,Nevecón,6932000,6932000,Directo (1P),Exito
 2027-01-01,Exito,Whirlpool,964857,Nevera WHIRLPOOL Side By Side 568 litros   WRS49AKTWW,568,Nevecón,4441900,4441900,Directo (1P),Exito
-2027-01-01,Falabella,Challenger,117744390,Nevera lumina titanium CR-239 TIT,1,Convencional,2029000,1439900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Challenger,117744391,Nevera 266l Lumina Titanium CR-266 TIT,266,Convencional,2599000,1919900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Samsung,117744417,Nevera 313 lt tipo europea negra RB30N4160B1/CO,313,Convencional,3689000,3019900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Challenger,118282895,Nevera 300 litros No Frost Titanium CR317_.,300,No Frost,2998000,1883900,Marketplace (3P),Distribuidor Oficial Colombia
@@ -30546,6 +30544,8 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Samsung,121745018,Nevera No Frost Congelador Superior 236 litros Brutos RT22FARADS8/CO gris,236,Congelador,2383500,2383500,Marketplace (3P),Distribuidor Nacional De Electrodomésticos
 2027-01-01,Falabella,Samsung,121839762,Nevera No Frost 256Lts Gris - RT25FARADS8/CO,256,No Frost,2189000,1664900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Challenger,122116213,Nevera 290L Lumina Titanium - Cr-290 Tit,290,Convencional,2659000,2009900,Marketplace (3P),Grupo Mansion S.a.s.
+2027-01-01,Falabella,Challenger,122116342,Nevera 317L Lumina Titanium - Cr-317 Tit,317,Convencional,2669000,2009900,Marketplace (3P),Grupo Mansion S.a.s.
+2027-01-01,Falabella,Challenger,122117360,Nevera 249L Lumina Titanium - Cr-249 Tit,249,Convencional,2369000,1799900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Challenger,122117441,Nevera 256L Lumina Titanium - Cr-256 Tit,256,Convencional,2029000,1539900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Whirlpool,122175345,Nevera 435Litros Netos No Frost Silver WRW45AKTWW_.,435,No Frost,3998000,2612900,Marketplace (3P),Distribuidor Oficial Colombia
 2027-01-01,Falabella,Whirlpool,122261105,"Nevera No Frost 264,9 Lts Gris - WRW25CKTWW",264,No Frost,2639000,2049900,Marketplace (3P),Grupo Mansion S.a.s.
@@ -30572,7 +30572,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Midea,125026112,Congelador MDRC142FGM01 Vertical 142L Blanco,142,Congelador,1329900,914900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Mabe,125201276,Nevera Bottom Freezer 418Ltrs Inox RMB400IBBRX0,418,Convencional,4979900,3599900,Marketplace (3P),Mabe
 2027-01-01,Falabella,Whirlpool,125786969,Congelador comercial dual cooling 198 l,198,Congelador,1989900,1199900,Marketplace (3P),Whirlpool Colombia S A S
-2027-01-01,Falabella,Whirlpool,125787000,Nevera top mount xpert flow 286 lts,286,Convencional,2699900,1989900,Marketplace (3P),Whirlpool Colombia S A S
+2027-01-01,Falabella,Whirlpool,125786991,Nevera top mount 435lts - silver,435,Convencional,3549900,2624896,Marketplace (3P),Whirlpool Colombia S A S
 2027-01-01,Falabella,Whirlpool,125787011,Nevera bottom mount 250l empotrable panelable,250,Convencional,15069900,10609899,Marketplace (3P),Whirlpool Colombia S A S
 2027-01-01,Falabella,Haceb,126066990,Nevera 240 Lts N Se Mi Gris Plomo - N 243 SE MI PLOMO,240,Convencional,2289000,1759900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Challenger,126073681,Congelador Horizontal 387 Lts Blanco - CH-363 ALUM,387,Congelador,2549000,1859900,Marketplace (3P),Grupo Mansion S.a.s.
@@ -30580,7 +30580,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Mabe,126082060,Nevera No Frost 313 L Brutos Black Steel - RMA313FZCC,313,No Frost,2840900,1999900,Marketplace (3P),Mabe
 2027-01-01,Falabella,Haceb,126108577,Nevera 226 litros No Frost Gris Plomo N240SEMIPLOMO_.,226,No Frost,2669000,1747900,Marketplace (3P),Distribuidor Oficial Colombia
 2027-01-01,Falabella,Challenger,126459998,Congelador Horizontal 198 Litros CH 199.,198,Congelador,1676000,1086900,Marketplace (3P),Distribuidor Oficial Colombia
-2027-01-01,Falabella,Challenger,127037647,Congelador 199 Lts Horizontal Blanco - CH-199,199,Congelador,1759000,1269900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Mabe,127615938,Nevera No Frost Congelador Superior 313 Lts Black Steel - RMA313FXCC,313,Congelador,2619000,2029900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Electrolux,127810871,Congelador Horizontal 100L Blanco EFCC10C3HQW,100,Congelador,1499000,1499000,Marketplace (3P),Electrocol
 2027-01-01,Falabella,Electrolux,127811175,Congelador Horizontal 150L EFCC15C3HQW,150,Congelador,1599000,1599000,Marketplace (3P),Electrocol
@@ -30658,7 +30657,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Electrolux,137094438,Nevera No Frost Congelador Inferior 485 Litros IB7B Negro,485,Nevecón,3999900,3299900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Haceb,137261404,Nevera 404 Litros Brutos No Frost Gris Plomo NEV ALC 404 SE DA MI PLOMO R2_.,404,No Frost,3354000,2196900,Marketplace (3P),Distribuidor Oficial Colombia
 2027-01-01,Falabella,Indurama,137876374,Congelador Horizontal Blanco de 723 litros CI-700TM,723,Nevecón,6989900,4051000,Marketplace (3P),Innovar
-2027-01-01,Falabella,LG,138213290,Nevera No Frost Congelador Superior 264 Litros Brutos Vt26wgpx Gris,264,Congelador,2040900,2040900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Haceb,138561594,Nevera No Frost 311 Litros NEV 311 SE MI TI R2 Gris,311,No Frost,2899900,1888900,Marketplace (3P),Electroferia De La Carrera 13 Sas
 2027-01-01,Falabella,Whirlpool,138561608,Nevecon No Frost 549L French Door WRF560SEHZ Negro,549,Nevecón,9689900,6918900,Marketplace (3P),Electroferia De La Carrera 13 Sas
 2027-01-01,Falabella,Whirlpool,138561624,Nevera No Frost 250 Lt Inverter WHC18T521STWC,250,No Frost,14629900,9608900,Marketplace (3P),Electroferia De La Carrera 13 Sas
@@ -30691,12 +30689,13 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Midea,141300755,Nevera NoFrost 266L Smart Inverter MDRT385MTM28COD,266,No Frost,2599900,1749900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Midea,141300858,Nevera No Frost 338L Inverter MDRT489MTM28COD,338,No Frost,2999900,1969900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Whirlpool,141324265,Nevecon No Frost 694 Litros Inverter WD5720Z Gris,694,Nevecón,9079900,6479800,Marketplace (3P),Electroferia De La Carrera 13 Sas
-2027-01-01,Falabella,Whirlpool,141324271,Nevera No Frost 394 Lt WRJ43AKTWW Gris,394,No Frost,3189900,2278900,Marketplace (3P),Electroferia De La Carrera 13 Sas
+2027-01-01,Falabella,Challenger,141324281,Nevera No Frost 387 Lt Refrigerador CR-356 Gris,387,No Frost,4809900,3428900,Marketplace (3P),Electroferia De La Carrera 13 Sas
 2027-01-01,Falabella,Electrolux,141337706,Nevecón No Frost 528L Side by Side Inverter Gris ERSA53V3HDS,528,Nevecón,2499900,2499900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Electrolux,141337710,Nevera Congelador Inferior No Frost 323L Inverter Negro ERBB32N3HXB,323,Congelador,2549900,2549900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Midea,141338491,Congelador Triple Cooling System 418L Horizontal,418,Congelador,2899900,2899900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Electrolux,141439347,Nevera Congelador Inferior No Frost 294Lt Inverter AutoSense Negra ERBA29V3HVB,294,Congelador,1819900,1819900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Electrolux,141439349,Nevera Congelador Inferior No Frost 294L Inverter AutoSense Gris ERBA29V3HVG,294,Congelador,3499900,3499900,Marketplace (3P),Electrolux Group
+2027-01-01,Falabella,Whirlpool,141640178,Nevera Top Mount 449 Litors Xpert Inverter - Inoxidable - WRM56CKTWW,1,No Frost,5539900,5539900,Marketplace (3P),Whirlpool Colombia S A S
 2027-01-01,Falabella,Whirlpool,141647899,Refrigerador Bottom Mount 463Lts Xpert Inverter Gris 17p3,463,No Frost,6179900,6179900,Marketplace (3P),Whirlpool Colombia S A S
 2027-01-01,Falabella,Whirlpool,141653849,Refrigerador Bottom Mount 463Lts Xpert Inverter 17p3,463,No Frost,6249900,6249900,Marketplace (3P),Whirlpool Colombia S A S
 2027-01-01,Falabella,Electrolux,141678141,NEVERA BOTTOM FREEZER 166 LITROS SILVER ERB163HB,166,Convencional,1889000,1259900,Marketplace (3P),Grupo Mansion S.a.s.
@@ -30786,8 +30785,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Indurama,151677560,Nevera Frost 173 Litros Acero,173,Convencional,1678900,929900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Swan,151677610,Congelador Chs Sw1-380,1,Congelador,2219900,2219900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Hisense,151677636,Nevera Frost 179 Litros Rlh23d1wkdd,179,Convencional,1679900,999900,Marketplace (3P),Homecenter
-2027-01-01,Falabella,Indurama,151677638,Nevera Ri-6357 Ne 315 Litros Negro,315,Convencional,2699900,2699900,Marketplace (3P),Homecenter
-2027-01-01,Falabella,Indurama,151677646,Nevera Ri-6357 Cr 315 Litros Gris,315,Convencional,3749900,3749900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Indurama,151677660,Vitrina Refrigeradora No Frost 216 Litros,216,No Frost,2999900,1799900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Indurama,151677663,Vitrina Refrigeradora No Frost 316 Litros,316,No Frost,3799900,2099900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Samsung,151761155,Nevera 412 Litros Top Mount Freezer Silver RT42DG6220S9/CO,412,Convencional,3399900,2939900,Marketplace (3P),Hometec Store
@@ -30797,6 +30794,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Electrolux,152010059,Congelador Horizontal 95L Frost Inverter Negro EFH10S3C5AB,95,Congelador,749900,749900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Electrolux,152010061,Congelador horizontal 282L Frost Inverter Blanco EFH30S3C5AW,282,Congelador,2699900,2699900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Electrolux,152013530,Congelador Horizontal 197L Frost Inverter Negro EFH20S3C5AB,197,Congelador,1079900,1079900,Marketplace (3P),Electrolux Group
+2027-01-01,Falabella,Electrolux,152020206,Congelador Horizontal 724L Frost Inverter Blanco EFH70S3C5AW,724,Nevecón,6199900,6199900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Electrolux,152021234,Congelador Horizontal 366L Frost Inverter Blanco EFH38S3C5AW,366,Congelador,1709900,1709900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Electrolux,152023154,Congelador Horizontal 197L Frost Inverter Blanco EFH20S3C5AW,197,Congelador,1029900,1029900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Electrolux,152053260,Nevecón No Frost 431L Inverter AutoSense Negro ERS44F3C5BB,431,Nevecón,2529900,2529900,Marketplace (3P),Electrolux Group
@@ -30805,7 +30803,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Electrolux,152072419,Nevecón No Frost 431L Inverter AutoSense Gris ERS44F3C5BI,431,Nevecón,4629900,4629900,Marketplace (3P),Electrolux Group
 2027-01-01,Falabella,Indurama,152115128,Congelador Horizontal 380 Lts. Netos Tapa Ciega Blanco CI-399,380,Congelador,2880000,1699000,Marketplace (3P),Distribuidor Oficial Colombia
 2027-01-01,Falabella,Jlc Electronics,152166799,Nevera JLC No Frost Inverter 277 Litros JLC-364NVNFIA con Control Digital y Dispensador,277,No Frost,2808900,1399900,Marketplace (3P),Jlc Electronics
-2027-01-01,Falabella,Jlc Electronics,152166801,Nevera JLC No Frost Inverter 368 Litros con Control Digital JLC-468NVNFIA,368,No Frost,3183900,1519900,Marketplace (3P),Jlc Electronics
 2027-01-01,Falabella,Jlc Electronics,152166805,"Nevecón JLC No Frost Inverter 587 Litros JLC-689NVNF con Pantalla LCD, Twist Ice",587,Nevecón,4776900,2499900,Marketplace (3P),Jlc Electronics
 2027-01-01,Falabella,Jlc Electronics,152166947,"Nevecón JLC No Frost Inverter 460 Litros Gris - Modelo JLC-460NVNF con Pantalla LCD, Twist Ice",460,Nevecón,4439900,2239900,Marketplace (3P),Jlc Electronics
 2027-01-01,Falabella,Whirlpool,152209379,Nevera WRJ43AKTWW,1,Convencional,2250900,2250900,Marketplace (3P),Distribuidor Nacional De Electrodomésticos
@@ -30814,6 +30811,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Jlc Electronics,152353669,Congelador Horizontal Dual JLC 418 Litros - Modelo JLC-543 de 2 Puertas con Iluminación LED y Gas Ecológico R290,418,Congelador,3707900,1899900,Marketplace (3P),Jlc Electronics
 2027-01-01,Falabella,Jlc Electronics,152556481,Congelador Exhibidor Horizontal JLC 254 Litros - Modelo JLC-439 con 2 Puertas de Vidrio y Llave de Seguridad,254,Congelador,3502900,1799900,Marketplace (3P),Jlc Electronics
 2027-01-01,Falabella,Jlc Electronics,152556483,"Congelador Exhibidor Horizontal JLC 520 Litros - Modelo JLC-520CFV con 2 Puertas de Vidrio, Iluminación LED",520,Nevecón,6292900,2999900,Marketplace (3P),Jlc Electronics
+2027-01-01,Falabella,Whirlpool,152726143,Nevera No Frost 245 Litros Inverter WT32409D Gris,245,No Frost,2449900,1748900,Marketplace (3P),Electroferia De La Carrera 13 Sas
 2027-01-01,Falabella,Electrolux,153046390,Nevecón Side By Side 423 Lts ERS45F3C5EB Black,423,Nevecón,3418900,2612900,Marketplace (3P),Marketplace Ten
 2027-01-01,Falabella,Electrolux,153738725,Nevera Tipo Europeo Frost Bottom Freezer 173 Litros Brutos Negro ERB163HB,173,Nevecón,1795000,1175900,Marketplace (3P),Distribuidor Oficial Colombia
 2027-01-01,Falabella,Challenger,154002766,Congelador Horizontal 152 Litros Frost H-226 Negro,152,Congelador,1539900,1116900,Marketplace (3P),Electroferia De La Carrera 13 Sas
@@ -30824,7 +30822,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Whirlpool,154603307,Nevera French Door Xpert Inverter 846L Negro,846,Nevecón,10199900,10199900,Marketplace (3P),Whirlpool Colombia S A S
 2027-01-01,Falabella,Kalley,154994146,Nevera Frost K-N187L2GO Gris Oscuro,1,Convencional,1299900,929900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Electrolux,155022593,Nevecón No frost 481L Inverter AutoSense Dispensador Agua y Hielo Directo Gris ERS48F3C4DS,481,Nevecón,5549900,5549900,Marketplace (3P),Electrolux Group
-2027-01-01,Falabella,Mabe,155542672,Nevecón Side By Side 480 Lts. Brutos Inverter Panel Digital Externo Black MSL480LPLPS0,480,Nevecón,4303000,2816900,Marketplace (3P),Distribuidor Oficial Colombia
 2027-01-01,Falabella,Electrolux,155772682,Congelador Horizontal Dual Inverter 245 Litros EFH25S3C5AW Blanco,245,Congelador,2149900,1289900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Haceb,155772698,Nevera No Frost 311 Litros Manija Integrada Inverter Negro Esmeralda,311,No Frost,2494900,1779900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Swan,155772714,Congelador Chs Sw1-290,1,Congelador,1604900,1604900,Marketplace (3P),Homecenter
@@ -30839,7 +30836,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Jlc Electronics,156854497,"Congelador Exhibidor JLC 167 litros 2 puertas, blanco JLC-209SC",167,Congelador,1859900,939900,Marketplace (3P),Jlc Electronics
 2027-01-01,Falabella,Jlc Electronics,156854865,Congelador horizontal JLC 143 litros DUAL INVERTER JLC-188CFIN,143,Congelador,1699900,749900,Marketplace (3P),Jlc Electronics
 2027-01-01,Falabella,Indurama,156973060,Congelador Horizontal 393 Litros Tapa de Vidrio - CI-499TV,393,Congelador,4500000,4032200,Marketplace (3P),Innovar
-2027-01-01,Falabella,Samsung,156974277,Nevecon Side By Side 526 Litros RS40H53WAFCO Gentle Black Matt,526,Nevecón,3979900,3979900,Marketplace (3P),Distribuidor Nacional De Electrodomésticos
 2027-01-01,Falabella,Mabe,157089946,Nevera No Frost 470 L Brutos Grafito RMP470YCG,470,No Frost,4000000,2249900,Marketplace (3P),Mabe
 2027-01-01,Falabella,Sankey,157256556,CONGELADOR HORIZONTAL RFC-372 99L,99,Congelador,1050000,879900,Marketplace (3P),Importadora Damak Sas
 2027-01-01,Falabella,Sankey,157260275,CONGELADOR HORIZONTAL RFC-970 249 L,249,Congelador,2250000,1449900,Marketplace (3P),Importadora Damak Sas
@@ -30860,6 +30856,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Mabe,158031324,Nevera Convencional 235 Litros Brutos Black Steel - Rmu235nacc,235,Convencional,1701900,1149900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Indurama,158031647,Congelador 508 Lts Ci-499tm Horizontal Blanco Tapa Solida,508,Nevecón,3759900,2199900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Otra,158031671,Congelador Horizontal 710 Litros Doble Tapa Eco Amigable Codensolar 24 VDC ECO7001224,710,Nevecón,14349900,14349900,Marketplace (3P),Homecenter
+2027-01-01,Falabella,Otra,158031703,Congelador Solar 200 Litros 12V/24V Bajo Consumo Ecológico,200,Congelador,4179900,4179900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Samsung,158048363,Nevecon 640 Litros Side by Side Blanco RS23CB760A12CO,640,Nevecón,8799000,7019900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Samsung,158048373,Nevecón 836 Litros Tipo Europeo AutoView Negro RF80H30JEFCO,836,Nevecón,11259000,9279900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Samsung,158061859,Nevera 427 Litros Tipo Europeo Gris RB43DG6005S9CO,427,Nevecón,4199000,3369900,Marketplace (3P),Grupo Mansion S.a.s.
@@ -30881,7 +30878,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Mabe,158416078,Nevecon Side by Side Tecinverter 480 L Brutos Black Steel MSL480LMLPS0,480,Nevecón,3719000,2939900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Mabe,158471104,Nevecón 631 Litros Brutos Side by Side No Frost White Glass MSL631LKLSG0,631,Nevecón,5299000,4179900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Mabe,158471108,Nevera No Frost 470 L Brutos Inox RMP470YCU,470,No Frost,3269000,2419900,Marketplace (3P),Grupo Mansion S.a.s.
-2027-01-01,Falabella,Challenger,158471538,NEVERA 385 LITROS BRUTOS NO FROST SERIE ECOOL CRA 385,385,No Frost,3089000,2279900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Haceb,158472092,NEVERA 206 LITROS FROST MANIJA INTEGRADA NEGRA NEV 207 CE MI IN R2,206,Convencional,1729000,1239900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Haceb,158472098,NEVECON 560 LITROS INVERTER MANIJA EXTERNA PANEL DIGITAL NEGRO SBS 560 SE ME PD NE INV,560,Nevecón,4609000,3559900,Marketplace (3P),Grupo Mansion S.a.s.
 2027-01-01,Falabella,Haceb,158472102,NEVERA NO FROST 271 LITROS MANIJA EXTERNA NEGRO ESMERALDA INVERTER NEV 271 SE DA ME NE INV,271,No Frost,2739000,2049900,Marketplace (3P),Grupo Mansion S.a.s.
@@ -30891,6 +30887,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Midea,158624533,Nevera No Frost MDRT580MTM28COD Gris Inverter,1,No Frost,2499900,2119900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Midea,158637024,Nevera No Frost MDRT346MTM28CODD  Inverter 239lt,239,No Frost,1999900,1579900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Indurama,158748761,Nevecon 560 Litros Side by Side Negro - RI-788D-NE,560,Nevecón,3500000,3119700,Marketplace (3P),Innovar
+2027-01-01,Falabella,Sankey,158844598,NEVERA RF-10IN70SD DE 264L,264,Convencional,2700000,2700000,Marketplace (3P),Importadora Damak Sas
 2027-01-01,Falabella,Midea,158937268,Nevecom MDRS619FGM28CO Side by Side 460 Litros Black,460,Nevecón,3599900,2299900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,LG,159021042,Nevera Congelador Superior 285 Litros Smart Inverter 110V Gt29wpy,285,Congelador,3599900,1979900,Marketplace (3P),Homecenter
 2027-01-01,Falabella,Mabe,159021044,Nevera No Frost 313 Litros Brutos 110 V Grafito - Rma313pycg,313,No Frost,2498900,1699900,Marketplace (3P),Homecenter
@@ -30908,6 +30905,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Mabe,161367422,Nevera No Frost 313 L Brutos Grafito - RMA313FXCG,313,No Frost,2049900,1789900,Marketplace (3P),Store Online
 2027-01-01,Falabella,Mabe,161367688,Nevera Convencional 393 Lts. Brutos Grafito - RMC390FACG1,393,Convencional,2599900,1899900,Marketplace (3P),Store Online
 2027-01-01,Falabella,Mabe,161368089,Nevera Convencional 235 L Brutos Inox - RMU235NACU,235,Convencional,2269900,1109900,Marketplace (3P),Store Online
+2027-01-01,Falabella,Whirlpool,161649734,Nevera WT32409D 245L Inverter No Frost Gris,245,No Frost,2846900,2846900,Marketplace (3P),Fantasia Electronica
 2027-01-01,Falabella,Haceb,161697920,Nevera ALC 448 Litros — SE PD DA MI NC INV,448,Convencional,4297100,2966862,Marketplace (3P),Inversiones Y Distribuciones J9 Sas
 2027-01-01,Falabella,Swan,161813970,Congelador Horizontal 145 Litros SW1-145 Blanco,145,Congelador,1379900,999900,Marketplace (3P),Marketplace Ten
 2027-01-01,Falabella,Kalley,162174059,Congelador Horizontal K-CH418L 418 Litros Dual Blanco,418,Congelador,2399900,2399900,Marketplace (3P),Fantasia Electronica
@@ -30953,7 +30951,6 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Falabella,Haceb,73000488,Nevera Congelador superior 391 lt Netos HAV7164NT40,391,Congelador,3177900,3177900,Directo (1P),Falabella
 2027-01-01,Falabella,Haceb,73000489,Nevera Congelador superior 391 lt Netos HAV7164NT40,391,Congelador,3256900,3256900,Directo (1P),Falabella
 2027-01-01,Falabella,Haceb,73000493,Nevera Congelador superior 428 lt Netos HAO7164NT44,428,Congelador,3179900,3179900,Directo (1P),Falabella
-2027-01-01,Falabella,Haceb,73000495,Nevera Congelador superior 428 lt Netos HAO7164NT44,428,Congelador,3555900,3555900,Directo (1P),Falabella
 2027-01-01,Falabella,Haceb,73000496,Nevera Congelador superior 428 lt Netos HAO7164NT44,428,Congelador,3626900,3626900,Directo (1P),Falabella
 2027-01-01,Falabella,Haceb,73010143,Congelador vertical COH NIEVE CE BL 145 lt,145,Congelador,1365900,1365900,Directo (1P),Falabella
 2027-01-01,Falabella,LG,73133827,Nevera Congelador superior 459 lts Netos VT45APYC,459,Congelador,5499900,3299900,Directo (1P),Falabella
@@ -31176,6 +31173,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Homecenter,Haceb,718721,Nevera No frost 448 Litros Manija Integrada Dispensador de Agua Gris Titanio,448,No Frost,3179900,2199900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Haceb,718834,Nevera No frost 448 litros Manija Integrada Panel Digital Dispensador de Agua Negro Cósmico,448,No Frost,3626900,2299900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Haceb,718835,Nevera No Frost 404 litros Manija Integrada Dispensador de Agua Gris,404,No Frost,3177900,2069900,Directo (1P),Homecenter
+2027-01-01,Homecenter,Haceb,718840,Nevera No frost 404 litros Manija Externa Panel Digital Dispensador de Agua Negro Esmeralda,404,No Frost,3256900,3256900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Haceb,718841,Nevera No frost 404 litros Manija Externa Dispensador de Agua Gris Titanio,404,No Frost,2974900,2049900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Haceb,718842,Nevera No frost 404 Litros Manija Integrada Dispensador de Agua Negro Esmeralda,404,No Frost,2974900,2049900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Haceb,718843,Nevera No Frost 404 Litros Haceb Dispensador Agua Gris Plomo,404,No Frost,2878900,1929900,Directo (1P),Homecenter
@@ -31187,6 +31185,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Homecenter,LG,746801,Nevecón Side by Side 635 Lts Instaview Negro GS66SXTC,635,Nevecón,14999900,8249900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Samsung,755705,Nevecón Samsung Side by Side 578 Litros RS57DG4100b4CO Negro Con Inteligencia Artificial y Wi-Fi,578,Nevecón,5599900,3799900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Fuller Machinery,765827,Granizadora Comercial 1 Tanque 12 Litros,1,Convencional,6467900,4489900,Directo (1P),Homecenter
+2027-01-01,Homecenter,Indurama,767680,Nevera Indurama No Frost Ri-439d 354 Litros Frente En Acero,354,No Frost,2998900,1649900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Fuller Machinery,768017,Granizadora 3 Tanques 12 Litros Cada Tanque Comercial,1,Convencional,9426900,7129900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Fuller Machinery,768846,Granizadora Comercial 2 Tanques 12 Litros Cada Tanque,1,Convencional,8710900,6499900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Fuller Machinery,768974,Maquina de Helado Suave Comercial 1 Boquilla,1,Convencional,9614900,7834900,Directo (1P),Homecenter
@@ -31203,6 +31202,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Homecenter,Mabe,790442,Nevera Convencional 235 Litros Inoxidable Rmu235nacu,235,Convencional,1701900,1239900,Directo (1P),Homecenter
 2027-01-01,Homecenter,LG,793379,Nevera No Frost Tipo Europeo 332 Litros Door Cooling Negro Mate Gb34wpm,332,No Frost,5499900,3079900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Mabe,793380,Nevera No Frost 470 Litros Gris Mabe Rmp470zcu,470,No Frost,3331900,2199900,Directo (1P),Homecenter
+2027-01-01,Homecenter,Mabe,793381,Nevera No Frost 470 Litros Gris Mabe Rmp470ycu,470,No Frost,3141900,2149900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Mabe,793382,Nevera No Frost 470 Litros Plateado Mabe Rmp470gct,470,No Frost,2939900,2299900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Mabe,793383,Nevera No Frost 470 Litros Negro Mabe Rmp470bcg,470,No Frost,2299900,2249900,Directo (1P),Homecenter
 2027-01-01,Homecenter,Mabe,793384,Nevera No Frost 415 Litros Negro Mabe Rmp415zcc,415,No Frost,3212900,2219900,Directo (1P),Homecenter
@@ -31221,6 +31221,7 @@ fecha,retailer,marca,sku,nombre,litros,tecnologia,precio_lista,precio_oferta,tip
 2027-01-01,Homecenter,Generica,CA3187,Combo Nevera Challenger No Frost 266 Litros Lumina CR 266 + Lavadora Challenger Carga Superior 11 Kilos 5711DGM Gris,266,No Frost,2961800,2961800,Directo (1P),Homecenter
 2027-01-01,Homecenter,Generica,CA3189,Combo Lavadora Carga Superior  Challenger 18 Kg Gris Cw5718Dg + Nevera No Frost Challenger 420 Litros Cra 420,420,No Frost,3949800,3949800,Directo (1P),Homecenter
 2027-01-01,Homecenter,Generica,CA3190,Combo Lavadora Challenger Carga Superior Automática CW5713 DG 13Kg Gris + Nevera No Frost Challenger 385 Litros Cra 385,385,No Frost,3495800,3495800,Directo (1P),Homecenter
+2027-01-01,Homecenter,Generica,CA3367,Combo Horno Microondas Challenger Hm 8008 Negro + Nevera No Frost Challenger 420 Litros Cra 420,420,No Frost,2649800,2649800,Directo (1P),Homecenter
 2027-01-01,Homecenter,Generica,CA3389,Combo Lavadora secadora Challenger Carga Frontal Inverter 14 Kg CW 8014SI + Nevecón Challenger Side By Side 525 Litros Negro Inox Sbs525,525,Nevecón,5559800,5559800,Directo (1P),Homecenter
 2027-01-01,Jumbo,Whirlpool,137738,Nevera Whirlpool No Frost Congelador Superior 439 Litros Brutos WRW45AKTWW Xpert Flow Gris,439,Congelador,4099900,2599900,Directo (1P),Jumbo
 2027-01-01,Jumbo,Samsung,176826,Nevecón Samsung Side by Side 778 Litros RS27T5200B1/CO Gris Oscuro,778,Nevecón,8531900,6227900,Directo (1P),Jumbo
