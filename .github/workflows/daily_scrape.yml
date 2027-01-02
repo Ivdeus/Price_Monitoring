@@ -2,11 +2,15 @@ name: Monitoreo Diario Precios RetailPrice IQ
 
 on:
   schedule:
-    - cron: '23 11 * * *'  # 6:23 AM hora Colombia (UTC-5)
+    - cron: '17 9 * * *'  # 4:17 AM hora Colombia (UTC-5), antes del PC local
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-scrape
+  cancel-in-progress: false
 
 jobs:
   scrape:
@@ -26,12 +30,20 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests curl_cffi beautifulsoup4 pandas pytz
 
+      - name: Validar estado inicial de CSV y JSON
+        run: |
+          if [ -f "validate_data.py" ]; then
+            python validate_data.py
+          fi
+          python -c "import glob,json,sys; csvs=[f for f in sorted(glob.glob('historico_*.csv')) if '.backup.' not in f.lower()]; jsons=sorted(glob.glob('data_dashboard*.json')); bad=[f+':conflicto' for f in csvs+jsons if any(l.lstrip().startswith(('<<<<<<<','=======','>>>>>>>')) for l in open(f,encoding='utf-8-sig',errors='replace'))]; bad+=[f+':sin_col_fecha' for f in csvs if 'fecha' not in [c.strip().lower() for c in open(f,encoding='utf-8-sig',errors='replace').readline().split(',')]]; [json.load(open(f,encoding='utf-8-sig')) for f in jsons]; print('ERRORES:', bad) if bad else print('VALIDACION_OK:', len(csvs), 'CSV,', len(jsons), 'JSON'); sys.exit(1 if bad else 0)"
+
       - name: Ejecutar scrapers Core (sin Éxito; Éxito corre en PC local)
         env:
           SKIP_EXITO: "1"
         run: |
           set +e
           FAILED=0
+          FAILED_LIST=""
           for s in \
             scraper_ref.py \
             scraper_wm.py \
@@ -41,27 +53,52 @@ jobs:
             scraper_tv.py \
             scraper_audio.py \
             scraper_gaming.py; do
-            echo "=== Ejecutando $s ==="
-            python "$s" || FAILED=$((FAILED + 1))
+            if [ -f "$s" ]; then
+              echo "=== Ejecutando $s ==="
+              python "$s"
+              RC=$?
+              if [ "$RC" -ne 0 ]; then
+                echo "::warning::$s terminó con código $RC"
+                FAILED=$((FAILED + 1))
+                FAILED_LIST="$FAILED_LIST $s"
+              fi
+            fi
           done
-          echo "Resumen de Core completado (hubo fallos: $FAILED)"
+          echo "Resumen de Core completado (fallos: $FAILED$FAILED_LIST)"
 
       - name: Ejecutar scraper Easy + Homecenter (si aplica)
         run: |
           if [ -f "scraper_homecenter_easy.py" ]; then
             echo "=== Ejecutando scraper_homecenter_easy.py ==="
-            python scraper_homecenter_easy.py || true
+            python scraper_homecenter_easy.py || echo "::warning::scraper_homecenter_easy.py terminó con error"
           fi
+
+      - name: Validar integridad antes de guardar
+        run: |
+          if [ -f "validate_data.py" ]; then
+            python validate_data.py
+          fi
+          python -c "import glob,json,sys; csvs=[f for f in sorted(glob.glob('historico_*.csv')) if '.backup.' not in f.lower()]; jsons=sorted(glob.glob('data_dashboard*.json')); bad=[f+':conflicto' for f in csvs+jsons if any(l.lstrip().startswith(('<<<<<<<','=======','>>>>>>>')) for l in open(f,encoding='utf-8-sig',errors='replace'))]; bad+=[f+':sin_col_fecha' for f in csvs if 'fecha' not in [c.strip().lower() for c in open(f,encoding='utf-8-sig',errors='replace').readline().split(',')]]; [json.load(open(f,encoding='utf-8-sig')) for f in jsons]; print('ERRORES:', bad) if bad else print('VALIDACION_OK:', len(csvs), 'CSV,', len(jsons), 'JSON'); sys.exit(1 if bad else 0)"
 
       - name: Guardar y subir datos actualizados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add historico_*.csv data_dashboard*.json || true
+          git config pull.rebase true
+          git config rebase.autoStash false
+          git add -- historico_*.csv data_dashboard*.json ':!*.backup.csv'
           if git diff --staged --quiet; then
             echo "No hay cambios nuevos para subir."
-          else
-            git commit -m "Actualización automática diaria por categoría (sin Éxito + Easy/Homecenter)"
-            git pull --rebase origin main || true
-            git push origin main
+            exit 0
           fi
+          git commit -m "Actualización automática diaria por categoría (sin Éxito + Easy/Homecenter)"
+          if ! git pull --rebase origin main; then
+            echo "::error::Conflicto al ejecutar git pull --rebase origin main. Abortando rebase para no corromper datos."
+            git rebase --abort || true
+            exit 1
+          fi
+          if [ -f "validate_data.py" ]; then
+            python validate_data.py
+          fi
+          python -c "import glob,json,sys; csvs=[f for f in sorted(glob.glob('historico_*.csv')) if '.backup.' not in f.lower()]; jsons=sorted(glob.glob('data_dashboard*.json')); bad=[f+':conflicto' for f in csvs+jsons if any(l.lstrip().startswith(('<<<<<<<','=======','>>>>>>>')) for l in open(f,encoding='utf-8-sig',errors='replace'))]; bad+=[f+':sin_col_fecha' for f in csvs if 'fecha' not in [c.strip().lower() for c in open(f,encoding='utf-8-sig',errors='replace').readline().split(',')]]; [json.load(open(f,encoding='utf-8-sig')) for f in jsons]; print('ERRORES:', bad) if bad else print('VALIDACION_OK:', len(csvs), 'CSV,', len(jsons), 'JSON'); sys.exit(1 if bad else 0)"
+          git push origin main
